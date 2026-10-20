@@ -36,3 +36,10 @@ This wiki is written in **English**. Screenshots currently show the **German dev
 The screenshots show the real application, including its icons and colors. A separate German documentation edition can be added later; for now, the English pages are the maintained source.
 
 **Next:** [Understand the concepts](Concepts) or [follow the Quick Start](Quick-Start).
+
+<!-- Screenshot guidelines for future documentation updates:
+Exclude Home Assistant's own sidebar, profile/account names and unrelated page content.
+Capture dialogs without their backdrop. Cover every field and action; long scrollable
+forms use sequential overlapping captures. Use overview images separately for navigation.
+Prefer neutral documentation examples for future captures; do not modify existing user data.
+-->

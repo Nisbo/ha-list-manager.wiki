@@ -14,7 +14,19 @@ Start with a shopping list called **Groceries**. Select the shopping-list type (
 
 ![Create-list dialog showing name, list type and shared-category settings](images/create-list-de.png)
 
-*The top of the Create list dialog. Scroll within the dialog to reach its remaining settings and Save button.*
+*Part 1 of 4: name, list type, icon and category availability. The following screenshots continue through the complete dialog, with overlap between sections.*
+
+![Create-list dialog continued: category and label availability](images/create-list-options-de.png)
+
+*Part 2 of 4: shared category and label settings.*
+
+![Create-list dialog continued: labels, item chips, dishes and Tandoor integration](images/create-list-recipes-de.png)
+
+*Part 3 of 4: item chips, dishes and the optional Tandoor connection.*
+
+![Create-list dialog continued: recipe options and Save and Cancel buttons](images/create-list-save-de.png)
+
+*Part 4 of 4: recipe search defaults and the Save (`Speichern`) and Cancel (`Abbrechen`) buttons. For your first list, the optional recipe features can remain disabled.*
 
 Repeat for an inventory list called **Pantry** (`Inventarliste`) and, if needed, a task list (`Aufgabenliste`). The list type determines which workflows and settings are available.
 
