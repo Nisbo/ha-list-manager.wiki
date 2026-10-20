@@ -1,1 +1,38 @@
-Die Dokumentation für HA List Manager entsteht hier.“
+# HA List Manager
+
+Shopping lists, household inventory and to-do lists inside Home Assistant.
+
+HA List Manager combines a shared product database, an administration panel and dashboard cards. Keep track of what you need to buy, what you have in stock and what needs doing — with separate workflows for each.
+
+> **Development preview:** This wiki documents the current development version. The code repository is intentionally still empty; there is no public installation package yet. Screenshots and instructions may change before release.
+
+## Start here
+
+| Page | What you will learn |
+| --- | --- |
+| [Concepts](Concepts) | How products, lists, categories, labels and dynamic categories work together. |
+| [Quick Start](Quick-Start) | Create your first lists, add an inventory product and connect dashboard cards. |
+
+## One manager, three workflows
+
+- **Shopping:** Add items by name or barcode, organize them into categories, assign labels and mark purchases as complete. Save frequently used free-text items to the product database when needed.
+- **Inventory:** Track stock and minimum quantities, book items in or out, group interchangeable products and optionally send replenishment requests to a shopping list.
+- **To-do:** Manage tasks, categories, labels, due dates and recurring work. Tasks do not require product records or barcodes.
+
+The administration panel also contains scanner configuration, list-specific script connections and database backups. Bring! can be connected as an external shopping-list provider.
+
+## Inside Home Assistant
+
+![HA List Manager administration panel showing shopping, inventory and task lists](images/lists-overview-de.png)
+
+*The Lists page in the administration panel. The example installation contains several test lists; your own list names will appear here.*
+
+The **administration panel** manages shared data and settings. The **dashboard cards** provide everyday list and inventory controls. Both use the same backend data, so a product or list does not need to be maintained separately for every dashboard.
+
+## Documentation language
+
+This wiki is written in **English**. Screenshots currently show the **German development interface**, with the relevant German button names included in the instructions. English screenshots will be added when the English interface is available.
+
+The screenshots show the real application, including its icons and colors. A separate German documentation edition can be added later; for now, the English pages are the maintained source.
+
+**Next:** [Understand the concepts](Concepts) or [follow the Quick Start](Quick-Start).

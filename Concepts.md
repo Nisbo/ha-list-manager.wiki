@@ -1,0 +1,111 @@
+# Concepts
+
+[Home](Home) · [Quick Start](Quick-Start)
+
+## Products, shopping items and stock are separate
+
+A **product** describes something, such as milk: its name, optional EAN/barcode, brand, package size and image. A **shopping item** says what you want to buy. An **inventory record** says how much of a product is stored in one inventory list.
+
+| Object | Example | What it means |
+| --- | --- | --- |
+| Product | Milk, 1 l | A reusable product record exists. |
+| Shopping item | 2 × Milk | Two units are on a particular shopping list. |
+| Inventory record | Milk: stock 3, minimum 2 | That inventory list contains three units. |
+| To-do item | Clean the fridge | A task, independent of the product database. |
+
+Deleting milk from a shopping list does **not** delete its product record. A product can exist with no stock and no shopping item. The same product can have separate stock values in different inventory lists.
+
+Adding a product through the inventory workflow saves or selects the product first, then links it to the selected inventory list. A free-text shopping item can remain just a shopping item; saving it to the product database is a separate choice. A task never needs a product record.
+
+## How the pieces fit together
+
+```mermaid
+flowchart TD
+    P[Product database] -->|Select or create a product| I[Inventory record: stock and minimum]
+    P -->|Use a known product| S[Shopping item]
+    F[Free-text shopping item] -->|Optional: save as a product| P
+    I -->|Configured replenishment or manual transfer| S
+    T[To-do item: no product required]
+    C[Saved categories: Global → List type → This list] -->|One category per entry| I
+    C --> S
+    C --> T
+    L[Saved labels: Global → List type → This list] -->|Multiple labels per entry| I
+    L --> S
+    L --> T
+    D[New category name entered in a list] --> DC[Dynamic category in that list]
+    DC -->|Use on entries| S
+    DC -->|Use on entries| I
+    DC -->|Use on entries| T
+    DC -->|Save permanently in category management| C
+```
+
+Replenishment is optional and must be configured. Buying or completing a shopping item is not itself an inventory booking.
+
+## Categories: where an entry belongs
+
+A category groups entries into a section, such as **Drinks** or **Cleaning**. An entry has one effective category. Uncategorized entries appear under **General** (`Allgemein`).
+
+Saved categories have three scopes:
+
+| Scope | Availability | Example |
+| --- | --- | --- |
+| Global | All lists that enable global categories | Drinks |
+| List type | Lists of the chosen type that enable type categories | A category for shopping lists |
+| This list | One specific list | A section used only in your pantry inventory |
+
+![Category management with global, shopping, inventory, to-do, list-specific and dynamic tabs](images/category-scopes-de.png)
+
+*`Kategorien` means Categories. `Spezifisch` contains saved list-specific categories; `Dynamisch` contains category names discovered in list entries.*
+
+### Equal names and priority
+
+**Global → List type → This list**
+
+Priority increases to the right. When several available definitions have the same name, the selection combines them and uses the most specific one. For example, a shopping-list category called **Drinks** overrides a global **Drinks** definition; a **Drinks** category belonging to this particular list takes priority over both.
+
+Each list can enable or disable global and list-type categories. Its own saved categories remain available. A disabled scope does not supply additional choices in that list.
+
+### Dynamic categories
+
+You can type a new category name when editing a list entry. That creates a **dynamic category in that list**, rather than a reusable saved category definition.
+
+For example, typing **Weekend barbecue** on a shopping item groups that item in the current list. It does not automatically create a global category or a product default. Dynamic categories are derived from existing entries; they are not permanent definitions independent of those entries.
+
+![Dynamic categories with a button to save each category permanently](images/dynamic-categories-de.png)
+
+*Open Categories → `Dynamisch`. `Dauerhaft übernehmen` means Save permanently. The rows show the originating list and how many entries use the category.*
+
+If you want to use a dynamic category as a **saved product default**, save it permanently first. In the shopping item's Save-to-product-database dialog, a dynamic category is highlighted with a warning and is not stored as a product category default.
+
+## Labels: additional properties
+
+Labels add information across categories. An entry can have several labels, such as **Breakfast**, **Organic** and **For guests**. Labels can have their own icon and color.
+
+Labels use the same scopes and priority:
+
+**Global → List type → This list**
+
+Equal names are combined in the selection, with the most specific available definition taking priority. Each list controls whether global and list-type labels are offered; list-specific labels remain available.
+
+Use a **category** for the main section and **labels** for additional properties. For example, milk can belong to **Drinks** and carry both **Breakfast** and **Organic** labels.
+
+## Product defaults and list-specific choices
+
+Product category defaults can depend on the relevant list context. A product does not have to appear in the same category in every shopping or inventory list.
+
+For inventory, **Use product default** (`Produktvorgabe verwenden`) inherits the effective product category for the selected inventory list. Choosing another category on the inventory record overrides that default **only in that inventory list**. The dialog explains which category is effective.
+
+Saving a shopping item to the product database and choosing a category there stores a product default for that shopping list. Moving the existing shopping item to the new category is a separate choice when the dialog offers it.
+
+## A small example
+
+1. Create a global category **Drinks** and a global label **Breakfast**.
+2. Enable global categories and labels in a shopping list called **Groceries** and an inventory list called **Pantry**.
+3. Save **Milk, 1 l** as a product. Assign it to **Pantry**, with stock **3** and minimum **2**.
+4. Use **Drinks** as its category and **Breakfast** as an additional label.
+5. Add **2 × Milk** to **Groceries**. This shopping quantity and the pantry stock of **3** are separate values.
+6. For a one-off purchase, type **Weekend barbecue** as the category on a shopping item. It remains dynamic until you save it permanently.
+
+You now have one reusable product, independent stock and shopping quantities, and two ways to organize entries without mixing those roles.
+
+**Next:** [Quick Start](Quick-Start).
