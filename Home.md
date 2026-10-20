@@ -40,6 +40,8 @@ The screenshots show the real application, including its icons and colors. A sep
 <!-- Screenshot guidelines for future documentation updates:
 Exclude Home Assistant's own sidebar, profile/account names and unrelated page content.
 Capture dialogs without their backdrop. Cover every field and action; long scrollable
-forms use sequential overlapping captures. Use overview images separately for navigation.
+forms are assembled into one continuous, lossless image with overlaps removed and seams
+in blank gaps. Do not publish partial screenshots or text between image fragments.
+Use overview images separately for navigation.
 Prefer neutral documentation examples for future captures; do not modify existing user data.
 -->
