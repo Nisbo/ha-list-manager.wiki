@@ -4,6 +4,7 @@
 - [Concepts](Concepts)
 - [Quick Start](Quick-Start)
 - [Products](Products)
+- [Inventory, groups and replenishment](Inventory)
 - [Categories](Categories)
 - [Labels](Labels)
 - [Worked example](Categories-and-Labels-Example)
