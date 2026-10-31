@@ -69,4 +69,6 @@ For dedicated barcode hardware, review [Scanners](Scanners) before testing: its 
 
 For the full shopping workflow and backend list options, continue with [Shopping Lists](Shopping-Lists), including product transfer, the offer condition and Bring! quantities.
 
+For tasks, continue with [To-do Lists](To-do-Lists), including backend options, due dates, repeat actions, filters and reusable templates.
+
 For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.

@@ -6,6 +6,7 @@
 - [Products](Products)
 - [Shopping lists](Shopping-Lists)
 - [Inventory, groups and replenishment](Inventory)
+- [To-do lists and templates](To-do-Lists)
 - [Script connection](Script-Connection)
 - [Scanners and pending scans](Scanners)
 - [Categories](Categories)

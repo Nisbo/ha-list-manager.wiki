@@ -15,6 +15,7 @@ HA List Manager combines a shared product database, an administration panel and 
 | [Products](Products) | Create or reuse products, understand EAN lookup and keep product details separate from stock. |
 | [Shopping Lists](Shopping-Lists) | Configure backend options, manage purchases, save products and understand Bring!, sharing and PDF export. |
 | [Inventory](Inventory) | Book stock, undo mistakes, group variants and configure automatic or manual replenishment. |
+| [To-do Lists](To-do-Lists) | Configure tasks, due dates, repeat actions, filters and reusable templates, including backend options. |
 | [Script Connection](Script-Connection) | Select events, pass list data to a Home Assistant script and try notification or speech examples. |
 | [Scanners](Scanners) | Configure device routes, switch QR modes, review pending scans and understand simulation. |
 | [Categories](Categories) | Choose scopes, resolve equal names and save dynamic categories permanently. |
