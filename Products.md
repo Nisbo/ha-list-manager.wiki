@@ -55,9 +55,16 @@ A product can use different category defaults in different contexts. Open **Cate
 
 For example, Milk can use **Drinks** globally and **Chilled products** specifically in Pantry. The inventory dialog's **Use product default** (`Produktvorgabe verwenden`) uses the effective default for Pantry. An explicit category chosen on that inventory record overrides it only there.
 
-When **creating a product** from a shopping item, the selected saved category retains its scope. A Global category creates a global product assignment; a shopping-type category creates that type's assignment; a category belonging to this list creates its list-specific assignment. It is not automatically restricted to the current shopping list. Review the scope shown in the picker.
+When **creating or editing a product** from a shopping item, the selected saved category retains its scope. A Global category creates or replaces the global product assignment; a shopping-type category updates that type's assignment; a category belonging to this list updates its list-specific assignment. Other contexts are retained. Review the scope shown in the picker; a global default is not automatically restricted to the current list.
 
-For that new-product transfer, a separate checkbox can move the existing shopping item too. **Editing an already linked product is different:** its list-specific category update can synchronize linked entries in that list. Do not treat the checkbox as a guarantee that all existing entry categories stay unchanged. In the current development version, use the backend product's Category assignments for global/type changes; the linked-product card update expects a category belonging to the current list, or an empty assignment.
+The checkbox controls **only the current shopping item**, both when first saving a free-text item as a product and when editing an already linked product:
+
+- **Unchecked:** save the product default without moving existing shopping entries.
+- **Checked:** additionally move this one shopping item to the selected category. Other entries of the same product, in this or another list, stay where they are.
+
+Clearing a list-specific product assignment does not remove broader defaults; those can still apply to future additions. Use the backend's full Category assignments editor to review all contexts.
+
+The backend's **Category → Product assignments** manager deliberately keeps its different behavior: a fixed list-specific reassignment there synchronizes linked entries in that list. That bulk reassignment is not used by the shopping-card product dialog.
 
 **Dynamic categories cannot be used as saved product defaults.** In the shopping-card transfer dialog, an unsaved category name produces a warning and prevents saving until you choose a saved category, clear the category, or save the category permanently first. See [Categories and dynamic categories](Categories#dynamic-categories).
 

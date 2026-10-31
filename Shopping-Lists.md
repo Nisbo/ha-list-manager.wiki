@@ -129,7 +129,7 @@ Suppose you add Bananas occasionally and want it available as a reusable product
 
 ![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/shopping-product-transfer-complete-de.png)
 
-*This new-product example selects a saved list-specific Fruit & vegetables category. The yellow section compares General with the new product category. Its checkbox is deliberately not selected. Editing an already linked product has different synchronization behavior; see [Product category defaults](Products#product-category-defaults).*
+*This example selects a saved list-specific Fruit & vegetables category. The yellow section compares General with the new product category. Its checkbox is deliberately not selected: the product default is saved without moving this shopping item. The same rule applies when editing an already linked product.*
 
 Removing the shopping entry later does not remove its linked product. The shared product database, rather than one particular list entry or browser's quick-entry history, provides that reusable record. Some quick entries are browser-local conveniences; they are not themselves product records.
 
@@ -139,7 +139,7 @@ Removing the shopping entry later does not remove its linked product. The shared
 
 A dynamic or unrecognized category name is not accepted as a saved product default. The dialog shows a warning and blocks saving with that name. Save the category permanently first, choose a saved category or clear the product category. The field remains available for searching.
 
-For product defaults across several lists or scopes, use the product's **Category assignments** and **Different assignments** in the backend. Entries also have category assignments, but fixed list-specific product changes can synchronize them. See [Products](Products#product-category-defaults).
+The selected product default can be Global, shopping-type or specific to this list. In this card dialog, only the checkbox moves the current shopping item; other existing entries stay unchanged. For the full assignment overview use **Category assignments** and **Different assignments** in the backend. The backend's separate category/product manager retains its intentional list-wide synchronization. See [Products](Products#product-category-defaults).
 
 ## 7. Receive inventory replenishments
 

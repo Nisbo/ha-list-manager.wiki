@@ -95,7 +95,7 @@ Product category defaults can depend on the relevant list context. A product doe
 
 For inventory, **Use product default** (`Produktvorgabe verwenden`) inherits the effective product category for the selected inventory list. Choosing another category on the inventory record overrides that default **only in that inventory list**. The dialog explains which category is effective.
 
-When creating a product from a shopping item, the saved category keeps its own scope: Global, List type or This list. Choose a list-specific category when the default should apply only there. The move-item checkbox is a separate choice for that new-product transfer. Editing an already linked product can also synchronize its list-specific category to linked entries; see [Products](Products#product-category-defaults).
+When creating or editing a product from a shopping item, the saved category keeps its own scope: Global, List type or This list. Choose a list-specific category when the default should apply only there. The checkbox additionally moves **only the current shopping item**; unchecked, it moves no existing items. The separate backend category/product-assignment manager can intentionally synchronize linked entries in that list; see [Products](Products#product-category-defaults).
 
 ## A small example
 

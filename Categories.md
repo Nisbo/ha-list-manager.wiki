@@ -76,7 +76,7 @@ In **Save to product DB**, choosing or typing a dynamic category shows a warning
 
 Saving a shopping product with a changed category and moving its existing shopping entry are separate choices. The transfer dialog offers a checkbox when the categories differ.
 
-For the new-product transfer that checkbox controls the move. Editing an already linked product or using the backend's fixed product-assignment manager can synchronize existing linked entries too; see [Products](Products#product-category-defaults).
+This checkbox controls only the current shopping item, including when editing an already linked product. Other entries are not moved. The backend's fixed product-assignment manager intentionally synchronizes linked entries in its selected list; see [Products](Products#product-category-defaults).
 
 ## Automatic name rules
 
