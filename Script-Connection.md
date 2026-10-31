@@ -72,6 +72,8 @@ Inventory connections offer three groups:
 
 A successful scan that removes Milk produces the booking event **`inventory_out`**. The scanner's raw input and successful lookup do not add a second success call. Newly assigning the product to inventory uses **`inventory_registered`**, rather than also reporting it as stock in.
 
+See [Scanners](Scanners) for hardware prerequisites, routing, QR modes and pending requests.
+
 Replenishment is a separate action. A single removal can therefore legitimately produce:
 
 1. `inventory_out` for the stock change in Pantry.

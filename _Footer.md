@@ -1,1 +1,1 @@
-HA List Manager · Development documentation · [Home](Home) | [Quick Start](Quick-Start) | [Products](Products) | [Inventory](Inventory) | [Scripts](Script-Connection) | [Categories](Categories) | [Labels](Labels)
+HA List Manager · Development documentation · [Home](Home) | [Quick Start](Quick-Start) | [Products](Products) | [Inventory](Inventory) | [Scanners](Scanners) | [Scripts](Script-Connection) | [Categories](Categories) | [Labels](Labels)

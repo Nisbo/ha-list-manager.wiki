@@ -52,6 +52,8 @@ Stock does not become negative. If you try to remove an already empty item, a co
 
 The Actions menu also contains **QR codes for booking modes** (`QR-Codes für Buchungsmodi`). These four codes select the inventory and its mode for an active compatible scanner. Use the codes generated for your own inventory; they are not product barcodes.
 
+For device registration, fixed versus active/default routing and pending scans, see [Scanners](Scanners). Fixed-route devices intentionally ignore these mode codes.
+
 ### Undo a mistaken booking
 
 The card offers **Undo** (`Rückgängig`) for **60 seconds**, with a countdown. Reloading the same browser tab restores the remaining time; it does not start a fresh 60 seconds. After expiry, the button disappears. A Home Assistant backend restart or a later conflicting change can invalidate the undo.

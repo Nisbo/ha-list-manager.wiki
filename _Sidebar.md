@@ -6,6 +6,7 @@
 - [Products](Products)
 - [Inventory, groups and replenishment](Inventory)
 - [Script connection](Script-Connection)
+- [Scanners and pending scans](Scanners)
 - [Categories](Categories)
 - [Labels](Labels)
 - [Worked example](Categories-and-Labels-Example)

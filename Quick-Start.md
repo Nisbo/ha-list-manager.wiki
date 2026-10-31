@@ -65,4 +65,6 @@ Continue with [Inventory, Groups and Replenishment](Inventory) for stock booking
 
 For a notification test or spoken feedback, read [Script Connection](Script-Connection). The example script is optional and must be created in Home Assistant before selecting it for a list.
 
+For dedicated barcode hardware, review [Scanners](Scanners) before testing: its simulator also uses the real booking and replenishment workflow.
+
 For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.
