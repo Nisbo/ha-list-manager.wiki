@@ -14,6 +14,7 @@ HA List Manager combines a shared product database, an administration panel and 
 | [Quick Start](Quick-Start) | Create your first lists, add an inventory product and connect dashboard cards. |
 | [Products](Products) | Create or reuse products, understand EAN lookup and keep product details separate from stock. |
 | [Inventory](Inventory) | Book stock, undo mistakes, group variants and configure automatic or manual replenishment. |
+| [Script Connection](Script-Connection) | Select events, pass list data to a Home Assistant script and try notification or speech examples. |
 | [Categories](Categories) | Choose scopes, resolve equal names and save dynamic categories permanently. |
 | [Labels](Labels) | Add several properties to products and entries, with scope, icons and colors. |
 | [Worked example](Categories-and-Labels-Example) | Follow Milk through product defaults, inventory, shopping and a one-off dynamic category. |

@@ -177,3 +177,5 @@ After reviewing the preview, use the transfer button to send the displayed **unl
 **Does removing an inventory assignment delete the product?** No. The reusable product record remains in the product database. Dissolving a group also keeps its members and their stock.
 
 **Can I use categories and labels here?** Yes. Inventory categories can inherit product defaults or override them in this list; labels provide additional properties. See [Categories](Categories), [Labels](Labels) and the [worked example](Categories-and-Labels-Example).
+
+**Can bookings, scans and replenishments run my own script?** Yes. See [Script Connection](Script-Connection) for the per-list setup, available events, variables and notification/speech examples.

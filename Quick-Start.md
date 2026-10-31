@@ -63,4 +63,6 @@ Once the basic workflow feels familiar, try inventory replenishment, barcode sca
 
 Continue with [Inventory, Groups and Replenishment](Inventory) for stock bookings, the 60-second undo, group membership, list defaults, individual rules and the manual shortage preview.
 
+For a notification test or spoken feedback, read [Script Connection](Script-Connection). The example script is optional and must be created in Home Assistant before selecting it for a list.
+
 For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.

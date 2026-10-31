@@ -1,0 +1,25 @@
+# Merge this named entry into scripts.yaml, then reload scripts.
+ha_list_manager_test_events:
+  alias: HA List Manager – Test events
+  description: Shows the latest HA List Manager event as a Home Assistant notification.
+  icon: mdi:message-badge-outline
+  mode: queued
+  max: 100
+  sequence:
+    - action: persistent_notification.create
+      data:
+        notification_id: ha_list_manager_events_test
+        title: "HA List Manager – {{ list_name | default('Script test', true) }}"
+        message: |-
+          {{ message | default('The notification test works. For real list data, connect this script to a list and perform one of the selected actions.', true) }}
+
+          **Time:** {{ now().strftime('%Y-%m-%d %H:%M:%S') }}
+          {% if event is defined %}
+          **Event:** {{ event }}
+          **Item:** {{ name | default('–', true) }}
+          **Quantity:** {{ quantity | default('–') }}
+          **Source:** {{ source | default('–', true) }}
+          {% if stock_before is defined and stock_before != '' %}
+          **Stock:** {{ stock_before }} → {{ stock_after }}
+          {% endif %}
+          {% endif %}
