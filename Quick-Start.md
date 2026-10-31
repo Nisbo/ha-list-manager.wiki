@@ -74,3 +74,5 @@ For tasks, continue with [To-do Lists](To-do-Lists), including backend options, 
 Before experimenting with restoration or major data changes, read [Backup and Restore](Backup-and-Restore). Uploading a snapshot only archives it; restoration is a separate confirmed action.
 
 For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.
+
+Use [Backend Settings](Backend-Settings) as the administration map. [Notifications](Notifications) explains built-in list delivery, [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes) covers shared shortcuts, and [Entity History](Entity-History) documents the separate unfinished history feature.

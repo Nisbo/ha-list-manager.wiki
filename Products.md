@@ -55,7 +55,9 @@ A product can use different category defaults in different contexts. Open **Cate
 
 For example, Milk can use **Drinks** globally and **Chilled products** specifically in Pantry. The inventory dialog's **Use product default** (`Produktvorgabe verwenden`) uses the effective default for Pantry. An explicit category chosen on that inventory record overrides it only there.
 
-When saving a shopping item to the product database, the chosen saved category becomes a product default for **that shopping list**. If it differs from the item's current category, the dialog offers a separate checkbox to move the shopping item as well. Review that choice before saving.
+When **creating a product** from a shopping item, the selected saved category retains its scope. A Global category creates a global product assignment; a shopping-type category creates that type's assignment; a category belonging to this list creates its list-specific assignment. It is not automatically restricted to the current shopping list. Review the scope shown in the picker.
+
+For that new-product transfer, a separate checkbox can move the existing shopping item too. **Editing an already linked product is different:** its list-specific category update can synchronize linked entries in that list. Do not treat the checkbox as a guarantee that all existing entry categories stay unchanged. In the current development version, use the backend product's Category assignments for global/type changes; the linked-product card update expects a category belonging to the current list, or an empty assignment.
 
 **Dynamic categories cannot be used as saved product defaults.** In the shopping-card transfer dialog, an unsaved category name produces a warning and prevents saving until you choose a saved category, clear the category, or save the category permanently first. See [Categories and dynamic categories](Categories#dynamic-categories).
 
@@ -66,5 +68,17 @@ When saving a shopping item to the product database, the chosen saved category b
 - Edit shopping quantity and entry-specific details on the **shopping item**.
 
 Changing the product record is not a stock booking. Completing a purchase is not a stock booking either: use the inventory workflow when putting it away.
+
+## Backend search and name options
+
+The Products page searches own/original name, EAN, brand, category and labels, with an additional label filter and paginated results. This is separate from the 100-result inventory assignment picker. An image can be opened larger from the product row.
+
+The product dialog's **Brand** (`Marke`) and **Quantity** (`Menge`) buttons can append those components to the own product name. Central [Settings](Backend-Settings#product-name-defaults) provide defaults for new Open Food Facts results; card display options separately control appended display details. Original product name in the backend is read-only lookup data. An optional EAN must contain 4–32 digits; review any duplicate-EAN warning before saving.
+
+Inventory labels are product properties: editing them in the inventory product dialog changes the shared product. Shopping/to-do entry labels are separate assignments; see [Labels](Labels#assign-labels).
+
+## Remove an assignment or delete the product?
+
+Removing an inventory assignment keeps the product. Deleting the **product itself** under Products removes its inventory records and product assignments; linked shopping entries lose the product link rather than becoming product records of their own. Saved item chips can retain their names while losing the deleted product link. Read the confirmation and use a [backup](Backup-and-Restore) before a cleanup that needs to be reversible.
 
 **Next:** [Shopping Lists](Shopping-Lists) · [Inventory](Inventory) · [Categories](Categories) · [Labels](Labels) · [Worked example](Categories-and-Labels-Example).

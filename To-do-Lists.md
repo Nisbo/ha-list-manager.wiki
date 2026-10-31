@@ -190,6 +190,8 @@ In the card, templates can appear as chips or in the popup opened from the input
 
 Share/PDF actions can appear in the header's compact menu on a narrow card. A PDF is a document, not a synchronized task list or database backup.
 
+A full-list **notification** contains open tasks only, whereas PDF includes completed tasks too. See [Notifications](Notifications) for destination formats, per-list event choices, delays and retry behavior.
+
 The date/interval **Copy** and **Paste** buttons in the task editor are another browser-local convenience. They also carry the category name. Review the pasted values before saving; this is not a shared template or a full task copy.
 
 ## Example: a monthly maintenance task

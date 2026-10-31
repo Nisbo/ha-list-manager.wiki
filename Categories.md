@@ -76,4 +76,47 @@ In **Save to product DB**, choosing or typing a dynamic category shows a warning
 
 Saving a shopping product with a changed category and moving its existing shopping entry are separate choices. The transfer dialog offers a checkbox when the categories differ.
 
+For the new-product transfer that checkbox controls the move. Editing an already linked product or using the backend's fixed product-assignment manager can synchronize existing linked entries too; see [Products](Products#product-category-defaults).
+
+## Automatic name rules
+
+Click a category's **name or icon** to open its detail page. The pencil opens the definition editor instead. Under **Automatic assignments** (`Automatische Zuordnungen`), add, edit or remove rules. **Edit multiple rules** (`Mehrere Regeln bearbeiten`) accepts one rule per line; rules can also be supplied when first creating a category.
+
+| Rule | Matches |
+| --- | --- |
+| `Tomatoes` | That complete name. |
+| `Tomatoes*` | Names beginning with Tomatoes. |
+| `*Tomatoes*` | Names containing Tomatoes. |
+
+Matching ignores case and normalizes whitespace. `*` is a wildcard, not a regular expression. Rules are optional; a category with only a name is valid.
+
+For a new entry with no explicit category, an applicable product default takes precedence over automatic name matching. Without either, it remains uncategorized. Matching rules use the available scopes, preferring This list over List type over Global. Within that priority, exact/more specific patterns win. Conflicting overlapping patterns assigned to different categories in the **same scope** are rejected; read the conflict message before changing either rule.
+
+For example, `Milk*` can route a new free-text shopping entry to Drinks. A linked product explicitly defaulting to Chilled products keeps that product default instead. Saving a rule does not itself reorder all historical entries into that category.
+
+## Fixed product assignments for one list
+
+For a **list-specific shopping or inventory category**, its detail page also offers **Product assignments** (`Produktzuordnungen`). Choose **Assign product** (`Produkt zuordnen`), search by identity and select an existing product. To-do categories do not offer product assignments.
+
+If the product already has a different fixed category in that list, the interface requires a decision before moving it. This manager updates the list-specific product default **and synchronizes linked entries in that list**. Removing the assignment allows the applicable broader product default, if any, to take effect. It does not delete the product or change stock/counts.
+
+This is different from adding a name rule: a product assignment identifies the product record, while a rule matches names of newly added entries.
+
+## Category order
+
+Choose **Edit order** (`Reihenfolge bearbeiten`) from Categories:
+
+| Mode | What you edit |
+| --- | --- |
+| Global base order | The order of global definitions. |
+| Categories of a list type | Base order for the selected shopping, inventory or to-do type. |
+| Categories of one list | Only that list's own saved categories. |
+| Combined exception for one list | A custom mixed order of the saved categories available to that list. |
+
+Move rows with the handle, arrows or numeric position, then **Save order**. Positions start at 1. A saved combined exception stays independent of later base-order edits until you choose **Use base orders again** (`Grundreihenfolgen wieder verwenden`). **Discard changes** discards the current unsaved reorder; it is not the same as removing a saved exception.
+
+In the card, choose the position/order-based category sorting option to use the backend order. An alphabetical card setting still sorts alphabetically. Order is separate from scope priority: placing Global first visually does not give it precedence over a same-name list-specific definition. Dynamic categories are not permanent rows in this order editor.
+
+Deleting a saved category is different from hiding its scope in one list. Deletion removes its rules and product assignments. Affected linked entries can fall back to the next applicable product category, or General if none applies. Read the deletion confirmation before proceeding.
+
 **Next:** [Labels](Labels) · [Worked example](Categories-and-Labels-Example).

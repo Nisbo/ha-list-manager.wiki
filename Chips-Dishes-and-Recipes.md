@@ -1,0 +1,78 @@
+# Chips, Dishes and Recipes
+
+[Home](Home) · [Shopping Lists](Shopping-Lists) · [Inventory](Inventory) · [To-do Lists](To-do-Lists)
+
+These are three shortcuts for different needs: **chips** add a frequent item, **task templates** create tasks, and **dishes/recipes** can add several shopping ingredients. They do not automatically book the purchase into inventory.
+
+## Item chips
+
+Open **Chips & templates** (`Chips & Vorlagen`). Choose General items, Shopping, Inventory or Specific, then create a chip.
+
+| Backend option | Meaning |
+| --- | --- |
+| Name | The chip's stable visible name. |
+| Product link | Optional. Search and select the exact product by name, brand/package/EAN; remove the link to use a free-text name instead. |
+| Scope | General shopping/inventory items, a shopping/inventory type, or one chosen list. |
+| Color | Optional; Use default color clears the override. |
+
+For example, **Lunch milk** can link the exact Milk product even if other products have a similar name. Without a product link it adds the chip's name as free text. Linked products supply their current product/category information; free names use available automatic category rules.
+
+Lists control whether general/type chips are available. Same-name chips use **General → List type → This list**, increasing in priority to the right. Scope changes that conflict with an existing chip offer a replacement decision; replacing deletes that destination definition, so review it before confirming.
+
+Card settings control chip visibility, position, filtering, popup access, category grouping and optional confirmations. In an inventory card, the current booking mode matters: a shortcut is not always stock-in. An Important marker can be list-specific without changing the underlying shared definition.
+
+**Browser quick entries are different.** Some cards remember locally entered names as browser chips, while backend definitions are shared data. A browser chip is not a permanent product record or a backend definition. Shopping card options can also create browser chips for database products; they do not replace the product database.
+
+## Task templates
+
+To-do templates are a separate kind. They apply to all to-do lists or one specific task list; general item chips are not shown in to-do lists. A template cannot be moved into a shopping/inventory item-chip scope.
+
+The backend supports task name, description, category, labels, relative first-due rule, interval, icon/color and direct versus review-first adding. See the complete [To-do template guide](To-do-Lists#6-create-reusable-to-do-templates) and its full dialog screenshot.
+
+## Dishes
+
+Open **Dishes** (`Gerichte`) and create a named ingredient set. Optionally choose a color, and add ingredients as either exact linked products or free-text items. Set each ingredient's **count**; this is an integer number of units, not a package weight.
+
+| Control | Effect |
+| --- | --- |
+| Add product | Opens the product search; the ingredient keeps the product link and uses its current identity/category when added. |
+| Add free item | Adds an editable ingredient name and count; normal name rules can classify it. |
+| Remove ingredient | Removes that row from the dish draft. |
+| Enter several free ingredients | One per line, optionally with a count in parentheses, for example `Tomatoes (2)`. Apply the lines, or save to include outstanding lines. |
+| Save | Stores the central dish definition; it does not add groceries yet. |
+
+Enable Dishes separately in each desired **local shopping list**. In its card, using a dish normally opens an ingredient review where you can select ingredients, change counts and review categories. Existing matching entries can be increased while retaining their current category; category choices for those rows can therefore be locked.
+
+The card can disable the confirmation and add all dish ingredients directly. Reusing a dish can increase existing shopping quantities; it is not an idempotent “ensure ingredients exist” operation.
+
+Example bulk input:
+
+```text
+Tomatoes (2)
+Onions
+Garlic
+```
+
+This describes two Tomatoes units and one each of Onions and Garlic. It does not infer package sizes. Save the dish, enable it for Groceries, then deliberately use it to add the selected ingredients.
+
+## Tandoor recipes
+
+Tandoor is an external recipe source, separate from the central Dishes definitions. Configure the address/token in [Backend Settings](Backend-Settings#tandoor-connection), test the connection and save. Then enable it for each desired **local shopping list**.
+
+| List option | What it presets |
+| --- | --- |
+| Use Tandoor | Enables the recipe workflow on that list. |
+| Search ingredients by default | Initial checkbox state in recipe search. |
+| Result limit | 10, 25, 50 or 100 recipes per search. |
+| Do not preselect small quantities | Initial ingredient-selection aid; ingredients are not deleted. |
+| Other excluded units | Comma-separated, case-insensitive additions to the built-in small-unit exclusions. |
+
+In the card, select a cookbook or search the available recipes, open a recipe and review ingredients. When the recipe supplies a serving count, the card can scale the quantities for the selected servings. Review any suggested product link, amount/count conversion and category before adding.
+
+A free ingredient with an amount can be added as one entry with measurement details. A selected product with a recognized package size can produce a calculated package count. Missing or incompatible measurement information does not justify inventing a package size: check the result, especially for loose produce and custom units.
+
+Only selected ingredients are sent. This changes the shopping list, not pantry stock, and can invoke notifications/scripts for those changes. Recipe content is not a promise that every ingredient exists in the product database.
+
+Dishes/Tandoor are not currently offered on Bring! links or to-do lists. Inventory item chips are supported independently of these recipe shortcuts.
+
+**Next:** [Shopping Lists](Shopping-Lists) · [Backend Settings](Backend-Settings) · [Categories](Categories).

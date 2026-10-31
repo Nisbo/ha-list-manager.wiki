@@ -6,6 +6,8 @@ Connect **one Home Assistant script per list** and select the events that should
 
 The connection runs in the **backend**, so a dashboard does not need to be open. To-do tasks remain independent of products and inventory.
 
+This is separate from [built-in list Notifications](Notifications), which use destinations and per-list assignments rather than your own script. Their batching/retry behavior differs; setting up one does not configure the other.
+
 ## 1. Open the connection settings
 
 In the administration panel, open **Lists** (`Listen`) and use the **script icon** next to the desired list. A list's detail view also has a **Script connection** (`Skript-Anbindung`) button. For inventory, you can alternatively open **Inventory** (`Inventar`), select the inventory list and choose **Script connection** directly.

@@ -188,6 +188,16 @@ See [Inventory](Inventory) for fixed quantities, groups, locks and manual shorta
 
 ## Troubleshooting
 
+### Camera input in the inventory card
+
+The inventory card can show a camera-scan button in its input row. Enable it in that card's editor, open the card through **HTTPS or localhost**, and grant camera access when you intend to scan. The plain-HTTP test address used for other development screenshots does not satisfy this camera requirement.
+
+Camera scanning needs the card open, uses that inventory card's current mode and quantity, and can perform a real booking. It is different from the registered Bluetooth device path, which is handled centrally without a dashboard. The current shopping card accepts typed/scanner-keyboard EAN input but does not expose this inventory camera control. A barcode typed by a keyboard-style device is not automatically the dedicated BLE event path.
+
+If the camera cannot start, check secure connection, browser camera support/permission and access to the scanner library. The inventory's QR mode codes are another separate feature; displaying a mode QR is not reading a product through the camera.
+
+### Hardware and routing checks
+
 | Symptom | Check |
 | --- | --- |
 | No scan arrives in HA List Manager | Scanner BLE connection, its separate integration and whether `eyoyo_barcode_scanned` is emitted. A keyboard typing into a field is not this hardware-event path. |

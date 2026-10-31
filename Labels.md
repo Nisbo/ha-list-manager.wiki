@@ -39,7 +39,9 @@ Use the label selector in the relevant product or entry dialog. Type to search, 
 
 The **scope** describes where a label is available. The **assignment** describes which product or entry carries it. Creating a global label does not automatically attach it to every product or list entry.
 
-Product labels belong to the reusable product record; entry labels are edited in the relevant list workflow. Do not assume that changing an entry's labels changes every occurrence of the product in every list.
+Product labels belong to the reusable product record. Inventory displays these product labels, filtered to the definitions available in that inventory list; it does not have an independent label set on each stock record. Use Product data editing to change them, remembering that the product is shared.
+
+Shopping and to-do entries have their own label assignments. Product labels can supply defaults when creating a linked shopping entry, but editing that entry's labels does not edit the shared product. Conversely, do not assume a later product-label change retroactively rewrites every existing shopping entry.
 
 ## Categories and labels are different
 
@@ -48,5 +50,7 @@ Product labels belong to the reusable product record; entry labels are edited in
 - A typed new category name can form a **dynamic category**. Labels are selected from saved definitions; typing into label search alone does not create a dynamic label.
 
 For shopping items, **Only buy on offer** (`Nur kaufen, wenn im Angebot`) is also available as a separate option. You do not need to create a label to use that purchase condition.
+
+Deleting a label definition removes its assignments; it does not delete the products or entries that carried it. Disabling a scope on one list is a different operation with its own assignment-impact preview.
 
 **Next:** [Worked example](Categories-and-Labels-Example) · [Products](Products).

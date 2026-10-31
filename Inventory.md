@@ -6,6 +6,8 @@ Inventory records **what you have in stock**. Each inventory list has its own st
 
 This guide uses **Pantry** as the inventory and **Groceries** as the shopping list. Screenshots show the German development interface and existing example data. Long dialogs are shown as one continuous image, including their bottom actions.
 
+Create an inventory under **Lists → Create list → Inventory list**. Its backend configuration offers name/icon, global and inventory-type category/label availability, and general/inventory-type item-chip availability. Its own definitions remain available. These availability switches are separate from replenishment settings and from each card's visual options.
+
 ## Where to find things
 
 | Task | Where |
@@ -29,6 +31,7 @@ If the product is missing, choose **Register new product** (`Neues Produkt erfas
 | Stock (`Bestand`) | Number of units currently stored in this inventory. | 3 cartons of milk. |
 | Minimum stock (`Mindestbestand`) | Threshold used for shortage checks and minimum-based automatic rules. Leave empty to disable that threshold. | Minimum 2 cartons. |
 | Replenishment rule (`Nachbestellregel`) | Use the list standard, choose an individual rule or explicitly disable automatic replenishment. | Milk follows the list standard. |
+| Fixed replenishment quantity | Shown when this item uses its own Fixed quantity rule. | Order 20 beers when below minimum. |
 | Category (`Kategorie`) | Use the product default or choose an override for this inventory list. | Drinks. |
 
 For **Milk, 1 l**, stock 3 means three units of the product. The package size remains 1 l; entering stock 3 does not change it to a 3 l product.
@@ -174,6 +177,10 @@ After reviewing the preview, use the transfer button to send the displayed **unl
 
 ## Common questions
 
+**Which settings belong to the card?** The card editor controls the start mode and optional inactivity reset, camera button, input/quantity controls, filters, hidden-item/detail visibility, grouping, chips, lock flag, PDF button and normal/large presentation. These do not replace backend list defaults or per-item/group replenishment rules. Divider spacing defaults to 10 above and below and also works with the line hidden.
+
+**Can I export this inventory?** Enable PDF export in the inventory card and use its PDF action. This creates a document of the inventory, not a database backup; use [Backup and Restore](Backup-and-Restore) for recoverable database snapshots.
+
 **Why was nothing ordered?** Check the list's automatic switch, target, effective item/group rule, minimum, fixed amount and lock. Stock equal to the minimum is not below it. A grouped product follows its group, and an inherited Fixed quantity with an empty list amount needs its own configured amount.
 
 **Does buying on the shopping list increase stock?** No. Book the purchase into inventory when you put it away.
@@ -183,3 +190,5 @@ After reviewing the preview, use the transfer button to send the displayed **unl
 **Can I use categories and labels here?** Yes. Inventory categories can inherit product defaults or override them in this list; labels provide additional properties. See [Categories](Categories), [Labels](Labels) and the [worked example](Categories-and-Labels-Example).
 
 **Can bookings, scans and replenishments run my own script?** Yes. See [Script Connection](Script-Connection) for the per-list setup, available events, variables and notification/speech examples.
+
+**Why is this inventory missing from Notifications → Assign lists?** Central list notifications currently support shopping, Bring! and to-do lists, not inventory lists. Use the inventory's script connection for stock/scanner feedback. [Entity history](Entity-History) is another separate feature, not product stock.

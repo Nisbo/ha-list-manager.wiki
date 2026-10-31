@@ -129,7 +129,7 @@ Suppose you add Bananas occasionally and want it available as a reusable product
 
 ![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/shopping-product-transfer-complete-de.png)
 
-*The example selects a saved list-specific Fruit & vegetables category. The yellow section compares General with the new product category. Its checkbox is deliberately not selected: changing product data and moving the existing shopping item are separate choices.*
+*This new-product example selects a saved list-specific Fruit & vegetables category. The yellow section compares General with the new product category. Its checkbox is deliberately not selected. Editing an already linked product has different synchronization behavior; see [Product category defaults](Products#product-category-defaults).*
 
 Removing the shopping entry later does not remove its linked product. The shared product database, rather than one particular list entry or browser's quick-entry history, provides that reusable record. Some quick entries are browser-local conveniences; they are not themselves product records.
 
@@ -139,7 +139,7 @@ Removing the shopping entry later does not remove its linked product. The shared
 
 A dynamic or unrecognized category name is not accepted as a saved product default. The dialog shows a warning and blocks saving with that name. Save the category permanently first, choose a saved category or clear the product category. The field remains available for searching.
 
-For product defaults across several lists or scopes, use the product's **Category assignments** and **Different assignments** in the backend. The existing shopping item's category remains a separate entry choice. See [Products](Products#product-category-defaults).
+For product defaults across several lists or scopes, use the product's **Category assignments** and **Different assignments** in the backend. Entries also have category assignments, but fixed list-specific product changes can synchronize them. See [Products](Products#product-category-defaults).
 
 ## 7. Receive inventory replenishments
 
@@ -158,6 +158,8 @@ Maintain shared shortcuts under **Chips & templates** (`Chips & Vorlagen`) and e
 For a **local shopping list**, enabling **Dishes** offers centrally maintained ingredient sets. Enabling **Tandoor** provides recipe search using the central connection settings. The list's recipe result limit and initial ingredient-selection settings are backend options, while the actual recipe selection is reviewed in the card.
 
 A dish or recipe can add several entries. Checking ingredient quantities first avoids mistaking a recipe measurement for the number of packages to buy. These actions affect the shopping list, not pantry stock.
+
+See [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes) for the backend fields, product links, bulk ingredient input and central Tandoor setup.
 
 ## 9. Bring! lists
 
@@ -195,6 +197,8 @@ Local dishes/Tandoor options and inventory replenishment targets are currently f
 The PDF is generated from the **full shopping list**, including completed entries with their completion state; the current search or hidden-completed display does not turn it into a filtered export. A PDF is a document, not an interactive synchronized list or a database backup.
 
 No Share button appears if there is no enabled destination assigned for manual sending. Optional header actions can be placed in the three-dot menu when the card is narrow.
+
+**Notification output differs from PDF:** a full-list notification contains open entries only. The destination, format, automatic delay and event selection are explained in [Notifications](Notifications).
 
 ## Example: from an occasional purchase to a reusable product
 

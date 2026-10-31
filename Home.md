@@ -18,6 +18,10 @@ HA List Manager combines a shared product database, an administration panel and 
 | [To-do Lists](To-do-Lists) | Configure tasks, due dates, repeat actions, filters and reusable templates, including backend options. |
 | [Script Connection](Script-Connection) | Select events, pass list data to a Home Assistant script and try notification or speech examples. |
 | [Scanners](Scanners) | Configure device routes, switch QR modes, review pending scans and understand simulation. |
+| [Notifications](Notifications) | Configure destinations, manual sharing, automatic event batches, delays and delivery formats. |
+| [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes) | Manage reusable item shortcuts, task templates, ingredient sets and Tandoor recipes. |
+| [Backend Settings](Backend-Settings) | Find every administration section, central settings, per-user favorites and current statistics. |
+| [Entity History — Preview](Entity-History) | Record selected HA entities, import available history and use the separate history card. Still in development. |
 | [Backup and Restore](Backup-and-Restore) | Create, upload and download database snapshots; understand replacement, safety copies and HA backups. |
 | [Categories](Categories) | Choose scopes, resolve equal names and save dynamic categories permanently. |
 | [Labels](Labels) | Add several properties to products and entries, with scope, icons and colors. |
@@ -31,7 +35,7 @@ HA List Manager combines a shared product database, an administration panel and 
 
 The administration panel also contains scanner configuration, list-specific script connections and database backups. Bring! can be connected as an external shopping-list provider.
 
-**Also in development:** Long-term entity history/statistics with its own dashboard card, alongside the three list workflows. This feature is not complete yet; a dedicated guide will follow once its workflow is settled.
+**Also in development:** Long-term entity history/statistics with its own dashboard card, alongside the three list workflows. This feature is not complete yet; the [Entity History preview guide](Entity-History) describes its current controls and limitations.
 
 ## Inside Home Assistant
 
