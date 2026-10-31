@@ -75,7 +75,7 @@ For example, typing **Weekend barbecue** on a shopping item groups that item in 
 
 *Open Categories → `Dynamisch`. `Dauerhaft übernehmen` means Save permanently. The rows show the originating list and how many entries use the category.*
 
-If you want to use a dynamic category as a **saved product default**, save it permanently first. In the shopping item's Save-to-product-database dialog, a dynamic category is highlighted with a warning and is not stored as a product category default.
+If you want to use a dynamic category as a **saved product default**, save it permanently first. In the shopping item's Save-to-product-database dialog, a dynamic category is highlighted with a warning. Saving is blocked until you select a saved category, clear the category, or save it permanently first. See [Categories](Categories#dynamic-categories) for the steps.
 
 ## Labels: additional properties
 
@@ -108,4 +108,4 @@ Saving a shopping item to the product database and choosing a category there sto
 
 You now have one reusable product, independent stock and shopping quantities, and two ways to organize entries without mixing those roles.
 
-**Next:** [Quick Start](Quick-Start).
+**Next:** [Quick Start](Quick-Start) · [Products](Products) · [Categories](Categories) · [Labels](Labels) · [Worked example](Categories-and-Labels-Example).

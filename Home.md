@@ -12,6 +12,10 @@ HA List Manager combines a shared product database, an administration panel and 
 | --- | --- |
 | [Concepts](Concepts) | How products, lists, categories, labels and dynamic categories work together. |
 | [Quick Start](Quick-Start) | Create your first lists, add an inventory product and connect dashboard cards. |
+| [Products](Products) | Create or reuse products, understand EAN lookup and keep product details separate from stock. |
+| [Categories](Categories) | Choose scopes, resolve equal names and save dynamic categories permanently. |
+| [Labels](Labels) | Add several properties to products and entries, with scope, icons and colors. |
+| [Worked example](Categories-and-Labels-Example) | Follow Milk through product defaults, inventory, shopping and a one-off dynamic category. |
 
 ## One manager, three workflows
 
@@ -20,6 +24,8 @@ HA List Manager combines a shared product database, an administration panel and 
 - **To-do:** Manage tasks, categories, labels, due dates and recurring work. Tasks do not require product records or barcodes.
 
 The administration panel also contains scanner configuration, list-specific script connections and database backups. Bring! can be connected as an external shopping-list provider.
+
+**Also in development:** Long-term entity history/statistics with its own dashboard card, alongside the three list workflows. This feature is not complete yet; a dedicated guide will follow once its workflow is settled.
 
 ## Inside Home Assistant
 

@@ -61,4 +61,4 @@ Buying something on a shopping list and booking it into inventory are separate a
 
 Once the basic workflow feels familiar, try inventory replenishment, barcode scanners or a list-specific Home Assistant script. These can be configured in the administration panel. Replenishment rules should be reviewed before testing stock removals that could send items to a shopping list.
 
-For categories, product defaults, labels and one-off category names, continue with [Concepts](Concepts).
+For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.
