@@ -9,6 +9,7 @@
 - [To-do lists and templates](To-do-Lists)
 - [Script connection](Script-Connection)
 - [Scanners and pending scans](Scanners)
+- [Backup and restore](Backup-and-Restore)
 - [Categories](Categories)
 - [Labels](Labels)
 - [Worked example](Categories-and-Labels-Example)

@@ -71,4 +71,6 @@ For the full shopping workflow and backend list options, continue with [Shopping
 
 For tasks, continue with [To-do Lists](To-do-Lists), including backend options, due dates, repeat actions, filters and reusable templates.
 
+Before experimenting with restoration or major data changes, read [Backup and Restore](Backup-and-Restore). Uploading a snapshot only archives it; restoration is a separate confirmed action.
+
 For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.
