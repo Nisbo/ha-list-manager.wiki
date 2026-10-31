@@ -67,4 +67,4 @@ When saving a shopping item to the product database, the chosen saved category b
 
 Changing the product record is not a stock booking. Completing a purchase is not a stock booking either: use the inventory workflow when putting it away.
 
-**Next:** [Inventory](Inventory) · [Categories](Categories) · [Labels](Labels) · [Worked example](Categories-and-Labels-Example).
+**Next:** [Shopping Lists](Shopping-Lists) · [Inventory](Inventory) · [Categories](Categories) · [Labels](Labels) · [Worked example](Categories-and-Labels-Example).

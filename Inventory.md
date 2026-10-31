@@ -93,6 +93,8 @@ When using group controls in the card, select the actual variant being booked. A
 
 A grouped replenishment uses the **group name**, such as **Milk**, with the contained product variants shown as buying options. It does not order the full quantity separately for every member, and it does not create an editable inventory group on the shopping list.
 
+See [Shopping Lists](Shopping-Lists) for managing the resulting purchase entries, completing them and saving reusable products.
+
 ## 4. Configure automatic replenishment
 
 Open **Administration → Inventory → Pantry → Replenishment** (`Nachbestellung`).

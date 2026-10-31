@@ -4,6 +4,7 @@
 - [Concepts](Concepts)
 - [Quick Start](Quick-Start)
 - [Products](Products)
+- [Shopping lists](Shopping-Lists)
 - [Inventory, groups and replenishment](Inventory)
 - [Script connection](Script-Connection)
 - [Scanners and pending scans](Scanners)

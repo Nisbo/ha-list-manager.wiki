@@ -67,4 +67,6 @@ For a notification test or spoken feedback, read [Script Connection](Script-Conn
 
 For dedicated barcode hardware, review [Scanners](Scanners) before testing: its simulator also uses the real booking and replenishment workflow.
 
+For the full shopping workflow and backend list options, continue with [Shopping Lists](Shopping-Lists), including product transfer, the offer condition and Bring! quantities.
+
 For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.
