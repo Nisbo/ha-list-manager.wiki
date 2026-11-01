@@ -1,8 +1,18 @@
 ## HA List Manager
 
+**Deutsch**
+
+- [Startseite](Home-DE)
+- [Schnellstart](Quick-Start-DE)
+
+**English**
+
 - [Home](Home)
-- [Concepts](Concepts)
 - [Quick Start](Quick-Start)
+
+**More guides / Weitere Anleitungen (English)**
+
+- [Concepts](Concepts)
 - [Products](Products)
 - [Shopping lists](Shopping-Lists)
 - [Inventory, groups and replenishment](Inventory)
@@ -20,4 +30,5 @@
 - [Worked example](Categories-and-Labels-Example)
 
 ---
-English documentation · German interface screenshots
+Home and Quick Start: English / Deutsch, with matching screenshots.
+Weitere Anleitungen derzeit auf Englisch.

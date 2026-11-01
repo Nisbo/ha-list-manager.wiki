@@ -1,1 +1,1 @@
-HA List Manager · Development documentation · [Home](Home) | [Quick Start](Quick-Start) | [Shopping](Shopping-Lists) | [Inventory](Inventory) | [To-do](To-do-Lists) | [Backups](Backup-and-Restore) | [Backend guide](Backend-Settings)
+HA List Manager · Development / Entwicklung · [English home](Home) · [Deutsche Startseite](Home-DE) · [Quick Start](Quick-Start) · [Schnellstart](Quick-Start-DE) · [Further guides / Weitere Anleitungen](Home#start-here)

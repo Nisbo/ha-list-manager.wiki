@@ -1,88 +1,80 @@
 # Quick Start
 
+**English** · [Deutsch](Quick-Start-DE)
+
 [Home](Home) · [Concepts](Concepts)
 
-This guide assumes **HA List Manager is already installed** in your Home Assistant development setup. A public installation guide will follow when the integration is released. The code repository currently has no installation package.
+This guide assumes **HA List Manager is already installed** in your Home Assistant development setup. The code repository is still empty; a public installation guide will follow with the release.
 
-The setup steps in the administration panel require an **administrator**. After setup, normal signed-in HA users can use all three list cards for everyday work; they do not need access to that panel. See [Permissions](Backend-Settings#permissions).
+The administration steps below require an **administrator**. Once the lists and cards are set up, normal signed-in HA users can use all three list cards. Editing the dashboard itself follows Home Assistant's dashboard permissions. See [Permissions](Backend-Settings#permissions).
 
-Screenshots use the German interface. Relevant button names are shown in parentheses so you can follow along.
+The screenshots use the **English interface** and neutral example data: **Groceries**, **Pantry** and **Household tasks**.
 
 ## 1. Create your lists
 
-Open **HA List Manager** in the Home Assistant sidebar, then **Lists** (`Listen`) → **Create list** (`Liste anlegen`).
+Open **HA List Manager → Lists → Create list** in the administration panel. Enter **Groceries**, choose the shopping-list type, review the available shared content and save the form.
 
-Start with a shopping list called **Groceries**. Select the shopping-list type (`Einkaufsliste`), keep the desired shared categories and labels enabled, and choose **Save** (`Speichern`) at the bottom of the dialog.
+![Complete English Create list form with neutral Groceries example and bottom actions](images/en/create-list.png)
 
-![Complete Create list dialog, including all settings and the Save and Cancel buttons](images/create-list-complete-de.png)
+Repeat for **Pantry** as an inventory list and **Household tasks** as a task list. The list type determines the available workflows and cannot be changed after creation.
 
-Repeat for an inventory list called **Pantry** (`Inventarliste`) and, if needed, a task list (`Aufgabenliste`). The list type determines which workflows and settings are available.
+You can start without categories or labels. To add them later, create a category such as **Drinks** and a label such as **Breakfast** in the administration panel, then make the relevant scopes available to the lists. [Concepts](Concepts) explains their priority and how dynamic categories differ.
 
-You can start without categories or labels and add them later. For a simple shared setup, create **Drinks** under **Categories** (`Kategorien`) → **Global**, and **Breakfast** under **Labels** → **Global**. See [Concepts](Concepts) for scopes and priority.
+## 2. Add Milk to Pantry
 
-## 2. Add a product to your inventory
+Open **Inventory**, select **Pantry** and choose **Add product**.
 
-Open **Inventory** (`Inventar`) in the administration panel and select **Pantry**. Choose **Add product** (`Produkt hinzufügen`).
+Search for **Milk** by name, brand or EAN. The field's button opens the choices; at most **100 matches** are displayed. Narrow the search if needed. If the product is missing, choose **Record new product**, save its details, then finish the inventory assignment. An EAN is optional; our example is Milk with a package size of **1 l**.
 
-![Add-to-inventory dialog with product search, stock, minimum stock, replenishment rule and category](images/add-inventory-product-de.png)
+![Complete English inventory-assignment form for Milk with stock 3 and minimum 2](images/en/add-inventory.png)
 
-*This dialog links a product to the selected inventory list. `Bestand` is stock; `Mindestbestand` is minimum stock.*
+- Set **Stock** to **3** and **Minimum stock** to **2**. These are product units: three one-litre cartons, not a three-litre product.
+- For this first example, choose **No automatic restocking**. A minimum alone does not place orders. Leave the minimum empty if you do not want a threshold.
+- Keep **Use product default**, or select a category for this inventory entry. The information below the field explains the effective category.
+- Save the assignment.
 
-- Search for an existing product by name, brand or EAN. Use the button at the right of the search field to open the available choices; the search displays at most **100 matches**. Products already in this inventory are marked accordingly.
-- If the product does not exist, choose **Register new product** (`Neues Produkt erfassen`). Enter its name, optionally add barcode and other product details, then save it. The product is selected for the inventory assignment.
-- Set an initial **stock**, for example **3**. An optional **minimum stock** of **2** marks when replenishment is needed. Leave the minimum empty to disable that threshold.
-- Review **Replenishment rule** (`Nachbestellregel`). The inherited list standard is shown in the choice. For a first experiment without automatic shopping transfers, choose **No automatic replenishment** (`Keine automatische Nachbestellung`).
-- Keep **Use product default** (`Produktvorgabe verwenden`) or choose a category for this inventory record. The information below the field explains the effective category once a product is selected.
-- Choose **Save** (`Speichern`).
+The product is now stored in the shared product database, and its stock belongs to Pantry. Nothing has been added to Groceries by this step.
 
-The product now exists in the shared product database, and its stock exists in **Pantry**. This does not add it to a shopping list.
+## 3. Connect the dashboard cards
 
-## 3. Add the dashboard cards
+Edit a Home Assistant dashboard and open the card picker. Search for **HA List Manager** and select the card for the corresponding workflow:
 
-Edit a Home Assistant dashboard and open the card picker. Search for **HA List Manager**, then add the card matching your list:
-
-| Card in the current German interface | Select your list |
+| Card | Backend list |
 | --- | --- |
-| HA List Manager – Einkaufsliste | Groceries |
-| HA List Manager – Inventar | Pantry |
-| HA List Manager – To-do-Liste | Your task list |
+| Inventory | Pantry |
+| Shopping list | Groceries |
+| To-do list | Household tasks |
 
-Select the corresponding backend list in the card editor and save the card. The cards display the existing backend lists; adding another card does not create another copy of the data.
+In each card editor, select the existing list by its readable name in the entity field and save. Home Assistant creates that list entity automatically; you do not need to type an internal ID. The example below shows the inventory card's list selection and settings; the other two cards follow the same principle.
+
+![English inventory card editor with Pantry selected and complete visible option groups](images/en/card-editor.png)
+
+Adding another card for Pantry displays the same stock; it does not create a separate inventory. Presentation options belong to the card, while shared list configuration remains in the administration panel.
 
 ## 4. Try the everyday workflow
 
-These card actions are available to **normal signed-in users as well as administrators**.
+These actions are available to **normal signed-in users as well as administrators**.
 
-**Shopping:** In the shopping card, enter **Milk**, choose a known product or add a free-text item, and set the desired count. Add it with **Add** (`Hinzufügen`). Tick its checkbox after buying it. Removing the shopping item later does not remove its saved product.
+![Complete English cards for Pantry, Groceries and Household tasks](images/en/home-cards.png)
 
-**Inventory:** Use **Stock in** (`Einlagern`) or the quantity controls to record stock changes. For a mistaken booking, the card offers **Undo** (`Rückgängig`) for **60 seconds**, with a countdown. The pending undo remains available after reloading the same browser tab during that period; after expiry, the button disappears.
+**Shopping:** Add **Milk** or **Bread** in Groceries. Select an existing product or use a free-text item, set the count and add it. Mark the item complete after buying it. Removing it later does not delete its product record.
 
-**To-do:** Add a task such as **Clean the fridge** in the to-do card. You can assign categories, labels and dates without creating any product.
+**Inventory:** Stock Milk in or out with the card's modes or quantity controls. A mistaken booking can be undone for **60 seconds**, with a countdown. Reloading the same browser tab restores the remaining time; after expiry the button disappears.
 
-Buying something on a shopping list and booking it into inventory are separate actions. Record the stock when the purchase is actually put away.
+**To-do:** Add **Clean the fridge** in Household tasks. Tasks can have categories, labels and dates without creating products.
 
-## What to explore next
+Buying Milk and putting it away are separate actions. Complete the purchase in Groceries, then book the actual stock into Pantry.
 
-Once the basic workflow feels familiar, try inventory replenishment, barcode scanners or a list-specific Home Assistant script. These can be configured in the administration panel. Replenishment rules should be reviewed before testing stock removals that could send items to a shopping list.
+## Continue when ready
 
-Continue with [Inventory, Groups and Replenishment](Inventory) for stock bookings, the 60-second undo, group membership, list defaults, individual rules and the manual shortage preview.
+- [Products](Products), [Categories](Categories), [Labels](Labels) and the [worked example](Categories-and-Labels-Example) explain shared records and organization.
+- [Shopping Lists](Shopping-Lists), [Inventory](Inventory) and [To-do Lists](To-do-Lists) cover the full workflows and their backend options.
+- [Scanners](Scanners) explains hardware routing and pending requests. Its simulator performs real bookings; review the target first.
+- [Script Connection](Script-Connection) and [Notifications](Notifications) cover optional spoken feedback and list delivery. Administrators configure these separately.
+- [Backend Settings](Backend-Settings) maps the management pages. Read [Backup and Restore](Backup-and-Restore) before experimenting with restoration or major data changes.
 
-For a notification test or spoken feedback, read [Script Connection](Script-Connection). The example script is optional and must be created in Home Assistant before selecting it for a list.
+## Optional: long-term entity history
 
-For dedicated barcode hardware, review [Scanners](Scanners) before testing: its simulator also uses the real booking and replenishment workflow.
+This is a separate development-preview feature, with its **own dashboard card**. As an administrator, use **Entity inventory** to add/manage tracked HA entities, import older history and inspect measurements. It is independent of product stock and the three list cards above. See [Entity History](Entity-History) and [History Card](Entity-History-Card).
 
-For the full shopping workflow and backend list options, continue with [Shopping Lists](Shopping-Lists), including product transfer, the offer condition and Bring! quantities.
-
-For tasks, continue with [To-do Lists](To-do-Lists), including backend options, due dates, repeat actions, filters and reusable templates.
-
-Before experimenting with restoration or major data changes, read [Backup and Restore](Backup-and-Restore). Uploading a snapshot only archives it; restoration is a separate confirmed action.
-
-For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.
-
-Use [Backend Settings](Backend-Settings) as the administration map. [Notifications](Notifications) explains built-in list delivery, [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes) covers shared shortcuts, and [Entity History](Entity-History) documents the separate entity archive.
-
-## Optional: archive an HA entity
-
-This is separate from product inventory and the three list cards above. Open **Entity inventory** (`Entity-Inventar`) → **Add**, select an HA entity and choose **Record**. The follow-up prompt offers **Complete**, **Selection** or **No** for older history; No keeps new recording enabled without importing old data.
-
-Use **Manage** to search archives, fill history, pause recording or inspect measurements. Then add the separate **HA List Manager – Entity-Inventar** dashboard card for a chart or chronological list. Follow [Entity History](Entity-History) and the [History Card guide](Entity-History-Card) for the full development-preview workflow.
+**Languages:** This page and [Home](Home) are bilingual. The linked specialist guides are currently in English and may still contain German screenshots.
