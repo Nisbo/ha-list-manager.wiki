@@ -1,0 +1,198 @@
+# Inventar, Gruppen und Nachbestellung
+
+[English](Inventory) · **Deutsch**
+
+[Startseite](Home-DE) · [Schnellstart](Quick-Start-DE) · [Produkte](Products-DE) · [Kategorien](Categories-DE)
+
+Das Inventar erfasst, **was du vorrätig hast**. Jede Inventarliste hat eigene Bestände, Mindestmengen, Gruppen und Nachbestellregeln. Die gemeinsame Produktdatenbank beschreibt die Produkte; Einkaufslisten halten fest, was du kaufen möchtest.
+
+Diese Anleitung verwendet **Vorrat** als Inventar und **Einkauf** als Einkaufsliste. Die Screenshots zeigen die deutsche Oberfläche mit neutralen Beispieldaten. Lange Dialoge sind als ein zusammenhängendes Bild einschließlich ihrer unteren Aktionen abgebildet.
+
+Lege als **Administrator** unter **Listen → Liste anlegen → Inventarliste** ein Inventar an. Seine Backend-Konfiguration enthält Name/Symbol, verfügbare globale und inventartypweite Kategorien und Labels sowie allgemeine und inventartypweite Artikel-Chips. Eigene Definitionen der Liste bleiben verfügbar. Diese Freigaben sind von den Nachbestellregeln und den Darstellungsoptionen einer Karte getrennt.
+
+Normale angemeldete Benutzer können die Inventarkarte einschließlich Produkten, Bestandskorrekturen, Gruppen, Rückgängig, manueller Fehlbestandsübertragung und Sperrreset bedienen. Die Backend-Verwaltung und die listenweite Nachbestellkonfiguration bleiben Admins vorbehalten. Siehe [Berechtigungen](Backend-Settings-DE).
+
+## Wo finde ich was?
+
+| Aufgabe | Ort |
+| --- | --- |
+| Produkte hinzufügen, Bestand bearbeiten oder Gruppen verwalten | Inventarkarte für normale Benutzer und Admins; für Admins zusätzlich Verwaltung → Inventar. |
+| Ziel-Einkaufsliste und Standardregel konfigurieren | Nur Admins: Verwaltung → Inventar → Liste auswählen → Nachbestellung. |
+| Nachbestellregel für einen Artikel oder eine Gruppe abweichend festlegen | Den Inventarartikel oder die Gruppe in der Admin-Verwaltung bearbeiten. |
+| Alltägliche Bestandsänderungen buchen | Inventarkarte einschließlich Plus-/Minus-Buttons. |
+| Fehlbestand prüfen und manuell übertragen | Inventarkarte → Drei-Punkte-Menü Aktionen → Fehlbestand übertragen. |
+
+## 1. Produkt und Bestand hinzufügen
+
+Öffne in der Verwaltung **Inventar**, wähle Vorrat und dann **Produkt hinzufügen**. Suche nach Name, Marke oder EAN. Die Suche zeigt höchstens 100 Treffer; grenze sie bei Bedarf ein. Der Button im Feld öffnet die verfügbaren Einträge.
+
+Fehlt das Produkt, wähle **Neues Produkt erfassen**. Speichere zuerst seine Daten und vervollständige danach die Inventarzuordnung. So entstehen ein wiederverwendbares Produkt und ein Bestandsdatensatz in Vorrat.
+
+![Vollständiger deutscher Dialog zum Hinzufügen eines Produkts zum Inventar](images/de/add-inventory.png)
+
+| Einstellung | Bedeutung | Beispiel |
+| --- | --- | --- |
+| Bestand | Anzahl der Produkteinheiten in dieser Inventarliste. | 3 Packungen Milch. |
+| Mindestbestand | Schwellenwert für Fehlbestandsprüfungen und mindestbestandsbezogene automatische Regeln. Leer deaktiviert diesen Schwellenwert. | Mindestens 2 Packungen. |
+| Nachbestellregel | Listenstandard übernehmen, eine eigene Regel wählen oder automatische Nachbestellung ausdrücklich deaktivieren. | Milch folgt dem Listenstandard. |
+| Feste Nachbestellmenge | Erscheint, wenn der Artikel eine eigene Regel mit fester Menge verwendet. | Beim Unterschreiten 6 Packungen Milch bestellen. |
+| Kategorie | Produktvorgabe verwenden oder nur für diese Inventarliste überschreiben. | Getränke. |
+
+Bei **Milch, 1 l** bedeutet Bestand 3 drei Einheiten dieses Produkts. Die Packungsmenge bleibt 1 l; aus dem Produkt wird dadurch kein Drei-Liter-Produkt.
+
+Ein Artikel liegt **unter Mindestbestand**, wenn sein Bestand streng kleiner als der Mindestbestand ist. Bestand 2 bei Minimum 2 ist noch kein Fehlbestand. Ein Mindestbestand allein bestellt nichts: Ziel-Einkaufsliste und wirksame Regel müssen ebenfalls konfiguriert sein.
+
+## 2. Einlagern und entnehmen
+
+Die Inventarkarte hat vier Modi. Du findest sie unter **Modus auswählen** im Aktionen-Menü; je nach Kartenkonfiguration können die Modusbuttons direkt sichtbar sein.
+
+| Modus | Verhalten |
+| --- | --- |
+| Einlagern | Erhöht vorhandenen Bestand um die gewählte Anzahl. Bei einem neuen Inventarprodukt öffnet sich die Zuordnung. |
+| Entnehmen | Verringert vorhandenen Bestand um die gewählte Anzahl. Erfolgreiche Entnahmen können automatische Nachbestellungen auslösen. |
+| Erfassen | Öffnet den Produkt-/Inventardialog zur Prüfung vor dem Speichern. |
+| Korrigieren | Öffnet einen vorhandenen Eintrag zum Festlegen des tatsächlichen Bestands, statt eine weitere Lieferung oder Entnahme zu buchen. |
+
+Beispiel: Zwei Packungen einlagern verändert Milch **3 → 5**; eine entnehmen danach **5 → 4**. Verwende eine Korrektur, wenn du das Regal zählst und tatsächlich nur drei Packungen findest.
+
+Bestände werden nicht negativ. Beim Versuch, aus einem bereits leeren Artikel zu entnehmen, kann ein konfigurierter Nachbestellablauf fragen, ob eine weitere Einkaufsanforderung angelegt werden soll. Das braucht eine ausdrückliche Entscheidung. Scanneraufträge mit Rückfrage müssen in der Oberfläche bearbeitet werden.
+
+Das Aktionen-Menü enthält außerdem **QR-Codes für Buchungsmodi**. Diese vier Codes wählen Inventarliste und Modus für einen passenden aktiven Scanner aus. Verwende die Codes deiner eigenen Inventarliste; es sind keine Produktbarcodes.
+
+Geräteanmeldung, feste beziehungsweise aktive/Standard-Zuordnung und wartende Scans erklärt [Scanner](Scanners-DE). Fest zugeordnete Scanner ignorieren diese Moduscodes absichtlich.
+
+### Fehlerhafte Buchung rückgängig machen
+
+Die Karte bietet **Rückgängig** für **60 Sekunden** mit Countdown an. Beim Neuladen desselben Browser-Tabs bleibt die Restzeit erhalten; es beginnen keine neuen 60 Sekunden. Nach Ablauf verschwindet der Button. Ein HA-Backend-Neustart oder eine spätere widersprechende Änderung kann den Rückgängig-Vorgang ungültig machen.
+
+Hat die Buchung zusätzlich eine Einkaufsanforderung erzeugt, kann der Dialog **nur Bestand** oder **Bestand und Bestellung** anbieten. Zum Zurücknehmen der Bestellung muss der betroffene Einkaufsartikel unverändert sein. Prüfe die angebotene Aktion vor der Bestätigung. Das ist eine schnelle Korrektur der letzten Buchung, kein dauerhaftes mehrstufiges Änderungsarchiv.
+
+## 3. Austauschbare Produkte gruppieren
+
+Eine Gruppe fasst Varianten zusammen, die denselben Bedarf decken können, etwa zwei Milchsorten. Die Produkte behalten ihre eigenen Bestände; der Gruppenbestand ist die **Summe aller Mitglieder**.
+
+Wähle in der Verwaltung Vorrat und **Gruppe anlegen**. Gib einen Namen ein, lege bei Bedarf Mindestbestand und Kategorie fest, wähle die Nachbestellregel und mindestens zwei Mitglieder. Speichere die Gruppe.
+
+![Vollständiger deutscher Gruppendialog mit neutralen Milchvarianten](images/de/inventory-group.png)
+
+*Die neutrale Gruppe Milch enthält Frischmilch und Haltbare Milch. Ihr Mindestbestand bezieht sich auf den gemeinsamen Bestand der Mitglieder.*
+
+### Beispiel: zwei Milchsorten
+
+| Mitglied | Bestand |
+| --- | --- |
+| Frischmilch | 3 |
+| Haltbare Milch | 2 |
+| **Gruppe Milch gesamt** | **5** |
+
+Gib der Gruppe einen Mindestbestand von **3**. Ihr Gesamtbestand kann von 5 auf 4 und 3 fallen, ohne unter dem Minimum zu liegen. Eine weitere Entnahme hinterlässt **2**, also einen Fehlbestand.
+
+Bei einer Gruppenbuchung in der Karte wählst du die tatsächlich entnommene oder eingelagerte Variante. Ein Produktbarcode bestimmt diese Variante direkt. Der Bestand bleibt am jeweiligen Produkt erhalten; du kannst weiterhin sehen, welche Milchsorte verfügbar ist.
+
+### Gruppenregeln und Mitgliedschaft
+
+- Eine Gruppe braucht mindestens **zwei Mitglieder**. Ein Inventarartikel kann nur **einer Gruppe** angehören.
+- Solange ein Artikel gruppiert ist, bestimmen **Nachbestellregel und Mindestbestand der Gruppe** die Nachbestellung. Individuelle Regeln bleiben gespeichert und gelten wieder nach dem Austritt.
+- Um ein Mitglied aus einer anderen Gruppe zu übernehmen, aktiviere **Bereits gruppierte Artikel anzeigen**. Der Wechsel muss vor dem Speichern bestätigt werden.
+- Bleiben einer Gruppe weniger als zwei Mitglieder, wird sie aufgelöst. Produkte und Bestände bleiben dabei erhalten.
+
+### Was kommt auf der Einkaufsliste an?
+
+Eine Gruppennachbestellung verwendet den **Gruppennamen**, etwa **Milch**. Die enthaltenen Produktvarianten erscheinen als Auswahlhilfe beim Einkaufen. Es wird nicht die gesamte Menge für jedes Mitglied separat bestellt, und die Einkaufsliste wird dadurch nicht zum Editor für Inventargruppen.
+
+[Einkaufslisten](Shopping-Lists-DE) erklärt die Bearbeitung solcher Einträge, das Erledigen und das Speichern wiederverwendbarer Produkte.
+
+## 4. Automatische Nachbestellung konfigurieren
+
+Öffne **Verwaltung → Inventar → Vorrat → Nachbestellung**.
+
+![Vollständiger deutscher Nachbestelldialog mit Ziel, Standardregel und optionaler Standardmenge](images/de/inventory-restock.png)
+
+*Listenstandard und optionale Standardmenge sind von den Abweichungen einzelner Artikel oder Gruppen getrennt. Eine leere feste Standardmenge erfordert individuell konfigurierte Mengen.*
+
+1. Aktiviere **Automatische Nachbestellung**.
+2. Wähle die **Ziel-Einkaufsliste**. Aktuell bietet die Auswahl lokale Einkaufslisten aus HA List Manager an.
+3. Wähle die **Standardregel für Artikel ohne eigene Einstellung**.
+4. Bei fester Menge kannst du zusätzlich eine **Standardmenge** eintragen.
+5. Speichere und prüfe anschließend individuelle Artikel- oder Gruppenregeln.
+
+Der Listenstandard ist ein Rückfallwert, keine jedem Produkt aufgezwungene Regel. In Artikel- und Gruppendialogen nennt **Listenstandard verwenden** die aktuelle Regel. **Keine automatische Nachbestellung** schließt diesen Artikel oder diese Gruppe ausdrücklich aus. Das Abschalten der automatischen Nachbestellung auf Listenebene stoppt automatische Bestellungen der gesamten Liste einschließlich individueller Abweichungen; manuelle Fehlbestandsübertragung bleibt eine eigene Aktion.
+
+### Regel auswählen
+
+| Regel | Auslöser und Menge | Beispiel |
+| --- | --- | --- |
+| Keine Standardregel | Nur Artikel oder Gruppen mit eigener aktivierter Regel bestellen automatisch nach. | Jeden gewünschten Artikel einzeln konfigurieren. |
+| Fehlbestand fortlaufend ausgleichen | Eine erfolgreiche Entnahme, nach der der Bestand unter Minimum liegt, sendet die entnommene Anzahl. Weitere Entnahmen darunter tun dasselbe. | Minimum 2: Milch 2 → 1 sendet 1; 1 → 0 sendet eine weitere 1. |
+| Feste Menge beim Unterschreiten | Eine erfolgreiche Entnahme unter Minimum sendet einmal die konfigurierte feste Menge und setzt dann eine Sperre. Erfordert Minimum und feste Menge. | Milch Minimum 2, Menge 6: Bestand 2 → 1 sendet 6. |
+| Jede Entnahme 1:1 | Sendet die tatsächlich entnommene Anzahl unabhängig vom Mindestbestand. | Auch bei hohem Bestand: 2 Packungen entnehmen sendet 2. |
+
+Eine Entnahme mehrerer Einheiten ist für die fortlaufende Regel eine Buchung: Liegt ihr Ergebnis unter Minimum, wird die **gesamte entnommene Anzahl** gesendet. Das ist eine andere Berechnung als beim manuellen Fehlbestandsbutton.
+
+### Beispiel: Listenstandard mit einer individuellen Abweichung
+
+Setze den Standard von Vorrat auf **Jede Entnahme 1:1**. Ein Artikel mit Listenstandard sendet bei jeder Entnahme die entnommene Anzahl. Gib Milch eine eigene Regel **Feste Menge**, Minimum **2** und Menge **6**. Milch folgt nun dieser Regel statt dem Listenstandard. Gehört Milch zu einer Gruppe, konfigurierst du diese Werte an der **Gruppe**.
+
+### Optionale feste Standardmenge
+
+Bei einer festen Listenstandardregel ist eine gemeinsame Menge optional:
+
+- **Standardmenge 6:** Artikel oder Gruppen mit Listenstandard übernehmen 6.
+- **Standardmenge leer:** Die geerbte feste Regel allein sendet nichts. Konfiguriere für jeden gewünschten Artikel oder jede Gruppe eine eigene feste Regel mit Menge.
+- Eine individuell festgelegte feste Menge hat Vorrang vor der Listenmenge.
+
+Eine Regel zu speichern oder einen Bestand manuell zu korrigieren ist noch keine automatische Entnahmebuchung. Bei bereits vorhandenen Fehlbeständen hilft die folgende manuelle Vorschau.
+
+## 5. Die Sperre für feste Nachbestellungen verstehen
+
+Nach einer erfolgreichen festen Bestellung sind weitere automatische feste Bestellungen dieses Artikels oder dieser Gruppe gesperrt. Die Sperre gilt auch bei der **manuellen Fehlbestandsübertragung**.
+
+Einlagern, eine manuelle Bestandsänderung oder **Sperre zurücksetzen** hebt sie auf. Reset-Buttons gibt es im Bearbeitungsdialog der Inventarverwaltung und im Fehlbestandspopup der Karte. Optional zeigt die Karte ein kleines Flaggensymbol.
+
+**Zurücksetzen sendet noch nichts.** Es löscht weder den Einkaufsauftrag noch die gespeicherten letzten Übertragungen. Eine spätere passende Entnahme kann wieder bestellen; manuelles Übertragen braucht weiterhin den Übertragenbutton.
+
+Einlagern setzt die Sperre auch zurück, wenn der neue Bestand weiterhin unter dem Minimum bleibt. Beachte das bei Teillieferungen: Eine weitere Entnahme darunter kann schon die nächste feste Bestellung auslösen.
+
+## 6. Fehlbestände prüfen und manuell übertragen
+
+Öffne in der Inventarkarte **Aktionen → Fehlbestand übertragen**. Das Öffnen der Vorschau bestellt noch nichts.
+
+Die manuelle Menge ist für Artikel und Gruppen unter Minimum immer:
+
+**Fehlbestand = Mindestbestand − aktueller Bestand**
+
+| Situation | Manuelles Ergebnis |
+| --- | --- |
+| Bestand 5, Minimum 6, automatische feste Menge 6, keine Sperre | **1** senden, nicht 6. |
+| Gleiche Werte mit aktiver Sperre | Artikel bis zum Zurücksetzen überspringen. |
+| Bestand 0, Minimum 2, bereits 1 auf der Einkaufsliste, keine Sperre | **2** senden. Die vorhandene 1 ist nur eine Information. |
+
+Vorhandene Einkaufsmengen werden **nie abgezogen**: Jemand könnte Milch bereits für einen anderen Zweck aufgeschrieben haben. Prüfe diese Information vor einer weiteren Bestellung.
+
+![Vollständige deutsche Fehlbestandsvorschau mit gesperrter Milch und Reset-Button](images/de/inventory-shortage.png)
+
+*Milch liegt unter Minimum und ist nach einer festen Bestellung gesperrt. Sie wird bis zum Reset nicht übertragen. Der Reset ist eine eigene Aktion und sendet keine neue Bestellung.*
+
+Das Popup zeigt Zielliste, Bestand, Minimum, Fehlbestand und bereits vorhandene Einkaufsmenge. **Erklärung zur Übertragung** öffnet die allgemeinen Regeln; **Details anzeigen** ergänzt die Informationen zum einzelnen Artikel.
+
+Die letzten **manuellen** und **automatischen** Übertragungen werden getrennt mit Zeitpunkt, Anzahl und Ziel gespeichert. Sie bleiben nach dem Sperrreset erhalten. Übertragungen vor Einführung der Aufzeichnung lassen sich nicht nachträglich rekonstruieren; eine fehlende Historie beweist daher keine ausgebliebene frühere Bestellung.
+
+Übertrage nach der Prüfung die angezeigten **nicht gesperrten** Mengen. Bei einer Quelle mit fester Regel setzt auch eine erfolgreiche manuelle Übertragung die Sperre, obwohl ihre Menge aus dem Fehlbestand berechnet wurde. Ohne solche Sperre kann ein Fehlbestand erneut übertragen werden: Das Wiederöffnen des Popups ist keine allgemeine Dublettenvermeidung.
+
+## Häufige Fragen
+
+**Welche Einstellungen gehören zur Karte?** Der Karteneditor bestimmt Startmodus und optionalen Inaktivitätsreset, Kamerabutton, Eingabe-/Mengensteuerung, Filter, ausgeblendete Artikel und Details, Gruppierung, Chips, Sperrflagge, PDF-Button und normale/große Darstellung. Diese Optionen ersetzen weder Listenstandards noch individuelle Nachbestellregeln im Backend. Der Abstand über und unter Trennlinien ist standardmäßig jeweils 10 und funktioniert auch bei ausgeblendeter Linie.
+
+**Kann ich das Inventar exportieren?** Aktiviere PDF-Export im Karteneditor und nutze die PDF-Aktion. Das erzeugt ein Dokument des Inventars, keine Datenbanksicherung. Wiederherstellbare Sicherungen erklärt [Datensicherung](Backup-and-Restore-DE).
+
+**Warum wurde nichts bestellt?** Prüfe Automatikschalter, Ziel, wirksame Artikel-/Gruppenregel, Minimum, feste Menge und Sperre. Gleichheit mit dem Minimum ist kein Unterschreiten. Ein gruppiertes Produkt folgt seiner Gruppe. Eine geerbte feste Regel mit leerer Listenmenge braucht eine eigene konfigurierte Menge.
+
+**Erhöht Einkaufen den Bestand?** Nein. Buche die Waren beim Einräumen ins Inventar.
+
+**Löscht das Entfernen eines Inventareintrags das Produkt?** Nein. Der wiederverwendbare Produkteintrag bleibt erhalten. Auch das Auflösen einer Gruppe behält Mitglieder und Bestände.
+
+**Kann ich Kategorien und Labels verwenden?** Ja. Inventarkategorien können Produktvorgaben übernehmen oder nur in dieser Liste abweichen. Labels liefern weitere Eigenschaften. Siehe [Kategorien](Categories-DE), [Labels](Labels-DE) und das [Beispiel](Categories-and-Labels-Example-DE).
+
+**Können Buchungen, Scans und Nachbestellungen mein Skript aufrufen?** Ja. [Skript-Anbindung](Script-Connection-DE) erklärt die Listenzuordnung, Ereignisse, Variablen sowie Benachrichtigungs- und Sprachausgabebeispiele.
+
+**Warum fehlt das Inventar unter Benachrichtigungen → Listen zuordnen?** Zentrale Listenbenachrichtigungen unterstützen derzeit Einkauf, Bring! und To-do, nicht Inventar. Verwende die Skript-Anbindung für Bestands-/Scannerfeedback. [Entity-Verlauf](Entity-History-DE) ist wiederum ein eigener Bereich und kein Produktbestand.

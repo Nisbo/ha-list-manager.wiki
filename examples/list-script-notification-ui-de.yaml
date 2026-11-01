@@ -1,0 +1,23 @@
+alias: HA List Manager example
+description: Zeigt das letzte HA-List-Manager-Ereignis als Home-Assistant-Benachrichtigung.
+icon: mdi:message-badge-outline
+mode: queued
+max: 100
+sequence:
+  - action: persistent_notification.create
+    data:
+      notification_id: ha_list_manager_events_test
+      title: "HA List Manager – {{ list_name | default('Skripttest', true) }}"
+      message: |-
+        {{ message | default('Der Benachrichtigungstest funktioniert. Verbinde das Skript für echte Listendaten mit einer Liste und führe eine ausgewählte Aktion aus.', true) }}
+
+        **Zeit:** {{ now().strftime('%Y-%m-%d %H:%M:%S') }}
+        {% if event is defined %}
+        **Ereignis:** {{ event }}
+        **Eintrag:** {{ name | default('–', true) }}
+        **Anzahl:** {{ quantity | default('–') }}
+        **Quelle:** {{ source | default('–', true) }}
+        {% if stock_before is defined and stock_before != '' %}
+        **Bestand:** {{ stock_before }} → {{ stock_after }}
+        {% endif %}
+        {% endif %}

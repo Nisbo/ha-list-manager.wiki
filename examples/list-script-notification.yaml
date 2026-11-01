@@ -1,6 +1,6 @@
 # Merge this named entry into scripts.yaml, then reload scripts.
 ha_list_manager_test_events:
-  alias: HA List Manager – Test events
+  alias: HA List Manager example
   description: Shows the latest HA List Manager event as a Home Assistant notification.
   icon: mdi:message-badge-outline
   mode: queued

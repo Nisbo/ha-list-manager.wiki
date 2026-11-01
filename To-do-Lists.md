@@ -1,33 +1,35 @@
 # To-do Lists
 
+**English** · [Deutsch](To-do-Lists-DE)
+
 [Home](Home) · [Quick Start](Quick-Start) · [Categories](Categories) · [Script Connection](Script-Connection)
 
 A to-do list records **what needs doing**: take out the bins, check smoke alarms or update a server. Tasks have their own descriptions, categories, labels, due dates and repeat intervals. They do not create product records, book inventory or require barcodes.
 
 Normal signed-in users can create, edit, complete, reschedule and remove tasks in the card. Backend list configuration and script/notification setup require an administrator. See [Permissions](Backend-Settings#permissions).
 
-This guide uses **Household tasks** as an example. Screenshots show the German development interface. The list, task and template forms contain unsaved examples; the action menu shows an existing test task.
+This guide uses **Household tasks** as an example. Screenshots show the English interface with neutral example tasks and template settings.
 
 ## 1. Create and configure the backend list
 
-As an administrator, open **HA List Manager → Lists** (`Listen`), choose **Create list** (`Liste anlegen`) and select **Task list** (`Aufgabenliste`). Enter a name, review the available content and save.
+As an administrator, open **HA List Manager → Lists**, choose **Create list** and select **Task list**. Enter a name, review the available content and save.
 
-![Complete Create task list dialog with category, label and template availability and bottom actions](images/todo-list-complete-de.png)
+![Complete Create task list dialog with category, label and template availability and bottom actions](images/en/todo-list.png)
 
 ### Backend list options
 
 | Option | What it controls |
 | --- | --- |
 | Name | The shared backend list name. A dashboard card can use a separate display title. |
-| List type (`Listentyp`) | Choose Task list when creating it. The type cannot be changed afterwards. |
-| Icon (`Symbol`) | An optional list icon; otherwise the list-type icon is used. |
+| List type | Choose Task list when creating it. The type cannot be changed afterwards. |
+| Icon | An optional list icon; otherwise the list-type icon is used. |
 | Global categories | Offers saved categories available to all list types. |
 | Categories of this list type | Offers categories defined for to-do lists. The list's own categories remain available. |
 | Global labels | Offers labels defined for all lists. |
 | Labels for this list type | Offers to-do-type labels. The list's own labels remain available. |
-| Templates for all to-do lists (`Vorlagen für alle To-do-Listen`) | Offers shared task templates in addition to this list's own templates. Shopping/inventory item chips are separate and are not offered as task templates. |
+| Templates for all to-do lists | Offers shared task templates in addition to this list's own templates. Shopping/inventory item chips are separate and are not offered as task templates. |
 
-Open the saved list to reach its **Overview** (`Übersicht`) and **Entries** (`Einträge`). The overview contains its own categories, labels and templates, available-content switches and dashboard usage. Use **Edit list** (`Liste bearbeiten`) for configuration, **Create entry** (`Eintrag anlegen`) for a task and **Script connection** (`Skript-Anbindung`) for its optional script.
+Open the saved list to reach its **Overview** and **Entries**. The overview contains its own categories, labels and templates, available-content switches and dashboard usage. Use **Edit list** for configuration, **Create entry** for a task and **Script connection** for its optional script.
 
 Disabling category or label scopes can affect existing assignments. Read the impact confirmation before saving. It does not delete the shared definitions.
 
@@ -35,7 +37,7 @@ These are HA List Manager's **backend task lists**. You do not need to select an
 
 ## 2. Connect a dashboard card
 
-Choose **HA List Manager – To-do-Liste** in the dashboard card picker and select the desired backend list. Several cards can show the same tasks.
+Choose the **HA List Manager To-do card** in the dashboard card picker and select the desired list by its readable name in the entity field. Several cards can show the same tasks.
 
 | Card option group | Typical choices |
 | --- | --- |
@@ -53,9 +55,9 @@ For example, **120 minutes means two hours** of advance warning. These settings 
 
 ## 3. Create and edit tasks
 
-Type a name in the card and choose **Add** (`Hinzufügen`) or press Enter. This opens the task form; review it and choose **Create task** (`Aufgabe anlegen`) to save. Click an existing task's name to edit it.
+Type a name in the card and choose **Add** or press Enter. This opens the task form; review it and choose **Create task** to save. Click an existing task's name to edit it.
 
-![Complete dashboard Create task dialog with description, date, time, monthly interval, category, labels and actions](images/todo-card-task-complete-de.png)
+![Complete dashboard Create task dialog with description, date, time, monthly interval, category, labels and actions](images/en/todo-task.png)
 
 The example **Check smoke alarms** has a description, a due date of **7 November 2026 at 10:00**, and a repeat interval of **one month**. It is a task, not an inventory product.
 
@@ -63,17 +65,17 @@ The example **Check smoke alarms** has a description, a due date of **7 November
 
 Open **Lists → Household tasks → Entries** and create or edit an entry there:
 
-![Complete backend Create task form with saved and dynamic categories, due date, time, interval, labels and actions](images/todo-backend-complete-de.png)
+![Complete backend Create task form with saved and dynamic categories, due date, time, interval, labels and actions](images/en/todo-backend-task.png)
 
 | Task field | Example and meaning |
 | --- | --- |
 | Name / Task (`Name` / `Aufgabe`) | Check smoke alarms. |
-| Description (`Beschreibung`) | Instructions or notes for this task. |
+| Description | Instructions or notes for this task. |
 | Category | One effective category, such as Home maintenance. |
 | Dynamic category | A list-only category name when no saved category fits. In the card this is typed into the category field; the backend has a separate dynamic-name field. |
 | Due date (`Fällig am` / `Fälligkeit`) | The date on which the task is due; optional. |
-| Time (`Uhrzeit`) | Optional, and available once a date is selected. Leave it empty for a date-only task. |
-| Repeat every (`Wiederholen alle`) | An optional positive whole number, with Hours, Days or Months as its unit. Leave it empty for no repeat interval. |
+| Time | Optional, and available once a date is selected. Leave it empty for a date-only task. |
+| Repeat every | An optional positive whole number, with Hours, Days or Months as its unit. Leave it empty for no repeat interval. |
 | Labels | Several additional properties, such as Upstairs and Safety. |
 
 A task can have a due date without repeating, or an interval without an initial due date. **The interval alone does not create a starting date**: set a date before using either next-due action.
@@ -82,11 +84,11 @@ A task can have a due date without repeating, or an interval without an initial 
 
 Available definitions follow **Global → To-do lists → This list**, with higher priority to the right. Same-name definitions are resolved into the effective choice. The list's scope switches determine which shared definitions are available.
 
-A dynamic category belongs to this list; it is not automatically a saved global or type-wide definition. In the backend, **Save permanently** (`Dauerhaft speichern`) makes it reusable. Labels provide additional properties across categories and are selected from saved definitions. See [Categories](Categories) and [Labels](Labels).
+A dynamic category belongs to this list; it is not automatically a saved global or type-wide definition. In the backend, **Save permanently** makes it reusable. Labels provide additional properties across categories and are selected from saved definitions. See [Categories](Categories) and [Labels](Labels).
 
 ## 4. Choose the right task action
 
-The checkbox-shaped **action box** can either open a menu or execute a configured shortcut. **It is not always a simple completion checkbox.** Check the card editor's **Default action** (`Standardaktion`) and **Action box behavior** (`Verhalten der Aktionsbox`).
+The checkbox-shaped **action box** can either open a menu or execute a configured shortcut. **It is not always a simple completion checkbox.** Check the card editor's **Default action** and **Action box behavior**.
 
 | Behavior | Short click | Long press, about 0.6 seconds |
 | --- | --- | --- |
@@ -94,21 +96,21 @@ The checkbox-shaped **action box** can either open a menu or execute a configure
 | Click: menu / long: default action | Opens the menu. | Executes the configured default action. |
 | Click: default action / long: menu | Executes the configured default action. | Opens the menu. |
 
-In menu mode, select an action and choose **Run** (`Ausführen`). Opening the menu alone does not perform the selected action.
+In menu mode, select an action and choose **Run**. Opening the menu alone does not perform the selected action.
 
-![Complete task action menu with completion, edit, save template, due-date actions, delete and bottom actions](images/todo-actions-complete-de.png)
+![Complete task action menu with completion, edit, save template, due-date actions, delete and bottom actions](images/en/todo-actions.png)
 
-*This test card uses Next due date from now as its shortcut. A long press opens the menu shown here. Your card can use a different default.*
+*The menu offers only actions applicable to the selected task. The card's action-box configuration determines whether a click or long press opens it.*
 
 | Action | Result |
 | --- | --- |
 | Mark complete / Reopen (`Als erledigt markieren` / `Wieder öffnen`) | Changes completion only. It does not automatically advance a repeat interval. |
-| Edit task (`Aufgabe bearbeiten`) | Opens the task's editable fields. |
-| Save as template (`Als Vorlage speichern`) | Opens a separate form for a reusable task shortcut; it does not create another task immediately. |
-| Remove due date (`Fälligkeit entfernen`) | Clears the due date while retaining the interval and completion state. Requires an existing due date. |
-| Set next due date (`Nächste Fälligkeit setzen`) | Advances from the previous due date by the interval until a future occurrence is reached, and leaves the task open. Requires a date and interval. |
-| Next due date from now (`Nächste Fälligkeit ab jetzt`) | Adds one interval to the time of the action, and leaves the task open. Requires a date and interval. |
-| Delete task (`Aufgabe löschen`) | Opens a separate deletion confirmation. |
+| Edit task | Opens the task's editable fields. |
+| Save as template | Opens a separate form for a reusable task shortcut; it does not create another task immediately. |
+| Remove due date | Clears the due date while retaining the interval and completion state. Requires an existing due date. |
+| Set next due date | Advances from the previous due date by the interval until a future occurrence is reached, and leaves the task open. Requires a date and interval. |
+| Next due date from now | Adds one interval to the time of the action, and leaves the task open. Requires a date and interval. |
+| Delete task | Opens a separate deletion confirmation. |
 
 Unavailable due-date actions are disabled. The next-due actions **update the same task**; they do not create an occurrence history or a new task for each missed interval.
 
@@ -128,13 +130,13 @@ The card can indicate **due**, **due soon** and future tasks. A date-only task i
 
 | Filter | Tasks selected by date |
 | --- | --- |
-| All (`Alle`) | With or without a date. |
-| Today (`Heute`) | Dates falling today. |
-| Overdue (`Überfällig`) | Dates before today. |
-| Overdue including today (`Überfällig inkl. heute`) | Dates before tomorrow, including today's later appointments. |
-| Upcoming (`Zukünftig`) | Dates from tomorrow onward. |
-| With due date (`Mit Fälligkeit`) | Any dated task. |
-| Without due date (`Ohne Fälligkeit`) | Undated tasks. |
+| All | With or without a date. |
+| Today | Dates falling today. |
+| Overdue | Dates before today. |
+| Overdue including today | Dates before tomorrow, including today's later appointments. |
+| Upcoming | Dates from tomorrow onward. |
+| With due date | Any dated task. |
+| Without due date | Undated tasks. |
 
 The **Today** filter is not limited to tasks already due at this minute. Likewise, **Overdue** is a date filter for previous days; a timed task already due earlier today is still part of Today.
 
@@ -144,22 +146,22 @@ The filter popup can remember a choice **for this list in this browser**. It doe
 
 ## 6. Create reusable to-do templates
 
-Open **Chips & templates → To-do templates** (`Chips & Vorlagen → To-do-Vorlagen`) in the backend, then **Create template** (`Vorlage anlegen`). A template can apply to **all to-do lists** or **one specific to-do list**. Enable shared templates on the target list when needed.
+Open **Chips & templates → To-do templates** in the backend, then **Create template**. A template can apply to **all to-do lists** or **one specific to-do list**. Enable shared templates on the target list when needed.
 
-![Complete backend To-do template dialog with task fields, next-weekday rule, recurrence, scope, color and bottom actions](images/todo-template-complete-de.png)
+![Complete backend To-do template dialog with task fields, next-weekday rule, recurrence, scope, color and bottom actions](images/en/todo-template.png)
 
 *This unsaved example uses Next selected weekday, Monday at 08:00, a seven-day repeat interval and Review before adding. The narrow date-rule control abbreviates its selected label; the explanatory text below it describes the full rule.*
 
 | Template option | Meaning |
 | --- | --- |
-| Chip name (`Chipname`) | The shortcut's visible name, for example Bins on Monday. |
-| Task name (`Aufgabenname`) | The created task's name, for example Take out the bins. It can differ from the shortcut name. |
+| Chip name | The shortcut's visible name, for example Bins on Monday. |
+| Task name | The created task's name, for example Take out the bins. It can differ from the shortcut name. |
 | Icon and color | Appearance of the template. Use Standard color to clear a backend color override. |
 | Description, category and labels | Values copied to the new task, subject to the target list's available definitions. |
 | Due rule | Calculates the initial date when the template is used. See the rules below. |
 | Repeat interval | Copied to the new task for its later next-due actions; separate from the initial due rule. |
-| On click (`Beim Anklicken`) | Add directly, or open the task form for review first. New templates default to review first. |
-| Scope (`Bereich`) | All to-do lists or one selected task list; shared template configuration requires an administrator. |
+| On click | Add directly, or open the task form for review first. New templates default to review first. |
+| Scope | All to-do lists or one selected task list; shared template configuration requires an administrator. |
 
 ### Initial due-date rules
 
@@ -187,7 +189,7 @@ In the card, templates can appear as chips or in the popup opened from the input
 
 | Feature | Where to configure it |
 | --- | --- |
-| Share (`Teilen`) | Enable a notification destination in backend Notifications, assign it to this list for manual sending and enable the card's Share button. Review the destination selection before sending. |
+| Share | Enable a notification destination in backend Notifications, assign it to this list for manual sending and enable the card's Share button. Review the destination selection before sending. |
 | Automatic list notifications | Backend notification assignments define their events, content and delay. Card warning colors alone do not send these notifications. |
 | PDF export | Enable the card's PDF button. Output includes task completion, descriptions, due dates and repeat information. It uses the full list, rather than only the current on-screen search/filter result. |
 | Script connection | Select one optional script for this list and the relevant events. Completion, reopening and a due-date edit are distinct changes. See [Script Connection](Script-Connection). |

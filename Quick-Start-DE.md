@@ -2,11 +2,11 @@
 
 [English](Quick-Start) · **Deutsch**
 
-[Startseite](Home-DE) · [Grundlagen auf Englisch](Concepts)
+[Startseite](Home-DE) · [Grundlagen](Concepts-DE)
 
 Diese Anleitung setzt voraus, dass **HA List Manager bereits in deiner Home-Assistant-Entwicklungsumgebung installiert ist**. Das Code-Repository ist noch leer; eine öffentliche Installationsanleitung folgt mit der Veröffentlichung.
 
-Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach der Einrichtung können normale angemeldete HA-Benutzer alle drei Listenkarten bedienen. Für das Bearbeiten des Dashboards gelten weiterhin die Dashboard-Berechtigungen von Home Assistant. Siehe [Berechtigungen auf Englisch](Backend-Settings#permissions).
+Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach der Einrichtung können normale angemeldete HA-Benutzer alle drei Listenkarten bedienen. Für das Bearbeiten des Dashboards gelten weiterhin die Dashboard-Berechtigungen von Home Assistant. Siehe [Berechtigungen](Backend-Settings-DE).
 
 Die Screenshots zeigen die **deutsche Oberfläche** mit neutralen Beispieldaten: **Einkauf**, **Vorrat** und **Aufgaben**.
 
@@ -18,7 +18,7 @@ Die Screenshots zeigen die **deutsche Oberfläche** mit neutralen Beispieldaten:
 
 Wiederhole den Ablauf für **Vorrat** als Inventarliste und **Aufgaben** als Aufgabenliste. Der Listentyp bestimmt die verfügbaren Abläufe und lässt sich nach dem Anlegen nicht ändern.
 
-Du kannst zunächst ohne Kategorien oder Labels starten. Lege bei Bedarf später in der Verwaltung eine Kategorie wie **Getränke** und ein Label wie **Frühstück** an und aktiviere die passenden Geltungsbereiche in den Listen. Die [Grundlagen](Concepts) erklären auf Englisch ihre Priorität und den Unterschied zu dynamischen Kategorien.
+Du kannst zunächst ohne Kategorien oder Labels starten. Lege bei Bedarf später in der Verwaltung eine Kategorie wie **Getränke** und ein Label wie **Frühstück** an und aktiviere die passenden Geltungsbereiche in den Listen. Die [Grundlagen](Concepts-DE) erklären ihre Priorität und den Unterschied zu dynamischen Kategorien.
 
 ## 2. Milch zum Vorrat hinzufügen
 
@@ -67,16 +67,16 @@ Milch zu kaufen und sie einzulagern sind getrennte Vorgänge. Erledige den Einka
 
 ## Danach weiter
 
-Die folgenden vertiefenden Anleitungen sind derzeit auf Englisch:
+Die folgenden vertiefenden Anleitungen sind ebenfalls auf Deutsch und Englisch verfügbar:
 
-- [Produkte](Products), [Kategorien](Categories), [Labels](Labels) und das [durchgängige Beispiel](Categories-and-Labels-Example) erklären gemeinsame Datensätze und ihre Organisation.
-- [Einkaufslisten](Shopping-Lists), [Inventar](Inventory) und [To-do-Listen](To-do-Lists) beschreiben die vollständigen Abläufe und Backend-Optionen.
-- [Scanner](Scanners) erklärt Gerätezuordnung und wartende Vorgänge. Die Simulation führt echte Buchungen aus; prüfe zuerst das Ziel.
-- [Skript-Anbindung](Script-Connection) und [Benachrichtigungen](Notifications) behandeln optionale Sprachausgaben und den Listenversand. Admins konfigurieren diese getrennt.
-- [Backend-Einstellungen](Backend-Settings) bietet eine Übersicht der Verwaltung. Lies [Datensicherung](Backup-and-Restore), bevor du Wiederherstellung oder größere Datenänderungen ausprobierst.
+- [Produkte](Products-DE), [Kategorien](Categories-DE), [Labels](Labels-DE) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE) erklären gemeinsame Datensätze und ihre Organisation.
+- [Einkaufslisten](Shopping-Lists-DE), [Inventar](Inventory-DE) und [To-do-Listen](To-do-Lists-DE) beschreiben die vollständigen Abläufe und Backend-Optionen.
+- [Scanner](Scanners-DE) erklärt Gerätezuordnung und wartende Vorgänge. Die Simulation führt echte Buchungen aus; prüfe zuerst das Ziel.
+- [Skript-Anbindung](Script-Connection-DE) und [Benachrichtigungen](Notifications-DE) behandeln optionale Sprachausgaben und den Listenversand. Admins konfigurieren diese getrennt.
+- [Backend-Einstellungen](Backend-Settings-DE) bietet eine Übersicht der Verwaltung. Lies [Datensicherung](Backup-and-Restore-DE), bevor du Wiederherstellung oder größere Datenänderungen ausprobierst.
 
 ## Optional: Langzeitverlauf für Entitäten
 
-Dieser Bereich ist eine getrennte Entwicklungsvorschau mit **eigener Dashboard-Karte**. Als Administrator kannst du im **Entity-Inventar** HA-Entitäten zur Aufzeichnung hinzufügen und verwalten, ältere Daten importieren und Messungen prüfen. Das ist unabhängig von Produktbeständen und den drei Listenkarten oben. Siehe [Entity-Verlauf](Entity-History) und [Verlaufskarte](Entity-History-Card).
+Dieser Bereich ist eine getrennte Entwicklungsvorschau mit **eigener Dashboard-Karte**. Als Administrator kannst du im **Entity-Inventar** HA-Entitäten zur Aufzeichnung hinzufügen und verwalten, ältere Daten importieren und Messungen prüfen. Das ist unabhängig von Produktbeständen und den drei Listenkarten oben. Siehe [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE).
 
-**Sprachen:** Diese Seite und die [Startseite](Home-DE) gibt es auf Deutsch und Englisch. Die verlinkten Fachanleitungen sind derzeit auf Englisch und enthalten teilweise noch deutsche Screenshots.
+**Sprachen:** Alle Anleitungen gibt es auf Deutsch und Englisch. Die Sprachlinks oben wechseln zum gleichen Thema; die Screenshots zeigen jeweils die passende Oberfläche.

@@ -1,5 +1,7 @@
 # Chips, Dishes and Recipes
 
+**English** · [Deutsch](Chips-Dishes-and-Recipes-DE)
+
 [Home](Home) · [Shopping Lists](Shopping-Lists) · [Inventory](Inventory) · [To-do Lists](To-do-Lists)
 
 These are three shortcuts for different needs: **chips** add a frequent item, **task templates** create tasks, and **dishes/recipes** can add several shopping ingredients. They do not automatically book the purchase into inventory.
@@ -8,7 +10,7 @@ Normal signed-in users can use these shortcuts in the cards and save shortcuts/t
 
 ## Item chips
 
-As an administrator, open **Chips & templates** (`Chips & Vorlagen`). Choose General items, Shopping, Inventory or Specific, then create a chip.
+As an administrator, open **Chips & templates**. Choose General items, Shopping, Inventory or Specific, then create a chip.
 
 | Backend option | Meaning |
 | --- | --- |
@@ -33,9 +35,13 @@ Normal users saving an existing task as a template can choose only the current l
 
 The admin-only backend editor supports task name, description, category, labels, relative first-due rule, interval, icon/color and direct versus review-first adding. See the complete [To-do template guide](To-do-Lists#6-create-reusable-to-do-templates) and its full dialog screenshot.
 
+![Complete task-template editor with a neutral household-task example](images/en/todo-template.png)
+
 ## Dishes
 
-Open **Dishes** (`Gerichte`) and create a named ingredient set. Optionally choose a color, and add ingredients as either exact linked products or free-text items. Set each ingredient's **count**; this is an integer number of units, not a package weight.
+Open **Dishes** and create a named ingredient set. Optionally choose a color, and add ingredients as either exact linked products or free-text items. Set each ingredient's **count**; this is an integer number of units, not a package weight.
+
+![Complete dish editor with a neutral ingredient example](images/en/dish-editor.png)
 
 | Control | Effect |
 | --- | --- |

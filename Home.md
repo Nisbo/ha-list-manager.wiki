@@ -54,8 +54,6 @@ Cards and administration use the same backend data. Adding a second card for Gro
 
 ## Documentation languages
 
-The **Home** and **Quick Start** pages are available in English and German, each with screenshots from the matching interface language. Use the language links at the top to switch to the same topic.
-
-The remaining guides are currently in English; some still contain German screenshots. They will be translated separately. List and product names are example data, not interface translations.
+All guides are available in **English and German**, each with screenshots from the matching interface language. Use the language links at the top to switch to the same topic. List and product names are neutral example data, not automatically translated interface text.
 
 **Next:** [Follow the Quick Start](Quick-Start) or [understand the concepts](Concepts).

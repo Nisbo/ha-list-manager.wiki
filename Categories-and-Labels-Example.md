@@ -1,8 +1,10 @@
 # Categories and Labels: Worked Example
 
+**English** · [Deutsch](Categories-and-Labels-Example-DE)
+
 [Home](Home) · [Concepts](Concepts) · [Categories](Categories) · [Labels](Labels)
 
-This example uses a shopping list called **Groceries**, an inventory called **Pantry** and a product called **Milk**. The names are illustrative; you can use your own lists and products.
+This example uses a shopping list called **Groceries**, an inventory called **Pantry** and a product called **Milk**. The names are illustrative; you can use your own lists and products. An administrator sets up the shared definitions; normal signed-in users can then operate the three list cards.
 
 ## 1. Define the shared organization
 
@@ -59,8 +61,8 @@ The category groups entries in Groceries. It is not a global definition and is n
 
 If you later choose **Save to product DB** for Charcoal, the unsaved category produces a warning. To keep it as a product default:
 
-1. Open **Categories → Dynamic** (`Kategorien → Dynamisch`).
-2. Find Weekend barbecue in Groceries and choose **Save permanently** (`Dauerhaft übernehmen`).
+1. As an administrator, open **Categories → Dynamic**.
+2. Find Weekend barbecue in Groceries and choose **Save permanently**.
 3. Review the category's scope and save it.
 4. Return to the shopping item's product dialog, select the saved category and save the product.
 

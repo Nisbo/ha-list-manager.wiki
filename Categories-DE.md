@@ -1,0 +1,124 @@
+# Kategorien
+
+[English](Categories) · **Deutsch**
+
+[Startseite](Home-DE) · [Grundlagen](Concepts-DE) · [Produkte](Products-DE)
+
+Kategorien gliedern eine Liste in Abschnitte. Jeder Eintrag hat **eine wirksame Kategorie**; Einträge ohne Kategorie erscheinen unter **Allgemein**. Labels ergänzen mehrere Eigenschaften, ohne dafür weitere Kategorieabschnitte anzulegen.
+
+## Den Geltungsbereich wählen
+
+Öffne als **Administrator** den Bereich **Kategorien** in der Verwaltung. Normale angemeldete Benutzer können verfügbare Kategorien in den Karten auswählen oder dynamische Kategorienamen eingeben. Das Anlegen, Ändern und dauerhafte Speichern von Kategoriedefinitionen gehört zur Admin-Verwaltung. Siehe [Berechtigungen](Backend-Settings-DE).
+
+![Kategorienverwaltung mit Tabs für gespeicherte Geltungsbereiche und dynamische Kategorien](images/de/category-scopes.png)
+
+| Tab | Geltungsbereich | Wo verfügbar? |
+| --- | --- | --- |
+| Global | Global | Listen, die globale Kategorien aktivieren. |
+| Einkaufsliste | Listentyp Einkauf | Einkaufslisten, die Typ-Kategorien aktivieren. |
+| Inventar | Listentyp Inventar | Inventarlisten, die Typ-Kategorien aktivieren. |
+| To-do | Listentyp Aufgaben | Aufgabenlisten, die Typ-Kategorien aktivieren. |
+| Spezifisch | Diese Liste | Die ausgewählte einzelne Liste. |
+| Dynamisch | Dynamische Namen | Nicht dauerhaft gespeicherte Kategorienamen bei Einträgen ihrer Herkunftsliste. |
+
+Wähle zum Anlegen einer gespeicherten Kategorie den passenden Geltungsbereich und **Kategorie anlegen**. Gib einen Namen ein und wähle bei Bedarf Symbol, Farbe, Position und Regeln für automatische Zuordnungen. Speichere die Kategorie. Ein Name allein reicht aus; Zuordnungsregeln sind optional.
+
+## Priorität und gleiche Namen
+
+**Global → Listentyp → Diese Liste**
+
+Die Priorität steigt nach rechts. Gleichnamige Kategorien werden in der Auswahl zusammengefasst. Die spezifischste verfügbare Definition liefert die wirksame Kategorie einschließlich Symbol und Farbe.
+
+| Verfügbare Definitionen mit dem Namen Getränke | In Einkauf verwendete Definition |
+| --- | --- |
+| Nur Global | Globale Kategorie Getränke |
+| Global und Listentyp Einkauf | Getränke für den Listentyp Einkauf |
+| Global, Listentyp Einkauf und speziell für Einkauf | Getränke dieser einzelnen Liste |
+
+Die allgemeineren Definitionen werden dadurch nicht gelöscht. Andere Listen verwenden weiterhin die für sie verfügbaren Definitionen. Die Listeneinstellungen bestimmen, ob globale und typbezogene Kategorien teilnehmen; deaktivierte Geltungsbereiche sind dort keine zusätzlichen Auswahlmöglichkeiten.
+
+Diese Priorität gilt auch bei Produktvorgaben: Eine spezifischere Produktzuordnung kann einen anderen Kategorienamen auswählen. Siehe [Produktkategorien als Vorgabe](Products-DE#produktkategorien-als-vorgabe).
+
+## Eine Kategorie beim Eintrag auswählen
+
+Tippe zum Suchen in das Kategoriefeld. Der Button im Feld öffnet die Auswahl auch ohne Suchbegriff. Bei entsprechender Konfiguration zeigen die Einträge ihren Geltungsbereich, ihr Symbol und ihre Farbe.
+
+Eine ausgewählte gespeicherte Kategorie verwendet ihre Definition. Wo freie Kategorienamen unterstützt werden, erzeugt ein neuer Name eine dynamische Kategorie dieser Liste. Für Produktvorgaben gelten die strengeren Regeln weiter unten.
+
+## Dynamische Kategorien
+
+Eine dynamische Kategorie ist ein bei Einträgen gespeicherter Name ohne eigene gespeicherte Kategoriedefinition. Gib zum Beispiel bei einem Einkaufsartikel **Wochenendgrillen** ein, um ihn für diesen Anlass zu gruppieren.
+
+```mermaid
+flowchart TD
+    A[Kategorienamen bei einem Eintrag eingeben] --> B{Gespeicherte Kategorie verfügbar?}
+    B -->|Ja: auswählen| C[Gespeicherte Kategorie verwenden]
+    B -->|Nein: neuen Namen verwenden| D[Dynamische Kategorie in dieser Liste]
+    D --> E[Einträge erscheinen gemeinsam unter diesem Namen]
+    D --> F[Kategorien: Tab Dynamisch]
+    F -->|Dauerhaft übernehmen| G[Gespeicherte Kategoriedefinition]
+    G --> H[Für Produktkategorien als Vorgabe verfügbar]
+```
+
+Dynamische Namen gehören zu ihrer Herkunftsliste. Sie werden aus den Einträgen abgeleitet und sind daher keine dauerhaften Definitionen, die unabhängig davon erhalten bleiben, ob noch ein Eintrag diesen Namen verwendet.
+
+![Dynamische Kategorien mit Herkunftslisten und Aktionen zur dauerhaften Übernahme](images/de/dynamic-categories.png)
+
+*Unter Kategorien → Dynamisch kann ein Administrator Dauerhaft übernehmen wählen, wenn die Kategorie wiederverwendbar werden soll. Prüfe im folgenden Formular den Geltungsbereich vor dem Speichern.*
+
+Wird unter **In Produkt-DB übernehmen** eine dynamische Kategorie ausgewählt oder eingegeben, erscheint eine Warnung. Die Übernahme lässt sich mit diesem noch nicht dauerhaft angelegten Namen nicht als Produktvorgabe speichern. Lass die Kategorie zuerst dauerhaft anlegen, wähle eine andere gespeicherte Kategorie oder lasse die Produktkategorie leer. Das Kategoriefeld bleibt für die Suche verwendbar.
+
+## Kategorie und Produktvorgabe
+
+| Auswahl | Wirkung |
+| --- | --- |
+| Produkt-Kategoriezuordnung | Eine Vorgabe für dieses Produkt im betreffenden Geltungsbereich oder in einer Liste. |
+| Explizite Kategorie beim Inventareintrag | Überschreibt die Produktvorgabe in dieser Inventarliste. |
+| Dynamischer Name beim Eintrag | Gruppiert Einträge in dieser Liste, ohne eine Produktvorgabe zu erzeugen. |
+
+Ein Einkaufsprodukt mit geänderter Kategorie zu speichern und seinen vorhandenen Einkaufsartikel zu verschieben sind getrennte Entscheidungen. Bei unterschiedlichen Kategorien bietet der Übernahmedialog eine Checkbox an.
+
+Sie gilt nur für den aktuellen Einkaufsartikel, auch beim Bearbeiten eines bereits verknüpften Produkts. Andere Einträge werden nicht verschoben. Die Verwaltung für feste Produktzuordnungen synchronisiert dagegen absichtlich verknüpfte Einträge der gewählten Liste. Siehe [Produkte](Products-DE#produktkategorien-als-vorgabe).
+
+## Automatische Namensregeln
+
+Klicke auf den **Namen oder das Symbol** einer Kategorie, um ihre Detailseite zu öffnen. Der Stift öffnet stattdessen die Definition zur Bearbeitung. Unter **Automatische Zuordnungen** kannst du Regeln anlegen, bearbeiten oder löschen. **Mehrere Regeln bearbeiten** nimmt eine Regel pro Zeile entgegen; Regeln können auch beim Anlegen einer Kategorie angegeben werden.
+
+| Regel | Treffer |
+| --- | --- |
+| `Tomaten` | Genau dieser vollständige Name. |
+| `Tomaten*` | Namen, die mit Tomaten beginnen. |
+| `*Tomaten*` | Namen, die Tomaten enthalten. |
+
+Der Abgleich ignoriert Groß-/Kleinschreibung und vereinheitlicht Leerzeichen. `*` ist ein Platzhalter, kein regulärer Ausdruck. Regeln sind optional; eine Kategorie nur mit Namen ist gültig.
+
+Bei einem neuen Eintrag ohne explizite Kategorie hat eine passende Produktvorgabe Vorrang vor dem automatischen Namensabgleich. Ohne beides bleibt der Eintrag ohne Kategorie. Regeln berücksichtigen die verfügbaren Geltungsbereiche und bevorzugen Diese Liste vor Listentyp vor Global. Innerhalb dieser Priorität gewinnen genaue beziehungsweise spezifischere Muster. Widersprüchliche, überlappende Muster verschiedener Kategorien im **gleichen Geltungsbereich** werden abgelehnt. Lies den Konflikthinweis, bevor du eine der Regeln änderst.
+
+Zum Beispiel kann `Milch*` einen neuen freien Einkaufsartikel unter Getränke einordnen. Ein verknüpftes Produkt mit der ausdrücklichen Vorgabe Kühlprodukte behält stattdessen diese Produktvorgabe. Das Speichern einer Regel verschiebt nicht von sich aus alle historischen Einträge in diese Kategorie.
+
+## Feste Produktzuordnungen für eine Liste
+
+Für eine **listenspezifische Einkaufs- oder Inventarkategorie** bietet die Detailseite zusätzlich **Produktzuordnungen**. Wähle **Produkt zuordnen**, suche nach der Produktidentität und wähle einen vorhandenen Datensatz aus. To-do-Kategorien haben keine Produktzuordnungen.
+
+Hat das Produkt in dieser Liste bereits eine andere feste Kategorie, verlangt die Oberfläche vor dem Verschieben eine Entscheidung. Diese Verwaltung ändert die listenspezifische Produktvorgabe **und synchronisiert verknüpfte Einträge dieser Liste**. Das Entfernen der Zuordnung lässt gegebenenfalls wieder die passende allgemeinere Produktvorgabe wirksam werden. Produkt und Bestands-/Einkaufsmengen werden dadurch nicht gelöscht oder geändert.
+
+Das unterscheidet sich von einer Namensregel: Die Produktzuordnung identifiziert einen Produktdatensatz; eine Regel vergleicht die Namen neu hinzugefügter Einträge.
+
+## Reihenfolge der Kategorien
+
+Wähle unter Kategorien **Reihenfolge bearbeiten**:
+
+| Modus | Was du bearbeitest |
+| --- | --- |
+| Globale Grundreihenfolge | Reihenfolge der globalen Definitionen. |
+| Kategorien eines Listentyps | Grundreihenfolge für Einkauf, Inventar oder To-do. |
+| Kategorien einer einzelnen Liste | Nur die eigenen gespeicherten Kategorien dieser Liste. |
+| Kombinierte Ausnahme für eine Liste | Eigene gemischte Reihenfolge der gespeicherten, für diese Liste verfügbaren Kategorien. |
+
+Verschiebe Zeilen mit dem Griff, den Pfeilen oder der numerischen Position und wähle **Reihenfolge speichern**. Positionen beginnen bei 1. Eine gespeicherte kombinierte Ausnahme bleibt von späteren Änderungen der Grundreihenfolgen unabhängig, bis du **Grundreihenfolgen wieder verwenden** wählst. **Änderungen verwerfen** verwirft die aktuelle noch nicht gespeicherte Sortierung; das ist nicht dasselbe wie das Entfernen einer gespeicherten Ausnahme.
+
+Wähle in der Karte eine positions-/reihenfolgebasierte Kategoriesortierung, um die Backend-Reihenfolge zu nutzen. Bei alphabetischer Kartensortierung wird weiterhin alphabetisch sortiert. Reihenfolge und Priorität sind getrennt: Eine optisch zuerst angezeigte globale Kategorie erhält dadurch keinen Vorrang vor einer gleichnamigen listenspezifischen Definition. Dynamische Kategorien sind keine dauerhaften Zeilen in diesem Reihenfolgeeditor.
+
+Eine gespeicherte Kategorie zu löschen ist etwas anderes, als ihren Geltungsbereich in einer Liste auszublenden. Beim Löschen werden ihre Regeln und Produktzuordnungen entfernt. Betroffene verknüpfte Einträge können auf die nächste passende Produktkategorie zurückfallen oder unter Allgemein erscheinen, falls es keine gibt. Lies vor dem Löschen die Bestätigung.
+
+**Weiter:** [Labels](Labels-DE) · [Durchgängiges Beispiel](Categories-and-Labels-Example-DE).

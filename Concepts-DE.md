@@ -1,0 +1,113 @@
+# Grundlagen
+
+[English](Concepts) · **Deutsch**
+
+[Startseite](Home-DE) · [Schnellstart](Quick-Start-DE)
+
+## Produkte, Einkaufsartikel und Bestände sind getrennt
+
+Ein **Produkt** beschreibt einen Artikel, etwa Milch: Name, optionale EAN beziehungsweise Barcode, Marke, Packungsmenge und Bild. Ein **Einkaufsartikel** hält fest, was du kaufen möchtest. Ein **Inventareintrag** speichert, wie viel eines Produkts in einer bestimmten Inventarliste vorhanden ist.
+
+| Objekt | Beispiel | Bedeutung |
+| --- | --- | --- |
+| Produkt | Milch, 1 l | Ein wiederverwendbarer Produktdatensatz ist vorhanden. |
+| Einkaufsartikel | 2 × Milch | Zwei Einheiten stehen auf einer bestimmten Einkaufsliste. |
+| Inventareintrag | Milch: Bestand 3, Mindestbestand 2 | Diese Inventarliste enthält drei Einheiten. |
+| To-do-Eintrag | Kühlschrank reinigen | Eine Aufgabe, unabhängig von der Produktdatenbank. |
+
+Das Löschen von Milch aus einer Einkaufsliste löscht **nicht** ihren Produktdatensatz. Ein Produkt kann ohne Inventarbestand und ohne Einkaufsartikel existieren. Dasselbe Produkt kann in mehreren Inventarlisten unterschiedliche Bestände haben.
+
+Beim Hinzufügen über den Inventarablauf wird zuerst ein Produkt gespeichert oder ausgewählt und danach mit der gewählten Inventarliste verknüpft. Ein frei eingegebener Einkaufsartikel kann ein reiner Listeneintrag bleiben; die Übernahme in die Produktdatenbank ist eine eigene Entscheidung. Eine Aufgabe benötigt niemals einen Produkteintrag.
+
+## So greifen die Teile ineinander
+
+```mermaid
+flowchart TD
+    P[Produktdatenbank] -->|Produkt auswählen oder anlegen| I[Inventareintrag: Bestand und Mindestbestand]
+    P -->|Bekanntes Produkt verwenden| S[Einkaufsartikel]
+    F[Freier Einkaufsartikel] -->|Optional als Produkt speichern| P
+    I -->|Konfigurierte Nachbestellung oder manueller Transfer| S
+    T[To-do-Eintrag: kein Produkt nötig]
+    C[Gespeicherte Kategorien: Global → Listentyp → Diese Liste] -->|Eine Kategorie je Eintrag| I
+    C --> S
+    C --> T
+    L[Gespeicherte Labels: Global → Listentyp → Diese Liste] -->|Mehrere Labels je Eintrag| I
+    L --> S
+    L --> T
+    D[Neuer Kategoriename in einer Liste] --> DC[Dynamische Kategorie dieser Liste]
+    DC -->|Bei Einträgen verwenden| S
+    DC -->|Bei Einträgen verwenden| I
+    DC -->|Bei Einträgen verwenden| T
+    DC -->|In der Kategorienverwaltung dauerhaft speichern| C
+```
+
+Nachbestellungen sind optional und müssen konfiguriert werden. Das Kaufen oder Erledigen eines Einkaufsartikels ist für sich genommen keine Inventarbuchung.
+
+## Kategorien: Wo ein Eintrag hingehört
+
+Eine Kategorie fasst Einträge in einem Abschnitt zusammen, zum Beispiel **Getränke** oder **Reinigung**. Ein Eintrag hat eine wirksame Kategorie. Ohne Kategorie erscheint er unter **Allgemein**.
+
+Gespeicherte Kategorien haben drei Geltungsbereiche:
+
+| Geltungsbereich | Verfügbarkeit | Beispiel |
+| --- | --- | --- |
+| Global | Alle Listen, die globale Kategorien aktivieren | Getränke |
+| Listentyp | Listen des gewählten Typs, die Typ-Kategorien aktivieren | Eine Kategorie für Einkaufslisten |
+| Diese Liste | Eine bestimmte Liste | Ein Abschnitt nur für dein Vorratsinventar |
+
+![Kategorienverwaltung mit globalen, typbezogenen, spezifischen und dynamischen Kategorien](images/de/category-scopes.png)
+
+*Unter Spezifisch liegen dauerhaft gespeicherte Kategorien einzelner Listen. Dynamisch zeigt Kategorienamen, die aus vorhandenen Listeneinträgen stammen.*
+
+### Gleiche Namen und Priorität
+
+**Global → Listentyp → Diese Liste**
+
+Die Priorität steigt nach rechts. Sind mehrere verfügbare Definitionen gleich benannt, fasst die Auswahl sie zusammen und verwendet die spezifischste. Eine Kategorie **Getränke** für Einkaufslisten hat beispielsweise Vorrang vor einer globalen Kategorie **Getränke**. Eine Kategorie **Getränke** dieser einzelnen Einkaufsliste hat wiederum Vorrang vor beiden.
+
+Jede Liste kann globale und typbezogene Kategorien aktivieren oder deaktivieren. Ihre eigenen gespeicherten Kategorien bleiben verfügbar. Ein deaktivierter Geltungsbereich liefert in dieser Liste keine zusätzlichen Auswahlmöglichkeiten.
+
+### Dynamische Kategorien
+
+Beim Bearbeiten eines Listeneintrags kannst du einen neuen Kategorienamen eingeben. Dadurch entsteht eine **dynamische Kategorie in dieser Liste**, keine wiederverwendbare gespeicherte Definition.
+
+Trägst du bei einem Einkaufsartikel zum Beispiel **Wochenendgrillen** ein, wird er in der aktuellen Liste entsprechend gruppiert. Es entsteht dadurch weder eine globale Kategorie noch eine Produktvorgabe. Dynamische Kategorien werden aus vorhandenen Einträgen abgeleitet; sie sind keine von diesen Einträgen unabhängigen, dauerhaften Definitionen.
+
+![Dynamische Kategorien mit Herkunftsliste und Aktion zum dauerhaften Speichern](images/de/dynamic-categories.png)
+
+*Öffne Kategorien → Dynamisch und nutze Dauerhaft übernehmen, wenn daraus eine wiederverwendbare Definition werden soll. Die Zeilen zeigen die Herkunftsliste und die Anzahl der zugeordneten Einträge.*
+
+Soll eine dynamische Kategorie als **gespeicherte Produktvorgabe** dienen, muss ein Administrator sie zuerst dauerhaft anlegen. Normale Benutzer können dynamische Namen weiterhin bei Listeneinträgen verwenden, ohne gespeicherte Definitionen zu erstellen. Im Dialog zur Übernahme eines Einkaufsartikels in die Produktdatenbank wird eine dynamische Kategorie mit einer Warnung hervorgehoben. Speichern ist erst möglich, wenn du eine gespeicherte Kategorie wählst, die Kategorie leer lässt oder sie zuvor dauerhaft angelegt wurde. Die Schritte stehen unter [Kategorien](Categories-DE#dynamische-kategorien).
+
+## Labels: Zusätzliche Eigenschaften
+
+Labels ergänzen Informationen über Kategorien hinweg. Ein Eintrag kann mehrere Labels haben, etwa **Frühstück**, **Bio** und **Für Gäste**. Labels können ein eigenes Symbol und eine Farbe erhalten.
+
+Für Labels gelten dieselben Geltungsbereiche und dieselbe Priorität:
+
+**Global → Listentyp → Diese Liste**
+
+Gleichnamige Definitionen werden in der Auswahl zusammengefasst; die spezifischste verfügbare Definition hat Vorrang. Jede Liste bestimmt, ob globale und typbezogene Labels angeboten werden. Listenspezifische Labels bleiben verfügbar.
+
+Nutze eine **Kategorie** für den Hauptabschnitt und **Labels** für weitere Eigenschaften. Milch kann zum Beispiel zur Kategorie **Getränke** gehören und zusätzlich die Labels **Frühstück** und **Bio** tragen.
+
+## Produktvorgaben und Entscheidungen für einzelne Listen
+
+Die Kategorie eines Produkts kann vom jeweiligen Listenkontext abhängen. Ein Produkt muss nicht in jeder Einkaufs- oder Inventarliste in derselben Kategorie erscheinen.
+
+Im Inventar übernimmt **Produktvorgabe verwenden** die wirksame Produktkategorie für die ausgewählte Inventarliste. Wählst du beim Inventareintrag eine andere Kategorie, überschreibt sie die Vorgabe **nur in dieser Inventarliste**. Der Dialog erläutert, welche Kategorie wirksam ist.
+
+Beim Anlegen oder Bearbeiten eines Produkts aus einem Einkaufsartikel behält die gespeicherte Kategorie ihren Geltungsbereich: Global, Listentyp oder Diese Liste. Wähle eine listenspezifische Kategorie, wenn die Vorgabe nur dort gelten soll. Die Checkbox verschiebt zusätzlich **nur den aktuellen Einkaufsartikel**; ohne Häkchen werden keine vorhandenen Artikel verschoben. Die separate Kategorie-/Produktzuordnung in der Verwaltung kann verknüpfte Einträge dieser Liste gezielt synchronisieren. Siehe [Produkte](Products-DE#produktkategorien-als-vorgabe).
+
+## Ein kleines Beispiel
+
+1. Lege als Administrator eine globale Kategorie **Getränke** und ein globales Label **Frühstück** an.
+2. Aktiviere globale Kategorien und Labels in der Einkaufsliste **Einkauf** und im Inventar **Vorrat**.
+3. Speichere **Milch, 1 l** als Produkt. Ordne sie **Vorrat** mit Bestand **3** und Mindestbestand **2** zu.
+4. Verwende **Getränke** als Kategorie und **Frühstück** als zusätzliches Label.
+5. Füge **2 × Milch** zu **Einkauf** hinzu. Diese Einkaufsmenge und der Vorratsbestand **3** sind unabhängige Werte.
+6. Gib für einen einmaligen Einkauf bei einem Artikel **Wochenendgrillen** als neue Kategorie ein. Sie bleibt dynamisch, bis ein Administrator sie dauerhaft speichert.
+
+Du hast damit ein wiederverwendbares Produkt, getrennte Bestands- und Einkaufsmengen sowie zwei Möglichkeiten zur Organisation, ohne diese Aufgaben miteinander zu vermischen.
+
+**Weiter:** [Schnellstart](Quick-Start-DE) · [Produkte](Products-DE) · [Kategorien](Categories-DE) · [Labels](Labels-DE) · [Durchgängiges Beispiel](Categories-and-Labels-Example-DE).

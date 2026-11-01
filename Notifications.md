@@ -1,8 +1,10 @@
 # Notifications
 
+**English** · [Deutsch](Notifications-DE)
+
 [Home](Home) · [Shopping Lists](Shopping-Lists) · [To-do Lists](To-do-Lists) · [Script Connection](Script-Connection)
 
-Notifications have two parts: a reusable **destination**, and a **list assignment** deciding when that list sends to it. One destination can serve several lists. Configure these in **HA List Manager → Notifications** (`Benachrichtigungen`) as an administrator.
+Notifications have two parts: a reusable **destination**, and a **list assignment** deciding when that list sends to it. One destination can serve several lists. Configure these in **HA List Manager → Notifications** as an administrator.
 
 Normal signed-in users can use **Share** in a configured list card to send to its assigned, enabled manual destinations. The card shows destination names; target addresses and delivery configuration remain private. Creating destinations or changing assignments requires an administrator. See [Permissions](Backend-Settings#permissions).
 
@@ -10,48 +12,48 @@ Central list notifications currently support **local shopping, Bring! and to-do 
 
 ## 1. Create a destination
 
-On **Destinations** (`Versandziele`), choose **Create destination** (`Versandziel anlegen`).
+On **Destinations**, choose **Create destination**.
 
-![Complete Create destination dialog with a persistent HA notification example, name, format, enabled switch and actions](images/notification-destination-complete-de.png)
+![Complete Create destination dialog with a persistent HA notification example, name, format, enabled switch and actions](images/en/notification-destination.png)
 
 *This unsaved example uses Home Assistant's notification area. Other providers display their own target controls. No message was sent for the screenshot.*
 
 | Field | Meaning |
 | --- | --- |
 | Name | A readable destination name, such as Household updates. |
-| Delivery type (`Versandart`) | Choose the provider below. |
+| Delivery type | Choose the provider below. |
 | Target | Select the configured notify entity, Ntfy entity or separate notify service when required. The persistent HA provider needs no target. |
-| Open on tap (`Beim Antippen öffnen`) | Optional URL/path for a matching Companion App target under Notify entity. It is not supported for arbitrary notify destinations. |
+| Open on tap | Optional URL/path for a matching Companion App target under Notify entity. It is not supported for arbitrary notify destinations. |
 | Title | Optional fixed title. Without one, manual list delivery uses the list name. |
 | Message format | Choose a format offered for that provider; actual rendering and length limits depend on the destination. |
 | Destination enabled | Disabled destinations remain saved but are not used for delivery. |
 
 | Provider | Available format choices / prerequisite |
 | --- | --- |
-| Notify entity (`Notify-Entität`) | Plain text; requires an available notify target. |
-| HA notification area (`HA-Benachrichtigungsbereich`) | Text or Markdown. The message remains in HA until dismissed. |
-| Separate notify service (`Separater Notify-Dienst`) | Text, Markdown or HTML; configure the service in HA first and confirm it supports the chosen format. Mobile App, Ntfy and persistent destinations have their own provider paths. |
+| Notify entity | Plain text; requires an available notify target. |
+| HA notification area | Text or Markdown. The message remains in HA until dismissed. |
+| Separate notify service | Text, Markdown or HTML; configure the service in HA first and confirm it supports the chosen format. Mobile App, Ntfy and persistent destinations have their own provider paths. |
 | Ntfy | Text or Markdown; requires the Ntfy integration and target. |
 
 Save the destination. **Test** on its row sends a real test message; it is not a dry run and does not establish a list assignment.
 
 ## 2. Assign it to a list
 
-Open **Assign lists** (`Listen zuordnen`), expand a list and tick the destination. Expand its **Settings** (`Einstellungen`):
+Open **Assign lists**, expand a list and tick the destination. Expand its **Settings**:
 
 | Assignment option | Meaning |
 | --- | --- |
-| Offer for manual sending (`Beim manuellen Senden anbieten`) | Includes it in the card's Share destination selection. |
+| Offer for manual sending | Includes it in the card's Share destination selection. |
 | Automatic content: Off | No automatic delivery; manual delivery can still be enabled. |
 | Collected changes | Sends a summary of batched changes. |
 | Full list | Sends the current open entries after a qualifying change. |
 | Changes and full list | Sends both. |
-| Wait time (`Wartezeit`) | 0–86,400 seconds. New assignments start at 15 seconds; 0 sends immediately. |
+| Wait time | 0–86,400 seconds. New assignments start at 15 seconds; 0 sends immediately. |
 | Notify on | Added, edited, completed, reopened and deleted; shopping/Bring! also offer count increased/decreased. |
 
-Choose **Save assignment** (`Zuordnung speichern`) for that list. These settings are per list **and** destination: the same phone could receive changes from Groceries but manual-only messages from Household tasks.
+Choose **Save assignment** for that list. These settings are per list **and** destination: the same phone could receive changes from Groceries but manual-only messages from Household tasks.
 
-**Send now** (`Jetzt senden`) sends to the list's enabled manual destinations using saved assignments. To use the card, also enable its Share button; the card then offers assigned manual destinations for selection. Selecting a destination in a settings draft is not the same as saving its assignment.
+**Send now** sends to the list's enabled manual destinations using saved assignments. To use the card, also enable its Share button; the card then offers assigned manual destinations for selection. Selecting a destination in a settings draft is not the same as saving its assignment.
 
 ## 3. Understand automatic delivery
 

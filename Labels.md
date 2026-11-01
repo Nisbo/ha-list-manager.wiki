@@ -1,5 +1,7 @@
 # Labels
 
+**English** · [Deutsch](Labels-DE)
+
 [Home](Home) · [Concepts](Concepts) · [Categories](Categories)
 
 Labels describe additional properties. An entry can have several labels, such as **Breakfast**, **Organic** and **For guests**, while remaining in one category.
@@ -12,16 +14,16 @@ Labels describe additional properties. An entry can have several labels, such as
 
 ## Create a label
 
-As an **administrator**, open **Labels** in the administration panel and select **Create label** (`Label anlegen`). Normal signed-in users can assign the labels offered in their list cards; saved label definitions are managed by admins. See [Permissions](Backend-Settings#permissions).
+As an **administrator**, open **Labels** in the administration panel and select **Create label**. Normal signed-in users can assign the labels offered in their list cards; saved label definitions are managed by admins. See [Permissions](Backend-Settings#permissions).
 
-![Complete Create label dialog with name, scope, icon, color and Save and Cancel buttons](images/create-label-de.jpg)
+![Complete Create label dialog with name, scope, icon, color and Save and Cancel buttons](images/en/create-label.png)
 
 1. Enter a name, for example **Breakfast**.
-2. Choose the **scope** (`Bereich`): Global, a list type, or one specific list. Select the type or list when requested.
-3. Optionally choose an icon and color. **Use default color** (`Standardfarbe verwenden`) clears a custom color.
-4. Choose **Save** (`Speichern`).
+2. Choose the **scope**: Global, a list type, or one specific list. Select the type or list when requested.
+3. Optionally choose an icon and color. **Use default color** clears a custom color.
+4. Choose **Save**.
 
-Screenshots currently use the German interface; the instructions use English names alongside the relevant German controls.
+The screenshot uses the English interface and the neutral Breakfast example.
 
 ## Scope and priority
 
@@ -49,7 +51,7 @@ Shopping and to-do entries have their own label assignments. Product labels can 
 - Use **labels** for properties: What else should I know about this entry?
 - A typed new category name can form a **dynamic category**. Labels are selected from saved definitions; typing into label search alone does not create a dynamic label.
 
-For shopping items, **Only buy on offer** (`Nur kaufen, wenn im Angebot`) is also available as a separate option. You do not need to create a label to use that purchase condition.
+For shopping items, **Only buy on offer** is also available as a separate option. You do not need to create a label to use that purchase condition.
 
 Deleting a label definition removes its assignments; it does not delete the products or entries that carried it. Disabling a scope on one list is a different operation with its own assignment-impact preview.
 

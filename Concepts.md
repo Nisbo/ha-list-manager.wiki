@@ -1,5 +1,7 @@
 # Concepts
 
+**English** · [Deutsch](Concepts-DE)
+
 [Home](Home) · [Quick Start](Quick-Start)
 
 ## Products, shopping items and stock are separate
@@ -43,7 +45,7 @@ Replenishment is optional and must be configured. Buying or completing a shoppin
 
 ## Categories: where an entry belongs
 
-A category groups entries into a section, such as **Drinks** or **Cleaning**. An entry has one effective category. Uncategorized entries appear under **General** (`Allgemein`).
+A category groups entries into a section, such as **Drinks** or **Cleaning**. An entry has one effective category. Uncategorized entries appear under **General**.
 
 Saved categories have three scopes:
 
@@ -53,9 +55,9 @@ Saved categories have three scopes:
 | List type | Lists of the chosen type that enable type categories | A category for shopping lists |
 | This list | One specific list | A section used only in your pantry inventory |
 
-![Category management with global, shopping, inventory, to-do, list-specific and dynamic tabs](images/category-scopes-de.png)
+![Category management with global, shopping, inventory, to-do, list-specific and dynamic tabs](images/en/category-scopes.png)
 
-*`Kategorien` means Categories. `Spezifisch` contains saved list-specific categories; `Dynamisch` contains category names discovered in list entries.*
+*Specific contains saved list-specific categories; Dynamic contains category names discovered in list entries.*
 
 ### Equal names and priority
 
@@ -71,9 +73,9 @@ You can type a new category name when editing a list entry. That creates a **dyn
 
 For example, typing **Weekend barbecue** on a shopping item groups that item in the current list. It does not automatically create a global category or a product default. Dynamic categories are derived from existing entries; they are not permanent definitions independent of those entries.
 
-![Dynamic categories with a button to save each category permanently](images/dynamic-categories-de.png)
+![Dynamic categories with a button to save each category permanently](images/en/dynamic-categories.png)
 
-*Open Categories → `Dynamisch`. `Dauerhaft übernehmen` means Save permanently. The rows show the originating list and how many entries use the category.*
+*Open Categories → Dynamic and use Save permanently to create a reusable definition. The rows show the originating list and how many entries use the category.*
 
 If you want to use a dynamic category as a **saved product default**, an administrator must save the category permanently first. Normal users can still use dynamic names on list entries without creating saved definitions. In the shopping item's Save-to-product-database dialog, a dynamic category is highlighted with a warning. Saving is blocked until you select a saved category, clear the category, or save it permanently first. See [Categories](Categories#dynamic-categories) for the steps.
 
@@ -93,18 +95,18 @@ Use a **category** for the main section and **labels** for additional properties
 
 Product category defaults can depend on the relevant list context. A product does not have to appear in the same category in every shopping or inventory list.
 
-For inventory, **Use product default** (`Produktvorgabe verwenden`) inherits the effective product category for the selected inventory list. Choosing another category on the inventory record overrides that default **only in that inventory list**. The dialog explains which category is effective.
+For inventory, **Use product default** inherits the effective product category for the selected inventory list. Choosing another category on the inventory record overrides that default **only in that inventory list**. The dialog explains which category is effective.
 
 When creating or editing a product from a shopping item, the saved category keeps its own scope: Global, List type or This list. Choose a list-specific category when the default should apply only there. The checkbox additionally moves **only the current shopping item**; unchecked, it moves no existing items. The separate backend category/product-assignment manager can intentionally synchronize linked entries in that list; see [Products](Products#product-category-defaults).
 
 ## A small example
 
-1. Create a global category **Drinks** and a global label **Breakfast**.
+1. As an administrator, create a global category **Drinks** and a global label **Breakfast**.
 2. Enable global categories and labels in a shopping list called **Groceries** and an inventory list called **Pantry**.
 3. Save **Milk, 1 l** as a product. Assign it to **Pantry**, with stock **3** and minimum **2**.
 4. Use **Drinks** as its category and **Breakfast** as an additional label.
 5. Add **2 × Milk** to **Groceries**. This shopping quantity and the pantry stock of **3** are separate values.
-6. For a one-off purchase, type **Weekend barbecue** as the category on a shopping item. It remains dynamic until you save it permanently.
+6. For a one-off purchase, type **Weekend barbecue** as the category on a shopping item. It remains dynamic until an administrator saves it permanently.
 
 You now have one reusable product, independent stock and shopping quantities, and two ways to organize entries without mixing those roles.
 

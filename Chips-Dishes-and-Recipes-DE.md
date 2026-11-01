@@ -1,0 +1,88 @@
+# Chips, Gerichte und Rezepte
+
+[English](Chips-Dishes-and-Recipes) · **Deutsch**
+
+[Startseite](Home-DE) · [Einkaufslisten](Shopping-Lists-DE) · [Inventar](Inventory-DE) · [To-do-Listen](To-do-Lists-DE)
+
+Diese Abkürzungen erfüllen unterschiedliche Aufgaben: **Chips** fügen häufig verwendete Artikel hinzu, **Aufgabenvorlagen** legen Aufgaben an und **Gerichte/Rezepte** können mehrere Einkaufszutaten ergänzen. Sie buchen den Einkauf nicht automatisch ins Inventar.
+
+Normale angemeldete Benutzer können diese Abkürzungen in den Karten verwenden und Chips beziehungsweise Vorlagen für die **aktuelle Liste** speichern. Admins verwalten gemeinsame Definitionen und konfigurieren, welche Inhalte eine Liste anbietet. Siehe [Berechtigungen](Backend-Settings-DE).
+
+## Artikel-Chips
+
+Öffne als Administrator **Chips & Vorlagen**. Wähle allgemeine Artikel, Einkauf, Inventar oder Spezifisch und lege einen Chip an.
+
+| Backend-Option | Bedeutung |
+| --- | --- |
+| Name | Der feste sichtbare Name des Chips. |
+| Produktverknüpfung | Optional. Suche das genaue Produkt nach Name, Marke/Packungsmenge/EAN und wähle es aus. Entferne die Verknüpfung für einen freien Artikelnamen. |
+| Bereich | Allgemeine Artikel für Einkauf und Inventar, ein Einkaufs-/Inventartyp oder eine einzelne Liste. |
+| Farbe | Optional; Standardfarbe verwenden entfernt die eigene Farbvorgabe. |
+
+Zum Beispiel kann **Milch fürs Mittagessen** das genaue Produkt Milch verknüpfen, auch wenn andere Produkte ähnlich heißen. Ohne Produktverknüpfung wird der Chip-Name als freier Text ergänzt. Verknüpfte Produkte liefern ihre aktuellen Produkt- und Kategorieangaben; freie Namen verwenden verfügbare automatische Kategorieregeln.
+
+Listen steuern, ob allgemeine und typbezogene Chips verfügbar sind. Gleichnamige Chips verwenden **Allgemein → Listentyp → Diese Liste**, mit steigender Priorität nach rechts. Führt eine Bereichsänderung zu einem Konflikt mit einem vorhandenen Chip, wird eine Entscheidung zum Ersetzen angeboten. Beim Ersetzen wird die Definition im Zielbereich gelöscht; prüfe dies vor dem Bestätigen.
+
+Die Kartenoptionen steuern Sichtbarkeit, Position, Filter, Auswahlfenster, Kategoriegruppierung und optionale Bestätigungen. In der Inventarkarte zählt der aktuelle Buchungsmodus: Ein Chip bedeutet nicht immer Einlagern. Die Markierung Wichtig kann listenspezifisch sein, ohne die zugrunde liegende gemeinsame Definition zu verändern.
+
+**Browser-Schnelleingaben sind etwas anderes.** Manche Karten merken sich lokal eingegebene Namen als Browser-Chips; Backend-Definitionen sind dagegen gemeinsame Daten. Ein Browser-Chip ist weder ein dauerhaftes Produkt noch eine Backend-Definition. Die Einkaufskarte kann zusätzlich Browser-Chips für Datenbankprodukte erzeugen. Diese ersetzen die Produktdatenbank nicht.
+
+## Aufgabenvorlagen
+
+To-do-Vorlagen sind eine eigene Art. Sie gelten für alle To-do-Listen oder für eine einzelne Aufgabenliste. Allgemeine Artikel-Chips werden bei To-do nicht angezeigt. Eine Vorlage lässt sich nicht in den Bereich der Einkaufs-/Inventar-Chips verschieben.
+
+Normale Benutzer können eine vorhandene Aufgabe nur für die aktuelle Liste als Vorlage speichern. Administratoren können Vorlagen auch für alle To-do-Listen anlegen.
+
+Der nur für Admins zugängliche Backend-Editor unterstützt Aufgabenname, Beschreibung, Kategorie, Labels, relative erste Fälligkeit, Intervall, Symbol/Farbe sowie direktes Hinzufügen oder vorherige Prüfung. Siehe die vollständige Anleitung zu [To-do-Vorlagen](To-do-Lists-DE) und den gesamten Dialog dort.
+
+![Vollständiger Aufgabenvorlagen-Editor mit neutralem Haushaltsbeispiel](images/de/todo-template.png)
+
+## Gerichte
+
+Öffne als Administrator **Gerichte** und lege eine benannte Zutatenliste an. Wähle optional eine Farbe. Ergänze Zutaten als genaue Produktverknüpfungen oder freie Artikel. Stelle die **Anzahl** je Zutat ein: Gemeint sind ganze Produkteinheiten, kein Packungsgewicht.
+
+![Vollständiger Gerichtseditor mit neutralem Zutatenbeispiel](images/de/dish-editor.png)
+
+| Bedienelement | Wirkung |
+| --- | --- |
+| Produkt hinzufügen | Öffnet die Produktsuche. Die Zutat behält ihren Produktbezug und verwendet beim Hinzufügen die aktuelle Produktidentität und Kategorie. |
+| Freien Artikel hinzufügen | Ergänzt einen bearbeitbaren Zutatennamen und eine Anzahl. Normale Namensregeln können die Kategorie zuweisen. |
+| Zutat entfernen | Entfernt die Zeile aus dem Gerichtsentwurf. |
+| Mehrere freie Zutaten eingeben | Eine pro Zeile, optional mit Anzahl in Klammern, zum Beispiel `Tomaten (2)`. Übernimm die Zeilen oder speichere, um noch nicht übernommene Zeilen mit einzubeziehen. |
+| Speichern | Speichert die gemeinsame Gerichtsdefinition; es werden noch keine Einkaufsartikel ergänzt. |
+
+Aktiviere Gerichte getrennt für jede gewünschte **lokale Einkaufsliste**. Beim Verwenden eines Gerichts öffnet die Einkaufskarte normalerweise eine Zutatenprüfung. Dort kannst du Zutaten wählen, Anzahlen ändern und Kategorien prüfen. Passende vorhandene Einträge können unter Beibehaltung ihrer aktuellen Kategorie erhöht werden. Die Kategorieauswahl solcher Zeilen kann deshalb gesperrt sein.
+
+Die Kartenkonfiguration kann die Bestätigung ausschalten und alle Zutaten direkt hinzufügen. Ein Gericht erneut zu verwenden kann vorhandene Einkaufsmengen erhöhen. Der Vorgang stellt nicht lediglich sicher, dass jede Zutat einmal existiert.
+
+Beispiel für mehrere Zutaten:
+
+```text
+Tomaten (2)
+Zwiebeln
+Knoblauch
+```
+
+Das bedeutet zwei Einheiten Tomaten sowie jeweils eine Einheit Zwiebeln und Knoblauch. Daraus werden keine Packungsgrößen abgeleitet. Speichere das Gericht, aktiviere es für Einkauf und verwende es anschließend bewusst, um die ausgewählten Zutaten hinzuzufügen.
+
+## Tandoor-Rezepte
+
+Tandoor ist eine externe Rezeptquelle und getrennt von den gemeinsamen Gerichtsdefinitionen. Konfiguriere als Administrator Adresse und API-Token unter [Backend-Einstellungen](Backend-Settings-DE), teste die Verbindung und speichere. Aktiviere die Funktion danach je gewünschter **lokaler Einkaufsliste**.
+
+| Listenoption | Was voreingestellt wird |
+| --- | --- |
+| Tandoor verwenden | Aktiviert den Rezeptablauf für diese Liste. |
+| Zutaten standardmäßig durchsuchen | Anfangszustand der entsprechenden Checkbox in der Rezeptsuche. |
+| Treffergrenze | 10, 25, 50 oder 100 Rezepte je Suche. |
+| Kleine Rezeptmengen nicht vorauswählen | Anfängliche Auswahlhilfe für Zutaten mit kleinen Einheiten; die Zutaten werden nicht gelöscht. |
+| Weitere ausgeschlossene Einheiten | Durch Kommas getrennte Ergänzungen zu den eingebauten kleinen Einheiten, unabhängig von Groß-/Kleinschreibung. |
+
+Wähle in der Karte ein Kochbuch oder suche nach verfügbaren Rezepten. Öffne ein Rezept und prüfe seine Zutaten. Liefert das Rezept eine Portionszahl, kann die Karte Mengen für die ausgewählten Portionen skalieren. Prüfe vorgeschlagene Produktbezüge, Umrechnungen von Menge und Anzahl sowie Kategorien vor dem Hinzufügen.
+
+Eine freie Zutat mit Mengenangabe kann als ein Eintrag mit Messangaben ergänzt werden. Bei einem ausgewählten Produkt mit erkennbarer Packungsgröße kann eine Packungsanzahl berechnet werden. Fehlende oder unvereinbare Angaben rechtfertigen keine erfundene Packungsgröße. Prüfe das Ergebnis besonders bei loser Ware und eigenen Einheiten.
+
+Nur die ausgewählten Zutaten werden übertragen. Dadurch ändert sich die Einkaufsliste, nicht der Vorratsbestand. Die Änderungen können Benachrichtigungen und Skripte auslösen. Ein Rezept verspricht nicht, dass jede seiner Zutaten bereits in der Produktdatenbank existiert.
+
+Gerichte und Tandoor werden derzeit nicht bei Bring!-Verknüpfungen oder To-do-Listen angeboten. Artikel-Chips im Inventar funktionieren unabhängig von diesen Rezeptabkürzungen.
+
+**Weiter:** [Einkaufslisten](Shopping-Lists-DE) · [Backend-Einstellungen](Backend-Settings-DE) · [Kategorien](Categories-DE).

@@ -1,25 +1,27 @@
 # Backup and Restore
 
+**English** · [Deutsch](Backup-and-Restore-DE)
+
 [Home](Home) · [Quick Start](Quick-Start) · [Inventory](Inventory) · [Script Connection](Script-Connection)
 
-Use **HA List Manager → Data backup** (`Datensicherung`) in the administration panel to keep snapshots of HA List Manager's database. Backup management requires a Home Assistant administrator.
+Use **HA List Manager → Backup** in the administration panel to keep snapshots of HA List Manager's database. Backup management requires a Home Assistant administrator.
 
 **Create, upload and restore are separate actions.** Creating or uploading a backup does not replace the active data. A restore replaces the whole local database only after a separate confirmation.
 
-Screenshots show the German development interface and existing test backups. The confirmation dialogs were cancelled; no restoration or deletion was performed to capture these pictures.
+Screenshots show the English interface with neutral documentation examples. Restore and delete confirmations are shown before confirmation; merely opening these dialogs does not replace or delete data.
 
 ## 1. Understand the overview
 
-![Complete Data backup page showing controls, all saved files, the safety copy and expanded storage locations](images/backup-overview-complete-de.png)
+![Complete Data backup page showing controls, all saved files, the safety copy and expanded storage locations](images/en/backup-overview.png)
 
 | Control | What happens |
 | --- | --- |
-| Create backup (`Sicherung erstellen`) | Takes a consistent snapshot of the current database and adds it to Saved backups. It does not automatically download it. |
-| Upload backup (`Sicherung hochladen`) | Opens the file picker, checks the selected database and permanently stores an accepted file in the archive. It does not restore it. |
-| Refresh (`Aktualisieren`) | Reloads the archive overview. It does not delete files or restore data. |
-| Download (`Herunterladen`) | Downloads the selected stored snapshot, rather than taking a new snapshot of the current database. |
-| Restore (`Wiederherstellen`) | Opens the selected backup's summary and replacement confirmation. |
-| Delete (`Löschen`) | Opens a confirmation to permanently remove that archived backup. |
+| Create backup | Takes a consistent snapshot of the current database and adds it to Saved backups. It does not automatically download it. |
+| Upload backup | Opens the file picker, checks the selected database and permanently stores an accepted file in the archive. It does not restore it. |
+| Refresh | Reloads the archive overview. It does not delete files or restore data. |
+| Download | Downloads the selected stored snapshot, rather than taking a new snapshot of the current database. |
+| Restore | Opens the selected backup's summary and replacement confirmation. |
+| Delete | Opens a confirmation to permanently remove that archived backup. |
 
 Each record shows its name, origin, storage time and size. Match the **timestamp as well as the name** when choosing a file: several snapshots can have the same display name.
 
@@ -27,9 +29,9 @@ Each record shows its name, origin, storage time and size. Match the **timestamp
 
 | Origin | How it was created |
 | --- | --- |
-| Created (`Selbst erstellt`) | You used Create backup in this panel. |
-| Uploaded (`Hochgeladen`) | You selected an existing file and it passed validation. |
-| Safety copy before restore (`Sicherheitskopie vor Wiederherstellung`) | HA List Manager saved the active data immediately before replacing it during a restore. Shown with an amber accent. |
+| Created | You used Create backup in this panel. |
+| Uploaded | You selected an existing file and it passed validation. |
+| Safety copy before restore | HA List Manager saved the active data immediately before replacing it during a restore. Shown with an amber accent. |
 
 All three kinds can be **downloaded, restored or deleted**. They remain in the overview after a browser reload or Home Assistant restart. There is **no ten-minute expiry** and no automatic cleanup of these stored files.
 
@@ -37,7 +39,7 @@ The safety copy is automatic **before a restore**. It is not a periodic backup s
 
 ## 2. What the database snapshot contains
 
-A snapshot contains the integration's stored data at that point in time: products, lists and entries, inventory, groups, category/label assignments, chips/templates, settings and stored histories. It includes stored script connections and notification/provider settings held in this database. The [entity archive](Entity-History) is included too: tracking settings, raw measurements, corrections and hidden-value markers.
+A snapshot contains the integration's stored data at that point in time: products, lists and entries, inventory, groups, category/label assignments, chips/templates, settings and stored histories. It includes stored script connections and notification/provider settings held in this database. Central integration options held separately by Home Assistant, such as Tandoor credentials, product-name defaults and scanner fallback, require a Home Assistant configuration backup. The [entity archive](Entity-History) is included too: tracking settings, raw measurements, corrections and hidden-value markers.
 
 Restoring an older snapshot also restores its **stock levels, completion states, replenishment locks and recorded transfer history**. It does not replay later purchases or bookings to bring that older snapshot up to date. Entity-history edits and hidden/visible states also return to the snapshot's state; restoration replaces the database as a whole, rather than selectively merging measurements.
 
@@ -48,7 +50,7 @@ Keep normal Home Assistant backups too: the integration's `.db` snapshot is not 
 ## 3. Create and download a snapshot
 
 1. Open Data backup and choose **Create backup**.
-2. Wait for the success message near the controls and the new record under **Saved backups** (`Gespeicherte Sicherungen`).
+2. Wait for the success message near the controls and the new record under **Saved backups**.
 3. Check its timestamp and choose **Download on that record** if you want a copy on your computer or phone.
 4. Verify that your browser actually saved the file. A snapshot left only on the same HA storage is not an independent copy if that storage fails.
 
@@ -56,7 +58,7 @@ Creating another backup produces another archived snapshot. Downloading an older
 
 ### Download feedback and reloading
 
-The download status and **Save download again** (`Download erneut speichern`) link appear near the file whose download you started. That fallback link belongs to the current browser page and disappears when it is reloaded.
+The download status and **Save download again** link appear near the file whose download you started. That fallback link belongs to the current browser page and disappears when it is reloaded.
 
 **The stored backup is still there.** After reloading, use Download on its record again. Losing a browser download link is different from losing the archived file. File-action feedback stays near the relevant record rather than requiring you to find a message at the bottom of a long page.
 
@@ -81,10 +83,10 @@ Before proceeding, finish current bookings and other edits. A restore briefly un
 2. Choose **Restore** on that record.
 3. Review the summary: counts of lists, products, inventory entries and list entries, plus the database version.
 4. Read the replacement notice. This restores **all local integration data**, not one list or one product, and does not merge it with the current database.
-5. Only if this is the intended result, tick the confirmation checkbox and choose **Restore now** (`Jetzt wiederherstellen`). Otherwise choose Cancel.
-6. Wait for completion. Use **Reload view** (`Ansicht neu laden`) and reload other open cards. Check your lists, stock and settings before resuming work.
+5. Only if this is the intended result, tick the confirmation checkbox and choose **Restore now**. Otherwise choose Cancel.
+6. Wait for completion. Use **Reload view** and reload other open cards. Check your lists, stock and settings before resuming work.
 
-![Complete restore confirmation showing the selected snapshot summary, unchecked replacement consent and disabled Restore now button](images/backup-restore-complete-de.png)
+![Complete restore confirmation showing the selected snapshot summary, unchecked replacement consent and disabled Restore now button](images/en/backup-restore.png)
 
 *The checkbox is intentionally unchecked here, so Restore now is disabled. Opening this dialog alone does not replace data. Its counts describe the selected snapshot, not the current installation.*
 
@@ -115,7 +117,7 @@ Do not assume that an error means a successful restore. Reload the view and chec
 
 Use the red **Delete** button on the intended record, then review the confirmation:
 
-![Complete Delete backup confirmation with the red Delete action and Cancel](images/backup-delete-complete-de.png)
+![Complete Delete backup confirmation with the red Delete action and Cancel](images/en/backup-delete.png)
 
 Confirming permanently removes **that archived snapshot and its archive metadata**. The active database, other archived snapshots and copies already downloaded to your devices are unchanged. Cancel closes the dialog without deleting anything.
 
@@ -123,7 +125,7 @@ Safety copies are not hidden or exempt: delete them in the same overview when yo
 
 ## 7. Storage locations, restart and removal
 
-Expand **Storage locations** (`Speicherorte`) at the bottom of Data backup to see the actual paths for your installation.
+Expand **Storage locations** at the bottom of Data backup to see the actual paths for your installation.
 
 | Location | Typical path on Home Assistant OS |
 | --- | --- |

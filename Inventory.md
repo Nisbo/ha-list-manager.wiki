@@ -1,10 +1,12 @@
 # Inventory, Groups and Replenishment
 
+**English** · [Deutsch](Inventory-DE)
+
 [Home](Home) · [Quick Start](Quick-Start) · [Products](Products) · [Categories](Categories)
 
 Inventory records **what you have in stock**. Each inventory list has its own stock, minimum quantities, groups and replenishment settings. The shared product database describes the products; shopping lists record what you want to buy.
 
-This guide uses **Pantry** as the inventory and **Groceries** as the shopping list. Screenshots show the German development interface and existing example data. Long dialogs are shown as one continuous image, including their bottom actions.
+This guide uses **Pantry** as the inventory and **Groceries** as the shopping list. Screenshots show the English interface with neutral example data. Long dialogs are shown as one continuous image, including their bottom actions.
 
 As an **administrator**, create an inventory under **Lists → Create list → Inventory list**. Its backend configuration offers name/icon, global and inventory-type category/label availability, and general/inventory-type item-chip availability. Its own definitions remain available. These availability switches are separate from replenishment settings and from each card's visual options.
 
@@ -14,27 +16,27 @@ Normal signed-in users can operate the Inventory card, including products, stock
 
 | Task | Where |
 | --- | --- |
-| Add products, edit stock or manage groups | Inventory card for normal users and admins; also Administration panel → Inventory (`Inventar`) for admins. |
-| Configure the target shopping list and default replenishment rule | Admin only: Administration panel → Inventory → select the list → Replenishment (`Nachbestellung`). |
+| Add products, edit stock or manage groups | Inventory card for normal users and admins; also Administration panel → Inventory for admins. |
+| Configure the target shopping list and default replenishment rule | Admin only: Administration panel → Inventory → select the list → Restock. |
 | Override the replenishment rule for one item or group | Admin only: edit that inventory item or group in the administration panel. |
 | Book everyday stock changes | Inventory dashboard card, including its plus/minus controls. |
-| Review and manually transfer shortages | Inventory card → three-dot Actions menu (`Aktionen`) → Transfer shortage (`Fehlbestand übertragen`). |
+| Review and manually transfer shortages | Inventory card → three-dot Actions menu → Transfer shortage. |
 
 ## 1. Add a product and its stock
 
-Open **Inventory** in the administration panel, select Pantry and choose **Add product** (`Produkt hinzufügen`). Search by name, brand or EAN. The search shows at most 100 matches; narrow the search if needed. The button inside the field opens the available choices.
+Open **Inventory** in the administration panel, select Pantry and choose **Add product**. Search by name, brand or EAN. The search shows at most 100 matches; narrow the search if needed. The button inside the field opens the available choices.
 
-If the product is missing, choose **Register new product** (`Neues Produkt erfassen`). Save its details first, then complete its inventory assignment. This creates one reusable product plus one stock record in Pantry.
+If the product is missing, choose **Record new product**. Save its details first, then complete its inventory assignment. This creates one reusable product plus one stock record in Pantry.
 
-![Complete Add product to inventory dialog](images/add-inventory-product-de.png)
+![Complete Add product to inventory dialog](images/en/add-inventory.png)
 
 | Setting | Meaning | Example |
 | --- | --- | --- |
-| Stock (`Bestand`) | Number of units currently stored in this inventory. | 3 cartons of milk. |
-| Minimum stock (`Mindestbestand`) | Threshold used for shortage checks and minimum-based automatic rules. Leave empty to disable that threshold. | Minimum 2 cartons. |
-| Replenishment rule (`Nachbestellregel`) | Use the list standard, choose an individual rule or explicitly disable automatic replenishment. | Milk follows the list standard. |
-| Fixed replenishment quantity | Shown when this item uses its own Fixed quantity rule. | Order 20 beers when below minimum. |
-| Category (`Kategorie`) | Use the product default or choose an override for this inventory list. | Drinks. |
+| Stock | Number of units currently stored in this inventory. | 3 cartons of milk. |
+| Minimum stock | Threshold used for shortage checks and minimum-based automatic rules. Leave empty to disable that threshold. | Minimum 2 cartons. |
+| Restock rule | Use the list standard, choose an individual rule or explicitly disable automatic replenishment. | Milk follows the list standard. |
+| Fixed replenishment quantity | Shown when this item uses its own Fixed quantity rule. | Order 6 cartons of milk when below minimum. |
+| Category | Use the product default or choose an override for this inventory list. | Drinks. |
 
 For **Milk, 1 l**, stock 3 means three units of the product. The package size remains 1 l; entering stock 3 does not change it to a 3 l product.
 
@@ -42,26 +44,26 @@ An item is **below minimum** when stock is strictly lower than the minimum. Stoc
 
 ## 2. Book stock in or out
 
-The inventory card has four modes, available through **Select mode** (`Modus auswählen`) in its Actions menu. Depending on the card configuration, mode buttons can also be shown directly.
+The inventory card has four modes, available through **Select mode** in its Actions menu. Depending on the card configuration, mode buttons can also be shown directly.
 
 | Mode | What it does |
 | --- | --- |
-| Stock in (`Einlagern`) | Adds the selected quantity to existing stock. For a new inventory product, opens the assignment dialog. |
-| Stock out (`Entnehmen`) | Removes the selected quantity from existing stock. Successful removals can trigger automatic replenishment. |
-| Register (`Erfassen`) | Opens the product/inventory dialog so you can review details before saving. |
-| Correct (`Korrigieren`) | Opens an existing inventory entry to set the actual stock, rather than booking another delivery or removal. |
+| Add stock | Adds the selected quantity to existing stock. For a new inventory product, opens the assignment dialog. |
+| Remove stock | Removes the selected quantity from existing stock. Successful removals can trigger automatic replenishment. |
+| Record | Opens the product/inventory dialog so you can review details before saving. |
+| Correct | Opens an existing inventory entry to set the actual stock, rather than booking another delivery or removal. |
 
 For example, Milk stock **3 → 5** after stocking in two cartons; **5 → 4** after taking one out. Use a correction if you count the shelf and discover there are actually three cartons.
 
 Stock does not become negative. If you try to remove an already empty item, a configured replenishment workflow can ask whether to add another shopping request instead. This requires an explicit decision; scanner requests that need confirmation must be resolved in the interface.
 
-The Actions menu also contains **QR codes for booking modes** (`QR-Codes für Buchungsmodi`). These four codes select the inventory and its mode for an active compatible scanner. Use the codes generated for your own inventory; they are not product barcodes.
+The Actions menu also contains **QR codes for booking modes**. These four codes select the inventory and its mode for an active compatible scanner. Use the codes generated for your own inventory; they are not product barcodes.
 
 For device registration, fixed versus active/default routing and pending scans, see [Scanners](Scanners). Fixed-route devices intentionally ignore these mode codes.
 
 ### Undo a mistaken booking
 
-The card offers **Undo** (`Rückgängig`) for **60 seconds**, with a countdown. Reloading the same browser tab restores the remaining time; it does not start a fresh 60 seconds. After expiry, the button disappears. A Home Assistant backend restart or a later conflicting change can invalidate the undo.
+The card offers **Undo** for **60 seconds**, with a countdown. Reloading the same browser tab restores the remaining time; it does not start a fresh 60 seconds. After expiry, the button disappears. A Home Assistant backend restart or a later conflicting change can invalidate the undo.
 
 If the booking also created a shopping order, the undo dialog can offer **stock only** or **stock and order**. Reversing the order requires the affected shopping entry to be unchanged. Review the offered action before confirming. This is a quick undo for the latest booking, not a permanent multi-step history.
 
@@ -69,11 +71,11 @@ If the booking also created a shopping order, the undo dialog can offer **stock 
 
 A group combines variants that can satisfy the same need, such as two brands of milk. The member products keep their own stock; the group's stock is the **sum of its members**.
 
-In the administration panel, select Pantry and choose **Create group** (`Gruppe anlegen`). Enter a name, optionally set a minimum and category, choose the replenishment rule and select at least two members. Save the group.
+In the administration panel, select Pantry and choose **Create group**. Enter a name, optionally set a minimum and category, choose the replenishment rule and select at least two members. Save the group.
 
-![Complete milk group dialog with two selected members, minimum, category and inherited replenishment rule](images/inventory-group-complete-de.png)
+![Complete milk group dialog with two selected members, minimum, category and inherited replenishment rule](images/en/inventory-group.png)
 
-*The member search is filtered to “Milch” (milk), showing both selected variants. The inherited choice reads “Use list standard – Every removal 1:1”. The screenshot's minimum of 1 is an existing test setting; the example below uses 3.*
+*The neutral Milk group contains Fresh milk and Long-life milk. Its minimum applies to the members' combined stock.*
 
 ### Example: two kinds of milk
 
@@ -91,7 +93,7 @@ When using group controls in the card, select the actual variant being booked. A
 
 - A group needs at least **two members**, and an inventory item can belong to only **one group**.
 - While grouped, the **group's replenishment rule and minimum** determine replenishment for those members. Individual rules remain saved and apply again when the item is no longer grouped.
-- To move a member from another group, enable **Show already grouped items** (`Bereits gruppierte Artikel anzeigen`). The move must be confirmed before saving.
+- To move a member from another group, enable **Show already grouped items**. The move must be confirmed before saving.
 - A group left with fewer than two members is dissolved. Dissolving a group keeps its member products and stock.
 
 ### What arrives on the shopping list?
@@ -102,34 +104,34 @@ See [Shopping Lists](Shopping-Lists) for managing the resulting purchase entries
 
 ## 4. Configure automatic replenishment
 
-Open **Administration → Inventory → Pantry → Replenishment** (`Nachbestellung`).
+Open **Administration → Inventory → Pantry → Restock**.
 
-![Complete automatic replenishment dialog showing a fixed list default and an empty optional standard quantity](images/inventory-restock-settings-complete-de.png)
+![Complete automatic replenishment dialog showing the target list, default rule and optional standard quantity](images/en/inventory-restock.png)
 
-*Fixed quantity is selected here to show the optional standard quantity. The empty field means there is no shared fixed amount. This screenshot shows an unsaved example selection; taking it did not change the test inventory's settings.*
+*The list default and optional standard quantity are separate from item/group overrides. Leaving a fixed standard quantity empty requires individual configured amounts.*
 
-1. Enable **Automatic replenishment** (`Automatische Nachbestellung`).
-2. Choose the **target shopping list** (`Ziel-Einkaufsliste`). Currently, this picker offers local HA List Manager shopping lists.
-3. Choose the **standard rule for items without their own setting** (`Standardregel für Artikel ohne eigene Einstellung`).
-4. If using Fixed quantity, optionally enter a **standard quantity** (`Standardmenge`).
+1. Enable **Automatic replenishment**.
+2. Choose the **target shopping list**. Currently, this picker offers local HA List Manager shopping lists.
+3. Choose the **standard rule for items without their own setting**.
+4. If using Fixed quantity, optionally enter a **standard quantity**.
 5. Save, then review any individual item or group overrides.
 
-The list standard is a fallback, not a rule forced onto every product. In the item or group dialog, **Use list standard** (`Listenstandard verwenden`) includes the current standard in its label. Choosing **No automatic replenishment** (`Keine automatische Nachbestellung`) explicitly excludes that item or group. Turning the list's automatic replenishment off stops automatic orders for the list, including individual overrides; manual shortage transfer remains a separate action.
+The list standard is a fallback, not a rule forced onto every product. In the item or group dialog, **Use list standard** includes the current standard in its label. Choosing **No automatic restocking** explicitly excludes that item or group. Turning the list's automatic replenishment off stops automatic orders for the list, including individual overrides; manual shortage transfer remains a separate action.
 
 ### Choose a rule
 
 | Rule | Trigger and quantity | Example |
 | --- | --- | --- |
-| No standard rule (`Keine Standardregel`) | Only items/groups with their own enabled rule use automatic replenishment. | Configure every desired item separately. |
-| Continuously replenish below minimum (`Fehlbestand fortlaufend ausgleichen`) | A successful removal that leaves stock below minimum sends the quantity removed. Further removals below minimum do the same. | Minimum 2: Milk 2 → 1 sends 1; 1 → 0 sends another 1. |
-| Fixed quantity below minimum (`Feste Menge beim Unterschreiten`) | A successful removal leaving stock below minimum sends the configured fixed amount once, then sets a lock. Requires a minimum and a fixed amount. | Beer minimum 5, fixed amount 20: stock 5 → 4 sends 20. |
-| Every removal 1:1 (`Jede Entnahme 1:1`) | Sends the actual quantity removed, regardless of minimum. | Remove 2 cartons while stock is still high: send 2. |
+| No standard rule | Only items/groups with their own enabled rule use automatic replenishment. | Configure every desired item separately. |
+| Continuously replenish below minimum | A successful removal that leaves stock below minimum sends the quantity removed. Further removals below minimum do the same. | Minimum 2: Milk 2 → 1 sends 1; 1 → 0 sends another 1. |
+| Fixed quantity below minimum | A successful removal leaving stock below minimum sends the configured fixed amount once, then sets a lock. Requires a minimum and a fixed amount. | Milk minimum 2, fixed amount 6: stock 2 → 1 sends 6. |
+| Every removal 1:1 | Sends the actual quantity removed, regardless of minimum. | Remove 2 cartons while stock is still high: send 2. |
 
 For the continuous rule, a removal of several units is one booking: if its resulting stock is below minimum, the **whole quantity removed** is sent. It is not the same calculation as the manual shortage button.
 
-### Example: list standard plus a beer override
+### Example: list standard plus an individual override
 
-Set Pantry's standard to **Every removal 1:1**. Milk using the standard sends one shopping unit whenever you remove one carton. Give Beer its own **Fixed quantity** rule, a minimum of **5** and an amount of **20**. Beer now follows that rule instead of the list standard. If Beer belongs to a group, configure these values on the **group** instead.
+Set Pantry's standard to **Every removal 1:1**. An item using the standard sends one shopping unit whenever you remove one unit. Give Milk its own **Fixed quantity** rule, a minimum of **2** and an amount of **6**. Milk now follows that rule instead of the list standard. If Milk belongs to a group, configure these values on the **group** instead.
 
 ### An optional fixed standard quantity
 
@@ -145,7 +147,7 @@ Simply saving a rule or correcting a stock number is not an automatic removal bo
 
 After a successful fixed order, further automatic fixed orders are blocked for that item or group. The lock also blocks it in the **manual shortage transfer** dialog.
 
-The lock is cleared by stocking in, changing the stock value manually, or choosing **Reset lock** (`Sperre zurücksetzen`). Reset controls are available in the inventory administration edit dialog and in the card's shortage dialog. The card can optionally display a small flag marker.
+The lock is cleared by stocking in, changing the stock value manually, or choosing **Reset lock**. Reset controls are available in the inventory administration edit dialog and in the card's shortage dialog. The card can optionally display a small flag marker.
 
 **Resetting the lock does not send anything.** It also does not delete the shopping order or erase the recorded last transfers. A subsequent qualifying stock removal can order again; a manual transfer still requires its transfer button.
 
@@ -153,7 +155,7 @@ The reset is triggered by stocking in even when the resulting stock is still bel
 
 ## 6. Review shortages and transfer them manually
 
-In the inventory card, open **Actions → Transfer shortage** (`Fehlbestand übertragen`). Opening this preview does not send an order.
+In the inventory card, open **Actions → Transfer shortage**. Opening this preview does not send an order.
 
 The manual quantity is always:
 
@@ -167,11 +169,11 @@ The manual quantity is always:
 
 Existing shopping quantities are **never subtracted**: someone may already have added milk for a different purpose. Review that information before confirming a new order.
 
-![Complete shortage preview showing a locked item, reset button and disabled transfer action](images/inventory-shortage-locked-de.jpg)
+![Complete shortage preview showing a locked item, reset button and disabled transfer action](images/en/inventory-shortage.png)
 
-*Pepsi is below minimum but already locked. Its quantity is excluded, so the transfer button shows 0 and is disabled. Reset lock is a separate action.*
+*Milk is below minimum but already locked after its fixed order. It is excluded from transfer until the lock is reset. Reset lock is a separate action and does not send another order.*
 
-The popup shows the target list, current stock, minimum, shortage and quantities already on the shopping list. Use **Explanation of transfer** (`Erklärung zur Übertragung`) for the general rules and **Show details** (`Details anzeigen`) for an item's additional information.
+The popup shows the target list, current stock, minimum, shortage and quantities already on the shopping list. Use **Explanation of transfer** for the general rules and **Show details** for an item's additional information.
 
 The last **manual** and **automatic** transfers are stored separately, including time, quantity and destination. Their information remains after a lock reset. Transfers made before recording was introduced cannot be reconstructed; missing history does not prove that no older order was placed.
 

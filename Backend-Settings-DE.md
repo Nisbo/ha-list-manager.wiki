@@ -1,0 +1,107 @@
+# Backend-Einstellungen und Navigation
+
+[English](Backend-Settings) · **Deutsch**
+
+[Startseite](Home-DE) · [Schnellstart](Quick-Start-DE) · [Produkte](Products-DE) · [Scanner](Scanners-DE)
+
+Die Verwaltung pflegt gemeinsame Daten. Die Dashboard-Karteneditoren steuern Darstellung und Bedienoptionen der jeweiligen Karte. Einen Kartentitel zu ändern oder Labels auszublenden ist etwas anderes, als die gemeinsame Liste oder ihre verfügbaren Definitionen zu ändern.
+
+## Berechtigungen
+
+Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwenden. **Jeder Bereich der HA-List-Manager-Verwaltung benötigt Administratorrechte**, auch reine Verwaltungsübersichten. Das Backend prüft Verwaltungsaufrufe ebenfalls; der Schutz besteht nicht nur aus ausgeblendeten Menüpunkten.
+
+| Aktion | Normaler angemeldeter Benutzer | Administrator |
+| --- | --- | --- |
+| Einkaufslisten- und To-do-Karte bedienen: Einträge hinzufügen, bearbeiten, erledigen, wieder öffnen und entfernen | Ja | Ja |
+| Inventarkarte bedienen: Produkte hinzufügen, Bestand buchen/korrigieren, rückgängig machen, Gruppen verwalten, Fehlbestand übertragen und Nachbestellsperren zurücksetzen | Ja | Ja |
+| Ein Produkt über die Einkaufslisten- oder Inventarkarte speichern bzw. bearbeiten | Ja; das ändert den gemeinsamen Produkteintrag | Ja |
+| Verfügbare Kategorien und Labels auswählen oder eine dynamische Kategorie in einer Liste eingeben | Ja | Ja |
+| Eingerichtete Chips, Aufgabenvorlagen, Gerichte und Rezepte verwenden; Schnelleingabe/Vorlage für die aktuelle Liste speichern | Ja | Ja |
+| Eine Vorlage für alle To-do-Listen speichern oder gemeinsame Schnelleingabe-Definitionen verwalten | Nein | Ja |
+| Eine Liste manuell an ihre zugeordneten, aktivierten Versandziele senden | Ja; die Auswahl zeigt Namen, aber keine Zieladressen oder Konfiguration | Ja |
+| Eine Inventarkarte als Scannerziel aktivieren, ihren Modus wechseln und dort angebotene Scans bearbeiten | Ja | Ja |
+| Verwaltung öffnen; Listen anlegen, konfigurieren oder löschen; gespeicherte Kategorie-/Labeldefinitionen verwalten | Nein | Ja |
+| Scanner, Listenstandard für Nachbestellungen, Skripte, Versandziele/-zuordnungen und zentrale Einstellungen konfigurieren | Nein | Ja |
+| Datenbanksicherungen anzeigen/verwalten und Daten wiederherstellen | Nein | Ja |
+
+Ein Administrator richtet die gemeinsame Umgebung ein. Andere Benutzer können danach in den Karten arbeiten, ohne die Verwaltung zu öffnen. Änderungen erscheinen per Live-Aktualisierung in weiteren geöffneten Karten. Für das Bearbeiten des Dashboards oder seiner Kartenkonfiguration gelten weiterhin die Dashboard-Berechtigungen von Home Assistant.
+
+Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity-Verlauf folgt seinen [eigenen Zugriffsregeln](Entity-History-DE).
+
+## Verwaltungsbereiche finden
+
+| Bereich | Zweck und Anleitung |
+| --- | --- |
+| Übersicht | Gespeicherte Navigationsfavoriten deines HA-Benutzers. |
+| Listen | Listen konfigurieren, verfügbare Inhalte und Einträge verwalten, Skripte zuordnen. [Einkauf](Shopping-Lists-DE), [To-do](To-do-Lists-DE), [Inventar](Inventory-DE). |
+| Produkte | Gemeinsame Produktidentität, EAN, Name, Packungsmenge, Kategorien und Labels. [Produkte](Products-DE). |
+| Kategorien | Definitionen, dynamische Namen, automatische Namensregeln, feste Produktzuordnungen und Reihenfolge. [Kategorien](Categories-DE). |
+| Labels | Zusätzliche gespeicherte Eigenschaften mit Geltungsbereich, Farbe und Symbol. [Labels](Labels-DE). |
+| Chips & Vorlagen | Produkt-/Freitext-Schnelleingaben und getrennte Aufgabenvorlagen. [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE). |
+| Gerichte | Zentrale Zutatenlisten für lokale Einkaufslisten. [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE). |
+| Inventar | Produktzuordnungen, Bestand, Gruppen und Nachbestellungen. [Inventar](Inventory-DE). |
+| Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE); noch in Entwicklung. |
+| Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
+| Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
+| Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
+| Datensicherung | Sicherungsarchiv, Downloads und bestätigte Wiederherstellung. [Datensicherung](Backup-and-Restore-DE). |
+| Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
+
+## Zentrale Einstellungen
+
+Öffne Einstellungen, prüfe die Bereiche und klicke unten auf **Einstellungen speichern**. Ein Feld auszufüllen oder eine Verbindung zu testen speichert die Einstellungen noch nicht.
+
+![Vollständige deutsche Einstellungen mit Produktnamenvorgaben, Scanner-Standardziel, Tandoor-Verbindung und Speichern](images/de/backend-settings.png)
+
+*Die Rezeptadresse ist ein nicht gespeichertes Dokumentationsbeispiel und kein nutzbarer Dienst. Ein bereits gespeicherter API-Token wird nicht im Klartext angezeigt. Für diese Aufnahme wurden keine Einstellungen gespeichert.*
+
+### Vorgaben für Produktnamen
+
+| Option | Verhalten |
+| --- | --- |
+| Marke anhängen | Wählt beim Namen eines neuen Open-Food-Facts-Produkts das Anhängen des separaten Markenfelds vor, sofern die Marke nicht schon im Namen vorkommt. |
+| Packungsmenge anhängen | Wählt das Anhängen der Packungsgröße vor, zum Beispiel 1,25 l. |
+
+Dies sind Vorgaben für neue Abfrageergebnisse und keine Sammelumbenennung vorhandener Produkte. Die Buttons Marke/Menge im Produktdialog können die individuelle Auswahl ändern. Die separaten Anzeigeoptionen einer Karte steuern deren Darstellung; sie entfernen keine Wörter aus einem bereits gespeicherten Produktnamen.
+
+### Scanner-Standardziel
+
+Wähle **Standard-Inventarliste** und **Standardaktion**. Dieser Rückfall gilt, wenn kein gemeinsames aktives Inventarziel ausgewählt ist. Fest zugeordnete Geräte ignorieren ihn. Siehe [Scannerzuordnung](Scanners-DE).
+
+Das Deaktivieren eines Kartenziels deaktiviert weder dieses Standardziel noch den physischen Scanner. Prüfe vor einem Scan dessen Zuordnung.
+
+### Tandoor-Verbindung
+
+Gib deine Tandoor-Adresse und den API-Token ein. Ein leeres Tokenfeld behält einen bereits gespeicherten Token bei; es löscht ihn nicht. **Verbindung testen** kontaktiert den Rezeptserver mit den eingegebenen/gespeicherten Zugangsdaten, ersetzt aber nicht Einstellungen speichern.
+
+Aktiviere Tandoor nach dem Speichern getrennt für jede gewünschte **lokale Einkaufsliste**. Deren Optionen steuern Trefferlimit, anfängliche Zutatensuche und zunächst nicht ausgewählte kleine/eigene Einheiten. Rezepte wählst du in der Karte aus. Siehe [Tandoor-Rezepte](Chips-Dishes-and-Recipes-DE).
+
+Die zentrale Tandoor-Adresse samt Token und das Scanner-Standardziel sind Integrationsoptionen in Home Assistant. Sichere diese mit einer HA-Konfigurationssicherung. Die separate [Datenbanksicherung](Backup-and-Restore-DE) erfasst die Integrationsdatenbank, nicht die gesamte HA-Konfiguration.
+
+## Übersichts-Favoriten und Dashboard-Verwendung
+
+Mit dem **Stern** auf einer Backend-Seite fügst du einen Schnellzugriff hinzu oder entfernst ihn. Die Übersicht zeigt gespeicherte Seiten, Tabs und unterstützte Listen-/Kategoriedetails. Favoriten gehören zum angemeldeten **Administrator**, nicht nur zum aktuellen Browser. Einen Favoriten zu entfernen löscht seine Zieldaten nicht. Nicht mehr vorhandene Ziele lassen sich in der Favoritenübersicht entfernen.
+
+**Verwendet auf** in einer Liste zeigt der Integration bekannte Dashboard-Verwendungen. Das hilft, Karten mit dieser Liste zu finden; eine weitere Karte erstellt keine weitere Backend-Liste.
+
+Das Löschen einer lokalen Backend-Liste entfernt deren Einträge/Bestandszuordnungen, nicht die gemeinsame Produktdatenbank. Das Entfernen einer Bring!-Verknüpfung entfernt die lokale Verbindung und ihre Metadaten, nicht die entfernte Bring!-Liste. Nutze die jeweilige Bestätigung und lies die [Sicherungsanleitung](Backup-and-Restore-DE), bevor du möglicherweise noch benötigte Daten löschst.
+
+## Entity-Inventar: Aufzeichnung und Anzeige
+
+Das **Entity-Inventar** hat zwei Tabs: **Hinzufügen** wählt eine Quelle aus, **Verwalten** durchsucht und pflegt vorhandene Archive. Beim Start der Aufzeichnung stehen **Komplett / Auswahl / Nein** für ältere Daten zur Wahl. **Auffüllen** an einer Zeile öffnet die Importeinstellungen als Popup, statt dauerhaft ein Formular unter der Liste einzublenden.
+
+**Messwerte** öffnet gespeicherte Punkte zum Prüfen und Bearbeiten. Originale aus HA/Recorder/Statistiken können ausgeblendet und wieder angezeigt werden; manuell ergänzte Punkte lassen sich nach Bestätigung dauerhaft löschen. Ausgeblendete Originale bleiben auch beim erneuten Import ihres Zeitstempels ausgeschlossen. Pausieren behält das Archiv; ein ganzes Archiv zu löschen entfernt nicht die HA-Entität.
+
+Die Aufzeichnung ist unabhängig von Dashboard-Karten. Diagramm-/Listenansicht, Verbindungen pro Entität, Referenzlinien und Legende richtest du im [Verlaufskarteneditor](Entity-History-Card-DE) ein. Den vollständigen Backend-Ablauf und seine Grenzen beschreibt [Entity-Verlauf](Entity-History-DE).
+
+## Statistiken und Langzeitverlauf
+
+Statistiken zeigt aktuelle Datenbank-Summen: Listen je Typ, offene/erledigte Einträge, Inventareinträge und Gesamtbestand, Artikel unter Minimum, Produkte mit/ohne EAN, Zuordnungen, gespeicherte/dynamische Kategorien, Labels, Scanner, wartende/vergangene Scans und Benachrichtigungsziele/-zuordnungen.
+
+Das sind aktuelle Zusammenfassungen und keine Zeitreihe oder das separate [Entity-Archiv](Entity-History-DE). Ein addierter Bestand zählt Produkteinheiten; er rechnet verschiedene Packungen nicht in ein gemeinsames Gewicht oder Volumen um.
+
+## Grenzen des Entwicklungsstands
+
+Das öffentliche Code-Repository bleibt während der Entwicklung ein Platzhalter. Dieses Wiki enthält noch kein veröffentlichtes Installationspaket. Datenübernahme aus der alten Karte und abschließende Installations-/HACS-/Marketplace-Anleitungen sind zurückgestellt. Native HA-Aktionen für Automationen und interaktiver Offline-Export sind ebenfalls zurückgestellt; ihre Verfügbarkeit lässt sich nicht aus der vorhandenen WebSocket-Schnittstelle oder Skript-Anbindung ableiten.
+
+Die Oberfläche nutzt native HA-Übersetzungen für Deutsch und Englisch. Vom Backend erzeugte Skriptmeldungen folgen der HA-Systemsprache, unabhängig von der Profilsprache eines einzelnen Benutzers. Der Entity-Verlauf hat eine eigene Karte, ist aber noch nicht abgeschlossen. Die [Startseite](Home-DE) enthält die aktuelle Funktionsübersicht.

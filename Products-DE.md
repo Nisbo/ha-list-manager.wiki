@@ -1,0 +1,96 @@
+# Produkte
+
+[English](Products) · **Deutsch**
+
+[Startseite](Home-DE) · [Grundlagen](Concepts-DE) · [Schnellstart](Quick-Start-DE)
+
+Ein Produkt ist ein wiederverwendbarer Datensatz für Einkauf und Inventar. Er beschreibt, **was ein Artikel ist**, nicht wie viel du besitzt oder kaufen möchtest. To-do-Aufgaben verwenden die Produktdatenbank nicht.
+
+## Drei getrennte Angaben
+
+| Wo? | Beispiel | Bedeutung |
+| --- | --- | --- |
+| Produkte | Milch, 1 l | Wiederverwendbarer Name, Barcode und weitere Produktangaben. |
+| Inventar → Vorrat | Bestand 3, Mindestbestand 2 | Bestand und Einstellungen in dieser Inventarliste. |
+| Einkaufskarte → Einkauf | 2 × Milch | Gewünschte Anzahl auf dieser Einkaufsliste. |
+
+Das Löschen eines Einkaufsartikels lässt das Produkt für spätere Suchvorgänge erhalten. Ein Produkt allein zu speichern bucht weder Bestand noch eine Bestellung.
+
+## Ein Produkt anlegen oder auswählen
+
+Normale angemeldete Benutzer können Produkte über die Einkaufslisten- und Inventarkarten anlegen und bearbeiten. Die Bereiche **Produkte** und **Inventar** der Verwaltung erfordern einen Administrator. Produktänderungen über eine Karte ändern trotzdem den gemeinsamen Produktdatensatz. Siehe [Berechtigungen](Backend-Settings-DE).
+
+Du kannst an folgenden Stellen beginnen:
+
+| Ausgangspunkt | Vorgehen |
+| --- | --- |
+| Verwaltung → Produkte | Wähle **Produkt anlegen** und speichere seine Angaben. Ordne es bei Bedarf anschließend getrennt einem Inventar zu. |
+| Verwaltung → Inventar | Wähle **Produkt hinzufügen**. Suche ein vorhandenes Produkt oder nutze zunächst **Neues Produkt erfassen**. Speichere danach Bestand und Inventareinstellungen. |
+| Inventarkarte → Einlagern / Erfassen | Wähle ein vorhandenes Produkt oder prüfe und speichere ein neues Produkt mit seiner Inventarzuordnung. |
+| Einkaufskarte → Artikel bearbeiten | Wähle **In Produkt-DB übernehmen**. Prüfe die Produktangaben und wähle **Produkt anlegen und verknüpfen**. |
+
+![Vollständiger Inventarzuordnungsdialog mit Produktsuche und Bestandsangaben](images/de/add-inventory.png)
+
+*Der Inventardialog verknüpft ein Produkt mit einer Inventarliste. Die Produktsuche zeigt höchstens 100 Treffer; grenze die Suche bei Bedarf ein. Der Button im Feld öffnet die Auswahl.*
+
+Suche vor dem Anlegen eines weiteren Produkts nach Name, Marke oder EAN. Gleichnamige Produkte können unterschiedliche Marken oder Packungsgrößen darstellen. Prüfe diese Angaben vor der Auswahl. Der Ablauf in der Einkaufskarte bietet passende vorhandene Produkte an, damit du einen Datensatz verknüpfen kannst, anstatt eine Dublette anzulegen.
+
+## Produktangaben
+
+| Feld | Zweck |
+| --- | --- |
+| Eigener Produktname | Der Name, den du verwenden möchtest. |
+| Originaler Produktname | Der von Open Food Facts gelieferte Originalname, sofern verfügbar. |
+| EAN | Optionaler Barcode. Auch Bananen oder selbstgemachte Lebensmittel lassen sich ohne EAN speichern. |
+| Marke | Optionaler separater Markenwert. |
+| Packungsmenge | Größe einer Einheit, etwa 1 l oder 500 g. Sie ist unabhängig von Bestand und Einkaufsanzahl. |
+| Bild-URL | Optionales Produktbild. |
+| Kategoriezuordnung | Gespeicherte Kategorie-Vorgaben für die jeweiligen Geltungsbereiche und Listen. |
+| Labels | Weitere Eigenschaften, etwa Frühstück oder Bio. |
+
+Im Produktdialog der Verwaltung prüft **Abrufen**, ob die EAN bereits einem Produkt zugeordnet ist, und ruft Produktangaben von Open Food Facts ab. Prüfe das Ergebnis; der Abruf speichert das Formular noch nicht. Fehlende externe Daten verhindern die manuelle Eingabe des Produkts nicht.
+
+Darstellungsoptionen der Karten können Marke und Packungsmenge ergänzen. Bei **Beispiel-Milch – 1 l** muss die separate Marke „Beispiel“ beispielsweise nicht nochmals angehängt werden, wenn sie bereits im Namen enthalten ist.
+
+## Produktkategorien als Vorgabe
+
+Ein Produkt kann je nach Kontext unterschiedliche Kategorie-Vorgaben haben. Öffne **Kategoriezuordnung** in seinem Verwaltungsdialog. **Global** liefert eine allgemeine Vorgabe; klappe **Abweichende Zuordnungen** für spezifischere Einstellungen auf.
+
+**Global → Listentyp → Diese Liste** — die Priorität steigt nach rechts, innerhalb der für die ausgewählte Liste aktivierten Geltungsbereiche.
+
+Milch kann zum Beispiel global **Getränke** und speziell in Vorrat **Kühlprodukte** verwenden. **Produktvorgabe verwenden** im Inventardialog nutzt die für Vorrat wirksame Vorgabe. Eine ausdrücklich beim Inventareintrag ausgewählte Kategorie überschreibt sie nur dort.
+
+Beim **Anlegen oder Bearbeiten eines Produkts** aus einem Einkaufsartikel behält die ausgewählte gespeicherte Kategorie ihren Geltungsbereich. Eine globale Kategorie legt die globale Produktzuordnung an oder ersetzt sie. Eine Kategorie für den Listentyp Einkauf ändert die entsprechende Typ-Zuordnung. Eine Kategorie dieser einzelnen Liste ändert deren listenspezifische Zuordnung. Andere Kontexte bleiben erhalten. Prüfe den in der Auswahl angezeigten Bereich; eine globale Vorgabe wird nicht automatisch auf die aktuelle Liste begrenzt.
+
+Die Checkbox gilt **nur für den aktuellen Einkaufsartikel**, sowohl bei der ersten Übernahme eines freien Artikels als Produkt als auch beim Bearbeiten eines bereits verknüpften Produkts:
+
+- **Ohne Häkchen:** Die Produktvorgabe wird gespeichert, ohne vorhandene Einkaufsartikel zu verschieben.
+- **Mit Häkchen:** Zusätzlich wird dieser eine Einkaufsartikel in die gewählte Kategorie verschoben. Andere Einträge desselben Produkts in dieser oder einer anderen Liste bleiben unverändert.
+
+Das Entfernen einer listenspezifischen Produktzuordnung entfernt keine allgemeineren Vorgaben. Sie können bei späteren Ergänzungen weiterhin greifen. Verwende den vollständigen Kategoriezuordnungseditor der Verwaltung, um alle Kontexte zu prüfen.
+
+Die Verwaltung **Kategorie → Produktzuordnungen** behält bewusst ihr anderes Verhalten: Eine feste listenspezifische Neuzuordnung dort synchronisiert verknüpfte Einträge dieser Liste. Diese Sammelzuordnung wird im Produktdialog der Einkaufskarte nicht verwendet.
+
+**Dynamische Kategorien können nicht als gespeicherte Produktvorgabe dienen.** Im Übernahmedialog der Einkaufskarte führt ein nicht dauerhaft angelegter Kategoriename zu einer Warnung und verhindert das Speichern. Wähle eine gespeicherte Kategorie, lasse die Kategorie leer oder lass sie vorher durch einen Administrator dauerhaft anlegen. Siehe [Kategorien und dynamische Kategorien](Categories-DE#dynamische-kategorien).
+
+## Was du wo bearbeitest
+
+- Gemeinsame Produktangaben bearbeitest du im Produktdialog der Einkaufslisten-/Inventarkarte oder unter **Produkte** in der Admin-Verwaltung. Sie gehören zum wiederverwendbaren Produktdatensatz.
+- Bestand, Mindestbestand und Nachbestelleinstellungen bearbeitest du am **Inventareintrag** der entsprechenden Inventarliste.
+- Einkaufsanzahl und eintragsspezifische Angaben bearbeitest du am **Einkaufsartikel**.
+
+Eine Änderung des Produktdatensatzes ist keine Bestandsbuchung. Auch das Erledigen eines Einkaufs ist keine Bestandsbuchung. Nutze den Inventarablauf, wenn du die Einkäufe einlagerst.
+
+## Suche und Namensoptionen im Backend
+
+Die Produktseite durchsucht eigenen und originalen Namen, EAN, Marke, Kategorie und Labels. Zusätzlich gibt es einen Label-Filter und seitenweise Ergebnisse. Diese Ansicht ist von der auf 100 Treffer begrenzten Inventarzuordnungsauswahl getrennt. Ein Produktbild lässt sich über die Zeile vergrößert öffnen.
+
+Die Buttons **Marke** und **Menge** im Produktdialog können diese Angaben an den eigenen Produktnamen anhängen. Zentrale [Einstellungen](Backend-Settings-DE) geben die Vorgaben für neue Open-Food-Facts-Ergebnisse vor. Die Darstellungsoptionen einer Karte steuern unabhängig davon ergänzende Angaben in ihrer Anzeige. Der originale Produktname ist in der Verwaltung ein schreibgeschützter Abrufwert. Eine optionale EAN muss aus 4 bis 32 Ziffern bestehen; prüfe gegebenenfalls die Warnung zu einer bereits vergebenen EAN vor dem Speichern.
+
+Inventarlabels sind Produkteigenschaften. Das Ändern im Produktdialog des Inventars ändert das gemeinsame Produkt. Einkaufs- und To-do-Einträge haben getrennte Zuordnungen. Siehe [Labels](Labels-DE#labels-zuweisen).
+
+## Zuordnung entfernen oder Produkt löschen?
+
+Das Entfernen einer Inventarzuordnung erhält das Produkt. Beim Löschen des **Produkts selbst** unter Produkte werden seine Inventardatensätze und Produktzuordnungen entfernt. Verknüpfte Einkaufsartikel verlieren den Produktbezug, statt selbst zu Produkten zu werden. Gespeicherte Artikel-Chips können ihren Namen behalten und den Verweis auf das gelöschte Produkt verlieren. Lies die Bestätigung und verwende vor einer Bereinigung, die rückgängig gemacht werden können soll, eine [Datensicherung](Backup-and-Restore-DE).
+
+**Weiter:** [Einkaufslisten](Shopping-Lists-DE) · [Inventar](Inventory-DE) · [Kategorien](Categories-DE) · [Labels](Labels-DE) · [Durchgängiges Beispiel](Categories-and-Labels-Example-DE).

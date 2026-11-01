@@ -1,25 +1,27 @@
 # Categories
 
+**English** · [Deutsch](Categories-DE)
+
 [Home](Home) · [Concepts](Concepts) · [Products](Products)
 
-Categories divide a list into sections. Each entry has **one effective category**; entries without one appear under **General** (`Allgemein`). Labels can add several properties without creating more category sections.
+Categories divide a list into sections. Each entry has **one effective category**; entries without one appear under **General**. Labels can add several properties without creating more category sections.
 
 ## Choose the scope
 
-As an **administrator**, open **Categories** (`Kategorien`) in the administration panel. Normal signed-in users can select available categories or enter dynamic category names in the cards; creating, changing or permanently saving category definitions belongs to admin management. See [Permissions](Backend-Settings#permissions).
+As an **administrator**, open **Categories** in the administration panel. Normal signed-in users can select available categories or enter dynamic category names in the cards; creating, changing or permanently saving category definitions belongs to admin management. See [Permissions](Backend-Settings#permissions).
 
-![Category management tabs for saved scopes and dynamic categories](images/category-scopes-de.png)
+![Category management tabs for saved scopes and dynamic categories](images/en/category-scopes.png)
 
-| Tab in the German interface | Scope | Where it is available |
+| Tab | Scope | Where it is available |
 | --- | --- | --- |
 | Global | Global | Lists that enable global categories. |
-| Einkaufsliste | Shopping list type | Shopping lists that enable type categories. |
-| Inventar | Inventory list type | Inventory lists that enable type categories. |
+| Shopping list | Shopping list type | Shopping lists that enable type categories. |
+| Inventory | Inventory list type | Inventory lists that enable type categories. |
 | To-do | To-do list type | To-do lists that enable type categories. |
-| Spezifisch | This list | The selected individual list. |
-| Dynamisch | Dynamic names | Unsaved category names used by entries in their originating lists. |
+| Specific | This list | The selected individual list. |
+| Dynamic | Dynamic names | Unsaved category names used by entries in their originating lists. |
 
-To create a saved category, choose the appropriate scope and **Create category** (`Kategorie anlegen`). Enter a name; optionally choose an icon, color, position and automatic assignment rules. Save the category. A name alone is enough; assignment rules are optional.
+To create a saved category, choose the appropriate scope and **Create category**. Enter a name; optionally choose an icon, color, position and automatic assignment rules. Save the category. A name alone is enough; assignment rules are optional.
 
 ## Priority and equal names
 
@@ -60,9 +62,9 @@ flowchart TD
 
 Dynamic names are local to their originating list. They are derived from entries, so they are not permanent definitions that survive independently when no entries use them.
 
-![Dynamic categories showing originating lists and Save permanently actions](images/dynamic-categories-de.png)
+![Dynamic categories showing originating lists and Save permanently actions](images/en/dynamic-categories.png)
 
-*Under Categories → Dynamic (`Dynamisch`), use Save permanently (`Dauerhaft übernehmen`) when the category should become reusable. Review the scope in the resulting form before saving.*
+*Under Categories → Dynamic, use Save permanently when the category should become reusable. Review the scope in the resulting form before saving.*
 
 In **Save to product DB**, choosing or typing a dynamic category shows a warning. The transfer cannot be saved with that unsaved name as its product default. Save the category permanently first, select another saved category, or leave the product category empty. The category search field remains usable.
 
@@ -80,7 +82,7 @@ This checkbox controls only the current shopping item, including when editing an
 
 ## Automatic name rules
 
-Click a category's **name or icon** to open its detail page. The pencil opens the definition editor instead. Under **Automatic assignments** (`Automatische Zuordnungen`), add, edit or remove rules. **Edit multiple rules** (`Mehrere Regeln bearbeiten`) accepts one rule per line; rules can also be supplied when first creating a category.
+Click a category's **name or icon** to open its detail page. The pencil opens the definition editor instead. Under **Automatic assignments**, add, edit or remove rules. **Edit multiple rules** accepts one rule per line; rules can also be supplied when first creating a category.
 
 | Rule | Matches |
 | --- | --- |
@@ -96,7 +98,7 @@ For example, `Milk*` can route a new free-text shopping entry to Drinks. A linke
 
 ## Fixed product assignments for one list
 
-For a **list-specific shopping or inventory category**, its detail page also offers **Product assignments** (`Produktzuordnungen`). Choose **Assign product** (`Produkt zuordnen`), search by identity and select an existing product. To-do categories do not offer product assignments.
+For a **list-specific shopping or inventory category**, its detail page also offers **Product assignments**. Choose **Assign product**, search by identity and select an existing product. To-do categories do not offer product assignments.
 
 If the product already has a different fixed category in that list, the interface requires a decision before moving it. This manager updates the list-specific product default **and synchronizes linked entries in that list**. Removing the assignment allows the applicable broader product default, if any, to take effect. It does not delete the product or change stock/counts.
 
@@ -104,7 +106,7 @@ This is different from adding a name rule: a product assignment identifies the p
 
 ## Category order
 
-Choose **Edit order** (`Reihenfolge bearbeiten`) from Categories:
+Choose **Edit order** from Categories:
 
 | Mode | What you edit |
 | --- | --- |
@@ -113,7 +115,7 @@ Choose **Edit order** (`Reihenfolge bearbeiten`) from Categories:
 | Categories of one list | Only that list's own saved categories. |
 | Combined exception for one list | A custom mixed order of the saved categories available to that list. |
 
-Move rows with the handle, arrows or numeric position, then **Save order**. Positions start at 1. A saved combined exception stays independent of later base-order edits until you choose **Use base orders again** (`Grundreihenfolgen wieder verwenden`). **Discard changes** discards the current unsaved reorder; it is not the same as removing a saved exception.
+Move rows with the handle, arrows or numeric position, then **Save order**. Positions start at 1. A saved combined exception stays independent of later base-order edits until you choose **Use base orders again**. **Discard changes** discards the current unsaved reorder; it is not the same as removing a saved exception.
 
 In the card, choose the position/order-based category sorting option to use the backend order. An alphabetical card setting still sorts alphabetically. Order is separate from scope priority: placing Global first visually does not give it precedence over a same-name list-specific definition. Dynamic categories are not permanent rows in this order editor.
 

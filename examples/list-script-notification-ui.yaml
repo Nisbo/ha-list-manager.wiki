@@ -1,4 +1,4 @@
-alias: HA List Manager – Test events
+alias: HA List Manager example
 description: Shows the latest HA List Manager event as a Home Assistant notification.
 icon: mdi:message-badge-outline
 mode: queued

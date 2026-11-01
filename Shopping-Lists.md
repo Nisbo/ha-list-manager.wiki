@@ -1,18 +1,20 @@
 # Shopping Lists
 
+**English** · [Deutsch](Shopping-Lists-DE)
+
 [Home](Home) · [Quick Start](Quick-Start) · [Products](Products) · [Inventory](Inventory)
 
 A shopping list records **what you want to buy**. It can contain reusable products and free-text entries. Its shopping quantities are independent of inventory stock: ticking Milk as bought does not book Milk into your pantry.
 
-This guide uses **Groceries** as an example. Screenshots show the German development interface. The Bananas forms are unsaved examples; the screenshots do not represent changes made to the test installation's entries.
+This guide uses **Groceries** as an example. Screenshots show the English interface with neutral example data. The Bananas forms illustrate entries maintained independently of inventory stock.
 
 ## 1. Create and configure the backend list
 
-Open **HA List Manager → Lists** (`Listen`) in the administration panel and choose **Create list** (`Liste anlegen`). This administration workflow requires an administrator; normal signed-in users can add, edit and complete purchases, save or edit products through the card, and use its other everyday actions. See [Permissions](Backend-Settings#permissions).
+Open **HA List Manager → Lists** in the administration panel and choose **Create list**. This administration workflow requires an administrator; normal signed-in users can add, edit and complete purchases, save or edit products through the card, and use its other everyday actions. See [Permissions](Backend-Settings#permissions).
 
-Choose **Shopping list** (`Einkaufsliste`) for a local list. Use **Bring!** only when linking an existing list from Home Assistant's official Bring! integration; see the Bring! section below.
+Choose **Shopping list** for a local list. Use **Bring!** only when linking an existing list from Home Assistant's official Bring! integration; see the Bring! section below.
 
-![Complete Create shopping list dialog with all scope, dish and recipe options and Save and Cancel buttons](images/create-list-complete-de.png)
+![Complete Create shopping list dialog with all scope, dish and recipe options and Save and Cancel buttons](images/en/create-list.png)
 
 *This is the complete local shopping-list form, including its bottom actions. Editing an existing list has the corresponding settings; its type is shown as fixed.*
 
@@ -21,15 +23,15 @@ Choose **Shopping list** (`Einkaufsliste`) for a local list. Use **Bring!** only
 | Option | What it controls |
 | --- | --- |
 | Name | The backend list name. A card can separately use a custom display title. |
-| List type (`Listentyp`) | Local shopping or Bring!, chosen when creating the list. The type cannot be changed afterwards. |
-| Icon (`Symbol`) | The list's icon. Without an override, the list-type icon is used. |
+| List type | Local shopping or Bring!, chosen when creating the list. The type cannot be changed afterwards. |
+| Icon | The list's icon. Without an override, the list-type icon is used. |
 | Global categories | Whether saved global categories are offered in this list. |
 | Categories of this list type | Whether shopping-type categories are offered. The list's own categories remain available. |
 | Global labels | Whether global labels are offered. |
 | Labels for this list type | Whether shopping-type labels are offered. The list's own labels remain available. |
 | General item chips | Whether shared shopping/inventory quick-entry definitions are offered. |
 | Item chips of this list type | Whether shopping-type chips are offered. The list's own chips remain available; to-do templates are a different workflow. |
-| Use dishes in this list (`Gerichte in dieser Liste verwenden`) | Offers centrally maintained dishes as ingredient shortcuts in a local shopping card. |
+| Use dishes in this list | Offers centrally maintained dishes as ingredient shortcuts in a local shopping card. |
 | Use Tandoor recipes | Enables recipe search for this local shopping list. The Tandoor address and credentials are configured centrally under Settings, not separately on every list. |
 | Search ingredients by default | Presets the ingredient-search checkbox in Tandoor recipe search. |
 | Maximum recipes displayed | Limits recipe search results to 10, 25, 50 or 100. |
@@ -40,15 +42,15 @@ Save the form when finished. When disabling category or label scopes on an exist
 
 ### Manage the list afterwards
 
-Open the list under **Lists**. Its **Overview** (`Übersicht`) shows its own categories, labels and chips, plus the available-content switches. These settings belong to the backend list and apply to every card showing it.
+Open the list under **Lists**. Its **Overview** shows its own categories, labels and chips, plus the available-content switches. These settings belong to the backend list and apply to every card showing it.
 
-Use **Entries** (`Einträge`) to search and manage its shopping entries. **Create entry** (`Eintrag anlegen`) opens the backend item form. **Edit list** (`Liste bearbeiten`) opens its configuration; **Script connection** (`Skript-Anbindung`) configures its optional script.
+Use **Entries** to search and manage its shopping entries. **Create entry** opens the backend item form. **Edit list** opens its configuration; **Script connection** configures its optional script.
 
 The list's own categories and labels use the priority **Global → Shopping lists → This list**, increasing to the right. Same-name definitions are combined in the picker. See [Categories](Categories) and [Labels](Labels) for scope examples and dynamic categories.
 
 ## 2. Add the dashboard card
 
-In Home Assistant's dashboard card picker, choose **HA List Manager – Einkaufsliste** and select the desired backend list. Another card showing Groceries uses the same entries, rather than creating a second list.
+In Home Assistant's dashboard card picker, choose the **HA List Manager shopping card** and select the desired list by its readable name in the entity field. Another card showing Groceries uses the same entries, rather than creating a second list.
 
 The card editor controls presentation and everyday shortcuts, including title/icon/color, normal or expanded display, item/category sizes, quantity placement, product brand/package display, completed-item behavior and optional action buttons. These are **card settings**, separate from the backend list's category, label, chip and recipe availability.
 
@@ -56,7 +58,7 @@ For example, hiding labels in one card does not delete the backend labels or the
 
 ## 3. Add, search and edit shopping entries
 
-In the card, enter an item name or EAN, choose a matching product when appropriate, set the count and use **Add** (`Hinzufügen`). The search and the button inside the input field provide access to suggestions or quick entries, depending on the card settings.
+In the card, enter an item name or EAN, choose a matching product when appropriate, set the count and use **Add**. The search and the button inside the input field provide access to suggestions or quick entries, depending on the card settings.
 
 | Starting point | Result |
 | --- | --- |
@@ -69,7 +71,7 @@ If two products share a name, check brand, package size and EAN before selecting
 
 Open an existing item to edit it:
 
-![Complete shopping-card Edit item dialog with count, amount, offer condition, category, labels and all actions](images/shopping-card-entry-complete-de.png)
+![Complete shopping-card Edit item dialog with count, amount, offer condition, category, labels and all actions](images/en/shopping-item.png)
 
 *This example has count 2 and an amount of 250 g per unit. The summary shows 500 g total. The offer condition is selected independently of labels.*
 
@@ -77,8 +79,8 @@ Open an existing item to edit it:
 
 | Value | Example | Meaning |
 | --- | --- | --- |
-| Count (`Anzahl`) | 2 | How many units to buy. |
-| Product package quantity (`Packungsmenge`) | 250 g | The size of one saved product unit. |
+| Count | 2 | How many units to buy. |
+| Product package quantity | 250 g | The size of one saved product unit. |
 | Amount or description on a free-text item | 250 g, or For breakfast | A measurement or a short note for that list entry. |
 | Inventory stock | 3 | How many units are stored elsewhere; not changed by this shopping form. |
 
@@ -90,17 +92,17 @@ For linked products, the product's package quantity comes from its reusable reco
 
 Open **Lists → Groceries → Entries**, then choose the entry, or use **Create entry** for a new one.
 
-![Complete backend shopping-entry form with offer condition, description, count, saved and dynamic categories, labels and Save and Cancel](images/shopping-backend-entry-complete-de.png)
+![Complete backend shopping-entry form with offer condition, description, count, saved and dynamic categories, labels and Save and Cancel](images/en/shopping-backend-item.png)
 
 The local shopping form contains **name**, **Only buy on offer**, optional **description**, **count**, saved **category**, an optional **dynamic category name**, and **labels**. It does not ask for inventory stock or to-do recurrence settings.
 
-Use the saved-category search or its button to open the choices. A dynamic category is a one-off name in this list; **Save permanently** (`Dauerhaft speichern`) is a separate action if it should become reusable. An entry can have one effective category and several labels.
+Use the saved-category search or its button to open the choices. A dynamic category is a one-off name in this list; **Save permanently** is a separate action if it should become reusable. An entry can have one effective category and several labels.
 
 ## 4. Mark items bought, change quantities or remove them
 
 - Tick the item's checkbox after buying it. Completing an entry is different from deleting it, and can be reversed by reopening it.
 - Use plus/minus to change its count. Reducing the last unit opens a removal confirmation instead of silently keeping a zero-count entry.
-- Use **Remove from list** (`Aus Liste löschen`) when the entry should be removed. The underlying saved product remains in Products.
+- Use **Remove from list** when the entry should be removed. The underlying saved product remains in Products.
 - **Delete completed items** removes the completed entries after confirmation. Check the confirmation: this acts on completed entries in the list, not only a currently filtered search result.
 
 The card can hide completed items or move them to the end. Its search behavior for hidden completed items is configurable. A hidden item is not necessarily deleted.
@@ -113,7 +115,7 @@ Put an entry in a category such as **Fruit & vegetables**. Add labels such as **
 
 Typing a new category name can create a **dynamic category in this list**. It does not automatically become a global definition or a saved product default. See [Categories](Categories#dynamic-categories).
 
-**Only buy on offer** (`Nur kaufen, wenn im Angebot`) is a separate checkbox. It adds the **Offer** (`Angebot`) badge next to the item name and is included in supported list notifications and PDF output. It works even if you do not use labels. It is a purchase hint: HA List Manager does not check shop prices or stop you ticking the item as bought.
+**Only buy on offer** is a separate checkbox. It adds the **Offer** badge next to the item name and is included in supported list notifications and PDF output. It works even if you do not use labels. It is a purchase hint: HA List Manager does not check shop prices or stop you ticking the item as bought.
 
 For Bring! lists, this marker is HA List Manager's local metadata; it is not a promise to synchronize Bring!'s own offer badge. The same distinction applies to HA List Manager's local categories and labels.
 
@@ -122,12 +124,12 @@ For Bring! lists, this marker is HA List Manager's local metadata; it is not a p
 Suppose you add Bananas occasionally and want it available as a reusable product independently of the current shopping entry.
 
 1. Open the existing shopping item.
-2. Choose **Save to product DB** (`In Produkt-DB übernehmen`). If matching products already exist, review them and link the appropriate one instead of creating an unnecessary duplicate.
+2. Choose **Save to product DB**. If matching products already exist, review them and link the appropriate one instead of creating an unnecessary duplicate.
 3. Review name, optional EAN, brand, package quantity, image, category and labels. An EAN is **not required** for bananas or other manually maintained products.
 4. Choose a saved category if you want a product category assignment. If the entry category differs, review the checkbox to move the shopping item too.
-5. Choose **Create and link product** (`Produkt anlegen und verknüpfen`). For an already linked product, the action opens product editing instead.
+5. Choose **Create and link product**. For an already linked product, the action opens product editing instead.
 
-![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/shopping-product-transfer-complete-de.png)
+![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/en/shopping-product-transfer.png)
 
 *This example selects a saved list-specific Fruit & vegetables category. The yellow section compares General with the new product category. Its checkbox is deliberately not selected: the product default is saved without moving this shopping item. The same rule applies when editing an already linked product.*
 
@@ -135,7 +137,7 @@ Removing the shopping entry later does not remove its linked product. The shared
 
 ### EAN lookup and dynamic category checks
 
-**Look up EAN** (`EAN abfragen`) retrieves information to review. Enter a numeric code of 4–32 digits. Validation and lookup messages appear below the EAN area; check the result before saving. External information may be incomplete or incorrect.
+**Look up EAN** retrieves information to review. Enter a numeric code of 4–32 digits. Validation and lookup messages appear below the EAN area; check the result before saving. External information may be incomplete or incorrect.
 
 A dynamic or unrecognized category name is not accepted as a saved product default. The dialog shows a warning and blocks saving with that name. Save the category permanently first, choose a saved category or clear the product category. The field remains available for searching.
 
@@ -153,7 +155,7 @@ Fixed amounts, locks, resetting and manual shortage transfer are explained on [I
 
 ## 8. Chips, dishes and Tandoor recipes
 
-Maintain shared shortcuts under **Chips & templates** (`Chips & Vorlagen`) and enable the relevant scopes for the shopping list. The card's visible chip limit/filter and popup options determine how they are displayed; the input-field button can open more choices.
+Maintain shared shortcuts under **Chips & templates** and enable the relevant scopes for the shopping list. The card's visible chip limit/filter and popup options determine how they are displayed; the input-field button can open more choices.
 
 For a **local shopping list**, enabling **Dishes** offers centrally maintained ingredient sets. Enabling **Tandoor** provides recipe search using the central connection settings. The list's recipe result limit and initial ingredient-selection settings are backend options, while the actual recipe selection is reviewed in the card.
 
@@ -189,7 +191,7 @@ Local dishes/Tandoor options and inventory replenishment targets are currently f
 
 | Feature | Configuration and behavior |
 | --- | --- |
-| Share (`Teilen`) | Configure an enabled destination under backend **Notifications** (`Benachrichtigungen`) and assign it to this list for manual sending. With the card's Share option enabled, the button offers those destinations. Sending is an explicit action. |
+| Share | Configure an enabled destination under backend **Notifications** and assign it to this list for manual sending. With the card's Share option enabled, the button offers those destinations. Sending is an explicit action. |
 | Automatic list notifications | Backend notification assignments can collect changes or send a full list, with their own event choices and delay. These are separate from the optional script connection. |
 | PDF export | Enable the card editor's PDF export button. Use PDF in the header or the compact Actions menu on narrower cards. The export includes categories, shopping counts, completion markers and the offer condition. |
 | Script connection | One optional script per list, with selected item events. See [Script Connection](Script-Connection) for setup, variables and examples. |

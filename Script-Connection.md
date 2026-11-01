@@ -1,5 +1,7 @@
 # Script Connection
 
+**English** · [Deutsch](Script-Connection-DE)
+
 [Home](Home) · [Inventory](Inventory) · [Quick Start](Quick-Start)
 
 Connect **one Home Assistant script per list** and select the events that should run it. Use the script for notifications, spoken feedback or your own follow-up actions. The same script can be selected for several lists; it receives the list name and the event on each call.
@@ -10,21 +12,21 @@ This is separate from [built-in list Notifications](Notifications), which use de
 
 ## 1. Open the connection settings
 
-In the administration panel, open **Lists** (`Listen`) and use the **script icon** next to the desired list. A list's detail view also has a **Script connection** (`Skript-Anbindung`) button. For inventory, you can alternatively open **Inventory** (`Inventar`), select the inventory list and choose **Script connection** directly.
+In the administration panel, open **Lists** and use the **script icon** next to the desired list. A list's detail view also has a **Script connection** button. For inventory, you can alternatively open **Inventory**, select the inventory list and choose **Script connection** directly.
 
 These settings require an administrator. They belong to the **list**, not to an individual dashboard card.
 
 1. Create your Home Assistant script first, or use the notification example below.
-2. Enable **Script connection** (`Skript-Anbindung aktivieren`).
+2. Enable **Script connection**.
 3. Select the script in the **Home Assistant script** picker. No internal list or product IDs need to be entered.
-4. Tick the events you want. **Select all events** (`Alle Ereignisse auswählen`) and **Select no events** (`Keine Ereignisse auswählen`) provide shortcuts.
-5. Choose **Save** (`Speichern`). At least one applicable event and an available script are required for an enabled connection.
+4. Tick the events you want. **Select all events** and **Select no events** provide shortcuts.
+5. Choose **Save**. At least one applicable event and an available script are required for an enabled connection.
 
 Disabling the connection keeps its selected script and events. Saving the settings does not itself run the script; perform one of the selected list actions to test it.
 
-![Complete shopping-list script connection dialog with the test script and all item events selected](images/script-connection-shopping-complete-de.png)
+![Complete shopping-list script connection dialog with the test script and all item events selected](images/en/script-shopping.png)
 
-*Shopping and to-do lists offer the same item-event selection. This development installation already has the optional German-named test script, “HA-LM – Ereignisse testen”. The English example below uses the name “HA List Manager – Test events”. Neither name is automatically installed by the integration.*
+*Shopping and to-do lists offer the same item-event selection. The script shown here is an optional documentation example; its name is chosen in Home Assistant. The integration does not automatically install it; the example below shows how to create your own.*
 
 ## 2. Choose the events
 
@@ -32,15 +34,15 @@ The checkbox labels are readable descriptions. Your script receives a fixed iden
 
 ### Shopping, Bring! and to-do lists
 
-| `event` | Checkbox in the German interface | When it is used |
+| `event` | Checkbox | When it is used |
 | --- | --- | --- |
-| `item_added` | Eintrag hinzugefügt | A new list entry is created. |
-| `item_removed` | Eintrag gelöscht | A list entry is deleted. This is different from completing it. |
-| `item_quantity_changed` | Anzahl geändert | An existing entry's count changes. |
-| `item_renamed` | Eintrag umbenannt | An entry is renamed. |
-| `item_completed` | Erledigt / gekauft | An entry is marked completed or bought. |
-| `item_reopened` | Wieder geöffnet | A completed entry is reopened. |
-| `item_updated` | Weitere Änderungen am Eintrag | Other changes, such as category, labels, description or due date. |
+| `item_added` | Item added | A new list entry is created. |
+| `item_removed` | Item deleted | A list entry is deleted. This is different from completing it. |
+| `item_quantity_changed` | Quantity changed | An existing entry's count changes. |
+| `item_renamed` | Item renamed | An entry is renamed. |
+| `item_completed` | Completed / purchased | An entry is marked completed or bought. |
+| `item_reopened` | Reopened | A completed entry is reopened. |
+| `item_updated` | Other item changes | Other changes, such as category, labels, description or due date. |
 
 If one saved edit changes several fields, it produces **one primary event**, with the affected fields listed in `changed_fields`. Completion/reopening takes priority over quantity, then renaming, then other updates. For example, changing both name and quantity produces `item_quantity_changed`, with both changes recorded. Selecting only “Renamed” would not catch that combined edit.
 
@@ -50,25 +52,25 @@ A recurring task's completion and a separate due-date change are different chang
 
 Inventory connections offer three groups:
 
-| Group | `event` | Checkbox in the German interface / meaning |
+| Group | `event` | Checkbox / meaning |
 | --- | --- | --- |
-| Inventory bookings | `inventory_in` | Eingelagert — stock booked in. |
-| Inventory bookings | `inventory_out` | Entnommen — stock booked out. |
-| Inventory bookings | `inventory_corrected` | Bestand korrigiert — stock corrected. |
-| Inventory bookings | `inventory_registered` | Produkt im Inventar erfasst — a product is newly assigned to the inventory, including its initial stock. |
-| Inventory bookings | `inventory_removed` | Produkt aus Inventar entfernt — the inventory assignment is removed. |
-| Inventory bookings | `inventory_undo_completed` | Buchung rückgängig gemacht — a booking is undone. |
-| EAN and scanner | `scanner_mode_changed` | Scannerziel oder Modus aktiviert — an inventory scanner target or mode is activated. |
-| EAN and scanner | `scanner_disabled` | Scannerziel deaktiviert — the scanner target is deactivated. |
-| EAN and scanner | `scan_needs_input` | Unbekannte EAN / Bestätigung / Warteliste — a scan needs user input, confirmation or queue handling. |
-| EAN and scanner | `scan_error` | Scan fehlgeschlagen — a scan fails. |
-| Replenishment | `restock_manual` | Manuell nachbestellt — a manual transfer succeeds. |
-| Replenishment | `restock_automatic` | Automatisch nachbestellt — an automatic transfer succeeds. |
-| Replenishment | `restock_lock_reset` | Nachbestellsperre zurückgesetzt — the lock is explicitly reset. |
+| Inventory bookings | `inventory_in` | Stock added — stock booked in. |
+| Inventory bookings | `inventory_out` | Stock removed — stock booked out. |
+| Inventory bookings | `inventory_corrected` | Stock corrected — stock corrected. |
+| Inventory bookings | `inventory_registered` | Product registered in inventory — a product is newly assigned to the inventory, including its initial stock. |
+| Inventory bookings | `inventory_removed` | Product removed from inventory — the inventory assignment is removed. |
+| Inventory bookings | `inventory_undo_completed` | Transaction undone — a booking is undone. |
+| EAN and scanner | `scanner_mode_changed` | Scanner target or mode activated — an inventory scanner target or mode is activated. |
+| EAN and scanner | `scanner_disabled` | Scanner target disabled — the scanner target is deactivated. |
+| EAN and scanner | `scan_needs_input` | Unknown EAN / confirmation / queue — a scan needs user input, confirmation or queue handling. |
+| EAN and scanner | `scan_error` | Scan failed — a scan fails. |
+| Replenishment | `restock_manual` | Manually restocked — a manual transfer succeeds. |
+| Replenishment | `restock_automatic` | Automatically restocked — an automatic transfer succeeds. |
+| Replenishment | `restock_lock_reset` | Restock lock reset — the lock is explicitly reset. |
 
-![Complete inventory script connection dialog showing every booking, scanner and replenishment event](images/script-connection-inventory-complete-de.png)
+![Complete inventory script connection dialog showing every booking, scanner and replenishment event](images/en/script-inventory.png)
 
-*This inventory connection is not configured yet. All three event groups and the bottom Save and Cancel buttons are shown in one continuous image.*
+*All three inventory event groups and the bottom Save and Cancel buttons are shown in one continuous image. Scripts are maintained in Home Assistant and are not installed as part of the integration package.*
 
 ### A scan is not an extra success event
 
@@ -93,7 +95,7 @@ This optional example only creates or updates a **Home Assistant persistent noti
 Open **Settings → Automations & scenes → Scripts**, create a new empty script and open its **Edit in YAML** option. Paste this complete block into that script's YAML editor and save it:
 
 ```yaml
-alias: HA List Manager – Test events
+alias: HA List Manager example
 description: Shows the latest HA List Manager event as a Home Assistant notification.
 icon: mdi:message-badge-outline
 mode: queued
@@ -144,7 +146,7 @@ Start with **`event`**, **`message`**, **`list_name`**, **`name`** and **`quanti
 | Variable | Meaning |
 | --- | --- |
 | `event` | Stable event identifier, such as `inventory_out`. Prefer this for conditions in new scripts. |
-| `message` | Ready-to-use text generated by HA List Manager. **Currently German**, from the central German message catalog; it is not automatically translated to English by this wiki or by changing the notification title. User-entered names remain unchanged. |
+| `message` | Ready-to-use text generated through Home Assistant’s native translations in **HA’s system language** (currently English or German). It does not follow this wiki’s language or an individual user’s profile language. User-entered names remain unchanged. |
 | `list_name`, `list_id` | The list whose connection is running. Use its name for readable output; its ID is provided if your own logic needs it. |
 | `name` | Relevant item, task, product or group name, where applicable. |
 | `quantity` | Current count for list-item changes; actual changed quantity for stock bookings; transferred quantity for replenishment. A deleted list item's current count is 0; use `previous_quantity` for its former count. |
@@ -203,7 +205,7 @@ This is a **replacement sequence** for a script, not another block to append at 
 
 ### Speak booking and scanner feedback
 
-With a configured TTS provider and speaker, a script can speak the supplied `message`. For example, selecting stock-out and scanner-mode events allows feedback such as “1× Milch aus Vorrat entnommen.” or “Einlagern für Vorrat aktiviert.”
+With a configured TTS provider and speaker, a script can speak the supplied `message`. For example, selecting stock-out and scanner-mode events allows feedback such as a stock removal from Pantry or activation of its scanner mode, in HA’s configured system language.
 
 Create a separate script in Home Assistant with this complete YAML. Replace **both placeholder entity IDs** with your own TTS entity and speaker, then select it for the relevant inventory events:
 
@@ -222,7 +224,7 @@ sequence:
       message: "{{ message }}"
 ```
 
-The current generated message is German; configure your TTS provider/voice appropriately. TTS and speakers are supplied by other Home Assistant integrations, not by HA List Manager. See the official [TTS documentation](https://www.home-assistant.io/integrations/tts/).
+Match your TTS provider/voice to HA’s system language. Changing a user’s profile language does not change these backend-generated messages. TTS and speakers are supplied by other Home Assistant integrations, not by HA List Manager. See the official [TTS documentation](https://www.home-assistant.io/integrations/tts/).
 
 ## 6. Execution and troubleshooting
 
