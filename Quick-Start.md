@@ -75,4 +75,10 @@ Before experimenting with restoration or major data changes, read [Backup and Re
 
 For the reusable product record, continue with [Products](Products). For organization, read [Categories](Categories) and [Labels](Labels), then follow the [worked example](Categories-and-Labels-Example), including dynamic categories.
 
-Use [Backend Settings](Backend-Settings) as the administration map. [Notifications](Notifications) explains built-in list delivery, [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes) covers shared shortcuts, and [Entity History](Entity-History) documents the separate unfinished history feature.
+Use [Backend Settings](Backend-Settings) as the administration map. [Notifications](Notifications) explains built-in list delivery, [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes) covers shared shortcuts, and [Entity History](Entity-History) documents the separate entity archive.
+
+## Optional: archive an HA entity
+
+This is separate from product inventory and the three list cards above. Open **Entity inventory** (`Entity-Inventar`) → **Add**, select an HA entity and choose **Record**. The follow-up prompt offers **Complete**, **Selection** or **No** for older history; No keeps new recording enabled without importing old data.
+
+Use **Manage** to search archives, fill history, pause recording or inspect measurements. Then add the separate **HA List Manager – Entity-Inventar** dashboard card for a chart or chronological list. Follow [Entity History](Entity-History) and the [History Card guide](Entity-History-Card) for the full development-preview workflow.

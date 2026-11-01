@@ -16,7 +16,7 @@ The administration panel manages shared data. Dashboard card editors manage pres
 | Chips & templates (`Chips & Vorlagen`) | Product/free-text quick entries and separate task templates. [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes). |
 | Dishes (`Gerichte`) | Central ingredient sets for local shopping lists. [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes#dishes). |
 | Inventory (`Inventar`) | Product assignments, stock, groups and replenishment. [Inventory](Inventory). |
-| Entity inventory (`Entity-Inventar`) | Separate long-term entity archive and history card; still in development. [Entity History](Entity-History). |
+| Entity inventory (`Entity-Inventar`) | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card); still in development. |
 | Scanners (`Scanner`) | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications (`Benachrichtigungen`) | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
 | Settings (`Einstellungen`) | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
@@ -61,6 +61,14 @@ Use the **star** on a backend page to add or remove a quick-access favorite. Ove
 A list's **Used on** (`Verwendet auf`) section shows dashboard usage known to the integration. It helps locate cards showing the list; adding another card does not create another backend list.
 
 Deleting a local backend list deletes its stored entries/stock assignments, not the shared product database. Removing a Bring! link removes the local connection/metadata rather than the remote Bring! list. Use the specific confirmation and [backup guide](Backup-and-Restore) before deleting data you may need again.
+
+## Entity inventory: recording versus display
+
+**Entity inventory** (`Entity-Inventar`) has two tabs: **Add** selects a source, while **Manage** searches and maintains existing archives. Starting recording offers **Complete / Selection / No** for older history. The row's **Fill** action opens the import settings in a popup rather than showing a permanent form below the list.
+
+**Measurements** opens saved points for inspection and correction. Original HA/Recorder/statistics points can be hidden and shown again; manually added points can be permanently deleted after confirmation. Hidden originals stay excluded when their timestamps are reimported. Pausing retains the archive; deleting an entire archive does not delete its HA entity.
+
+Recording is independent of dashboard cards. Configure chart/list appearance, per-entity connections, references and legend behavior in the [History Card editor](Entity-History-Card). The complete backend workflow and its limits are in [Entity History](Entity-History).
 
 ## Statistics versus long-term history
 

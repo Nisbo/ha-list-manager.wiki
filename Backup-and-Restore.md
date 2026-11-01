@@ -37,9 +37,9 @@ The safety copy is automatic **before a restore**. It is not a periodic backup s
 
 ## 2. What the database snapshot contains
 
-A snapshot contains the integration's stored data at that point in time: products, lists and entries, inventory, groups, category/label assignments, chips/templates, settings and stored histories. It includes stored script connections and notification/provider settings held in this database.
+A snapshot contains the integration's stored data at that point in time: products, lists and entries, inventory, groups, category/label assignments, chips/templates, settings and stored histories. It includes stored script connections and notification/provider settings held in this database. The [entity archive](Entity-History) is included too: tracking settings, raw measurements, corrections and hidden-value markers.
 
-Restoring an older snapshot also restores its **stock levels, completion states, replenishment locks and recorded transfer history**. It does not replay later purchases or bookings to bring that older snapshot up to date.
+Restoring an older snapshot also restores its **stock levels, completion states, replenishment locks and recorded transfer history**. It does not replay later purchases or bookings to bring that older snapshot up to date. Entity-history edits and hidden/visible states also return to the snapshot's state; restoration replaces the database as a whole, rather than selectively merging measurements.
 
 Keep normal Home Assistant backups too: the integration's `.db` snapshot is not a complete Home Assistant installation backup. For example, a saved script connection points to an HA script; the script itself belongs to Home Assistant configuration.
 

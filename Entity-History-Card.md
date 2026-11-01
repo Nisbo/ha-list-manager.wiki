@@ -1,0 +1,168 @@
+# Entity History Card — Development Preview
+
+[Home](Home) · [Entity History Backend](Entity-History) · [Backend Settings](Backend-Settings)
+
+Display the entity archive as a chart or chronological list, with up to **five entities** on one card. Recording, importing and editing values happen in the [Entity History backend](Entity-History); the card reads those saved values. **This feature is still in development.**
+
+Screenshots show the native German HA editor and generated test data. The neutral series names are documentation examples. Complete scrollable editor sections have been assembled into continuous images without repeated content.
+
+## Add the card
+
+1. Start recording the desired entity under **Entity inventory** (`Entity-Inventar`) in the backend.
+2. Edit your dashboard, open the card picker and choose **HA List Manager – Entity-Inventar**.
+3. Select the tracked entity. Configure the sections below, then save the card.
+
+Selecting an entity here does not activate recording or import its Recorder history. An empty archive must be filled or receive new reports before values can be shown.
+
+![Complete history card with a connected series, a points-only series, a reference line and the expanded legend](images/entity-history-card-chart-de.png)
+
+*Morning connects its points, Evening shows only markers, and Target is a reference line at 85. These generated test points were manually added, so their markers are diamonds.*
+
+## Entities and connecting points
+
+Select the main **Entity** (`Entität`) first. Expand **1st entity – primary series** (`1. Entität – Hauptreihe`) for its display options. The four optional entity sections have the same options plus their own entity selector.
+
+![Complete primary-series editor with name, attribute, icon, color and Connect measurement points](images/entity-history-card-series-editor-de.png)
+
+| Option | Behavior |
+| --- | --- |
+| Series name | Custom name in the legend and list; otherwise uses the HA name. |
+| Attribute | Uses a numeric snapshot attribute instead of state. Nested paths such as `battery.level` are supported. Leave empty for the entity state. |
+| Icon / icon color | Display icon and series color. These do not change the HA entity itself. |
+| Connect measurement points (`Messpunkte verbinden`) | **On by default for each entity.** Turn it off to show only that series' point markers. Other series retain their own setting. |
+
+The connection switch works for numeric and categorical charts. It changes neither the saved measurements nor the chronological list. Aggregated import values use the same solid connection style as other points; their hollow markers identify their source.
+
+## Reference lines
+
+The **Reference lines** (`Referenzlinien`) section is **above Filter** in the visual HA editor. Add up to **ten** horizontal guides, each with a numeric value, optional label and color.
+
+![Complete Reference lines section with value, label, color, remove/add controls and Filter immediately below](images/entity-history-card-reference-editor-de.png)
+
+A target at **85** draws a guide at 85; it does not exclude measurements above or below it. Reference lines can extend the shared numeric axis so the guide remains visible. Their labels and values appear in the legend. They do not appear on text/boolean timelines.
+
+```yaml
+reference_lines:
+  - value: 85
+    label: Target weight
+    color: [67, 160, 71]
+```
+
+Use the separate numeric **Filter** fields when you intend to exclude values.
+
+## Filters, time and record limits
+
+| Section / option | Behavior |
+| --- | --- |
+| Filter: minimum / maximum | Inclusive numeric bounds for all series, applied in the backend **before** selecting the latest matching records. Empty means no bound. |
+| Time and count: latest values | Optional count from **1 to 20,000 per series**. When specified, this takes precedence over Hours to show. |
+| Time and count: hours | Used when no fixed latest-value count is specified; default **168 hours** (seven days). |
+
+For example, `min_value: 1` and `values_to_show: 30` select the latest 30 matching values for each entity, rather than fetching 30 records and then discarding zeros. Hidden originals are already excluded by the backend.
+
+Deliberately choosing a time window, count or filter does **not** produce an incomplete-data warning merely because other archived values exist. A compact warning is reserved for technical query limits that may prevent the requested selection from being complete. Narrow the selection if it appears. Card filters never delete archive data.
+
+## Chart and chronological list
+
+**Chart** (`Diagramm`) is the initial view by default. **List** (`Liste`) displays values newest first, grouped by day, with the series name, timestamp and source/correction information. With the view switch enabled, you can change between them on the card.
+
+Numeric series share one axis. Use comparable units: the card does not convert kilograms into pounds or mixed units into a common scale. A numeric attribute has no automatically inferred unit.
+
+A single nonnumeric entity uses a categorical step chart for up to eight distinct states. With more categories, the chart area falls back to a compact list of the latest 30 values. Multiple series containing nonnumeric values show a chart notice instead. Use the chronological List view to read all selected series and their values.
+
+## Point symbols and the information button
+
+In chart view, the legend explains only the source types present in the **currently loaded selection**:
+
+| Symbol | Meaning |
+| --- | --- |
+| Filled circle | An individual live or Recorder measurement. |
+| Hollow circle | **Aggregated import value** (`Aggregierter Importwert`) from HA long-term statistics. A correction to an aggregate retains this marker. |
+| Diamond | A manually added or corrected individual measurement. |
+| Dotted horizontal guide | A configured reference line. |
+
+When aggregated values are present, an **ⓘ button sits immediately after “Aggregated import value”**. Clicking it opens the explanation below the legend; initially it is hidden. There is no extra visible question or long explanation beside the icon.
+
+The explanation describes hourly HA statistics: a mean, state or sum rather than an original individual measurement. No aggregate marker or information button appears when the selected data contains only individual measurements.
+
+Two newly reported equal weights still count as two measurements. Importing older hourly statistics cannot reconstruct the separate original weighings. See [recording and imports](Entity-History).
+
+## Legend and card collapse
+
+Reference-line labels, point-symbol explanations and series values belong to one **Legend** (`Legende`). Under **Appearance** (`Darstellung`), configure:
+
+| Option | Default |
+| --- | --- |
+| Legend collapsible | On |
+| Legend initially collapsed | On |
+
+![Complete card with its legend collapsed](images/entity-history-legend-collapsed-de.png)
+
+Each card remembers the chosen legend state **in that browser**. The initial default applies only when there is no remembered state. Changing that default does not override an existing browser choice. Disabling collapse keeps the legend visible.
+
+Under **Card behavior** (`Kartenverhalten`), the whole card is collapsible by default and initially expanded. Its browser memory is independent of the legend. The entity icon opens the larger view.
+
+## Appearance options
+
+| Option | Default / effect |
+| --- | --- |
+| View | Chart; List is also available. |
+| Show view switch | On. |
+| Header value | Main entity; choose another configured entity or hide it. |
+| Value decimals | Up to **2** decimal places for the header, legend and list. |
+| Fixed value decimals | Off; enable to retain trailing zeros. |
+| Axis decimals | Up to **2** decimal places, independent of value formatting. |
+| Fixed axis decimals | Off. |
+| List rows before scrolling | **8**; configurable from 3 to 100. Longer lists get an internal scroll area. |
+
+Decimal settings affect formatting, not saved values. Choose up to six decimal places where needed.
+
+## YAML examples
+
+The visual editor covers these settings. YAML is optional. Replace the entity IDs below with entities you have already enabled in the backend.
+
+### One entity as a chronological list
+
+```yaml
+type: custom:ha-list-manager-history-card
+title: Room temperature
+entity: sensor.room_temperature
+view: list
+values_to_show: 20
+list_rows_before_scroll: 8
+```
+
+### Two entities with different connection settings
+
+```yaml
+type: custom:ha-list-manager-history-card
+title: Weight history
+entity: input_number.morning_weight
+series_name: Morning
+icon: mdi:scale-bathroom
+icon_color: [3, 169, 244]
+connect_points: true
+entity_2: input_number.evening_weight
+series_name_2: Evening
+icon_2: mdi:scale-bathroom
+icon_color_2: [255, 152, 0]
+connect_points_2: false
+values_to_show: 30
+view: chart
+legend_collapsible: true
+legend_initially_collapsed: true
+reference_lines:
+  - value: 85
+    label: Target weight
+    color: [67, 160, 71]
+```
+
+The main series uses unsuffixed settings such as `connect_points`. Additional series use `_2` through `_5`, for example `attribute_2`, `series_name_2` and `connect_points_2`.
+
+## Refresh and current limitations
+
+The card refreshes periodically, approximately every **60 seconds**, and responds to source updates. After correcting or hiding values in the backend, wait for refresh or reload the card. Pausing recording does not remove existing archived values.
+
+Fixed-count and time-window queries have safety caps; the card cannot display an unlimited archive at once. Missing/unavailable series and query errors are identified. Bar charts and trend overlays are not included in this preview.
+
+**Next:** [Manage and import archived measurements](Entity-History) or [include the archive in a backup](Backup-and-Restore).
