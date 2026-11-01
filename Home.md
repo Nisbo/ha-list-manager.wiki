@@ -38,6 +38,12 @@ The administration panel also contains scanner configuration, list-specific scri
 
 **Also in development:** Long-term entity history/statistics with its own dashboard card, alongside the three list workflows. This feature is not complete yet; the [backend archive guide](Entity-History) and [History Card guide](Entity-History-Card) describe its current controls and limitations.
 
+## Who can use it?
+
+**Normal signed-in Home Assistant users can operate all three list cards:** Shopping, Inventory and To-do. Everyday actions and live updates do not require administrator access.
+
+**The entire administration panel is for administrators only.** Admins create and configure lists, maintain shared definitions, configure scanners and notification destinations, assign scripts and manage backups. See the [permissions overview](Backend-Settings#permissions) for the distinction between card actions and administration.
+
 ## Inside Home Assistant
 
 ![HA List Manager administration panel showing shopping, inventory and task lists](images/lists-overview-de.png)

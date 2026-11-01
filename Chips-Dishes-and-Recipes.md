@@ -4,9 +4,11 @@
 
 These are three shortcuts for different needs: **chips** add a frequent item, **task templates** create tasks, and **dishes/recipes** can add several shopping ingredients. They do not automatically book the purchase into inventory.
 
+Normal signed-in users can use these shortcuts in the cards and save shortcuts/templates for the **current list**. Admins maintain shared definitions and configure which content each list offers. See [Permissions](Backend-Settings#permissions).
+
 ## Item chips
 
-Open **Chips & templates** (`Chips & Vorlagen`). Choose General items, Shopping, Inventory or Specific, then create a chip.
+As an administrator, open **Chips & templates** (`Chips & Vorlagen`). Choose General items, Shopping, Inventory or Specific, then create a chip.
 
 | Backend option | Meaning |
 | --- | --- |
@@ -27,7 +29,9 @@ Card settings control chip visibility, position, filtering, popup access, catego
 
 To-do templates are a separate kind. They apply to all to-do lists or one specific task list; general item chips are not shown in to-do lists. A template cannot be moved into a shopping/inventory item-chip scope.
 
-The backend supports task name, description, category, labels, relative first-due rule, interval, icon/color and direct versus review-first adding. See the complete [To-do template guide](To-do-Lists#6-create-reusable-to-do-templates) and its full dialog screenshot.
+Normal users saving an existing task as a template can choose only the current list. Administrators can also save templates for all To-do lists.
+
+The admin-only backend editor supports task name, description, category, labels, relative first-due rule, interval, icon/color and direct versus review-first adding. See the complete [To-do template guide](To-do-Lists#6-create-reusable-to-do-templates) and its full dialog screenshot.
 
 ## Dishes
 

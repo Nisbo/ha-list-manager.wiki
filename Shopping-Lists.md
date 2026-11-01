@@ -8,7 +8,7 @@ This guide uses **Groceries** as an example. Screenshots show the German develop
 
 ## 1. Create and configure the backend list
 
-Open **HA List Manager → Lists** (`Listen`) in the administration panel and choose **Create list** (`Liste anlegen`). Use an administrator for backend setup and product administration.
+Open **HA List Manager → Lists** (`Listen`) in the administration panel and choose **Create list** (`Liste anlegen`). This administration workflow requires an administrator; normal signed-in users can add, edit and complete purchases, save or edit products through the card, and use its other everyday actions. See [Permissions](Backend-Settings#permissions).
 
 Choose **Shopping list** (`Einkaufsliste`) for a local list. Use **Bring!** only when linking an existing list from Home Assistant's official Bring! integration; see the Bring! section below.
 

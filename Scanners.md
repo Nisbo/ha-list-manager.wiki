@@ -4,6 +4,8 @@
 
 HA List Manager processes supported scanner events centrally in the **backend**. Existing inventory stock can be booked without an open dashboard; opening several cards does not create a separate booking listener in each card. Scans needing a decision remain reviewable instead of silently changing stock.
 
+**Permissions:** Administrators register devices and configure routing/defaults in the backend. Normal signed-in users can activate the inventory card as scanner target, switch its mode and resolve scans offered in the matching card. The shared active target affects other users and scanners on that route. See [Permissions](Backend-Settings#permissions).
+
 **Current scope:** The dedicated Bluetooth scanner workflow targets **inventory lists**. It does not route ordinary hardware scans directly to a shopping or to-do list. A stock removal can create a shopping request through configured [inventory replenishment](Inventory#4-configure-automatic-replenishment). Camera input inside a dashboard card is a separate workflow.
 
 ## 1. Connect a supported scanner to Home Assistant

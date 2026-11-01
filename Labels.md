@@ -12,7 +12,7 @@ Labels describe additional properties. An entry can have several labels, such as
 
 ## Create a label
 
-Open **Labels** in the administration panel and select **Create label** (`Label anlegen`).
+As an **administrator**, open **Labels** in the administration panel and select **Create label** (`Label anlegen`). Normal signed-in users can assign the labels offered in their list cards; saved label definitions are managed by admins. See [Permissions](Backend-Settings#permissions).
 
 ![Complete Create label dialog with name, scope, icon, color and Save and Cancel buttons](images/create-label-de.jpg)
 

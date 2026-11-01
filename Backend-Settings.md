@@ -4,6 +4,28 @@
 
 The administration panel manages shared data. Dashboard card editors manage presentation and shortcuts for each card. Changing a card's display title or hiding labels is different from changing the shared list or its available definitions.
 
+## Permissions
+
+Normal signed-in Home Assistant users can use the three list cards. **Every section of the HA List Manager administration panel requires an administrator**, including read-only management pages. The backend also enforces the restrictions on management requests; hiding a menu item is not the only protection.
+
+| Action | Normal signed-in user | Administrator |
+| --- | --- | --- |
+| Use the Shopping and To-do cards: add, edit, complete, reopen and remove entries | Yes | Yes |
+| Use the Inventory card: add products, book/correct stock, undo, manage groups and manually transfer shortages or reset a replenishment lock | Yes | Yes |
+| Save or edit a product through a shopping/inventory card | Yes; this changes the shared product record | Yes |
+| Select available categories and labels, or enter a dynamic category in a list | Yes | Yes |
+| Use configured chips, task templates, dishes and recipes; save a shortcut/template for the current list | Yes | Yes |
+| Save a template for all To-do lists, or manage shared shortcut definitions | No | Yes |
+| Send a list manually to its assigned, enabled destinations | Yes; destination names are offered without exposing target addresses or configuration | Yes |
+| Activate an inventory card as scanner target, switch its mode and resolve offered scans | Yes | Yes |
+| Open the administration panel; create, configure or delete lists; manage saved category/label definitions | No | Yes |
+| Configure scanners, replenishment list defaults, scripts, notification destinations/assignments or central settings | No | Yes |
+| View or manage database backups and restore data | No | Yes |
+
+An administrator prepares the shared setup; other users can then work in the cards without opening the administration panel. Changes appear in other open cards through live updates. Editing the dashboard itself or its card configuration remains subject to Home Assistant's dashboard permissions.
+
+This overview concerns the **three list cards**. The separate entity-history feature follows its [own access rules](Entity-History).
+
 ## Find each backend section
 
 | Section | Purpose and guide |
@@ -56,7 +78,7 @@ Credentials are stored in the backend database and can therefore be present in a
 
 ## Overview favorites and dashboard usage
 
-Use the **star** on a backend page to add or remove a quick-access favorite. Overview shows saved pages, tabs and supported list/category details. Favorites belong to the authenticated **HA user**, not just the current browser. Removing a favorite does not delete the target data. A missing target can be removed from the favorites overview.
+Use the **star** on a backend page to add or remove a quick-access favorite. Overview shows saved pages, tabs and supported list/category details. Favorites belong to the signed-in **administrator**, not just the current browser. Removing a favorite does not delete the target data. A missing target can be removed from the favorites overview.
 
 A list's **Used on** (`Verwendet auf`) section shows dashboard usage known to the integration. It helps locate cards showing the list; adding another card does not create another backend list.
 

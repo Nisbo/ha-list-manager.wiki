@@ -6,7 +6,7 @@ Categories divide a list into sections. Each entry has **one effective category*
 
 ## Choose the scope
 
-Open **Categories** (`Kategorien`) in the administration panel.
+As an **administrator**, open **Categories** (`Kategorien`) in the administration panel. Normal signed-in users can select available categories or enter dynamic category names in the cards; creating, changing or permanently saving category definitions belongs to admin management. See [Permissions](Backend-Settings#permissions).
 
 ![Category management tabs for saved scopes and dynamic categories](images/category-scopes-de.png)
 

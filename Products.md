@@ -16,12 +16,15 @@ Deleting the shopping item leaves the product available for later searches. Savi
 
 ## Create or select a product
 
+Normal signed-in users can create and edit products through the shopping and inventory cards. The **Products** and **Inventory** pages in the administration panel require an administrator. Product edits made through a card still change the shared product record. See [Permissions](Backend-Settings#permissions).
+
 You can start in any of these places:
 
 | Starting point | What to do |
 | --- | --- |
 | Administration panel → Products (`Produkte`) | Choose **Create product** (`Produkt anlegen`) and save its details. Assign it to an inventory separately when needed. |
 | Administration panel → Inventory (`Inventar`) | Choose **Add product** (`Produkt hinzufügen`). Search for an existing product, or use **Register new product** (`Neues Produkt erfassen`) first. Then save its stock and inventory settings. |
+| Inventory card → Stock in / Register | Select an existing product or review and save a new product and its inventory assignment. |
 | Shopping card → Edit item (`Artikel bearbeiten`) | Choose **Save to product DB** (`In Produkt-DB übernehmen`). Review the product details and choose **Create and link product** (`Produkt anlegen und verknüpfen`). |
 
 ![Complete inventory assignment dialog with product search and stock settings](images/add-inventory-product-de.png)
@@ -70,7 +73,7 @@ The backend's **Category → Product assignments** manager deliberately keeps it
 
 ## What to edit where
 
-- Edit shared product details under **Products**. They belong to the reusable product record.
+- Edit shared product details in the shopping/inventory card's product dialog, or under **Products** in the admin-only panel. They belong to the reusable product record.
 - Edit stock, minimum stock and replenishment settings on the **inventory entry** in the appropriate inventory list.
 - Edit shopping quantity and entry-specific details on the **shopping item**.
 

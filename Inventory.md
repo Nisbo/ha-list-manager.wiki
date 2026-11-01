@@ -6,15 +6,17 @@ Inventory records **what you have in stock**. Each inventory list has its own st
 
 This guide uses **Pantry** as the inventory and **Groceries** as the shopping list. Screenshots show the German development interface and existing example data. Long dialogs are shown as one continuous image, including their bottom actions.
 
-Create an inventory under **Lists → Create list → Inventory list**. Its backend configuration offers name/icon, global and inventory-type category/label availability, and general/inventory-type item-chip availability. Its own definitions remain available. These availability switches are separate from replenishment settings and from each card's visual options.
+As an **administrator**, create an inventory under **Lists → Create list → Inventory list**. Its backend configuration offers name/icon, global and inventory-type category/label availability, and general/inventory-type item-chip availability. Its own definitions remain available. These availability switches are separate from replenishment settings and from each card's visual options.
+
+Normal signed-in users can operate the Inventory card, including products, stock corrections, groups, undo, manual shortage transfers and lock resets. The administration panel and list-wide replenishment configuration remain admin-only. See [Permissions](Backend-Settings#permissions).
 
 ## Where to find things
 
 | Task | Where |
 | --- | --- |
-| Select an inventory, add products, edit stock or manage groups | Administration panel → Inventory (`Inventar`). |
-| Configure the target shopping list and default replenishment rule | Administration panel → Inventory → select the list → Replenishment (`Nachbestellung`). |
-| Override the replenishment rule for one item or group | Edit that inventory item or group in the administration panel. |
+| Add products, edit stock or manage groups | Inventory card for normal users and admins; also Administration panel → Inventory (`Inventar`) for admins. |
+| Configure the target shopping list and default replenishment rule | Admin only: Administration panel → Inventory → select the list → Replenishment (`Nachbestellung`). |
+| Override the replenishment rule for one item or group | Admin only: edit that inventory item or group in the administration panel. |
 | Book everyday stock changes | Inventory dashboard card, including its plus/minus controls. |
 | Review and manually transfer shortages | Inventory card → three-dot Actions menu (`Aktionen`) → Transfer shortage (`Fehlbestand übertragen`). |
 

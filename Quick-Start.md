@@ -4,6 +4,8 @@
 
 This guide assumes **HA List Manager is already installed** in your Home Assistant development setup. A public installation guide will follow when the integration is released. The code repository currently has no installation package.
 
+The setup steps in the administration panel require an **administrator**. After setup, normal signed-in HA users can use all three list cards for everyday work; they do not need access to that panel. See [Permissions](Backend-Settings#permissions).
+
 Screenshots use the German interface. Relevant button names are shown in parentheses so you can follow along.
 
 ## 1. Create your lists
@@ -48,6 +50,8 @@ Edit a Home Assistant dashboard and open the card picker. Search for **HA List M
 Select the corresponding backend list in the card editor and save the card. The cards display the existing backend lists; adding another card does not create another copy of the data.
 
 ## 4. Try the everyday workflow
+
+These card actions are available to **normal signed-in users as well as administrators**.
 
 **Shopping:** In the shopping card, enter **Milk**, choose a known product or add a free-text item, and set the desired count. Add it with **Add** (`Hinzufügen`). Tick its checkbox after buying it. Removing the shopping item later does not remove its saved product.
 

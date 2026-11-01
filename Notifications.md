@@ -4,6 +4,8 @@
 
 Notifications have two parts: a reusable **destination**, and a **list assignment** deciding when that list sends to it. One destination can serve several lists. Configure these in **HA List Manager → Notifications** (`Benachrichtigungen`) as an administrator.
 
+Normal signed-in users can use **Share** in a configured list card to send to its assigned, enabled manual destinations. The card shows destination names; target addresses and delivery configuration remain private. Creating destinations or changing assignments requires an administrator. See [Permissions](Backend-Settings#permissions).
+
 Central list notifications currently support **local shopping, Bring! and to-do lists**. Inventory lists are not offered in this assignment page. For booking, replenishment or scanner feedback, use an inventory [Script connection](Script-Connection).
 
 ## 1. Create a destination

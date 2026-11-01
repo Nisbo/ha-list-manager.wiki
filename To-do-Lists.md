@@ -4,6 +4,8 @@
 
 A to-do list records **what needs doing**: take out the bins, check smoke alarms or update a server. Tasks have their own descriptions, categories, labels, due dates and repeat intervals. They do not create product records, book inventory or require barcodes.
 
+Normal signed-in users can create, edit, complete, reschedule and remove tasks in the card. Backend list configuration and script/notification setup require an administrator. See [Permissions](Backend-Settings#permissions).
+
 This guide uses **Household tasks** as an example. Screenshots show the German development interface. The list, task and template forms contain unsaved examples; the action menu shows an existing test task.
 
 ## 1. Create and configure the backend list
@@ -157,7 +159,7 @@ Open **Chips & templates → To-do templates** (`Chips & Vorlagen → To-do-Vorl
 | Due rule | Calculates the initial date when the template is used. See the rules below. |
 | Repeat interval | Copied to the new task for its later next-due actions; separate from the initial due rule. |
 | On click (`Beim Anklicken`) | Add directly, or open the task form for review first. New templates default to review first. |
-| Scope (`Bereich`) | All to-do lists or one selected task list. |
+| Scope (`Bereich`) | All to-do lists or one selected task list; shared template configuration requires an administrator. |
 
 ### Initial due-date rules
 
@@ -174,6 +176,8 @@ Each use can create another task; a template is not a link to one unique recurri
 ### Save an existing task as a template
 
 Use **Save as template** in the task's editor or action menu. Review the separate template name, task name, scope and click behavior. The summary shows the inherited description, category, labels and interval.
+
+Normal users can save a template **only for the current list**. Administrators can also choose the shared scope for all To-do lists. The backend template editor and its shared settings remain admin-only; the backend screenshots on this page show the administrator view.
 
 The task's concrete date is **not** copied as a permanent template date. Configure a relative initial due rule in the backend afterwards if needed. Changing a template does not retroactively edit tasks already created from it.
 
