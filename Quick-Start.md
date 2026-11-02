@@ -75,6 +75,6 @@ Buying Milk and putting it away are separate actions. Complete the purchase in G
 
 ## Optional: long-term entity history
 
-This is a separate development-preview feature, with its **own dashboard card**. As an administrator, use **Entity inventory** to add/manage tracked HA entities, import older history and inspect measurements. It is independent of product stock and the three list cards above. See [Entity History](Entity-History) and [History Card](Entity-History-Card).
+Entity history has its **own dashboard card**. As an administrator, use **Entity inventory** to add/manage tracked HA entities, import older history and inspect measurements. It is independent of product stock and the three list cards above. See [Entity History](Entity-History) and [History Card](Entity-History-Card).
 
 **Languages:** All guides are available in English and German. Use the language links at the top to switch to the same topic; each page uses screenshots from its matching interface language.

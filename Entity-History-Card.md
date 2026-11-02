@@ -1,10 +1,10 @@
-# Entity History Card — Development Preview
+# Entity History Card
 
 **English** · [Deutsch](Entity-History-Card-DE)
 
 [Home](Home) · [Entity History Backend](Entity-History) · [Backend Settings](Backend-Settings)
 
-Display the entity archive as a chart or chronological list, with up to **five entities** on one card. Recording, importing and editing values happen in the [Entity History backend](Entity-History); the card reads those saved values. **This feature is still in development.**
+Display the entity archive as a chart or chronological list, with up to **five entities** on one card. Recording, importing and editing values happen in the [Entity History backend](Entity-History); the card reads those saved values.
 
 Screenshots show the native English HA editor and neutral temperature examples. Complete scrollable editor sections are shown as continuous images without repeated content.
 
@@ -167,6 +167,6 @@ The main series uses unsuffixed settings such as `connect_points`. Additional se
 
 The card refreshes periodically, approximately every **60 seconds**, and responds to source updates. After correcting or hiding values in the backend, wait for refresh or reload the card. Pausing recording does not remove existing archived values.
 
-Fixed-count and time-window queries have safety caps; the card cannot display an unlimited archive at once. Missing/unavailable series and query errors are identified. Bar charts and trend overlays are not included in this preview.
+Fixed-count and time-window queries have safety caps; the card cannot display an unlimited archive at once. Missing/unavailable series and query errors are identified. Bar charts and trend overlays are not supported.
 
 **Next:** [Manage and import archived measurements](Entity-History) or [include the archive in a backup](Backup-and-Restore).

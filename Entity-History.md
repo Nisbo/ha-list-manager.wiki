@@ -1,10 +1,10 @@
-# Entity History — Development Preview
+# Entity History
 
 **English** · [Deutsch](Entity-History-DE)
 
 [Home](Home) · [History Card](Entity-History-Card) · [Backend Settings](Backend-Settings) · [Backup and Restore](Backup-and-Restore)
 
-**This feature is still in development.** It already has a backend archive and its own dashboard card, but is not presented as a finished long-term statistics product. It is separate from product inventory and the panel's current-count Statistics page.
+Entity History stores HA entity reports in a backend archive and provides its own dashboard card. It is separate from product inventory and the panel's current-count Statistics page.
 
 The backend controls **what is recorded and retained**. The [History Card](Entity-History-Card) controls **which saved values are displayed and how**. Adding a card does not start recording or import older history.
 
@@ -116,4 +116,4 @@ These display options are documented on the card page: [reference lines](Entity-
 
 The database snapshot includes tracking settings, stored points, corrections and hidden-value markers. A full restore returns them to the snapshot's state. See [Backup and Restore](Backup-and-Restore).
 
-Frequently reporting entities can grow the database and backups. Start with the entities whose long history you need. Further refinement of this feature remains outstanding. Bar charts and trend overlays have been discussed but are not implemented in this preview.
+Frequently reporting entities can grow the database and backups. Start with the entities whose long history you need. Bar charts and trend overlays are not supported.

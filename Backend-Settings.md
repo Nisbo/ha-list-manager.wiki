@@ -40,7 +40,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Chips & templates | Product/free-text quick entries and separate task templates. [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes). |
 | Dishes | Central ingredient sets for local shopping lists. [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes#dishes). |
 | Inventory | Product assignments, stock, groups and replenishment. [Inventory](Inventory). |
-| Entity inventory | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card); still in development. |
+| Entity inventory | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card). |
 | Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
 | Settings | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
@@ -104,4 +104,4 @@ These are current summaries, not a time series or the separate [entity history a
 
 The public code repository remains a placeholder while development continues. This wiki does not yet provide a released installation package. Old-card data migration and final installation/HACS or Marketplace instructions are deferred. Native HA automation actions and interactive offline export are also deferred; do not infer their availability from the existing WebSocket backend or script connection.
 
-The interface is available in English and German through native HA translations. Backend-generated script messages follow HA’s system language, independently of an individual user’s profile language. The entity-history feature has its own card but is still unfinished. See [Home](Home) for the maintained feature overview.
+The interface is available in English and German through native HA translations. Backend-generated script messages follow HA’s system language, independently of an individual user’s profile language. See [Home](Home) for the maintained feature overview.

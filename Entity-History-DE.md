@@ -1,10 +1,10 @@
-# Entity-Verlauf – Entwicklungsvorschau
+# Entity-Verlauf
 
 [English](Entity-History) · **Deutsch**
 
 [Startseite](Home-DE) · [Verlaufskarte](Entity-History-Card-DE) · [Backend-Einstellungen](Backend-Settings-DE) · [Datensicherung](Backup-and-Restore-DE)
 
-**Diese Funktion ist noch in Entwicklung.** Sie hat bereits ein Backend-Archiv und eine eigene Dashboard-Karte, ist aber noch kein abgeschlossenes Langzeitstatistik-Produkt. Sie ist vom Produktinventar und der Verwaltungsseite Statistiken mit ihren aktuellen Anzahlen getrennt.
+Der Entity-Verlauf speichert HA-Entitätsmeldungen in einem Backend-Archiv und hat eine eigene Dashboard-Karte. Er ist vom Produktinventar und der Verwaltungsseite Statistiken mit ihren aktuellen Anzahlen getrennt.
 
 Das Backend bestimmt, **was aufgezeichnet und behalten wird**. Die [Verlaufskarte](Entity-History-Card-DE) bestimmt, **welche gespeicherten Werte wie angezeigt werden**. Eine Karte hinzuzufügen startet weder eine Aufzeichnung noch den Import älterer Daten.
 
@@ -116,4 +116,4 @@ Diese Anzeigeoptionen stehen auf der Kartenseite: [Referenzlinien](Entity-Histor
 
 Die Datenbanksicherung enthält Aufzeichnungseinstellungen, gespeicherte Punkte, Korrekturen und Ausblendmarkierungen. Eine vollständige Wiederherstellung setzt sie auf den Sicherungsstand zurück. Siehe [Datensicherung](Backup-and-Restore-DE).
 
-Häufig meldende Entitäten können Datenbank und Sicherungen vergrößern. Starte mit den Entitäten, deren langen Verlauf du benötigst. Weitere Verbesserungen dieser Funktion stehen noch aus. Balkendiagramme und Trendüberlagerungen wurden besprochen, sind in dieser Vorschau aber nicht umgesetzt.
+Häufig meldende Entitäten können Datenbank und Sicherungen vergrößern. Starte mit den Entitäten, deren langen Verlauf du benötigst. Balkendiagramme und Trendüberlagerungen werden nicht unterstützt.

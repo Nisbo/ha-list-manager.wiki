@@ -1,10 +1,10 @@
-# Verlaufskarte – Entwicklungsvorschau
+# Verlaufskarte
 
 [English](Entity-History-Card) · **Deutsch**
 
 [Startseite](Home-DE) · [Entity-Verlauf im Backend](Entity-History-DE) · [Backend-Einstellungen](Backend-Settings-DE)
 
-Zeige das Entity-Archiv als Diagramm oder chronologische Liste an, mit bis zu **fünf Entitäten** in einer Karte. Aufzeichnung, Import und Bearbeitung erfolgen im [Backend des Entity-Verlaufs](Entity-History-DE); die Karte liest diese gespeicherten Werte. **Diese Funktion ist noch in Entwicklung.**
+Zeige das Entity-Archiv als Diagramm oder chronologische Liste an, mit bis zu **fünf Entitäten** in einer Karte. Aufzeichnung, Import und Bearbeitung erfolgen im [Backend des Entity-Verlaufs](Entity-History-DE); die Karte liest diese gespeicherten Werte.
 
 Die Screenshots zeigen den nativen deutschen HA-Editor und neutrale Temperaturbeispiele. Vollständige scrollbare Editorbereiche sind als durchgehende Bilder ohne wiederholte Inhalte dargestellt.
 
@@ -167,6 +167,6 @@ Die Hauptreihe verwendet Einstellungen ohne Zahlensuffix wie `connect_points`. W
 
 Die Karte aktualisiert sich regelmäßig, ungefähr alle **60 Sekunden**, und reagiert auf Quellenaktualisierungen. Warte nach Korrekturen oder dem Ausblenden im Backend auf die Aktualisierung oder lade die Karte neu. Eine pausierte Aufzeichnung entfernt keine vorhandenen Archivwerte.
 
-Abfragen mit fester Anzahl und Zeitfenster besitzen Schutzgrenzen; die Karte kann kein unbegrenztes Archiv auf einmal darstellen. Fehlende/nicht verfügbare Reihen und Abfragefehler werden benannt. Balkendiagramme und Trendüberlagerungen sind in dieser Vorschau nicht enthalten.
+Abfragen mit fester Anzahl und Zeitfenster besitzen Schutzgrenzen; die Karte kann kein unbegrenztes Archiv auf einmal darstellen. Fehlende/nicht verfügbare Reihen und Abfragefehler werden benannt. Balkendiagramme und Trendüberlagerungen werden nicht unterstützt.
 
 **Weiter:** [Archivwerte verwalten und importieren](Entity-History-DE) oder [das Archiv mitsichern](Backup-and-Restore-DE).

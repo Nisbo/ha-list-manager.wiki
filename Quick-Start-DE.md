@@ -77,6 +77,6 @@ Die folgenden vertiefenden Anleitungen sind ebenfalls auf Deutsch und Englisch v
 
 ## Optional: Langzeitverlauf für Entitäten
 
-Dieser Bereich ist eine getrennte Entwicklungsvorschau mit **eigener Dashboard-Karte**. Als Administrator kannst du im **Entity-Inventar** HA-Entitäten zur Aufzeichnung hinzufügen und verwalten, ältere Daten importieren und Messungen prüfen. Das ist unabhängig von Produktbeständen und den drei Listenkarten oben. Siehe [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE).
+Der Entity-Verlauf hat eine **eigene Dashboard-Karte**. Als Administrator kannst du im **Entity-Inventar** HA-Entitäten zur Aufzeichnung hinzufügen und verwalten, ältere Daten importieren und Messungen prüfen. Das ist unabhängig von Produktbeständen und den drei Listenkarten oben. Siehe [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE).
 
 **Sprachen:** Alle Anleitungen gibt es auf Deutsch und Englisch. Die Sprachlinks oben wechseln zum gleichen Thema; die Screenshots zeigen jeweils die passende Oberfläche.

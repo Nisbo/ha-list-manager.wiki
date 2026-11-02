@@ -20,7 +20,7 @@ HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und 
 
 Die Verwaltung enthält außerdem Scannerkonfiguration, listenbezogene Skript-Anbindungen, Benachrichtigungen und Datensicherungen. Bring! lässt sich als externe Einkaufsliste anbinden.
 
-**Ebenfalls in Entwicklung:** Ein Langzeitarchiv für HA-Entitäten mit eigener Verlaufskarte, unabhängig von den drei Listenbereichen. Die Anleitungen zu [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE) beschreiben den aktuellen Stand und seine Grenzen.
+**Entity-Verlauf:** Ein Langzeitarchiv für HA-Entitäten mit eigener Verlaufskarte, unabhängig von den drei Listenbereichen. Die Anleitungen zu [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE) beschreiben die Funktionen und ihre Grenzen.
 
 ## Wer darf was bedienen?
 
@@ -45,8 +45,8 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 | [Benachrichtigungen](Notifications-DE) | Versandziele, manuelles Teilen, gesammelte Änderungen und Ausgabeformate. |
 | [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE) | Schnelleingaben, Aufgabenvorlagen, Zutatenlisten und Tandoor-Rezepte. |
 | [Backend-Einstellungen](Backend-Settings-DE) | Verwaltungsbereiche, Berechtigungen, zentrale Einstellungen, Favoriten und Statistiken. |
-| [Entity-Verlauf – Vorschau](Entity-History-DE) | HA-Entitäten aufzeichnen, Altdaten importieren und Messungen bearbeiten, ausblenden oder löschen. |
-| [Verlaufskarte – Vorschau](Entity-History-Card-DE) | Bis zu fünf Entitäten, Punktverbindungen, Referenzlinien, Filter und Legende konfigurieren. |
+| [Entity-Verlauf](Entity-History-DE) | HA-Entitäten aufzeichnen, Altdaten importieren und Messungen bearbeiten, ausblenden oder löschen. |
+| [Verlaufskarte](Entity-History-Card-DE) | Bis zu fünf Entitäten, Punktverbindungen, Referenzlinien, Filter und Legende konfigurieren. |
 | [Datensicherung](Backup-and-Restore-DE) | Sicherungen erstellen, hochladen und herunterladen; Wiederherstellung und HA-Backups verstehen. |
 | [Kategorien](Categories-DE) | Geltungsbereiche, Priorität und dauerhaftes Speichern dynamischer Kategorien. |
 | [Labels](Labels-DE) | Zusätzliche Eigenschaften mit Geltungsbereich, Symbol und Farbe. |

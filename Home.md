@@ -20,7 +20,7 @@ HA List Manager combines a shared product database, an administration panel and 
 
 The administration panel also provides scanner configuration, list-specific script connections, notifications and database backups. Bring! can be connected as an external shopping-list provider.
 
-**Also in development:** Long-term entity history/statistics with its own dashboard card, separate from the three list workflows. See the [backend archive guide](Entity-History) and [History Card guide](Entity-History-Card) for its current controls and limitations.
+**Entity history:** Long-term entity history with its own dashboard card, separate from the three list workflows. See the [backend archive guide](Entity-History) and [History Card guide](Entity-History-Card) for its controls and limitations.
 
 ## Who can use it?
 
@@ -45,8 +45,8 @@ Cards and administration use the same backend data. Adding a second card for Gro
 | [Notifications](Notifications) | Configure destinations, manual sharing, automatic event batches, delays and delivery formats. |
 | [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes) | Manage item shortcuts, task templates, ingredient sets and Tandoor recipes. |
 | [Backend Settings](Backend-Settings) | Find administration sections, permissions, central settings, favorites and statistics. |
-| [Entity History — Preview](Entity-History) | Track HA entities, import history and correct, hide or delete measurements. |
-| [Entity History Card — Preview](Entity-History-Card) | Configure up to five entities, point connections, reference lines, filters and the legend. |
+| [Entity History](Entity-History) | Track HA entities, import history and correct, hide or delete measurements. |
+| [Entity History Card](Entity-History-Card) | Configure up to five entities, point connections, reference lines, filters and the legend. |
 | [Backup and Restore](Backup-and-Restore) | Create, upload and download snapshots; understand restoration, safety copies and HA backups. |
 | [Categories](Categories) | Choose scopes, resolve equal names and save dynamic categories permanently. |
 | [Labels](Labels) | Add properties to products and entries, with scope, icons and colors. |

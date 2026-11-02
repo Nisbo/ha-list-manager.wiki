@@ -40,7 +40,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Chips & Vorlagen | Produkt-/Freitext-Schnelleingaben und getrennte Aufgabenvorlagen. [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE). |
 | Gerichte | Zentrale Zutatenlisten für lokale Einkaufslisten. [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE). |
 | Inventar | Produktzuordnungen, Bestand, Gruppen und Nachbestellungen. [Inventar](Inventory-DE). |
-| Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE); noch in Entwicklung. |
+| Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE). |
 | Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
 | Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
@@ -104,4 +104,4 @@ Das sind aktuelle Zusammenfassungen und keine Zeitreihe oder das separate [Entit
 
 Das öffentliche Code-Repository bleibt während der Entwicklung ein Platzhalter. Dieses Wiki enthält noch kein veröffentlichtes Installationspaket. Datenübernahme aus der alten Karte und abschließende Installations-/HACS-/Marketplace-Anleitungen sind zurückgestellt. Native HA-Aktionen für Automationen und interaktiver Offline-Export sind ebenfalls zurückgestellt; ihre Verfügbarkeit lässt sich nicht aus der vorhandenen WebSocket-Schnittstelle oder Skript-Anbindung ableiten.
 
-Die Oberfläche nutzt native HA-Übersetzungen für Deutsch und Englisch. Vom Backend erzeugte Skriptmeldungen folgen der HA-Systemsprache, unabhängig von der Profilsprache eines einzelnen Benutzers. Der Entity-Verlauf hat eine eigene Karte, ist aber noch nicht abgeschlossen. Die [Startseite](Home-DE) enthält die aktuelle Funktionsübersicht.
+Die Oberfläche nutzt native HA-Übersetzungen für Deutsch und Englisch. Vom Backend erzeugte Skriptmeldungen folgen der HA-Systemsprache, unabhängig von der Profilsprache eines einzelnen Benutzers. Die [Startseite](Home-DE) enthält die aktuelle Funktionsübersicht.
