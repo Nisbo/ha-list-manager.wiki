@@ -8,6 +8,8 @@ A shopping list records **what you want to buy**. It can contain reusable produc
 
 This guide uses **Groceries** as an example. Screenshots show the English interface with neutral example data. The Bananas forms illustrate entries maintained independently of inventory stock.
 
+To keep entries, categories and configured chips from the original card, follow [Import from the Original Card](Data-Import). It creates a new local shopping list without automatically creating product records.
+
 ## 1. Create and configure the backend list
 
 Open **HA List Manager → Lists** in the administration panel and choose **Create list**. This administration workflow requires an administrator; normal signed-in users can add, edit and complete purchases, save or edit products through the card, and use its other everyday actions. See [Permissions](Backend-Settings#permissions).

@@ -10,6 +10,8 @@ Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach
 
 Die Screenshots zeigen die **deutsche Oberfläche** mit neutralen Beispieldaten: **Einkauf**, **Vorrat** und **Aufgaben**.
 
+Wenn du bereits die ursprüngliche Einkaufslistenkarte nutzt, kann ein Administrator [Einkauf, To-do oder vereinfachtes Inventar übernehmen](Data-Import-DE), statt mit leeren Listen zu beginnen. Ohne Einträge lassen sich nur Kategorien und konfigurierte Chips kopieren.
+
 ## 1. Listen anlegen
 
 Öffne in der Verwaltung **HA List Manager → Listen → Liste anlegen**. Gib **Einkauf** ein, wähle den Typ Einkaufsliste, prüfe die angebotenen gemeinsamen Inhalte und speichere das Formular.

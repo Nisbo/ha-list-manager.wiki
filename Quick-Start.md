@@ -10,6 +10,8 @@ The administration steps below require an **administrator**. Once the lists and 
 
 The screenshots use the **English interface** and neutral example data: **Groceries**, **Pantry** and **Household tasks**.
 
+If you already use the original shopping-list card, an administrator can [import its shopping, To-do or simplified inventory data](Data-Import) instead of starting with empty lists. An import without entries can copy just its categories and configured chips.
+
 ## 1. Create your lists
 
 Open **HA List Manager → Lists → Create list** in the administration panel. Enter **Groceries**, choose the shopping-list type, review the available shared content and save the form.

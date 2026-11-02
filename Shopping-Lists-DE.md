@@ -8,6 +8,8 @@ Eine Einkaufsliste erfasst, **was du kaufen möchtest**. Sie enthält wiederverw
 
 Diese Anleitung verwendet **Einkauf** als Beispiel. Die Screenshots zeigen die deutsche Oberfläche mit neutralen Beispieldaten. Die Bananen-Formulare veranschaulichen Artikel, deren Einkaufsmenge unabhängig vom Inventarbestand gepflegt wird.
 
+Einträge, Kategorien und konfigurierte Chips der ursprünglichen Karte kannst du per [Datenübernahme](Data-Import-DE) behalten. Dabei entsteht eine neue lokale Einkaufsliste, ohne automatisch Produkte anzulegen.
+
 ## 1. Backend-Liste anlegen und konfigurieren
 
 Öffne in der Verwaltung **HA List Manager → Listen → Liste anlegen**. Diese Einrichtung braucht einen Administrator. Normale angemeldete Benutzer können Einkäufe in der Karte hinzufügen, bearbeiten und erledigen, Produkte über die Karte speichern oder bearbeiten und ihre weiteren Alltagsaktionen nutzen. Siehe [Berechtigungen](Backend-Settings-DE).

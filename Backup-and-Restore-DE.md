@@ -4,7 +4,9 @@
 
 [Startseite](Home-DE) · [Schnellstart](Quick-Start-DE) · [Inventar](Inventory-DE) · [Skript-Anbindung](Script-Connection-DE)
 
-Unter **HA List Manager → Datensicherung** in der Verwaltung sicherst du den Datenbankstand von HA List Manager. Die Sicherungsverwaltung benötigt einen Home-Assistant-Administrator.
+Unter **HA List Manager → Datensicherung → Sicherungen** in der Verwaltung sicherst du den Datenbankstand von HA List Manager. Die Sicherungsverwaltung benötigt einen Home-Assistant-Administrator.
+
+Der getrennte Tab **Alte Karte importieren** [kopiert Einkauf, To-do oder vereinfachtes Inventar in neue Listen](Data-Import-DE). Eine Wiederherstellung ersetzt dagegen die gesamte Datenbank.
 
 **Erstellen, Hochladen und Wiederherstellen sind getrennte Aktionen.** Eine Sicherung zu erstellen oder hochzuladen ersetzt keine aktiven Daten. Erst eine getrennt bestätigte Wiederherstellung ersetzt die gesamte lokale Datenbank.
 
@@ -25,17 +27,22 @@ Die Screenshots zeigen die deutsche Oberfläche mit neutralen Dokumentationsbeis
 
 Jeder Eintrag zeigt Name, Herkunft, Speicherzeitpunkt und Größe. Vergleiche **Zeitstempel und Namen**, bevor du eine Datei auswählst: Mehrere Sicherungen können denselben Anzeigenamen haben.
 
-### Drei Arten archivierter Dateien
+### Vier Arten archivierter Dateien
 
 | Herkunft | Entstehung |
 | --- | --- |
 | Selbst erstellt | Du hast Sicherung erstellen in dieser Verwaltung verwendet. |
 | Hochgeladen | Eine von dir ausgewählte vorhandene Datei hat die Prüfung bestanden. |
 | Sicherheitskopie vor Wiederherstellung | HA List Manager hat unmittelbar vor dem Ersetzen den aktiven Stand gesichert. Die Anzeige hat einen bernsteinfarbenen Akzent. |
+| Automatisch vor Datenübernahme | HA List Manager hat seine Datenbank unmittelbar vor dem Hinzufügen von Listen über Alte Karte importieren gesichert. |
 
-Alle drei Arten lassen sich **herunterladen, wiederherstellen und löschen**. Sie bleiben nach einem Browser-Neuladen oder HA-Neustart in der Übersicht. Es gibt **keinen Ablauf nach zehn Minuten** und keine automatische Bereinigung dieser gespeicherten Dateien.
+Alle vier Arten lassen sich **herunterladen, wiederherstellen und löschen**. Sie bleiben nach einem Browser-Neuladen oder HA-Neustart in der Übersicht. Es gibt **keinen Ablauf nach zehn Minuten** und keine automatische Bereinigung dieser gespeicherten Dateien.
 
-Die Sicherheitskopie entsteht automatisch **vor einer Wiederherstellung**. Sie ist kein regelmäßiger Sicherungszeitplan. Erstelle bei Bedarf selbst Sicherungen und nutze für geplante Systemsicherungen das Sicherungssystem von Home Assistant.
+Eine **Sicherung vor Datenübernahme** bewahrt die HA-List-Manager-Datenbank von vor dem Import. Sie wiederherzustellen ersetzt die gesamte Datenbank und ist kein Rückgängig einer einzelnen importierten Liste. Ihr Archiveintrag bleibt bis zum bewussten Löschen erhalten.
+
+![Vollständiger deutscher Sicherungseintrag vor einer Datenübernahme mit Herunterladen, Wiederherstellen und Löschen](images/de/import-backup.png)
+
+Diese automatischen Kopien entstehen **vor einer Wiederherstellung oder Datenübernahme aus der alten Karte**, nicht nach einem regelmäßigen Zeitplan. Erstelle bei Bedarf selbst Sicherungen und nutze für geplante Systemsicherungen das Sicherungssystem von Home Assistant.
 
 ## 2. Inhalt einer Datenbanksicherung
 
@@ -119,7 +126,7 @@ Nutze am vorgesehenen Eintrag den roten Button **Löschen** und prüfe die Best�
 
 ![Vollständige deutsche Löschbestätigung mit roter Löschen-Aktion und Abbrechen](images/de/backup-delete.png)
 
-Die Bestätigung entfernt **genau diese archivierte Sicherung einschließlich ihrer Archivmetadaten** dauerhaft. Aktive Datenbank, andere Sicherungen und bereits auf deine Geräte heruntergeladene Kopien bleiben unverändert. Abbrechen schließt den Dialog, ohne etwas zu löschen.
+Die Bestätigung entfernt **genau diese archivierte Sicherung einschließlich ihrer Archivmetadaten** dauerhaft. Aktive Datenbank, andere Sicherungen und bereits auf deine Geräte heruntergeladene Kopien bleiben unverändert. Eine Sicherung vor Datenübernahme zu löschen entfernt keine importierten Listen oder Produkte. Abbrechen schließt den Dialog, ohne etwas zu löschen.
 
 Sicherheitskopien sind weder versteckt noch ausgenommen: Lösche auch sie in dieser Übersicht, wenn du sie nicht mehr benötigst. Das Archiv entfernt alte Dateien nicht automatisch; prüfe gelegentlich seinen Speicherbedarf.
 

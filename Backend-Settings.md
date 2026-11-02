@@ -22,7 +22,7 @@ Normal signed-in Home Assistant users can use the three list cards. **Every sect
 | Activate an inventory card as scanner target, switch its mode and resolve offered scans | Yes | Yes |
 | Open the administration panel; create, configure or delete lists; manage saved category/label definitions | No | Yes |
 | Configure scanners, replenishment list defaults, scripts, notification destinations/assignments or central settings | No | Yes |
-| View or manage database backups and restore data | No | Yes |
+| View/manage database backups, restore data or import from the original card | No | Yes |
 
 An administrator prepares the shared setup; other users can then work in the cards without opening the administration panel. Changes appear in other open cards through live updates. Editing the dashboard itself or its card configuration remains subject to Home Assistant's dashboard permissions.
 
@@ -44,7 +44,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
 | Settings | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
-| Backup | Snapshot archive, downloads and confirmed restoration. [Backup and Restore](Backup-and-Restore). |
+| Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or simplified inventory into new lists. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |
 
 ## Central settings
@@ -102,6 +102,6 @@ These are current summaries, not a time series or the separate [entity history a
 
 ## Development boundaries
 
-The public code repository remains a placeholder while development continues. This wiki does not yet provide a released installation package. Old-card data migration and final installation/HACS or Marketplace instructions are deferred. Native HA automation actions and interactive offline export are also deferred; do not infer their availability from the existing WebSocket backend or script connection.
+The public code repository remains a placeholder while development continues. This wiki does not yet provide a released installation package. [Import from the original card](Data-Import) supports shopping, To-do and simplified inventory. Final installation/HACS or Marketplace instructions are deferred. Native HA automation actions and interactive offline export are also deferred; do not infer their availability from the existing WebSocket backend or script connection.
 
 The interface is available in English and German through native HA translations. Backend-generated script messages follow HA’s system language, independently of an individual user’s profile language. See [Home](Home) for the maintained feature overview.

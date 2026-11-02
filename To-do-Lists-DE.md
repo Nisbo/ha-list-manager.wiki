@@ -10,6 +10,8 @@ Normale angemeldete Benutzer können Aufgaben in der Karte anlegen, bearbeiten, 
 
 Diese Anleitung verwendet **Aufgaben** als Beispiel. Die Screenshots zeigen die deutsche Oberfläche mit neutralen Aufgaben und Vorlageneinstellungen.
 
+Aufgaben der ursprünglichen Karte lassen sich mit Kategorien, konfigurierten Chips, Terminen und unterstützten Wiederholungsintervallen per [Datenübernahme](Data-Import-DE) kopieren. Das Ergebnis ist eine neue lokale To-do-Liste ohne Produkteinträge.
+
 ## 1. Backend-Liste anlegen und konfigurieren
 
 Öffne als Administrator **HA List Manager → Listen → Liste anlegen** und wähle **Aufgabenliste**. Gib einen Namen ein, prüfe die angebotenen Inhalte und speichere.

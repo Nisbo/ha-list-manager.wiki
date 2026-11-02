@@ -12,6 +12,8 @@ As an **administrator**, create an inventory under **Lists → Create list → I
 
 Normal signed-in users can operate the Inventory card, including products, stock corrections, groups, undo, manual shortage transfers and lock resets. The administration panel and list-wide replenishment configuration remain admin-only. See [Permissions](Backend-Settings#permissions).
 
+For an existing inventory in the original card, use the [simplified inventory import](Data-Import). It copies stock into new basic products without EANs; groups, minimum stock and replenishment must be configured afterwards.
+
 ## Where to find things
 
 | Task | Where |

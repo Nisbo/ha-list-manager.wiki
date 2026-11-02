@@ -22,7 +22,7 @@ Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwen
 | Eine Inventarkarte als Scannerziel aktivieren, ihren Modus wechseln und dort angebotene Scans bearbeiten | Ja | Ja |
 | Verwaltung öffnen; Listen anlegen, konfigurieren oder löschen; gespeicherte Kategorie-/Labeldefinitionen verwalten | Nein | Ja |
 | Scanner, Listenstandard für Nachbestellungen, Skripte, Versandziele/-zuordnungen und zentrale Einstellungen konfigurieren | Nein | Ja |
-| Datenbanksicherungen anzeigen/verwalten und Daten wiederherstellen | Nein | Ja |
+| Datenbanksicherungen anzeigen/verwalten, Daten wiederherstellen oder aus der ursprünglichen Karte übernehmen | Nein | Ja |
 
 Ein Administrator richtet die gemeinsame Umgebung ein. Andere Benutzer können danach in den Karten arbeiten, ohne die Verwaltung zu öffnen. Änderungen erscheinen per Live-Aktualisierung in weiteren geöffneten Karten. Für das Bearbeiten des Dashboards oder seiner Kartenkonfiguration gelten weiterhin die Dashboard-Berechtigungen von Home Assistant.
 
@@ -44,7 +44,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
 | Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
-| Datensicherung | Sicherungsarchiv, Downloads und bestätigte Wiederherstellung. [Datensicherung](Backup-and-Restore-DE). |
+| Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder vereinfachtes Inventar in neue Listen kopieren. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
 
 ## Zentrale Einstellungen
@@ -102,6 +102,6 @@ Das sind aktuelle Zusammenfassungen und keine Zeitreihe oder das separate [Entit
 
 ## Grenzen des Entwicklungsstands
 
-Das öffentliche Code-Repository bleibt während der Entwicklung ein Platzhalter. Dieses Wiki enthält noch kein veröffentlichtes Installationspaket. Datenübernahme aus der alten Karte und abschließende Installations-/HACS-/Marketplace-Anleitungen sind zurückgestellt. Native HA-Aktionen für Automationen und interaktiver Offline-Export sind ebenfalls zurückgestellt; ihre Verfügbarkeit lässt sich nicht aus der vorhandenen WebSocket-Schnittstelle oder Skript-Anbindung ableiten.
+Das öffentliche Code-Repository bleibt während der Entwicklung ein Platzhalter. Dieses Wiki enthält noch kein veröffentlichtes Installationspaket. Die [Datenübernahme aus der ursprünglichen Karte](Data-Import-DE) unterstützt Einkauf, To-do und vereinfachtes Inventar. Abschließende Installations-/HACS-/Marketplace-Anleitungen sind zurückgestellt. Native HA-Aktionen für Automationen und interaktiver Offline-Export sind ebenfalls zurückgestellt; ihre Verfügbarkeit lässt sich nicht aus der vorhandenen WebSocket-Schnittstelle oder Skript-Anbindung ableiten.
 
 Die Oberfläche nutzt native HA-Übersetzungen für Deutsch und Englisch. Vom Backend erzeugte Skriptmeldungen folgen der HA-Systemsprache, unabhängig von der Profilsprache eines einzelnen Benutzers. Die [Startseite](Home-DE) enthält die aktuelle Funktionsübersicht.

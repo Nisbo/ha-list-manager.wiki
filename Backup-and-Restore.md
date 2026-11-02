@@ -4,7 +4,9 @@
 
 [Home](Home) · [Quick Start](Quick-Start) · [Inventory](Inventory) · [Script Connection](Script-Connection)
 
-Use **HA List Manager → Backup** in the administration panel to keep snapshots of HA List Manager's database. Backup management requires a Home Assistant administrator.
+Use **HA List Manager → Backup → Backups** in the administration panel to keep snapshots of HA List Manager's database. Backup management requires a Home Assistant administrator.
+
+The separate **Import old card** tab [copies shopping, To-do or simplified inventory data into new lists](Data-Import). This differs from restoring a snapshot, which replaces the whole database.
 
 **Create, upload and restore are separate actions.** Creating or uploading a backup does not replace the active data. A restore replaces the whole local database only after a separate confirmation.
 
@@ -25,17 +27,22 @@ Screenshots show the English interface with neutral documentation examples. Rest
 
 Each record shows its name, origin, storage time and size. Match the **timestamp as well as the name** when choosing a file: several snapshots can have the same display name.
 
-### Three kinds of archived file
+### Four kinds of archived file
 
 | Origin | How it was created |
 | --- | --- |
 | Created | You used Create backup in this panel. |
 | Uploaded | You selected an existing file and it passed validation. |
 | Safety copy before restore | HA List Manager saved the active data immediately before replacing it during a restore. Shown with an amber accent. |
+| Automatically before data import | HA List Manager saved its database immediately before adding lists through Import old card. |
 
-All three kinds can be **downloaded, restored or deleted**. They remain in the overview after a browser reload or Home Assistant restart. There is **no ten-minute expiry** and no automatic cleanup of these stored files.
+All four kinds can be **downloaded, restored or deleted**. They remain in the overview after a browser reload or Home Assistant restart. There is **no ten-minute expiry** and no automatic cleanup of these stored files.
 
-The safety copy is automatic **before a restore**. It is not a periodic backup schedule. Create snapshots yourself when needed, and use Home Assistant's backup system for scheduled system backups.
+A **Backup before data import** preserves the HA List Manager database from before the import. Restoring it replaces the whole database; it is not an undo of one imported list. Its archive record stays available until you delete it.
+
+![Complete English backup record created automatically before data import, including Download, Restore and Delete](images/en/import-backup.png)
+
+These automatic copies are created **before a restore or old-card import**, not on a periodic schedule. Create snapshots yourself when needed, and use Home Assistant's backup system for scheduled system backups.
 
 ## 2. What the database snapshot contains
 
@@ -119,7 +126,7 @@ Use the red **Delete** button on the intended record, then review the confirmati
 
 ![Complete Delete backup confirmation with the red Delete action and Cancel](images/en/backup-delete.png)
 
-Confirming permanently removes **that archived snapshot and its archive metadata**. The active database, other archived snapshots and copies already downloaded to your devices are unchanged. Cancel closes the dialog without deleting anything.
+Confirming permanently removes **that archived snapshot and its archive metadata**. The active database, other archived snapshots and copies already downloaded to your devices are unchanged. Deleting a backup created before import does not remove imported lists or products. Cancel closes the dialog without deleting anything.
 
 Safety copies are not hidden or exempt: delete them in the same overview when you no longer need them. The archive does not automatically prune old files, so review its storage use occasionally.
 

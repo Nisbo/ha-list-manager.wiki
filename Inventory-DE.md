@@ -12,6 +12,8 @@ Lege als **Administrator** unter **Listen → Liste anlegen → Inventarliste** 
 
 Normale angemeldete Benutzer können die Inventarkarte einschließlich Produkten, Bestandskorrekturen, Gruppen, Rückgängig, manueller Fehlbestandsübertragung und Sperrreset bedienen. Die Backend-Verwaltung und die listenweite Nachbestellkonfiguration bleiben Admins vorbehalten. Siehe [Berechtigungen](Backend-Settings-DE).
 
+Ein vorhandenes Inventar der ursprünglichen Karte kannst du über den [vereinfachten Inventarimport](Data-Import-DE) übernehmen. Er kopiert Bestände in neue einfache Produkte ohne EAN. Gruppen, Mindestbestände und Nachbestellung richtest du anschließend ein.
+
 ## Wo finde ich was?
 
 | Aufgabe | Ort |

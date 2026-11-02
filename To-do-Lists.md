@@ -10,6 +10,8 @@ Normal signed-in users can create, edit, complete, reschedule and remove tasks i
 
 This guide uses **Household tasks** as an example. Screenshots show the English interface with neutral example tasks and template settings.
 
+Tasks from the original card can be copied with their categories, configured chips, due dates and supported repeat intervals using [Import from the Original Card](Data-Import). The result is a new local To-do list, with no product records.
+
 ## 1. Create and configure the backend list
 
 As an administrator, open **HA List Manager → Lists**, choose **Create list** and select **Task list**. Enter a name, review the available content and save.
