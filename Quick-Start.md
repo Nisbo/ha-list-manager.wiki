@@ -4,7 +4,7 @@
 
 [Home](Home) · [Concepts](Concepts)
 
-This guide assumes **HA List Manager is already installed** in your Home Assistant development setup. The code repository is still empty; a public installation guide will follow with the release.
+This guide starts after installation of **HA List Manager 1.0.0b1**, the first public beta. Use the [HACS installation guide](https://github.com/Nisbo/ha-list-manager/tree/beta#install-with-hacs), enable pre-release versions, download the beta and restart Home Assistant. Then add **HA List Manager** under **Settings → Devices & services → Add integration**. Back up important data before testing this beta.
 
 The administration steps below require an **administrator**. Once the lists and cards are set up, normal signed-in HA users can use all three list cards. Editing the dashboard itself follows Home Assistant's dashboard permissions. See [Permissions](Backend-Settings#permissions).
 

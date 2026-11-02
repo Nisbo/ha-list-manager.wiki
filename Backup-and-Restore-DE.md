@@ -78,7 +78,7 @@ Der Downloadstatus und **Download erneut speichern** erscheinen bei der Datei, d
 
 Akzeptiert werden **`.db`, `.sqlite` und `.sqlite3`** bis **512 MiB**. Eine passende Endung reicht nicht: Es muss eine gültige, unterstützte HA-List-Manager-Datenbank sein. Eine HA-`.tar`-Sicherung oder eine fremde SQLite-Datenbank wird hier nicht importiert.
 
-Geprüft werden Datenbankintegrität, unterstütztes Schema und Beziehungen. Ein unterstütztes älteres Schema kann in einer getrennten Kopie für die aktuelle Version vorbereitet werden. Ein neueres, nicht unterstütztes Schema wird abgelehnt. Seine Dateiendung umzubenennen macht es nicht kompatibel.
+Geprüft werden Datenbankintegrität, Struktur und Beziehungen. **Beta 1.0.0b1 verwendet das anfängliche Datenbankschema 1** und akzeptiert nur passende Sicherungen mit Schema 1. Ein anderes Schema wird abgelehnt, ohne die hochgeladenen Daten umzuwandeln oder zu verändern. Gemeint ist die Schemaversion und nicht das Alter der Sicherung: Ein älterer Stand mit Schema 1 lässt sich weiterhin wiederherstellen. Eine umbenannte Dateiendung macht eine unpassende Datenbank nicht kompatibel.
 
 Abgelehnte Uploads kommen nicht ins Archiv und ersetzen keine aktiven Daten. Ein erfolgreich aufgelisteter Upload bleibt nach Aktualisierung oder Neustart verfügbar. Du musst ihn nicht innerhalb einer bestimmten Zeit wiederherstellen.
 

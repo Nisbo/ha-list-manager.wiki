@@ -78,7 +78,7 @@ The download status and **Save download again** link appear near the file whose 
 
 Accepted extensions are **`.db`, `.sqlite` and `.sqlite3`**, with a maximum size of **512 MiB**. A matching extension alone is insufficient: the file must be a valid, supported HA List Manager database. A Home Assistant `.tar` backup or an unrelated SQLite database is not imported here.
 
-Validation checks database integrity, supported schema and relationships. A supported older schema can be prepared for the current version in a separate copy. A database from a newer, unsupported schema is rejected. Renaming its extension does not make it compatible.
+Validation checks database integrity, structure and relationships. **Beta 1.0.0b1 uses the initial database schema 1** and accepts matching schema-1 snapshots only. A different schema is rejected without converting or modifying the uploaded data. This concerns the schema version, not the age of a snapshot: an older snapshot with schema 1 can still be restored. Renaming a file extension does not make an incompatible database compatible.
 
 Rejected uploads do not enter the archive and do not replace active data. Once a successful upload is listed, it stays available after refresh or restart; you do not have to restore it within a time limit.
 

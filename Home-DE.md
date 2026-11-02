@@ -6,7 +6,7 @@ Einkaufslisten, Haushaltsinventar und Aufgabenlisten direkt in Home Assistant.
 
 HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und Dashboard-Karten. Halte fest, was du einkaufen möchtest, was noch vorrätig ist und welche Aufgaben anstehen. Für jeden Bereich gibt es einen eigenen Ablauf.
 
-> **Entwicklungsvorschau:** Dieses Wiki beschreibt den aktuellen Entwicklungsstand. Das Code-Repository ist absichtlich noch leer; ein öffentliches Installationspaket gibt es noch nicht. Screenshots und Anleitungen können sich bis zur Veröffentlichung ändern.
+> **Beta 1.0.0b1:** Die erste öffentliche Beta steht zum Testen bereit. Folge der [HACS-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/tree/beta#install-with-hacs) und aktiviere Vorabversionen für dieses Repository. Es ist noch keine stabile Veröffentlichung; sichere Home Assistant und wichtige Daten vor dem Test. Screenshots und Anleitungen können sich während der Beta ändern.
 
 ## Eine Verwaltung, drei Abläufe
 
