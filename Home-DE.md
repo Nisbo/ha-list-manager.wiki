@@ -6,7 +6,7 @@ Einkaufslisten, Haushaltsinventar und Aufgabenlisten direkt in Home Assistant.
 
 HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und Dashboard-Karten. Halte fest, was du einkaufen möchtest, was noch vorrätig ist und welche Aufgaben anstehen. Für jeden Bereich gibt es einen eigenen Ablauf.
 
-> **Beta 1.0.0b1:** Die erste öffentliche Beta steht zum Testen bereit. Folge der [HACS-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/tree/beta#install-with-hacs) und aktiviere Vorabversionen für dieses Repository. Es ist noch keine stabile Veröffentlichung; sichere Home Assistant und wichtige Daten vor dem Test. Screenshots und Anleitungen können sich während der Beta ändern.
+> **Beta:** HA List Manager steht vor der stabilen Version 1.0.0 zum Testen bereit. Folge der [HACS-Installationsanleitung](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Eine bestimmte Beta wählst du über die Versionsauswahl in HACS. Sichere Home Assistant und wichtige Daten vor dem Test. Mit einer Versionsnummer gekennzeichnete Funktionen gelten ab dieser Version; Screenshots und Anleitungen können sich während der Beta ändern.
 
 ## Eine Verwaltung, drei Abläufe
 
@@ -19,6 +19,8 @@ HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und 
 - **To-do:** Aufgaben, Kategorien, Labels, Termine und Wiederholungsintervalle verwalten. Aufgaben benötigen weder einen Produkteintrag noch einen Barcode.
 
 Die Verwaltung enthält außerdem Scannerkonfiguration, listenbezogene Skript-Anbindungen, Benachrichtigungen und Datensicherungen. Bring! lässt sich als externe Einkaufsliste anbinden.
+
+**Label-Gruppierung (ab 1.0.0b4):** Jede Listenkarte kann optional zwischen Kategorie- und Label-Abschnitten wechseln. Ein Eintrag erscheint unter mehreren Labels, während Menge, Erledigt-Status und Bearbeitungen gemeinsam bleiben. Siehe [Label-Anleitung](Labels-DE#nach-labels-gruppieren) und [durchgängiges Beispiel](Categories-and-Labels-Example-DE).
 
 **Entity-Verlauf:** Ein Langzeitarchiv für HA-Entitäten mit eigener Verlaufskarte, unabhängig von den drei Listenbereichen. Die Anleitungen zu [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE) beschreiben die Funktionen und ihre Grenzen.
 

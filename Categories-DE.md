@@ -82,7 +82,7 @@ Sie gilt nur für den aktuellen Einkaufsartikel, auch beim Bearbeiten eines bere
 
 ## Automatische Namensregeln
 
-Klicke auf den **Namen oder das Symbol** einer Kategorie, um ihre Detailseite zu öffnen. Der Stift öffnet stattdessen die Definition zur Bearbeitung. Unter **Automatische Zuordnungen** kannst du Regeln anlegen, bearbeiten oder löschen. **Mehrere Regeln bearbeiten** nimmt eine Regel pro Zeile entgegen; Regeln können auch beim Anlegen einer Kategorie angegeben werden.
+Klicke auf den **Namen oder das Symbol** einer Kategorie, um ihre Detailseite zu öffnen. Der Stift öffnet stattdessen die Definition zur Bearbeitung. Unter **Automatische Zuordnungen** kannst du Regeln anlegen, bearbeiten oder löschen. **Mehrere Regeln bearbeiten** nimmt eine Regel pro Zeile entgegen; Regeln können auch beim Anlegen einer Kategorie angegeben werden. Ab **1.0.0b4** verlangt das Löschen einer einzelnen Regel eine Bestätigung. Erst danach wird die Regel entfernt; vorhandene Einträge und Produkte bleiben erhalten.
 
 | Regel | Treffer |
 | --- | --- |
@@ -92,7 +92,7 @@ Klicke auf den **Namen oder das Symbol** einer Kategorie, um ihre Detailseite zu
 
 Der Abgleich ignoriert Groß-/Kleinschreibung und vereinheitlicht Leerzeichen. `*` ist ein Platzhalter, kein regulärer Ausdruck. Regeln sind optional; eine Kategorie nur mit Namen ist gültig.
 
-Bei einem neuen Eintrag ohne explizite Kategorie hat eine passende Produktvorgabe Vorrang vor dem automatischen Namensabgleich. Ohne beides bleibt der Eintrag ohne Kategorie. Regeln berücksichtigen die verfügbaren Geltungsbereiche und bevorzugen Diese Liste vor Listentyp vor Global. Innerhalb dieser Priorität gewinnen genaue beziehungsweise spezifischere Muster. Widersprüchliche, überlappende Muster verschiedener Kategorien im **gleichen Geltungsbereich** werden abgelehnt. Lies den Konflikthinweis, bevor du eine der Regeln änderst.
+Bei einem neuen Eintrag ohne explizite Kategorie hat eine passende Produktvorgabe Vorrang vor dem automatischen Namensabgleich. Ohne beides bleibt der Eintrag ohne Kategorie. Regeln berücksichtigen die verfügbaren Geltungsbereiche und bevorzugen Diese Liste vor Listentyp vor Global. Innerhalb dieser Priorität gewinnen genaue beziehungsweise spezifischere Muster. Direkt widersprüchliche Regeln verschiedener Kategorien im **gleichen Geltungsbereich**, etwa `Sauce` und `Sauce*`, werden abgelehnt. Unabhängige Enthält-Regeln wie `*Sauce*` und `*Erdbeeren*` können nebeneinander bestehen. Passt ein tatsächlicher Name zu mehreren zugelassenen Regeln, entscheiden die oben beschriebene Priorität und die Genauigkeit über seine Kategorie.
 
 Zum Beispiel kann `Milch*` einen neuen freien Einkaufsartikel unter Getränke einordnen. Ein verknüpftes Produkt mit der ausdrücklichen Vorgabe Kühlprodukte behält stattdessen diese Produktvorgabe. Das Speichern einer Regel verschiebt nicht von sich aus alle historischen Einträge in diese Kategorie.
 

@@ -91,6 +91,8 @@ Gleichnamige Definitionen werden in der Auswahl zusammengefasst; die spezifischs
 
 Nutze eine **Kategorie** für den Hauptabschnitt und **Labels** für weitere Eigenschaften. Milch kann zum Beispiel zur Kategorie **Getränke** gehören und zusätzlich die Labels **Frühstück** und **Bio** tragen.
 
+Ab **1.0.0b4** können alle drei Listenkarten ihre sichtbaren Abschnitte optional von Kategorien auf Labels umschalten. Milch erscheint dann unter Frühstück und Bio, behält aber ihre eine Kategorie und bleibt derselbe Eintrag. Änderungen an einer Darstellung aktualisieren denselben Datensatz. Die doppelte Anzeige verdoppelt weder Einkaufsmenge noch Inventarbestand. Siehe [Nach Labels gruppieren](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
+
 ## Produktvorgaben und Entscheidungen für einzelne Listen
 
 Die Kategorie eines Produkts kann vom jeweiligen Listenkontext abhängen. Ein Produkt muss nicht in jeder Einkaufs- oder Inventarliste in derselben Kategorie erscheinen.

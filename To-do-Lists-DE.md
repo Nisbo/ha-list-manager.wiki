@@ -46,6 +46,7 @@ Wähle in der Kartenauswahl die **HA-List-Manager-To-do-Karte** und die gewünsc
 | Kopf und Layout | Eigener Titel, Symbol und Symbolfarbe; normale/große Ansicht; einklappbare Darstellung. |
 | Aufgabenanzeige | Beschreibung und Labels, Schriftgröße, Trennlinien und Abstände. |
 | Kategorien | Reihenfolge, Zähler, Terminangaben und Warnsymbole. |
+| Label-Gruppierung (ab 1.0.0b4) | Optionaler Button zum Wechseln zwischen Kategorie- und Label-Abschnitten, mit im Browser gespeicherter Ansicht. |
 | Aufgabenreihenfolge und Erledigung | Termin, alphabetisch oder manuell; erledigte Aufgaben anzeigen, ausblenden oder ans Ende stellen. |
 | Suche und Filter | Eingabesuche, anfänglicher Datumsfilter und optionaler Filterbutton. |
 | Aktionen | Standardaktion und Verhalten bei kurzem Tippen oder langem Drücken. Siehe unten. |
@@ -54,6 +55,12 @@ Wähle in der Kartenauswahl die **HA-List-Manager-To-do-Karte** und die gewünsc
 | Optionale Ausgaben | Teilen und PDF. Ziele und Skripte werden im Backend konfiguriert. |
 
 **120 Minuten entsprechen zwei Stunden** Vorwarnzeit. Diese Optionen steuern die Anzeige in der Karte; sie planen nicht von selbst eine Handynachricht. Das Ausblenden einer Beschreibung oder eines Labels in einer Karte entfernt diese Daten nicht aus der Aufgabe.
+
+### Optionale Labelansicht
+
+Ab **1.0.0b4** findest du im Karteneditor **Allgemein → Umschaltbare Label-Gruppierung**. Wähle **Deaktiviert** (Standard), **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels**. Bei aktivierter Funktion erscheint ein Button in der Optionsleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
+
+Zum Beispiel kann **Rauchmelder prüfen** unter **Monatlich** und **Sicherheit** erscheinen und seine ursprüngliche Kategorie behalten. Erledigen, Bearbeiten, Terminänderungen und Löschen aktualisieren jede Darstellung derselben Aufgabe. Die Gesamtzahl verdoppelt sich nicht. Label-Abschnitte verwenden die Symbole und Farben der Labels; Aufgaben ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton folgt der aktiven Gruppierung. Kategorie- und Label-Abschnitte behalten getrennte gespeicherte Zustände. Siehe [Label-Gruppierung](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE). PDF und Listenbenachrichtigungen behalten ihre bisherige Ausgabe nach Kategorien.
 
 ## 3. Aufgaben anlegen und bearbeiten
 

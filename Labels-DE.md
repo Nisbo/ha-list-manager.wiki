@@ -6,6 +6,8 @@
 
 Labels beschreiben zusätzliche Eigenschaften. Ein Eintrag kann mehrere Labels tragen, etwa **Frühstück**, **Bio** und **Für Gäste**, und trotzdem in einer einzigen Kategorie bleiben.
 
+Die Tabelle zeigt die standardmäßige Kategorieansicht. Die optionale Label-Gruppierung wird weiter unten erklärt.
+
 | Kategorie | Labels | Ergebnis |
 | --- | --- | --- |
 | Getränke | Frühstück, Bio | Milch erscheint unter Getränke mit zwei Label-Markierungen. |
@@ -45,10 +47,51 @@ Produktlabels gehören zum wiederverwendbaren Produktdatensatz. Das Inventar zei
 
 Einkaufs- und To-do-Einträge haben eigene Label-Zuordnungen. Produktlabels können beim Anlegen eines verknüpften Einkaufsartikels als Vorgabe dienen. Das Bearbeiten der Labels dieses Einkaufsartikels ändert aber nicht das gemeinsame Produkt. Umgekehrt solltest du nicht davon ausgehen, dass eine spätere Änderung der Produktlabels rückwirkend alle vorhandenen Einkaufsartikel umschreibt.
 
+## Nach Labels gruppieren
+
+> Ab **1.0.0b4** verfügbar; ältere Betas enthalten diese Option nicht. Installiere dieses Release, sobald es verfügbar ist.
+
+Einkaufslisten-, Inventar- und To-do-Karte können zwischen Kategorieabschnitten und Label-Abschnitten wechseln. Die gespeicherte Kategorie bleibt dabei unverändert: Nur die Ansicht der Karte wechselt.
+
+Im nativen Home-Assistant-Karteneditor findest du **Umschaltbare Label-Gruppierung**:
+
+- Einkaufslisten- und To-do-Karte: **Allgemein**.
+- Inventarkarte: **Buttonleiste und Aktionen**.
+
+| Auswahl | Verhalten |
+| --- | --- |
+| **Deaktiviert** | Standard. Behält die bisherige Ansicht und blendet den zusätzlichen Button aus. |
+| **Aktiviert – zunächst Kategorien** | Ergänzt den Button und startet mit Kategorieabschnitten. |
+| **Aktiviert – zunächst Labels** | Ergänzt den Button und startet mit Label-Abschnitten. |
+
+Wechsle die Ansicht über den neuen Kategorie-/Label-Button in der Optionsleiste. Sein Tooltip beschreibt die nächste Aktion. Der Browser merkt sich die letzte Auswahl für die Karte; die Startansicht aus dem Editor gilt, solange noch keine Auswahl gespeichert ist. Diese Darstellungsvorgabe wird nicht im gemeinsamen Backend gespeichert.
+
+Die Label-Abschnitte verwenden Namen, Symbol und Farbe des jeweiligen Labels. **Ohne Label** steht bei Bedarf zuerst; danach folgen die benannten Labels in alphabetischer Reihenfolge. Der Auf-/Zuklappbutton arbeitet mit den gerade angezeigten Abschnitten; Kategorie- und Label-Aufklappzustände werden getrennt gespeichert.
+
+### Ein Eintrag, mehrere Ansichten
+
+Milch mit **Frühstück** und **Bio** erscheint in beiden Abschnitten. Das sind zwei Ansichten **desselben Eintrags**:
+
+| Aktion in einer Ansicht | Ergebnis |
+| --- | --- |
+| Anzahl erhöhen oder verringern | Alle Ansichten zeigen die neue Anzahl. |
+| Eintrag bearbeiten | Alle Ansichten zeigen die gespeicherten Änderungen. |
+| Einkaufsartikel oder To-do-Aufgabe erledigen | Der Erledigt-Status ändert sich überall. |
+| Eintrag löschen | Er verschwindet aus allen Label-Abschnitten. |
+| Ein zugewiesenes Label entfernen | Der Eintrag verlässt diesen Abschnitt und bleibt unter seinen anderen Labels erhalten. |
+
+Entfernst du das letzte Label, wechselt der Eintrag zu **Ohne Label**; er wird dadurch nicht gelöscht.
+
+Die Gesamtzahl der Karte zählt jeden ursprünglichen Eintrag einmal. Abschnittszähler zählen ihre jeweils angezeigten Einträge; ihre Summe kann deshalb höher als die Gesamtzahl sein. Dasselbe gilt für den Inventarbestand: Zwei Ansichten von Bestand 3 bedeuten weiterhin **3 Einheiten**, nicht 6.
+
+Eine Inventargruppe bleibt zusammen und erscheint unter den vereinigten Labels ihrer enthaltenen Produkte. Die Bestände ihrer Mitglieder und der gemeinsame Mindestbestand ändern sich dadurch nicht. Inventarlabels stammen aus dem gemeinsamen Produktdatensatz; Änderungen dieser Labels können deshalb auch die Ansichten anderer Inventarlisten betreffen.
+
+Die Umschaltung betrifft die Dashboardansicht. PDF-Exporte und zentral versendete Listen behalten ihre bisherige Gliederung nach Kategorien. Das vollständige Milch-Beispiel findest du unter [Kategorien und Labels: Durchgängiges Beispiel](Categories-and-Labels-Example-DE#3-denselben-eintrag-unter-zwei-labels-anzeigen).
+
 ## Kategorien und Labels sind verschieden
 
-- Eine **Kategorie** bestimmt den Hauptabschnitt: Wo soll dieser Eintrag erscheinen?
-- **Labels** ergänzen Eigenschaften: Was sollte ich noch über diesen Eintrag wissen?
+- Eine **Kategorie** bestimmt die Hauptzuordnung eines Eintrags und seinen Abschnitt in der Kategorieansicht.
+- **Labels** ergänzen Eigenschaften und ermöglichen auf Wunsch zusätzliche Abschnitte in der Labelansicht.
 - Ein neu eingegebener Kategoriename kann eine **dynamische Kategorie** bilden. Labels werden aus gespeicherten Definitionen ausgewählt; das Tippen in der Label-Suche erzeugt allein kein dynamisches Label.
 
 Für Einkaufsartikel gibt es zusätzlich die separate Option **Nur kaufen, wenn im Angebot**. Du musst kein Label anlegen, um diese Kaufbedingung zu verwenden.

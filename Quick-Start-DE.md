@@ -4,7 +4,7 @@
 
 [Startseite](Home-DE) · [Grundlagen](Concepts-DE)
 
-Diese Anleitung beginnt nach der Installation von **HA List Manager 1.0.0b1**, der ersten öffentlichen Beta. Nutze die [HACS-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/tree/beta#install-with-hacs), aktiviere Vorabversionen, lade die Beta herunter und starte Home Assistant neu. Füge danach **HA List Manager** unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** hinzu. Sichere wichtige Daten vor dem Test dieser Beta.
+Diese Anleitung beginnt nach der Installation von **HA List Manager**. Nutze die [HACS-Installationsanleitung](https://github.com/Nisbo/ha-list-manager#install-with-hacs), wähle im HACS-Downloaddialog die gewünschte verfügbare Beta und starte Home Assistant nach der Installation neu. Füge danach **HA List Manager** unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** hinzu. Sichere wichtige Daten vor dem Test einer Beta.
 
 Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach der Einrichtung können normale angemeldete HA-Benutzer alle drei Listenkarten bedienen. Für das Bearbeiten des Dashboards gelten weiterhin die Dashboard-Berechtigungen von Home Assistant. Siehe [Berechtigungen](Backend-Settings-DE).
 

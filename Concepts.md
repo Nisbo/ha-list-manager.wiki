@@ -91,6 +91,8 @@ Equal names are combined in the selection, with the most specific available defi
 
 Use a **category** for the main section and **labels** for additional properties. For example, milk can belong to **Drinks** and carry both **Breakfast** and **Organic** labels.
 
+From **1.0.0b4**, each of the three list cards can optionally switch its visible sections from categories to labels. Milk then appears under both Breakfast and Organic while retaining its one category and one entry identity. Changes to either representation update the same record; viewing it twice does not double the shopping quantity or inventory stock. See [Group by labels](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
+
 ## Product defaults and list-specific choices
 
 Product category defaults can depend on the relevant list context. A product does not have to appear in the same category in every shopping or inventory list.

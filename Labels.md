@@ -6,6 +6,8 @@
 
 Labels describe additional properties. An entry can have several labels, such as **Breakfast**, **Organic** and **For guests**, while remaining in one category.
 
+The table shows the default category view. Optional label grouping is explained below.
+
 | Category | Labels | Result |
 | --- | --- | --- |
 | Drinks | Breakfast, Organic | Milk appears in Drinks with two label badges. |
@@ -45,10 +47,51 @@ Product labels belong to the reusable product record. Inventory displays these p
 
 Shopping and to-do entries have their own label assignments. Product labels can supply defaults when creating a linked shopping entry, but editing that entry's labels does not edit the shared product. Conversely, do not assume a later product-label change retroactively rewrites every existing shopping entry.
 
+## Group by labels
+
+> Available from **1.0.0b4**; older betas do not have this option. Install that release once it is available.
+
+The shopping, inventory and to-do cards can switch between category sections and label sections. The saved category remains unchanged: only the card's view changes.
+
+In the native Home Assistant card editor, find **Switchable label grouping**:
+
+- Shopping and to-do cards: **General**.
+- Inventory card: **Toolbar and actions**.
+
+| Selection | Behavior |
+| --- | --- |
+| **Disabled** | Default. Keeps the existing view and hides the additional button. |
+| **Enabled – initially categories** | Adds the button and starts with category sections. |
+| **Enabled – initially labels** | Adds the button and starts with label sections. |
+
+Use the new category/label button in the card's toolbar to switch views. Its tooltip describes the next action. The browser remembers the last choice for the card; the editor's initial view applies until a choice has been saved. The shared backend does not store this display preference.
+
+Label sections use their label's name, icon and color. **Without label** appears first when needed, followed by the named labels in alphabetical order. The expand/collapse button operates on the current sections; category and label collapse states are kept separately.
+
+### One entry, several views
+
+Milk with **Breakfast** and **Organic** appears in both sections. These are two views of the **same entry**:
+
+| Action on either view | Result |
+| --- | --- |
+| Increase or decrease the quantity | Every view shows the new quantity. |
+| Edit the entry | Every view shows the saved changes. |
+| Complete a shopping item or to-do task | Its completed state changes everywhere. |
+| Delete the entry | It disappears from every label section. |
+| Remove one assigned label | It leaves that section and remains under its other labels. |
+
+Removing the last label moves the entry to **Without label**; it does not delete it.
+
+The card's total counts each original entry once. Section counters count what appears in their own section, so their sum can exceed the card's total. Inventory stock is shared in the same way: two views of stock 3 still mean **3 units**, not 6.
+
+An inventory group stays together and appears under the combined labels of its member products. Its members' stock and the group's minimum remain unchanged. Inventory labels come from the shared product record, so changing those labels can also affect its views in other inventory lists.
+
+This switch changes the dashboard view. PDF exports and centrally sent list messages keep their existing category-based organization. For the complete Milk example, see [Categories and Labels: Worked Example](Categories-and-Labels-Example#3-show-the-same-entry-under-two-labels).
+
 ## Categories and labels are different
 
-- Use a **category** for the main section: Where should this entry appear?
-- Use **labels** for properties: What else should I know about this entry?
+- Use a **category** for an entry's main classification and its section in the category view.
+- Use **labels** for additional properties and optional alternative sections in the label view.
 - A typed new category name can form a **dynamic category**. Labels are selected from saved definitions; typing into label search alone does not create a dynamic label.
 
 For shopping items, **Only buy on offer** is also available as a separate option. You do not need to create a label to use that purchase condition.

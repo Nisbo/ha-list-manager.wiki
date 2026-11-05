@@ -23,6 +23,15 @@ For an existing inventory in the original card, use the [simplified inventory im
 | Override the replenishment rule for one item or group | Admin only: edit that inventory item or group in the administration panel. |
 | Book everyday stock changes | Inventory dashboard card, including its plus/minus controls. |
 | Review and manually transfer shortages | Inventory card → three-dot Actions menu → Transfer shortage. |
+| Switch between category and label sections (from 1.0.0b4) | Card editor → Toolbar and actions → Switchable label grouping. |
+
+### Optional label view
+
+From **1.0.0b4**, set **Toolbar and actions → Switchable label grouping** in the card editor to **Enabled – initially categories** or **Enabled – initially labels**. The default **Disabled** keeps the existing display. An enabled setting adds a grouping button to the toolbar; the last selection is saved for this card in the current browser and overrides the initial view.
+
+Inventory uses the product labels available in this list. Milk with **Breakfast** and **Organic** can appear under both label headings, with the labels' icons and colors. Both rows share the same stock record: a booking, correction, edit or removal updates every representation. The overall item count and stock are not multiplied. Products without labels appear under **Without label**. Expand/collapse-all applies to the active grouping, with separate saved states for category and label sections.
+
+An inventory **group remains one unit**. In label view it appears under the combined labels of its member products; its shared stock, minimum and replenishment behavior remain unchanged. Product categories and the existing PDF output also remain unchanged. See [Label grouping](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
 
 ## 1. Add a product and its stock
 

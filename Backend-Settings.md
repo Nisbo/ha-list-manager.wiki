@@ -102,6 +102,6 @@ These are current summaries, not a time series or the separate [entity history a
 
 ## Development boundaries
 
-**1.0.0b1 is the first public beta**, not a stable release. The [README includes HACS installation](https://github.com/Nisbo/ha-list-manager/tree/beta#install-with-hacs); enable pre-release versions for this repository before downloading and keep a backup of important data. [Import from the original card](Data-Import) supports shopping, To-do and simplified inventory. Native HA automation actions and interactive offline export remain deferred; do not infer their availability from the existing WebSocket backend or script connection.
+**HA List Manager is currently in beta**, before the stable 1.0.0 release. The [README includes HACS installation](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Use the HACS download dialog to choose a specific available beta and keep a backup of important data. [Import from the original card](Data-Import) supports shopping, To-do and simplified inventory. Native HA automation actions and interactive offline export remain deferred; do not infer their availability from the existing WebSocket backend or script connection.
 
 The interface is available in English and German through native HA translations. Backend-generated script messages follow HA’s system language, independently of an individual user’s profile language. See [Home](Home) for the maintained feature overview.

@@ -23,6 +23,15 @@ Ein vorhandenes Inventar der ursprünglichen Karte kannst du über den [vereinfa
 | Nachbestellregel für einen Artikel oder eine Gruppe abweichend festlegen | Den Inventarartikel oder die Gruppe in der Admin-Verwaltung bearbeiten. |
 | Alltägliche Bestandsänderungen buchen | Inventarkarte einschließlich Plus-/Minus-Buttons. |
 | Fehlbestand prüfen und manuell übertragen | Inventarkarte → Drei-Punkte-Menü Aktionen → Fehlbestand übertragen. |
+| Zwischen Kategorie- und Label-Abschnitten wechseln (ab 1.0.0b4) | Karteneditor → Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung. |
+
+### Optionale Labelansicht
+
+Ab **1.0.0b4** kannst du im Karteneditor **Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung** auf **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels** stellen. Standard **Deaktiviert** erhält die bisherige Darstellung. Bei aktivierter Funktion erscheint ein Gruppierungsbutton in der Buttonleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
+
+Das Inventar verwendet die in dieser Liste verfügbaren Produktlabels. Milch mit **Frühstück** und **Bio** kann unter beiden Label-Überschriften erscheinen, jeweils mit Symbol und Farbe des Labels. Beide Zeilen teilen denselben Bestandsdatensatz: Eine Buchung, Korrektur, Bearbeitung oder Entfernung aktualisiert alle Darstellungen. Gesamtzahl und Bestand werden nicht vervielfacht. Produkte ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton wirkt auf die aktive Gruppierung; Kategorie- und Label-Abschnitte haben getrennte gespeicherte Zustände.
+
+Eine **Inventargruppe bleibt eine Einheit**. In der Labelansicht erscheint sie unter der vereinigten Label-Auswahl ihrer enthaltenen Produkte. Gemeinsamer Bestand, Mindestbestand und Nachbestellverhalten bleiben unverändert. Produktkategorien und die bisherige PDF-Ausgabe ändern sich ebenfalls nicht. Siehe [Label-Gruppierung](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
 
 ## 1. Produkt und Bestand hinzufügen
 

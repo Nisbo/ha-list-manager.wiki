@@ -115,6 +115,14 @@ Die Karte kann erledigte Einträge ausblenden oder ans Ende verschieben. Wie die
 
 Ordne einen Artikel einer Kategorie wie **Obst & Gemüse** zu. Labels wie **Frühstück** oder **Für Gäste** ergänzen Eigenschaften über Kategoriegrenzen hinweg.
 
+### Zwischen Kategorien und Label-Gruppen wechseln
+
+Ab **1.0.0b4** gibt es im Karteneditor **Allgemein → Umschaltbare Label-Gruppierung**. Standard ist **Deaktiviert**. Mit **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels** erscheint ein Gruppierungsbutton in der Optionsleiste. Die Startansicht gilt, bis für diese Karte im aktuellen Browser eine Auswahl gespeichert wurde.
+
+Der Button wechselt die angezeigten Abschnitte zwischen Kategorien und Labels. Ein Einkaufsartikel mit **Frühstück** und **Bio** erscheint unter beiden Labels, jeweils mit deren Symbol und Farbe. Beide Zeilen gehören zum selben Eintrag: Plus/Minus, Bearbeiten, Erledigen und Löschen aktualisieren alle Darstellungen. Die Gesamtzahl zählt jeden Artikel einmal; jede Gruppe hat einen eigenen Zähler. Artikel ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton wirkt auf die aktuelle Gruppierung; Kategorie- und Label-Abschnitte haben getrennte gespeicherte Zustände.
+
+Die gespeicherte Kategorie bleibt erhalten. PDF und Listenbenachrichtigungen behalten ihre bisherige Ausgabe nach Kategorien. Siehe [Label-Gruppierung](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
+
 Ein neu eingegebener Kategoriename kann eine **dynamische Kategorie dieser Liste** erzeugen. Er wird weder automatisch eine globale Definition noch eine gespeicherte Produktvorgabe. Siehe [Kategorien](Categories-DE).
 
 **Nur kaufen, wenn im Angebot** ist eine separate Checkbox. Sie zeigt die Kennzeichnung **Angebot** hinter dem Namen an und wird von unterstützten Listenbenachrichtigungen und PDF-Ausgaben übernommen. Sie funktioniert auch ohne Labels. Das ist ein Einkaufshinweis: HA List Manager prüft keine Ladenpreise und verhindert nicht, den Artikel trotzdem als gekauft zu markieren.

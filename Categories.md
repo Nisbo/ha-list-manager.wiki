@@ -82,7 +82,7 @@ This checkbox controls only the current shopping item, including when editing an
 
 ## Automatic name rules
 
-Click a category's **name or icon** to open its detail page. The pencil opens the definition editor instead. Under **Automatic assignments**, add, edit or remove rules. **Edit multiple rules** accepts one rule per line; rules can also be supplied when first creating a category.
+Click a category's **name or icon** to open its detail page. The pencil opens the definition editor instead. Under **Automatic assignments**, add, edit or remove rules. **Edit multiple rules** accepts one rule per line; rules can also be supplied when first creating a category. From **1.0.0b4**, deleting an individual rule asks for confirmation. The rule is removed only after confirmation; existing entries and products are retained.
 
 | Rule | Matches |
 | --- | --- |
@@ -92,7 +92,7 @@ Click a category's **name or icon** to open its detail page. The pencil opens th
 
 Matching ignores case and normalizes whitespace. `*` is a wildcard, not a regular expression. Rules are optional; a category with only a name is valid.
 
-For a new entry with no explicit category, an applicable product default takes precedence over automatic name matching. Without either, it remains uncategorized. Matching rules use the available scopes, preferring This list over List type over Global. Within that priority, exact/more specific patterns win. Conflicting overlapping patterns assigned to different categories in the **same scope** are rejected; read the conflict message before changing either rule.
+For a new entry with no explicit category, an applicable product default takes precedence over automatic name matching. Without either, it remains uncategorized. Matching rules use the available scopes, preferring This list over List type over Global. Within that priority, exact/more specific patterns win. Directly conflicting rules assigned to different categories in the **same scope**, such as `Sauce` and `Sauce*`, are rejected. Independent contains rules such as `*Sauce*` and `*Strawberries*` can coexist. If an actual name matches several accepted rules, the priority and specificity above determine its category.
 
 For example, `Milk*` can route a new free-text shopping entry to Drinks. A linked product explicitly defaulting to Chilled products keeps that product default instead. Saving a rule does not itself reorder all historical entries into that category.
 

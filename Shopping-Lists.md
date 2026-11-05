@@ -115,6 +115,14 @@ The card can hide completed items or move them to the end. Its search behavior f
 
 Put an entry in a category such as **Fruit & vegetables**. Add labels such as **Breakfast** or **For guests** for additional properties across categories.
 
+### Switch between category and label groups
+
+From **1.0.0b4**, the card editor offers **General → Switchable label grouping**. The default is **Disabled**. Choose **Enabled – initially categories** or **Enabled – initially labels** to add a grouping button to the options bar. The initial view applies until a choice is saved for this card in the current browser.
+
+The button switches the displayed sections between categories and labels. A shopping item with **Breakfast** and **Organic** appears under both labels, with its label icons and colors. Both rows refer to the same entry: plus/minus, edits, completion and deletion update every representation. The overall item count remains unique; each group has its own counter. Entries without labels appear under **Without label**. The expand/collapse-all button operates on the current grouping, with separate saved states for category and label sections.
+
+The saved category is unchanged. PDF and list notifications retain their existing category-based output. See [Label grouping](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
+
 Typing a new category name can create a **dynamic category in this list**. It does not automatically become a global definition or a saved product default. See [Categories](Categories#dynamic-categories).
 
 **Only buy on offer** is a separate checkbox. It adds the **Offer** badge next to the item name and is included in supported list notifications and PDF output. It works even if you do not use labels. It is a purchase hint: HA List Manager does not check shop prices or stop you ticking the item as bought.

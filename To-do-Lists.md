@@ -46,6 +46,7 @@ Choose the **HA List Manager To-do card** in the dashboard card picker and selec
 | Header and layout | Custom title, icon and icon color; normal/large view; collapsible display. |
 | Task display | Description and label visibility, font size, divider visibility and spacing. |
 | Categories | Order, counters, due-date hints and warning symbols. |
+| Label grouping (from 1.0.0b4) | Optional toolbar switch between category and label sections, with a browser-saved view. |
 | Task order and completion | Due date, alphabetical or manual order; show, hide or move completed tasks to the end. |
 | Search and filters | Input search, initial date filter and optional filter button. |
 | Actions | Default action and what a short click or long press does. See the action table below. |
@@ -54,6 +55,12 @@ Choose the **HA List Manager To-do card** in the dashboard card picker and selec
 | Optional outputs | Share and PDF buttons. Notification destinations and scripts are configured in the backend. |
 
 For example, **120 minutes means two hours** of advance warning. These settings control the card's visual indication; they do not by themselves schedule a phone notification. Hiding a description or label in one card does not remove it from the task.
+
+### Optional label view
+
+From **1.0.0b4**, open **General → Switchable label grouping** in the card editor. Choose **Disabled** (the default), **Enabled – initially categories** or **Enabled – initially labels**. An enabled setting adds a button to the options bar. Its last selection is saved for this card in the current browser and takes precedence over the initial view.
+
+For example, **Check smoke alarms** can appear under both **Monthly** and **Safety** while keeping its original category. Completing, editing, rescheduling or deleting it updates every representation of that same task. The overall task count does not double. Label sections use the labels' icons and colors, and tasks without labels appear under **Without label**. The expand/collapse-all button follows the active grouping; category and label sections keep separate saved states. See [Label grouping](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example). PDF and list notifications keep their existing category-based output.
 
 ## 3. Create and edit tasks
 
