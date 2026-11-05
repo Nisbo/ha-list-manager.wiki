@@ -49,7 +49,7 @@ Einkaufs- und To-do-Einträge haben eigene Label-Zuordnungen. Produktlabels kön
 
 ## Nach Labels gruppieren
 
-> Ab **1.0.0b4** verfügbar; ältere Betas enthalten diese Option nicht. Installiere dieses Release, sobald es verfügbar ist.
+> Ab **1.0.0b4** verfügbar; ältere Betas enthalten diese Option nicht. Wähle **1.0.0b4** oder eine neuere Beta in der HACS-Versionsauswahl.
 
 Einkaufslisten-, Inventar- und To-do-Karte können zwischen Kategorieabschnitten und Label-Abschnitten wechseln. Die gespeicherte Kategorie bleibt dabei unverändert: Nur die Ansicht der Karte wechselt.
 

@@ -49,7 +49,7 @@ Shopping and to-do entries have their own label assignments. Product labels can 
 
 ## Group by labels
 
-> Available from **1.0.0b4**; older betas do not have this option. Install that release once it is available.
+> Available from **1.0.0b4**; older betas do not have this option. Select **1.0.0b4** or a newer beta in the HACS version picker.
 
 The shopping, inventory and to-do cards can switch between category sections and label sections. The saved category remains unchanged: only the card's view changes.
 
