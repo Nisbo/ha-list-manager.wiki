@@ -10,7 +10,7 @@ The administration steps below require an **administrator**. Once the lists and 
 
 The screenshots use the **English interface** and neutral example data: **Groceries**, **Pantry** and **Household tasks**.
 
-If you already use the original shopping-list card, an administrator can [import its shopping, To-do or simplified inventory data](Data-Import) instead of starting with empty lists. An import without entries can copy just its categories and configured chips.
+If you already use the original shopping-list card, an administrator can [import its shopping, To-do or inventory data](Data-Import) instead of starting with empty lists. From **1.0.0b5**, inventory import can optionally copy the old EAN To-do database into the shared product database. Without list entries, categories and configured chips can be copied while the new list stays empty; the optional EAN catalog can still be imported.
 
 ## 1. Create your lists
 

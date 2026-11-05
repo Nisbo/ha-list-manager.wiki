@@ -50,7 +50,7 @@ Cards and administration use the same backend data. Adding a second card for Gro
 | [Entity History](Entity-History) | Track HA entities, import history and correct, hide or delete measurements. |
 | [Entity History Card](Entity-History-Card) | Configure up to five entities, point connections, reference lines, filters and the legend. |
 | [Backup and Restore](Backup-and-Restore) | Create, upload and download snapshots; understand restoration, safety copies and HA backups. |
-| [Import from the Original Card](Data-Import) | Copy shopping, To-do or simplified inventory data into new lists; understand categories, chips and import notes. |
+| [Import from the Original Card](Data-Import) | Copy shopping, To-do or inventory data into new lists, optionally import inventory EAN products, and review categories, chips and import notes. |
 | [Categories](Categories) | Choose scopes, resolve equal names and save dynamic categories permanently. |
 | [Labels](Labels) | Add properties to products and entries, with scope, icons and colors. |
 | [Worked example](Categories-and-Labels-Example) | Follow Milk through product defaults, inventory, shopping and a dynamic category. |

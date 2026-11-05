@@ -50,7 +50,7 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 | [Entity-Verlauf](Entity-History-DE) | HA-Entitäten aufzeichnen, Altdaten importieren und Messungen bearbeiten, ausblenden oder löschen. |
 | [Verlaufskarte](Entity-History-Card-DE) | Bis zu fünf Entitäten, Punktverbindungen, Referenzlinien, Filter und Legende konfigurieren. |
 | [Datensicherung](Backup-and-Restore-DE) | Sicherungen erstellen, hochladen und herunterladen; Wiederherstellung und HA-Backups verstehen. |
-| [Datenübernahme aus der alten Karte](Data-Import-DE) | Einkauf, To-do oder vereinfachtes Inventar in neue Listen kopieren; Kategorien, Chips und Importhinweise verstehen. |
+| [Datenübernahme aus der alten Karte](Data-Import-DE) | Einkauf, To-do oder Inventar in neue Listen kopieren, optional EAN-Produkte beim Inventar übernehmen und Kategorien, Chips und Importhinweise prüfen. |
 | [Kategorien](Categories-DE) | Geltungsbereiche, Priorität und dauerhaftes Speichern dynamischer Kategorien. |
 | [Labels](Labels-DE) | Zusätzliche Eigenschaften mit Geltungsbereich, Symbol und Farbe. |
 | [Durchgängiges Beispiel](Categories-and-Labels-Example-DE) | Milch von den Produktvorgaben über Inventar und Einkauf bis zur dynamischen Kategorie begleiten. |

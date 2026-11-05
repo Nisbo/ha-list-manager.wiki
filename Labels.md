@@ -68,6 +68,10 @@ Use the new category/label button in the card's toolbar to switch views. Its too
 
 Label sections use their label's name, icon and color. **Without label** appears first when needed, followed by the named labels in alphabetical order. The expand/collapse button operates on the current sections; category and label collapse states are kept separately.
 
+### Readable group colors
+
+From **1.0.0b5**, all three list cards automatically choose black or white text and icons for colored category and label headers. Light backgrounds such as white or yellow use a dark foreground; dark backgrounds use a light foreground. Dates, counters, warnings and chevrons remain readable too. The chosen background color, header sizes and spacing are preserved; no extra color setting is required.
+
 ### One entry, several views
 
 Milk with **Breakfast** and **Organic** appears in both sections. These are two views of the **same entry**:

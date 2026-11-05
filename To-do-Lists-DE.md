@@ -48,7 +48,7 @@ Wähle in der Kartenauswahl die **HA-List-Manager-To-do-Karte** und die gewünsc
 | Kategorien | Reihenfolge, Zähler, Terminangaben und Warnsymbole. |
 | Label-Gruppierung (ab 1.0.0b4) | Optionaler Button zum Wechseln zwischen Kategorie- und Label-Abschnitten, mit im Browser gespeicherter Ansicht. |
 | Aufgabenreihenfolge und Erledigung | Termin, alphabetisch oder manuell; erledigte Aufgaben anzeigen, ausblenden oder ans Ende stellen. |
-| Suche und Filter | Eingabesuche, anfänglicher Datumsfilter und optionaler Filterbutton. |
+| Suche und Filter | Eingabesuche, vorübergehendes Öffnen von Treffergruppen, anfänglicher Datumsfilter und optionaler Filterbutton. |
 | Aktionen | Standardaktion und Verhalten bei kurzem Tippen oder langem Drücken. Siehe unten. |
 | Vorlagen | Sichtbarkeit, Position, Filter, Gruppierung und Popupbutton im Eingabefeld. |
 | Terminwarnungen | Eigene Vorwarnzeiten für stündliche, tägliche, monatliche und nicht wiederholte Aufgaben, in Minuten. |
@@ -61,6 +61,18 @@ Wähle in der Kartenauswahl die **HA-List-Manager-To-do-Karte** und die gewünsc
 Ab **1.0.0b4** findest du im Karteneditor **Allgemein → Umschaltbare Label-Gruppierung**. Wähle **Deaktiviert** (Standard), **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels**. Bei aktivierter Funktion erscheint ein Button in der Optionsleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
 
 Zum Beispiel kann **Rauchmelder prüfen** unter **Monatlich** und **Sicherheit** erscheinen und seine ursprüngliche Kategorie behalten. Erledigen, Bearbeiten, Terminänderungen und Löschen aktualisieren jede Darstellung derselben Aufgabe. Die Gesamtzahl verdoppelt sich nicht. Label-Abschnitte verwenden die Symbole und Farben der Labels; Aufgaben ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton folgt der aktiven Gruppierung. Kategorie- und Label-Abschnitte behalten getrennte gespeicherte Zustände. Siehe [Label-Gruppierung](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE). PDF und Listenbenachrichtigungen behalten ihre bisherige Ausgabe nach Kategorien.
+
+Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
+
+### In zugeklappten Gruppen suchen
+
+Ab **1.0.0b5** ist **Allgemein → Gruppen bei Suche automatisch öffnen** im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Aufgaben beim Tippen filtern** die Listeneinträge filtert. Das Filtern von Vorlagen allein aktiviert sie nicht.
+
+Suchst du zum Beispiel nach **Rauchmelder**, öffnet sich der zuvor zugeklappte Abschnitt **Haushaltspflege**, wenn er einen Treffer enthält. Das funktioniert in der Kategorie- und Labelansicht. Beim Leeren des Eingabefelds per X-Button oder Tastatur gilt wieder der vorherige Zustand: Zuvor geschlossene Abschnitte schließen sich wieder, zuvor offene bleiben offen. Die Suche verändert den gespeicherten Browserzustand nicht. Während der vorübergehenden Öffnung bleiben Treffergruppen offen; der gemeinsame Zuklappbutton ist nicht verfügbar.
+
+Schalte **Gruppen bei Suche automatisch öffnen** aus, um Abschnitte auch bei der Suche in ihrem gespeicherten Zustand zu lassen. Der Listenfilter selbst bleibt dabei aktiviert.
+
+Der Aufgabenfilter ist in der To-do-Karte standardmäßig ausgeschaltet. Aktiviere **Aufgaben beim Tippen filtern**, wenn die Eingabe auch vorhandene Aufgaben filtern soll.
 
 ## 3. Aufgaben anlegen und bearbeiten
 

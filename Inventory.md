@@ -12,7 +12,7 @@ As an **administrator**, create an inventory under **Lists → Create list → I
 
 Normal signed-in users can operate the Inventory card, including products, stock corrections, groups, undo, manual shortage transfers and lock resets. The administration panel and list-wide replenishment configuration remain admin-only. See [Permissions](Backend-Settings#permissions).
 
-For an existing inventory in the original card, use the [simplified inventory import](Data-Import). It copies stock into new basic products without EANs; groups, minimum stock and replenishment must be configured afterwards.
+For an existing inventory in the original card, use [Import from the Original Card](Data-Import). From **1.0.0b5**, inventory import can optionally copy its old EAN To-do database into the shared product database and link the stock to matching products. Without that option, it creates basic products without EANs. Groups, minimum stock and replenishment must still be configured afterwards.
 
 ## Where to find things
 
@@ -24,6 +24,7 @@ For an existing inventory in the original card, use the [simplified inventory im
 | Book everyday stock changes | Inventory dashboard card, including its plus/minus controls. |
 | Review and manually transfer shortages | Inventory card → three-dot Actions menu → Transfer shortage. |
 | Switch between category and label sections (from 1.0.0b4) | Card editor → Toolbar and actions → Switchable label grouping. |
+| Temporarily open search results (from 1.0.0b5) | Card editor → Input and transactions → Automatically open groups while searching. Requires Filter items while typing. |
 
 ### Optional label view
 
@@ -32,6 +33,16 @@ From **1.0.0b4**, set **Toolbar and actions → Switchable label grouping** in t
 Inventory uses the product labels available in this list. Milk with **Breakfast** and **Organic** can appear under both label headings, with the labels' icons and colors. Both rows share the same stock record: a booking, correction, edit or removal updates every representation. The overall item count and stock are not multiplied. Products without labels appear under **Without label**. Expand/collapse-all applies to the active grouping, with separate saved states for category and label sections.
 
 An inventory **group remains one unit**. In label view it appears under the combined labels of its member products; its shared stock, minimum and replenishment behavior remain unchanged. Product categories and the existing PDF output also remain unchanged. See [Label grouping](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
+
+From **1.0.0b5**, colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
+
+### Search inside collapsed groups
+
+From **1.0.0b5**, **Input and transactions → Automatically open groups while searching** is enabled by default in the native card editor. It applies when **Filter items while typing** filters the list entries; product suggestions or chip filtering alone do not activate it.
+
+For example, searching for **Milk** opens a previously collapsed **Drinks** section when it contains a match. Category and label views both support this. Clearing the input, with the clear button or keyboard, restores the previous state: sections that were closed close again, while previously open sections stay open. The saved browser state is not changed by the search. During temporary opening, matching groups stay open and the collapse-all control is unavailable.
+
+Disable **Automatically open groups while searching** to keep sections in their saved state during a search. This does not disable the list filter itself.
 
 ## 1. Add a product and its stock
 

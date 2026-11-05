@@ -48,7 +48,7 @@ Choose the **HA List Manager To-do card** in the dashboard card picker and selec
 | Categories | Order, counters, due-date hints and warning symbols. |
 | Label grouping (from 1.0.0b4) | Optional toolbar switch between category and label sections, with a browser-saved view. |
 | Task order and completion | Due date, alphabetical or manual order; show, hide or move completed tasks to the end. |
-| Search and filters | Input search, initial date filter and optional filter button. |
+| Search and filters | Input search, temporary opening of matching groups, initial date filter and optional filter button. |
 | Actions | Default action and what a short click or long press does. See the action table below. |
 | Templates | Visibility, position, filtering, grouping and the input-field popup button. |
 | Due warnings | Separate advance-warning times for hourly, daily, monthly and non-repeating tasks, entered in minutes. |
@@ -61,6 +61,18 @@ For example, **120 minutes means two hours** of advance warning. These settings 
 From **1.0.0b4**, open **General → Switchable label grouping** in the card editor. Choose **Disabled** (the default), **Enabled – initially categories** or **Enabled – initially labels**. An enabled setting adds a button to the options bar. Its last selection is saved for this card in the current browser and takes precedence over the initial view.
 
 For example, **Check smoke alarms** can appear under both **Monthly** and **Safety** while keeping its original category. Completing, editing, rescheduling or deleting it updates every representation of that same task. The overall task count does not double. Label sections use the labels' icons and colors, and tasks without labels appear under **Without label**. The expand/collapse-all button follows the active grouping; category and label sections keep separate saved states. See [Label grouping](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example). PDF and list notifications keep their existing category-based output.
+
+From **1.0.0b5**, colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
+
+### Search inside collapsed groups
+
+From **1.0.0b5**, **General → Automatically open groups while searching** is enabled by default in the native card editor. It applies when **Filter tasks while typing** filters the list entries; template filtering alone does not activate it.
+
+For example, searching for **smoke alarms** opens a previously collapsed **Home maintenance** section when it contains a match. Category and label views both support this. Clearing the input, with the clear button or keyboard, restores the previous state: sections that were closed close again, while previously open sections stay open. The saved browser state is not changed by the search. During temporary opening, matching groups stay open and the collapse-all control is unavailable.
+
+Disable **Automatically open groups while searching** to keep sections in their saved state during a search. This does not disable the list filter itself.
+
+Task filtering is off by default on the To-do card. Enable **Filter tasks while typing** if the input should also filter existing tasks.
 
 ## 3. Create and edit tasks
 

@@ -44,7 +44,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
 | Settings | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
-| Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or simplified inventory into new lists. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
+| Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or inventory into new lists, optionally including inventory EAN products. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |
 
 ## Central settings
@@ -102,6 +102,6 @@ These are current summaries, not a time series or the separate [entity history a
 
 ## Development boundaries
 
-**HA List Manager is currently in beta**, before the stable 1.0.0 release. The [README includes HACS installation](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Use the HACS download dialog to choose a specific available beta and keep a backup of important data. [Import from the original card](Data-Import) supports shopping, To-do and simplified inventory. Native HA automation actions and interactive offline export remain deferred; do not infer their availability from the existing WebSocket backend or script connection.
+**HA List Manager is currently in beta**, before the stable 1.0.0 release. The [README includes HACS installation](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Use the HACS download dialog to choose a specific available beta and keep a backup of important data. [Import from the original card](Data-Import) supports shopping, To-do and inventory; from **1.0.0b5**, inventory import can optionally include the old EAN product database. Native HA automation actions and interactive offline export remain deferred; do not infer their availability from the existing WebSocket backend or script connection.
 
 The interface is available in English and German through native HA translations. Backend-generated script messages follow HA’s system language, independently of an individual user’s profile language. See [Home](Home) for the maintained feature overview.

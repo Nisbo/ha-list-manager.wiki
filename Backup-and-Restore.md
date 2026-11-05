@@ -6,7 +6,7 @@
 
 Use **HA List Manager → Backup → Backups** in the administration panel to keep snapshots of HA List Manager's database. Backup management requires a Home Assistant administrator.
 
-The separate **Import old card** tab [copies shopping, To-do or simplified inventory data into new lists](Data-Import). This differs from restoring a snapshot, which replaces the whole database.
+The separate **Import old card** tab [copies shopping, To-do or inventory data into new lists](Data-Import). From **1.0.0b5**, inventory import can optionally include the old EAN product database. This differs from restoring a snapshot, which replaces the whole database.
 
 **Create, upload and restore are separate actions.** Creating or uploading a backup does not replace the active data. A restore replaces the whole local database only after a separate confirmation.
 

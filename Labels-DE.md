@@ -68,6 +68,10 @@ Wechsle die Ansicht über den neuen Kategorie-/Label-Button in der Optionsleiste
 
 Die Label-Abschnitte verwenden Namen, Symbol und Farbe des jeweiligen Labels. **Ohne Label** steht bei Bedarf zuerst; danach folgen die benannten Labels in alphabetischer Reihenfolge. Der Auf-/Zuklappbutton arbeitet mit den gerade angezeigten Abschnitten; Kategorie- und Label-Aufklappzustände werden getrennt gespeichert.
 
+### Lesbare Gruppenfarben
+
+Ab **1.0.0b5** wählen alle drei Listenkarten für farbige Kategorie- und Labelköpfe automatisch schwarze oder weiße Schrift und Symbole. Helle Hintergründe wie Weiß oder Gelb erhalten einen dunklen Vordergrund, dunkle Hintergründe einen hellen. Auch Datum, Zähler, Warnung und Aufklapppfeil bleiben lesbar. Gewählte Hintergrundfarbe, Größen und Abstände bleiben erhalten; eine zusätzliche Farbeinstellung ist nicht nötig.
+
 ### Ein Eintrag, mehrere Ansichten
 
 Milch mit **Frühstück** und **Bio** erscheint in beiden Abschnitten. Das sind zwei Ansichten **desselben Eintrags**:

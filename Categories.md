@@ -45,6 +45,12 @@ Type in the category field to search. The button inside the field opens the choi
 
 Selecting a saved category uses that definition. Entering a new name where free-text categories are supported creates a dynamic category in that list. The product-default workflow is more restrictive, as explained below.
 
+## Header colors and search results
+
+From **1.0.0b5**, the shopping, inventory and To-do cards choose a readable black or white foreground for colored category and label headers. A white category stays white, with dark text and icons. This includes dates, counters, warnings and chevrons and does not change the saved color or layout.
+
+The card option **Automatically open groups while searching** is enabled by default. If typing filters list entries, matching sections open temporarily; clearing the search restores their previous open/closed state. See the search instructions for [Shopping](Shopping-Lists#search-inside-collapsed-groups), [Inventory](Inventory#search-inside-collapsed-groups) or [To-do](To-do-Lists#search-inside-collapsed-groups).
+
 ## Dynamic categories
 
 A dynamic category is a name stored on entries, without a saved category definition. For example, enter **Weekend barbecue** on a shopping item to group it for that occasion.

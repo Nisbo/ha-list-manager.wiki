@@ -10,7 +10,7 @@ Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach
 
 Die Screenshots zeigen die **deutsche Oberfläche** mit neutralen Beispieldaten: **Einkauf**, **Vorrat** und **Aufgaben**.
 
-Wenn du bereits die ursprüngliche Einkaufslistenkarte nutzt, kann ein Administrator [Einkauf, To-do oder vereinfachtes Inventar übernehmen](Data-Import-DE), statt mit leeren Listen zu beginnen. Ohne Einträge lassen sich nur Kategorien und konfigurierte Chips kopieren.
+Wenn du bereits die ursprüngliche Einkaufslistenkarte nutzt, kann ein Administrator [Einkauf, To-do oder Inventar übernehmen](Data-Import-DE), statt mit leeren Listen zu beginnen. Ab **1.0.0b5** lässt sich beim Inventar optional die alte EAN-To-do-Datenbank in die zentrale Produktdatenbank kopieren. Ohne Listeneinträge werden Kategorien und konfigurierte Chips kopiert, während die neue Liste leer bleibt. Der optionale EAN-Katalog kann trotzdem übernommen werden.
 
 ## 1. Listen anlegen
 

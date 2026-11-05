@@ -8,7 +8,9 @@ Use **HA List Manager → Backup → Import old card** to copy data from `custom
 
 The old card YAML supplies categories, configured chips and supported display settings. A selected **source to-do entity** supplies the actual entries. The source is read only: importing neither deletes its entries nor turns it into a HA List Manager list. There is no ongoing synchronization afterwards.
 
-You can also import **without entries**. That creates empty lists with the categories and configured chips from the YAML; no source entity is required or read.
+You can also import **without list entries**. That creates empty lists with the categories and configured chips from the YAML; the stock/task source is not required or read. An optionally selected EAN database can still be imported separately into the central product database.
+
+> The optional EAN-database import is available from **1.0.0b5**. Earlier betas support only the basic inventory import without EAN data.
 
 The screenshots show complete import sections in English, with neutral examples and without the Home Assistant sidebar or account name.
 
@@ -18,12 +20,13 @@ The screenshots show complete import sections in English, with neutral examples 
 | --- | --- | --- |
 | Shopping list | Names, quantities, completion states, descriptions, categories and the old “offer only” marking where present. | No products are created or automatically linked. |
 | To-do list | Tasks, completion states, descriptions, categories, due dates and supported repeat intervals. | No products are created. Tasks remain tasks. |
-| Inventory (simple) | Names, stock including zero, categories and hidden states. Same-name entries in the same category are combined. | Creates new basic products without EANs. Existing products are not reused or edited automatically. |
-| Any supported type, without entries | Empty list with YAML categories, assignment rules, configured chips and supported card settings. | No products or stock records are created. |
+| Inventory, without EAN import | Names, stock including zero, categories and hidden states. Same-name entries in the same category are combined. | Creates new basic products without EANs. Existing products are not reused or edited automatically. |
+| Inventory, with EAN import | Stock is linked by an explicit EAN or a unique matching name. Ambiguous matches require a choice in the preview. | Copies the selected old EAN catalog into the shared product database; existing EAN products are reused without overwriting their details. |
+| Any supported type, without list entries | Empty list with YAML categories, assignment rules, configured chips and supported card settings. | No stock records are created. An inventory import can still copy an explicitly selected EAN catalog. |
 
 Configured shopping/inventory chips become list-specific quick entries. To-do chips become task templates, retaining supported category and repeat information. Browser-only chips are excluded. The notes identify chip metadata that cannot be carried across.
 
-The simplified inventory import deliberately leaves out **EAN databases and EAN assignments, variant groups, minimum stock and replenishment rules**. It does not fetch Open Food Facts data. Free-form inventory descriptions are not copied. Old transfer queues and their rules are excluded for every import type.
+EAN data is optional: the basic inventory import remains available when **Import EAN database** is off. **Variant groups, minimum stock and replenishment rules** are not restored in either mode. Free-form inventory descriptions, browser chips, local EAN files and old transfer queues are excluded. Importing does not fetch Open Food Facts data.
 
 ## 2. Supply the old card configuration
 
@@ -64,19 +67,31 @@ With **Include entries from to-do lists**, choose the source entity for each car
 
 ![Complete English source selection with import mode, target type, source entity and new list name](images/en/import-sources.png)
 
-A card with `mode: todo` remains To-do. A card with `mode: inventory` is recognized as **Inventory (simple)**. A shopping card, including one without a `mode`, offers **Import as list type**: Shopping list or Inventory (simple).
+A card with `mode: todo` remains To-do. A card with `mode: inventory` is recognized as **Inventory**. A shopping card, including one without a `mode`, offers **Import as list type**: Shopping list or Inventory. The optional EAN controls appear only when Inventory is selected.
 
-For example, an old freezer card may have been used as stock without actually declaring inventory mode. Select Inventory (simple) explicitly if its quantities should become stock. Otherwise it is imported as a shopping list. The importer does not guess from its title.
+For example, an old freezer card may have been used as stock without actually declaring inventory mode. Select Inventory explicitly if its quantities should become stock. Otherwise it is imported as a shopping list. The importer does not guess from its title.
 
 Several cards using the same original source are combined into **one new list**. Give them the same new name and target type. Separate source lists become separate new lists. Existing HA List Manager lists are not merged with or replaced; new names must be unique.
 
+### Optional EAN database
+
+For an inventory target, enable **Import EAN database** and choose the **Previous EAN To-do database**. The normal Home Assistant entity selector lists available To-do entities. If the YAML contains `ean_database_entity`, that source is preselected; the import option itself stays **off until you enable it**. Choose the dedicated old EAN database, not the inventory list or transfer queue.
+
+![Complete English inventory source section with the optional EAN database enabled and its source selected](images/en/legacy-ean-import-source.png)
+
+The importer copies EAN, own/original product name, brand, package quantity and image URL from the saved product records. It imports **the whole selected catalog**, including products with no current stock. Those products become available under [Products](Products) and in shopping-list searches; they do not receive invented inventory records.
+
+Products are reused by **identical EAN**, not merely by name. Existing product names, brands, package quantities and other details remain unchanged. The product preview shows the existing details that will actually be used. Products without a matching existing EAN are created once in the central catalog.
+
+Category names from the EAN catalog become saved definitions and product defaults for **this imported inventory list**. They do not create global defaults or alter categories in existing lists. The product itself remains shared by all lists.
+
 ### Without entries
 
-Choose **Without entries – categories and chips only** to skip source reading. The source selector is hidden and even an old source entity that no longer exists is unnecessary. Keep the desired target type and new list name.
+Choose **Without list entries** to skip reading the stock/task source. Its selector is hidden and even an old source entity that no longer exists is unnecessary. Keep the desired target type and new list name.
 
 ![Complete English source confirmation with Without entries selected and no source selector](images/en/import-empty.png)
 
-This option creates no list entries, products or inventory stock. Categories and configured chips still come across. Cards referring to the same original entity still share a target; cards without an original entity receive separate targets.
+This option creates no list entries or inventory stock. Categories and configured chips still come across. If **Import EAN database** is enabled for an inventory target, that separate source is still read and its products are imported into the central database. Cards referring to the same original entity still share a target; cards without an original entity receive separate targets.
 
 ## 4. Understand categories, colors and assignment rules
 
@@ -93,7 +108,7 @@ A category's old `items` become **name assignment rules**. For example:
 
 This places matching entries under Drinks and lets the new list assign that category to matching future additions. It **does not create Milk or Water products or entries**. An explicit category encoded on a source entry takes precedence over the name rule during import. Unsupported wildcard rules are reported rather than silently converted to a different matching rule.
 
-A source entry can also have a category name that is absent from the YAML. That name remains a **dynamic category**, rather than becoming a saved definition or a product default. See [Categories](Categories#dynamic-categories).
+A source entry can also have a category name absent from both the YAML and any selected EAN catalog. That name remains a **dynamic category**, rather than becoming a saved definition or a product default. EAN-catalog categories have the separate list-specific behavior described above. See [Categories](Categories#dynamic-categories).
 
 New imported lists initially use their own imported definitions. Global and list-type categories, labels and chips are initially disabled for those lists so unrelated definitions do not change the result. Enable the desired scopes later in the list's backend settings.
 
@@ -103,7 +118,7 @@ Choose **Preview import** and inspect each new list. Expand Categories, Chips & 
 
 ![Complete English import preview with inventory counts, categories, chips, entries and confirmation controls](images/en/import-preview.png)
 
-### Inventory example: two variants become one stock
+### Basic inventory example: EAN import off
 
 | Old entries | New inventory |
 | --- | --- |
@@ -115,6 +130,25 @@ Name comparison ignores case and repeated spaces. Category must match too. Exist
 
 The old card used the to-do **completed** state to hide inventory entries. If all combined variants were hidden, the result stays hidden. If visible and hidden variants are combined, the result is **visible**, includes all their stock and shows a review note. Zero stock is retained in either case.
 
+### Inventory with EAN data
+
+The preview separates the new inventory list from the **Central product database** section. The latter shows how many EAN products are new or already present. It displays at most 20 product examples, while the complete selected catalog is imported.
+
+![Complete English EAN preview with inventory product selection and central product counts](images/en/legacy-ean-import-preview.png)
+
+Stock is linked in this order:
+
+1. An EAN stored on an old inventory variant identifies the product directly.
+2. Otherwise, one unambiguous matching product name can identify it. Name matching normalizes case and whitespace.
+3. If the same name belongs to several EANs, choose the intended product under **Assign inventory products**, or choose **Keep as generic product (without EAN)**. Then use **Check EAN assignments** to generate a new preview.
+
+For example, two old Milk entries explicitly assigned to different EANs keep their own stock records. Entries assigned to the same EAN are combined into one stock record. A generic Milk entry with stock 3 and two possible EANs is **not** copied with stock 3 onto both products: select which product owns the stock, or keep one generic record. No quantity is guessed or distributed automatically.
+
+Unresolved choices block import. At most **20 ambiguous entries** are presented at once, with unresolved ones first. For a larger import, resolve the visible entries and check again to reach the next batch. Earlier selections are retained. An invalid catalog record is reported with its source, entry and field; correct it before trying again.
+
+Minimum stocks, variant groups and automatic replenishment settings still need to be configured in the new backend after import.
+
+
 ## 6. Read the grouped import notes
 
 The notes explain **why** an option is changed or omitted and what to do next. Open only the relevant groups. Related options share one explanation, followed by the readable card name and affected setting names. The number counts notes/settings, not necessarily separate errors or lost entries.
@@ -125,11 +159,11 @@ The notes explain **why** an option is changed or omitted and what to do next. O
 | --- | --- |
 | Review required | Check a conflict or incomplete input, such as mixed visible/hidden inventory variants or a missing referenced file. |
 | Credentials discarded | Old tokens are deliberately not retained. The integration uses the signed-in HA session. |
-| Simplified inventory import | Explains new products without EANs, combined stock and deliberately excluded inventory data. |
+| Inventory import | Explains basic or EAN-linked products, combined stock and deliberately excluded inventory settings. |
 | Configure in the backend | Notifications, scanner targets and per-list scripts use central settings. Import does not create or enable those connections. |
 | Review appearance in the card editor | The new layout uses its own controls; old pixel sizes, HTML subtitles and similar options are not transferred directly. |
 | Adjusted automatically | A compatible value is converted, for example chip position `auto_panel` becomes `auto`. |
-| Intentionally excluded | Data or features outside this import, such as EAN sources, browser chips and transfer queues. |
+| Intentionally excluded | Data or features outside the chosen import, such as browser chips, local EAN files and transfer queues. An old EAN To-do source is read only when explicitly selected for inventory. |
 | No automatic mapping yet | The importer cannot yet translate this setting. The new default applies; it does **not** automatically mean the feature is missing. |
 
 For example, PDF export exists in the new cards, but its old option name is not mapped automatically. Configure it in the new card editor. The former interactive HTML/offline export is currently absent from the new cards, so its note explains a different limitation. “Not imported” therefore does not mean the same thing for every old option.
@@ -137,7 +171,7 @@ For example, PDF export exists in the new cards, but its old option name is not 
 ## 7. Create the new lists and add their cards
 
 1. Check the preview and notes.
-2. Tick **Create the listed new lists and import their data**.
+2. Tick the confirmation to create the listed lists and import their data, including any selected EAN products.
 3. Choose **Create lists and import** and wait for **Import complete**.
 4. Use **Open list** to inspect the result in the backend.
 5. Choose **Copy YAML** and add the generated card configuration to your dashboard. It contains the new card type and list reference; internal IDs do not need to be entered manually.
@@ -154,7 +188,7 @@ Supported display options are included in the generated card YAML; review the ne
 
 The prepared configuration and preview expire after **20 minutes**. A Home Assistant restart or a browser reload also requires reading the YAML again. This only discards the unfinished preparation; it does not remove a completed import or its backup.
 
-If the source entries change between preview and import, apply is rejected. Generate a fresh preview and check it again. If an apply request is retried with the **same still-valid preview**, an already completed import is returned rather than creating duplicate lists. Starting a completely new import is separate and can create another copy under a different name.
+If the stock/task entries or selected EAN catalog change between preview and import, apply is rejected. Both sources are checked again before the backup and database write. Generate a fresh preview and check it again. If an apply request is retried with the **same still-valid preview**, an already completed import is returned rather than creating duplicate lists. Starting a completely new import is separate and can create another copy under a different name.
 
 A validation or source-read error is not a partial import. Correct the reported problem and preview again. Limits include **20 cards**, **256 KiB of YAML**, **256 KiB per additional file** and **20,000 source entries in total**. The actual full counts are checked, not just the visible preview sample.
 

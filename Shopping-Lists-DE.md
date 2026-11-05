@@ -100,6 +100,16 @@ Das lokale Einkaufsformular enthält **Name**, **Nur kaufen, wenn im Angebot**, 
 
 Öffne die gespeicherte Kategorieauswahl über Suche oder Feldbutton. Eine dynamische Kategorie ist ein Name nur für diese Liste. **Dauerhaft speichern** ist eine getrennte Admin-Aktion, wenn sie wiederverwendbar werden soll. Ein Eintrag hat eine wirksame Kategorie und kann mehrere Labels tragen.
 
+Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
+
+### In zugeklappten Gruppen suchen
+
+Ab **1.0.0b5** ist **Allgemein → Gruppen bei Suche automatisch öffnen** im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Artikel beim Tippen filtern** die Listeneinträge filtert. Produktvorschläge oder das Filtern von Chips allein aktivieren sie nicht.
+
+Suchst du zum Beispiel nach **Milch**, öffnet sich der zuvor zugeklappte Abschnitt **Getränke**, wenn er einen Treffer enthält. Das funktioniert in der Kategorie- und Labelansicht. Beim Leeren des Eingabefelds per X-Button oder Tastatur gilt wieder der vorherige Zustand: Zuvor geschlossene Abschnitte schließen sich wieder, zuvor offene bleiben offen. Die Suche verändert den gespeicherten Browserzustand nicht. Während der vorübergehenden Öffnung bleiben Treffergruppen offen; der gemeinsame Zuklappbutton ist nicht verfügbar.
+
+Schalte **Gruppen bei Suche automatisch öffnen** aus, um Abschnitte auch bei der Suche in ihrem gespeicherten Zustand zu lassen. Der Listenfilter selbst bleibt dabei aktiviert.
+
 ## 4. Einkäufe erledigen, Mengen ändern und Einträge entfernen
 
 - Markiere den Artikel nach dem Einkauf über seine Checkbox. Erledigen ist nicht dasselbe wie Löschen und lässt sich durch Wiederöffnen umkehren.

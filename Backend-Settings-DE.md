@@ -44,7 +44,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
 | Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
-| Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder vereinfachtes Inventar in neue Listen kopieren. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
+| Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder Inventar in neue Listen kopieren, beim Inventar optional mit EAN-Produkten. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
 
 ## Zentrale Einstellungen
@@ -102,6 +102,6 @@ Das sind aktuelle Zusammenfassungen und keine Zeitreihe oder das separate [Entit
 
 ## Grenzen des Entwicklungsstands
 
-**HA List Manager befindet sich aktuell in der Beta-Phase**, vor der stabilen Version 1.0.0. Die [README beschreibt die HACS-Installation](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Eine bestimmte verfügbare Beta wählst du im HACS-Downloaddialog. Bewahre eine Sicherung wichtiger Daten auf. Die [Datenübernahme aus der ursprünglichen Karte](Data-Import-DE) unterstützt Einkauf, To-do und vereinfachtes Inventar. Native HA-Aktionen für Automationen und interaktiver Offline-Export bleiben zurückgestellt; ihre Verfügbarkeit lässt sich nicht aus der vorhandenen WebSocket-Schnittstelle oder Skript-Anbindung ableiten.
+**HA List Manager befindet sich aktuell in der Beta-Phase**, vor der stabilen Version 1.0.0. Die [README beschreibt die HACS-Installation](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Eine bestimmte verfügbare Beta wählst du im HACS-Downloaddialog. Bewahre eine Sicherung wichtiger Daten auf. Die [Datenübernahme aus der ursprünglichen Karte](Data-Import-DE) unterstützt Einkauf, To-do und Inventar. Ab **1.0.0b5** kann beim Inventar optional die alte EAN-Produktdatenbank übernommen werden. Native HA-Aktionen für Automationen und interaktiver Offline-Export bleiben zurückgestellt; ihre Verfügbarkeit lässt sich nicht aus der vorhandenen WebSocket-Schnittstelle oder Skript-Anbindung ableiten.
 
 Die Oberfläche nutzt native HA-Übersetzungen für Deutsch und Englisch. Vom Backend erzeugte Skriptmeldungen folgen der HA-Systemsprache, unabhängig von der Profilsprache eines einzelnen Benutzers. Die [Startseite](Home-DE) enthält die aktuelle Funktionsübersicht.

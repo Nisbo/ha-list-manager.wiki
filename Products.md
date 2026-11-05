@@ -35,6 +35,14 @@ You can start in any of these places:
 
 Search by name, brand or EAN before creating another product. Products with the same name can represent different brands or package sizes; review those details before selecting one. The shopping-card workflow offers matching existing products so you can link one instead of creating a duplicate.
 
+## Import an old EAN database
+
+From **1.0.0b5**, an administrator can enable **Import EAN database** while [importing an old card as inventory](Data-Import#optional-ean-database). Select the old dedicated EAN To-do entity; a configured `ean_database_entity` prefills the selector but does not enable the option automatically.
+
+The whole selected catalog is copied into this shared Products area, including products without inventory stock. The same products can then be selected by name or EAN in shopping lists. An identical EAN reuses the existing product without overwriting its current details; a matching name alone does not merge product records. Imported category defaults belong to the new inventory list, not the global scope.
+
+Inventories link their stock to an explicit EAN or an unambiguous name match. For ambiguous names, choose a product or keep a generic record in the preview and check the assignments again. No stock is copied to every possible product. You can also import the catalog with **Without list entries**, creating products without stock records. See [Data Import](Data-Import) for the complete preview and confirmation steps.
+
 ## Product details
 
 | Field | Purpose |

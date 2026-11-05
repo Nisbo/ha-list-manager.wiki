@@ -35,6 +35,14 @@ Du kannst an folgenden Stellen beginnen:
 
 Suche vor dem Anlegen eines weiteren Produkts nach Name, Marke oder EAN. Gleichnamige Produkte können unterschiedliche Marken oder Packungsgrößen darstellen. Prüfe diese Angaben vor der Auswahl. Der Ablauf in der Einkaufskarte bietet passende vorhandene Produkte an, damit du einen Datensatz verknüpfen kannst, anstatt eine Dublette anzulegen.
 
+## Eine alte EAN-Datenbank übernehmen
+
+Ab **1.0.0b5** kann ein Administrator beim [Import einer alten Karte als Inventar](Data-Import-DE#optionale-ean-datenbank) **EAN-Datenbank übernehmen** aktivieren. Wähle die bisherige eigene EAN-To-do-Entität. Ein konfiguriertes `ean_database_entity` schlägt die Quelle vor, schaltet die Übernahme aber nicht automatisch ein.
+
+Der gesamte ausgewählte Katalog landet zentral unter Produkte, auch Produkte ohne Inventarbestand. Dieselben Produkte lassen sich anschließend über Name oder EAN in Einkaufslisten auswählen. Eine identische EAN verwendet das vorhandene Produkt unverändert weiter. Ein gleicher Name allein führt keine Produktdatensätze zusammen. Übernommene Kategorievorgaben gehören zur neuen Inventarliste und nicht zum globalen Bereich.
+
+Inventare verknüpfen ihren Bestand über eine ausdrückliche EAN oder einen eindeutig passenden Namen. Wähle bei mehrdeutigen Namen in der Vorschau ein Produkt oder behalte einen einfachen Datensatz und prüfe die Zuordnungen erneut. Bestände werden nicht auf alle möglichen Produkte kopiert. Auch mit **Ohne Listeneinträge** lässt sich der Katalog übernehmen: Es entstehen Produkte ohne Bestandsdatensätze. Den vollständigen Ablauf mit Vorschau und Bestätigung erklärt die [Datenübernahme](Data-Import-DE).
+
 ## Produktangaben
 
 | Feld | Zweck |

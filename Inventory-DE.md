@@ -12,7 +12,7 @@ Lege als **Administrator** unter **Listen → Liste anlegen → Inventarliste** 
 
 Normale angemeldete Benutzer können die Inventarkarte einschließlich Produkten, Bestandskorrekturen, Gruppen, Rückgängig, manueller Fehlbestandsübertragung und Sperrreset bedienen. Die Backend-Verwaltung und die listenweite Nachbestellkonfiguration bleiben Admins vorbehalten. Siehe [Berechtigungen](Backend-Settings-DE).
 
-Ein vorhandenes Inventar der ursprünglichen Karte kannst du über den [vereinfachten Inventarimport](Data-Import-DE) übernehmen. Er kopiert Bestände in neue einfache Produkte ohne EAN. Gruppen, Mindestbestände und Nachbestellung richtest du anschließend ein.
+Ein vorhandenes Inventar der ursprünglichen Karte kannst du per [Datenübernahme](Data-Import-DE) übernehmen. Ab **1.0.0b5** lässt sich dabei optional die alte EAN-To-do-Datenbank in die zentrale Produktdatenbank kopieren und mit passenden Inventarbeständen verknüpfen. Ohne diese Option werden einfache Produkte ohne EAN angelegt. Gruppen, Mindestbestände und Nachbestellung richtest du weiterhin anschließend ein.
 
 ## Wo finde ich was?
 
@@ -24,6 +24,7 @@ Ein vorhandenes Inventar der ursprünglichen Karte kannst du über den [vereinfa
 | Alltägliche Bestandsänderungen buchen | Inventarkarte einschließlich Plus-/Minus-Buttons. |
 | Fehlbestand prüfen und manuell übertragen | Inventarkarte → Drei-Punkte-Menü Aktionen → Fehlbestand übertragen. |
 | Zwischen Kategorie- und Label-Abschnitten wechseln (ab 1.0.0b4) | Karteneditor → Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung. |
+| Suchtreffer vorübergehend aufklappen (ab 1.0.0b5) | Karteneditor → Eingabe und Buchung → Gruppen bei Suche automatisch öffnen. Benötigt Artikel beim Tippen filtern. |
 
 ### Optionale Labelansicht
 
@@ -32,6 +33,16 @@ Ab **1.0.0b4** kannst du im Karteneditor **Buttonleiste und Aktionen → Umschal
 Das Inventar verwendet die in dieser Liste verfügbaren Produktlabels. Milch mit **Frühstück** und **Bio** kann unter beiden Label-Überschriften erscheinen, jeweils mit Symbol und Farbe des Labels. Beide Zeilen teilen denselben Bestandsdatensatz: Eine Buchung, Korrektur, Bearbeitung oder Entfernung aktualisiert alle Darstellungen. Gesamtzahl und Bestand werden nicht vervielfacht. Produkte ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton wirkt auf die aktive Gruppierung; Kategorie- und Label-Abschnitte haben getrennte gespeicherte Zustände.
 
 Eine **Inventargruppe bleibt eine Einheit**. In der Labelansicht erscheint sie unter der vereinigten Label-Auswahl ihrer enthaltenen Produkte. Gemeinsamer Bestand, Mindestbestand und Nachbestellverhalten bleiben unverändert. Produktkategorien und die bisherige PDF-Ausgabe ändern sich ebenfalls nicht. Siehe [Label-Gruppierung](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
+
+Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
+
+### In zugeklappten Gruppen suchen
+
+Ab **1.0.0b5** ist **Eingabe und Buchung → Gruppen bei Suche automatisch öffnen** im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Artikel beim Tippen filtern** die Listeneinträge filtert. Produktvorschläge oder das Filtern von Chips allein aktivieren sie nicht.
+
+Suchst du zum Beispiel nach **Milch**, öffnet sich der zuvor zugeklappte Abschnitt **Getränke**, wenn er einen Treffer enthält. Das funktioniert in der Kategorie- und Labelansicht. Beim Leeren des Eingabefelds per X-Button oder Tastatur gilt wieder der vorherige Zustand: Zuvor geschlossene Abschnitte schließen sich wieder, zuvor offene bleiben offen. Die Suche verändert den gespeicherten Browserzustand nicht. Während der vorübergehenden Öffnung bleiben Treffergruppen offen; der gemeinsame Zuklappbutton ist nicht verfügbar.
+
+Schalte **Gruppen bei Suche automatisch öffnen** aus, um Abschnitte auch bei der Suche in ihrem gespeicherten Zustand zu lassen. Der Listenfilter selbst bleibt dabei aktiviert.
 
 ## 1. Produkt und Bestand hinzufügen
 

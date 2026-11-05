@@ -45,6 +45,12 @@ Tippe zum Suchen in das Kategoriefeld. Der Button im Feld öffnet die Auswahl au
 
 Eine ausgewählte gespeicherte Kategorie verwendet ihre Definition. Wo freie Kategorienamen unterstützt werden, erzeugt ein neuer Name eine dynamische Kategorie dieser Liste. Für Produktvorgaben gelten die strengeren Regeln weiter unten.
 
+## Kopffarben und Suchtreffer
+
+Ab **1.0.0b5** wählen Einkaufslisten-, Inventar- und To-do-Karte einen lesbaren schwarzen oder weißen Vordergrund für farbige Kategorie- und Labelköpfe. Eine weiße Kategorie bleibt weiß und erhält dunkle Schrift und Symbole. Das schließt Datum, Zähler, Warnung und Aufklapppfeil ein und verändert weder gespeicherte Farbe noch Layout.
+
+Die Kartenoption **Gruppen bei Suche automatisch öffnen** ist standardmäßig eingeschaltet. Wenn die Eingabe Listeneinträge filtert, öffnen sich Trefferabschnitte vorübergehend. Nach dem Leeren der Suche gilt wieder ihr vorheriger Auf-/Zuklappzustand. Siehe die Suchanleitungen für [Einkauf](Shopping-Lists-DE#in-zugeklappten-gruppen-suchen), [Inventar](Inventory-DE#in-zugeklappten-gruppen-suchen) oder [To-do](To-do-Lists-DE#in-zugeklappten-gruppen-suchen).
+
 ## Dynamische Kategorien
 
 Eine dynamische Kategorie ist ein bei Einträgen gespeicherter Name ohne eigene gespeicherte Kategoriedefinition. Gib zum Beispiel bei einem Einkaufsartikel **Wochenendgrillen** ein, um ihn für diesen Anlass zu gruppieren.

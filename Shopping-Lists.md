@@ -100,6 +100,16 @@ The local shopping form contains **name**, **Only buy on offer**, optional **des
 
 Use the saved-category search or its button to open the choices. A dynamic category is a one-off name in this list; **Save permanently** is a separate action if it should become reusable. An entry can have one effective category and several labels.
 
+From **1.0.0b5**, colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
+
+### Search inside collapsed groups
+
+From **1.0.0b5**, **General → Automatically open groups while searching** is enabled by default in the native card editor. It applies when **Filter items while typing** filters the list entries; product suggestions or chip filtering alone do not activate it.
+
+For example, searching for **Milk** opens a previously collapsed **Drinks** section when it contains a match. Category and label views both support this. Clearing the input, with the clear button or keyboard, restores the previous state: sections that were closed close again, while previously open sections stay open. The saved browser state is not changed by the search. During temporary opening, matching groups stay open and the collapse-all control is unavailable.
+
+Disable **Automatically open groups while searching** to keep sections in their saved state during a search. This does not disable the list filter itself.
+
 ## 4. Mark items bought, change quantities or remove them
 
 - Tick the item's checkbox after buying it. Completing an entry is different from deleting it, and can be reversed by reopening it.

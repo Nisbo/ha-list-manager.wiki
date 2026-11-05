@@ -6,7 +6,7 @@
 
 Unter **HA List Manager → Datensicherung → Sicherungen** in der Verwaltung sicherst du den Datenbankstand von HA List Manager. Die Sicherungsverwaltung benötigt einen Home-Assistant-Administrator.
 
-Der getrennte Tab **Alte Karte importieren** [kopiert Einkauf, To-do oder vereinfachtes Inventar in neue Listen](Data-Import-DE). Eine Wiederherstellung ersetzt dagegen die gesamte Datenbank.
+Der getrennte Tab **Alte Karte importieren** [kopiert Einkauf, To-do oder Inventar in neue Listen](Data-Import-DE). Ab **1.0.0b5** kann beim Inventar optional die alte EAN-Produktdatenbank übernommen werden. Eine Wiederherstellung ersetzt dagegen die gesamte Datenbank.
 
 **Erstellen, Hochladen und Wiederherstellen sind getrennte Aktionen.** Eine Sicherung zu erstellen oder hochzuladen ersetzt keine aktiven Daten. Erst eine getrennt bestätigte Wiederherstellung ersetzt die gesamte lokale Datenbank.
 
