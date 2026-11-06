@@ -23,6 +23,7 @@ For an existing inventory in the original card, use [Import from the Original Ca
 | Override the replenishment rule for one item or group | Admin only: edit that inventory item or group in the administration panel. |
 | Book everyday stock changes | Inventory dashboard card, including its plus/minus controls. |
 | Review and manually transfer shortages | Inventory card → three-dot Actions menu → Transfer shortage. |
+| Add one saved inventory item to a shopping list or save it as a chip | Open the item in the card → three-dot Item actions menu. |
 | Switch between category and label sections (from 1.0.0b4) | Card editor → Toolbar and actions → Switchable label grouping. |
 | Temporarily open search results (from 1.0.0b5) | Card editor → Input and transactions → Automatically open groups while searching. Requires Filter items while typing. |
 
@@ -33,6 +34,8 @@ From **1.0.0b4**, set **Toolbar and actions → Switchable label grouping** in t
 Inventory uses the product labels available in this list. Milk with **Breakfast** and **Organic** can appear under both label headings, with the labels' icons and colors. Both rows share the same stock record: a booking, correction, edit or removal updates every representation. The overall item count and stock are not multiplied. Products without labels appear under **Without label**. Expand/collapse-all applies to the active grouping, with separate saved states for category and label sections.
 
 An inventory **group remains one unit**. In label view it appears under the combined labels of its member products; its shared stock, minimum and replenishment behavior remain unchanged. Product categories and the existing PDF output also remain unchanged. See [Label grouping](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
+
+The normal category view also shows a group's member labels, with each label shown once. Label badges stay visible when product details are hidden. Items and groups are sorted together alphabetically by their displayed names within each section; the configured category order is kept.
 
 From **1.0.0b5**, colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
 
@@ -77,6 +80,8 @@ The inventory card has four modes, available through **Select mode** in its Acti
 
 For example, Milk stock **3 → 5** after stocking in two cartons; **5 → 4** after taking one out. Use a correction if you count the shelf and discover there are actually three cartons.
 
+If **Correct** cannot find an inventory assignment, the message offers **Record**. This opens the existing product/stock dialog with stock 0 so you can enter the actual amount before saving; the button alone does not book stock.
+
 Stock does not become negative. If you try to remove an already empty item, a configured replenishment workflow can ask whether to add another shopping request instead. This requires an explicit decision; scanner requests that need confirmation must be resolved in the interface.
 
 The Actions menu also contains **QR codes for booking modes**. These four codes select the inventory and its mode for an active compatible scanner. Use the codes generated for your own inventory; they are not product barcodes.
@@ -89,13 +94,19 @@ The card offers **Undo** for **60 seconds**, with a countdown. Reloading the sam
 
 If the booking also created a shopping order, the undo dialog can offer **stock only** or **stock and order**. Reversing the order requires the affected shopping entry to be unchanged. Review the offered action before confirming. This is a quick undo for the latest booking, not a permanent multi-step history.
 
+### Item actions
+
+In an existing item's stock or product-edit dialog, open the three-dot **Item actions** menu. **Add to another list…** adds a chosen quantity to another enabled local shopping list without removing stock. For example, add one pack of Milk to Groceries while leaving Pantry's stock unchanged. It copies the saved item; save pending edits first.
+
+The same menu offers **Create chip for this list**. Administrators can also create an exact-name category rule for this list when a permanently saved category is selected. See the [action table and destination example](Shopping-Lists#item-actions), [Chips](Chips-Dishes-and-Recipes#create-a-chip-from-an-item) and [Category rules](Categories#create-a-rule-from-an-item). These actions are for saved individual items, not groups, unsaved new products or pending scanner dialogs.
+
 ## 3. Group interchangeable products
 
 A group combines variants that can satisfy the same need, such as two brands of milk. The member products keep their own stock; the group's stock is the **sum of its members**.
 
 In the administration panel, select Pantry and choose **Create group**. Enter a name, optionally set a minimum and category, choose the replenishment rule and select at least two members. Save the group.
 
-![Complete milk group dialog with two selected members, minimum, category and inherited replenishment rule](images/en/inventory-group.png)
+![Complete inventory group editor with selected members, removal buttons and separate candidate search](images/en/inventory-group-b6.jpg)
 
 *The neutral Milk group contains Fresh milk and Long-life milk. Its minimum applies to the members' combined stock.*
 
@@ -114,6 +125,7 @@ When using group controls in the card, select the actual variant being booked. A
 ### Group rules and membership
 
 - A group needs at least **two members**, and an inventory item can belong to only **one group**.
+- The editor shows current members above **Add members**, independently of the search. The search shows up to 100 candidates; it does not hide the selected-member overview. Use a member's **×** button to remove it from the draft. Additions and removals take effect only when you save.
 - While grouped, the **group's replenishment rule and minimum** determine replenishment for those members. Individual rules remain saved and apply again when the item is no longer grouped.
 - To move a member from another group, enable **Show already grouped items**. The move must be confirmed before saving.
 - A group left with fewer than two members is dissolved. Dissolving a group keeps its member products and stock.

@@ -27,6 +27,12 @@ Card settings control chip visibility, position, filtering, popup access, catego
 
 **Browser quick entries are different.** Some cards remember locally entered names as browser chips, while backend definitions are shared data. A browser chip is not a permanent product record or a backend definition. Shopping card options can also create browser chips for database products; they do not replace the product database.
 
+### Create a chip from an item
+
+In the Shopping or Inventory card, open an existing item and choose **Item actions → Create chip for this list** from the three-dot menu. Confirm the name and list. The chip is stored for **this list**, shared by its users, and retains the product link when the source has one. A chip with the same name already in that list is kept instead of creating a duplicate.
+
+This shortcut is available to normal users as well as admins. It does not add another item, create a product or book stock; use the new chip afterwards when needed. See the [item actions example](Shopping-Lists#item-actions). Use the administration editor for color, shared scopes and other definition changes.
+
 ## Task templates
 
 To-do templates are a separate kind. They apply to all to-do lists or one specific task list; general item chips are not shown in to-do lists. A template cannot be moved into a shopping/inventory item-chip scope.

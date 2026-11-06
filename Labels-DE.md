@@ -45,6 +45,10 @@ Der **Geltungsbereich** beschreibt, wo ein Label verfügbar ist. Die **Zuordnung
 
 Produktlabels gehören zum wiederverwendbaren Produktdatensatz. Das Inventar zeigt diese Produktlabels, gefiltert auf die in der jeweiligen Inventarliste verfügbaren Definitionen. Ein Bestandsdatensatz hat keinen eigenen unabhängigen Label-Satz. Ändere Produktlabels über die Produktdatenbearbeitung und beachte dabei, dass das Produkt gemeinsam genutzt wird.
 
+Trägt Milch beispielsweise das globale Label Bio, Vorrat erlaubt aber keine globalen Labels, ist Bio dort in Anzeige und Auswahl ausgeblendet. Das Speichern von Produktänderungen über diese Inventarkarte erhält die verborgene Zuordnung für andere Listen. Neue Definitionen und geänderte Listenbereiche aktualisieren geöffnete Einkaufslisten-/Inventarkarten und ihre Auswahlfelder ohne Neuladen der Seite.
+
+Inventarlabels bleiben sichtbar, wenn Produktdetails ausgeblendet sind. Gruppen zeigen die vereinigten Labels ihrer Mitglieder, jedes Label einmal. Gruppen haben keine getrennt bearbeitbare Label-Zuordnung.
+
 Einkaufs- und To-do-Einträge haben eigene Label-Zuordnungen. Produktlabels können beim Anlegen eines verknüpften Einkaufsartikels als Vorgabe dienen. Das Bearbeiten der Labels dieses Einkaufsartikels ändert aber nicht das gemeinsame Produkt. Umgekehrt solltest du nicht davon ausgehen, dass eine spätere Änderung der Produktlabels rückwirkend alle vorhandenen Einkaufsartikel umschreibt.
 
 ## Nach Labels gruppieren

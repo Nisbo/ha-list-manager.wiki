@@ -23,6 +23,7 @@ Ein vorhandenes Inventar der ursprünglichen Karte kannst du per [Datenübernahm
 | Nachbestellregel für einen Artikel oder eine Gruppe abweichend festlegen | Den Inventarartikel oder die Gruppe in der Admin-Verwaltung bearbeiten. |
 | Alltägliche Bestandsänderungen buchen | Inventarkarte einschließlich Plus-/Minus-Buttons. |
 | Fehlbestand prüfen und manuell übertragen | Inventarkarte → Drei-Punkte-Menü Aktionen → Fehlbestand übertragen. |
+| Einen gespeicherten Inventarartikel zu einer Einkaufsliste hinzufügen oder als Chip speichern | Artikel in der Karte öffnen → Drei-Punkte-Menü Artikelaktionen. |
 | Zwischen Kategorie- und Label-Abschnitten wechseln (ab 1.0.0b4) | Karteneditor → Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung. |
 | Suchtreffer vorübergehend aufklappen (ab 1.0.0b5) | Karteneditor → Eingabe und Buchung → Gruppen bei Suche automatisch öffnen. Benötigt Artikel beim Tippen filtern. |
 
@@ -33,6 +34,8 @@ Ab **1.0.0b4** kannst du im Karteneditor **Buttonleiste und Aktionen → Umschal
 Das Inventar verwendet die in dieser Liste verfügbaren Produktlabels. Milch mit **Frühstück** und **Bio** kann unter beiden Label-Überschriften erscheinen, jeweils mit Symbol und Farbe des Labels. Beide Zeilen teilen denselben Bestandsdatensatz: Eine Buchung, Korrektur, Bearbeitung oder Entfernung aktualisiert alle Darstellungen. Gesamtzahl und Bestand werden nicht vervielfacht. Produkte ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton wirkt auf die aktive Gruppierung; Kategorie- und Label-Abschnitte haben getrennte gespeicherte Zustände.
 
 Eine **Inventargruppe bleibt eine Einheit**. In der Labelansicht erscheint sie unter der vereinigten Label-Auswahl ihrer enthaltenen Produkte. Gemeinsamer Bestand, Mindestbestand und Nachbestellverhalten bleiben unverändert. Produktkategorien und die bisherige PDF-Ausgabe ändern sich ebenfalls nicht. Siehe [Label-Gruppierung](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
+
+Auch die normale Kategorieansicht zeigt die Labels der Gruppenmitglieder, jedes Label nur einmal. Labelkennzeichnungen bleiben sichtbar, wenn Produktdetails ausgeblendet sind. Artikel und Gruppen werden innerhalb jedes Abschnitts gemeinsam alphabetisch nach ihrem angezeigten Namen sortiert. Die konfigurierte Reihenfolge der Kategorien bleibt erhalten.
 
 Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
 
@@ -77,6 +80,8 @@ Die Inventarkarte hat vier Modi. Du findest sie unter **Modus auswählen** im Ak
 
 Beispiel: Zwei Packungen einlagern verändert Milch **3 → 5**; eine entnehmen danach **5 → 4**. Verwende eine Korrektur, wenn du das Regal zählst und tatsächlich nur drei Packungen findest.
 
+Findet **Korrigieren** noch keine Inventarzuordnung, bietet die Meldung **Erfassen** an. Damit öffnest du den vorhandenen Produkt-/Bestandsdialog mit Bestand 0 und kannst vor dem Speichern die tatsächliche Anzahl eintragen. Der Button allein bucht noch keinen Bestand.
+
 Bestände werden nicht negativ. Beim Versuch, aus einem bereits leeren Artikel zu entnehmen, kann ein konfigurierter Nachbestellablauf fragen, ob eine weitere Einkaufsanforderung angelegt werden soll. Das braucht eine ausdrückliche Entscheidung. Scanneraufträge mit Rückfrage müssen in der Oberfläche bearbeitet werden.
 
 Das Aktionen-Menü enthält außerdem **QR-Codes für Buchungsmodi**. Diese vier Codes wählen Inventarliste und Modus für einen passenden aktiven Scanner aus. Verwende die Codes deiner eigenen Inventarliste; es sind keine Produktbarcodes.
@@ -89,13 +94,19 @@ Die Karte bietet **Rückgängig** für **60 Sekunden** mit Countdown an. Beim Ne
 
 Hat die Buchung zusätzlich eine Einkaufsanforderung erzeugt, kann der Dialog **nur Bestand** oder **Bestand und Bestellung** anbieten. Zum Zurücknehmen der Bestellung muss der betroffene Einkaufsartikel unverändert sein. Prüfe die angebotene Aktion vor der Bestätigung. Das ist eine schnelle Korrektur der letzten Buchung, kein dauerhaftes mehrstufiges Änderungsarchiv.
 
+### Artikelaktionen
+
+Öffne im Bestands- oder Produktbearbeitungsdialog eines vorhandenen Artikels das Drei-Punkte-Menü **Artikelaktionen**. **Zu anderer Liste hinzufügen …** ergänzt eine gewählte Anzahl auf einer anderen aktivierten lokalen Einkaufsliste, ohne Bestand zu entnehmen. Zum Beispiel kannst du eine Packung Milch zu Einkauf hinzufügen, während der Bestand in Vorrat unverändert bleibt. Übernommen wird der gespeicherte Artikel; speichere offene Änderungen vorher.
+
+Dasselbe Menü bietet **Chip für diese Liste erstellen**. Administratoren können zusätzlich eine genaue Namensregel für diese Liste anlegen, wenn eine dauerhaft gespeicherte Kategorie ausgewählt ist. Siehe [Aktionsübersicht und Zielbeispiel](Shopping-Lists-DE#artikelaktionen), [Chips](Chips-Dishes-and-Recipes-DE#einen-chip-aus-einem-artikel-erstellen) und [Kategorieregeln](Categories-DE#eine-regel-aus-einem-artikel-erstellen). Diese Aktionen gibt es bei gespeicherten einzelnen Artikeln, nicht bei Gruppen, ungespeicherten neuen Produkten oder wartenden Scannerdialogen.
+
 ## 3. Austauschbare Produkte gruppieren
 
 Eine Gruppe fasst Varianten zusammen, die denselben Bedarf decken können, etwa zwei Milchsorten. Die Produkte behalten ihre eigenen Bestände; der Gruppenbestand ist die **Summe aller Mitglieder**.
 
 Wähle in der Verwaltung Vorrat und **Gruppe anlegen**. Gib einen Namen ein, lege bei Bedarf Mindestbestand und Kategorie fest, wähle die Nachbestellregel und mindestens zwei Mitglieder. Speichere die Gruppe.
 
-![Vollständiger deutscher Gruppendialog mit neutralen Milchvarianten](images/de/inventory-group.png)
+![Vollständiger deutscher Gruppeneditor mit ausgewählten Mitgliedern, Entfernenbuttons und getrennter Kandidatensuche](images/de/inventory-group-b6.jpg)
 
 *Die neutrale Gruppe Milch enthält Frischmilch und Haltbare Milch. Ihr Mindestbestand bezieht sich auf den gemeinsamen Bestand der Mitglieder.*
 
@@ -114,6 +125,7 @@ Bei einer Gruppenbuchung in der Karte wählst du die tatsächlich entnommene ode
 ### Gruppenregeln und Mitgliedschaft
 
 - Eine Gruppe braucht mindestens **zwei Mitglieder**. Ein Inventarartikel kann nur **einer Gruppe** angehören.
+- Der Editor zeigt aktuelle Mitglieder oberhalb von **Mitglieder hinzufügen**, unabhängig von der Suche. Die Suche zeigt bis zu 100 Kandidaten und blendet die Mitgliederübersicht nicht aus. Mit **×** entfernst du ein Mitglied aus dem Entwurf. Hinzufügen und Entfernen werden erst beim Speichern wirksam.
 - Solange ein Artikel gruppiert ist, bestimmen **Nachbestellregel und Mindestbestand der Gruppe** die Nachbestellung. Individuelle Regeln bleiben gespeichert und gelten wieder nach dem Austritt.
 - Um ein Mitglied aus einer anderen Gruppe zu übernehmen, aktiviere **Bereits gruppierte Artikel anzeigen**. Der Wechsel muss vor dem Speichern bestätigt werden.
 - Bleiben einer Gruppe weniger als zwei Mitglieder, wird sie aufgelöst. Produkte und Bestände bleiben dabei erhalten.

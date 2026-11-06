@@ -17,9 +17,11 @@ Normal signed-in Home Assistant users can use the three list cards. **Every sect
 | Save or edit a product through a shopping/inventory card | Yes; this changes the shared product record | Yes |
 | Select available categories and labels, or enter a dynamic category in a list | Yes | Yes |
 | Use configured chips, task templates, dishes and recipes; save a shortcut/template for the current list | Yes | Yes |
+| Add a saved shopping/inventory item to another local shopping list through Item actions | Yes; the source entry and stock stay unchanged | Yes |
+| Create an exact-name category rule through Item actions | No | Yes; saved categories only, rule belongs to the current list |
 | Save a template for all To-do lists, or manage shared shortcut definitions | No | Yes |
 | Send a list manually to its assigned, enabled destinations | Yes; destination names are offered without exposing target addresses or configuration | Yes |
-| Activate an inventory card as scanner target, switch its mode and resolve offered scans | Yes | Yes |
+| Activate an inventory card as scanner target, switch its mode, resolve offered scans or discard pending scans after confirmation | Yes | Yes |
 | Open the administration panel; create, configure or delete lists; manage saved category/label definitions | No | Yes |
 | Configure scanners, replenishment list defaults, scripts, notification destinations/assignments or central settings | No | Yes |
 | View/manage database backups, restore data or import from the original card | No | Yes |
@@ -39,7 +41,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Labels | Saved additional properties with scope, color and icon. [Labels](Labels). |
 | Chips & templates | Product/free-text quick entries and separate task templates. [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes). |
 | Dishes | Central ingredient sets for local shopping lists. [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes#dishes). |
-| Inventory | Product assignments, stock, groups and replenishment. [Inventory](Inventory). |
+| Inventory | Product assignments, stock, groups with separate member overview/search, and replenishment. [Inventory](Inventory). |
 | Entity inventory | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card). |
 | Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
@@ -89,6 +91,8 @@ Deleting a local backend list deletes its stored entries/stock assignments, not 
 ## Entity inventory: recording versus display
 
 **Entity inventory** has two tabs: **Add** selects a source, while **Manage** searches and maintains existing archives. Starting recording offers **Complete / Selection / No** for older history. The row's **Fill** action opens the import settings in a popup rather than showing a permanent form below the list.
+
+**Do not record unknown and unavailable** is enabled by default per source and applies to new live reports and history imports. It does not hide previously saved values. Under **Measurements**, use **Hide existing unknown/unavailable values** and confirm to hide those originals together; the button appears when matching visible values exist. HA startup itself adds no points, while separate genuine reports with identical values remain separate measurements.
 
 **Measurements** opens saved points for inspection and correction. Original HA/Recorder/statistics points can be hidden and shown again; manually added points can be permanently deleted after confirmation. Hidden originals stay excluded when their timestamps are reimported. Pausing retains the archive; deleting an entire archive does not delete its HA entity.
 

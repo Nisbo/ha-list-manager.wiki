@@ -10,7 +10,7 @@ The backend controls **what is recorded and retained**. The [History Card](Entit
 
 ## Record selected entities
 
-As an administrator, open **Entity inventory** in the backend. The **Add** tab selects an existing Home Assistant entity; choose **Record** to start archiving it. After activating recording, the panel opens **Manage** and asks **Add history?**. Recording itself captures the available current state and new reports; it does not automatically backfill older data.
+As an administrator, open **Entity inventory** in the backend. The **Add** tab selects an existing Home Assistant entity; choose **Record** to start archiving it. After activating recording, the panel opens **Manage** and asks **Add history?**. Enabling a source while HA is running captures its available current state and then new reports, subject to its recording filter. Older data is not automatically backfilled.
 
 | Choice | Result |
 | --- | --- |
@@ -24,15 +24,27 @@ Closing the prompt also leaves recording enabled. Resuming a paused source does 
 
 For a standard HA `todo.*` entity, the recorded state is the number of incomplete tasks. This can chart changes such as **5 → 4 → 6 open tasks**. The archive stores the entity state and its attributes; it does not request or manage individual task contents, create products or convert the entity into a HA List Manager task list. See [To-do Lists](To-do-Lists) for that separate workflow.
 
-![Complete Add tab with entity selection and recording explanation](images/en/history-setup.png)
+![Complete Add tab with entity selection and recording explanation](images/en/history-setup-b6.jpg)
 
-*The Add tab is shown in full with a neutral documentation helper. Existing archives are on the separate Manage tab; its Fill action opens the import options in a popup.*
+*The complete Add tab shows entity selection and the default recording filter. Existing archives are on the separate Manage tab; its Fill action opens the import options in a popup.*
 
 ### Identical values and restarts
 
-The archive stores states, attributes and HA timestamps in the integration's own database, independently of Recorder retention. Every new HA report is saved, even if its value and attributes match the preceding report. For example, **21 °C at 08:30, 12:30 and 18:30** remains three separate points. This also works when a device writes its value into an HA number helper.
+The archive stores states, attributes and HA timestamps in the integration's own database, independently of Recorder retention. Separate new reports remain separate even when their value and attributes are identical. For example, **85 kg at 08:30 and again at 18:30** remains two measurements. This also works when a device writes its value into an HA number helper.
 
-Merely loading an unchanged current state when tracking starts does not add a duplicate. Restored placeholder states are ignored, and replaying an already stored report does not add it again. A new report actively sent by an integration after startup still counts: the archive cannot infer whether it represents another physical measurement.
+Nothing is recorded while Home Assistant is starting. Restoring the startup state, reloading the integration or renaming a tracked entity does not create an extra measurement. Restored placeholder states are ignored, and replaying an already stored report does not add it again. A new report actively sent by an integration after startup still counts: the archive cannot infer whether it represents another physical measurement.
+
+### Ignore unknown and unavailable
+
+**Do not record unknown and unavailable** is enabled by default for each entity. Set it when adding the source, or change it later under **Manage → Measurements**. While enabled, new live reports and history imports skip these two states entirely. Turn it off if availability changes are part of what you want to archive. Changing this setting does not resume a paused source or add a measurement.
+
+The checkbox does **not** hide values that were already saved. In **Measurements**, choose **Hide existing unknown/unavailable values** and confirm **Hide values** to hide them together. This button appears only when the archive contains matching visible, recorded or imported values; it is available even if the checkbox was already enabled.
+
+Original data and import identities are retained, so importing the same points again does not make them visible. Manually added values and measurements corrected to a normal value are left alone. Use **Show hidden values** to find a hidden point and restore it individually through its editor.
+
+![Complete measurement dialog with the recording filter and action for hiding existing status values](images/en/history-recording-b6.jpg)
+
+![Confirmation before hiding existing status values; originals remain stored](images/en/history-hide-b6.jpg)
 
 ## Manage tracked entities
 
@@ -63,7 +75,7 @@ Select at least one source, then choose Fill inside the popup. Results and error
 
 Imports avoid duplicating stored timestamps. Exact available Recorder values can replace uncorrected hourly aggregates at the same timestamp; saved corrections and hidden-value markers are retained. Separate Recorder timestamps remain separate even for identical values. The import cannot recover reports that Recorder did not retain.
 
-**Import limits:** The result reports imported/already stored values and any import limit. Each source read is currently capped at **200,000 records**; narrow the date range if the limit is reached. Complete requests the entire available period, rather than removing this safety limit.
+**Import limits:** The result reports imported/already stored values, any ignored status values and any import limit. Each source read is currently capped at **200,000 records**; narrow the date range if the limit is reached. Complete requests the entire available period, rather than removing this safety limit.
 
 Hourly statistics are **aggregates**, using mean where available, otherwise state or sum. They cannot reconstruct the original individual measurements or all original attributes. Data already purged from Recorder cannot be recreated merely by selecting a larger date range.
 

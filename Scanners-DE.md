@@ -139,11 +139,19 @@ Externe Angaben können fehlen oder falsch sein. Prüfe bei der ersten Zuordnung
 | Korrektur ohne neuen Bestandswert | Gezählten Bestand eintragen. |
 | Bereits leerer Artikel braucht eine Einkaufsentscheidung | Angebotene Entscheidung in der Oberfläche bearbeiten; es wurde nicht automatisch eine weitere Einheit entnommen. |
 
-**Bearbeiten** öffnet die Anfrage. Prüfe **ursprüngliche Aktion und angeforderte Anzahl** sowie den angezeigten Ergebnisbestand. Der Scan wurde bereits empfangen. Speichern löst diese Anfrage auf und fordert keinen zweiten Scan desselben Artikels.
+Öffne eine Anfrage über den Wartelistenbutton der Inventarkarte oder den Tab Warteliste im Backend. Mehrere Geräte können dieselbe Warteschlange und Anfrage gleichzeitig ansehen. Das bloße Öffnen reserviert die Anfrage nicht und bucht keinen Bestand.
 
-War der Scan versehentlich, nutze **Verwerfen**. Dadurch wird die wartende Aktion ohne Buchung geschlossen. Das ist kein Rückgängig für einen schon erfolgreich geänderten Bestand. Dafür gibt es die [60-Sekunden-Korrektur der Inventarkarte](Inventory-DE).
+Wähle innerhalb der Anfrage **Bearbeiten**, um Änderungen vorzunehmen. Nur ein Gerät kann diese Anfrage gleichzeitig bearbeiten. Die anderen zeigen **Wird auf einem anderen Gerät bearbeitet** und lassen ihre Felder schreibgeschützt. Ein zusätzlicher Hinweis zeigt, wenn die Anfrage auch anderswo geöffnet ist. Verschiedene Anfragen können auf verschiedenen Geräten parallel bearbeitet werden. Schließen gibt das Bearbeitungsrecht frei; bei einem Verbindungsabbruch wird es automatisch freigegeben, während die Anfrage in der Warteliste bleibt.
 
-Anfragen werden zentral abgeschlossen. Hat eine andere Oberfläche einen Vorgang bereits verarbeitet oder verworfen, lässt er sich als derselbe Vorgang nicht nochmals anwenden. **Zweimal scannen sind trotzdem zwei eigene Scans.** Wiederhole einen Scan deshalb nicht nur, weil er noch auf Prüfung wartet.
+![Vollständiges gemeinsames Scan-Popup mit Hinweis auf die Bearbeitung an einem anderen Gerät](images/de/scanner-shared-b6.jpg)
+
+Prüfe **ursprüngliche Aktion und angeforderte Anzahl** sowie den angezeigten Ergebnisbestand. Der Scan wurde bereits empfangen. Speichern löst diese Anfrage auf und fordert keinen zweiten Scan desselben Artikels. Betreffen zwei wartende Einlagerungen dasselbe Produkt, werden beim Bestätigen ihrer unveränderten vorgeschlagenen Mengen beide Mengen addiert, statt die erste Buchung zu überschreiben.
+
+![Vollständiges wartendes Scan-Popup nach Übernahme der Bearbeitung an diesem Gerät](images/de/scanner-edit-b6.jpg)
+
+War der Scan versehentlich, nutze **Verwerfen** in Warteliste oder Scan-Popup der Inventarkarte oder im Backend und bestätige. Dadurch wird die wartende Aktion ohne Buchung geschlossen, auch wenn jemand ihren Editor geöffnet hat. Das ist kein Rückgängig für einen schon erfolgreich geänderten Bestand. Prüfe bei einer fehlerhaften abgeschlossenen Buchung den tatsächlichen Bestand und nutze **Korrigieren** in der Inventarkarte. Wird für diese Buchung **Rückgängig** angeboten, gilt die [60-Sekunden-Frist](Inventory-DE); eine Scannermeldung allein stellt keinen neuen Rückgängig-Button bereit.
+
+Speichern oder Verwerfen schließt das zugehörige Popup auf den anderen verbundenen Geräten und entfernt die Anfrage dort aus der Warteliste. Hat eine andere Oberfläche einen Vorgang bereits verarbeitet oder verworfen, lässt er sich als derselbe Vorgang nicht nochmals anwenden. **Zweimal scannen sind trotzdem zwei eigene Scans.** Wiederhole einen Scan deshalb nicht nur, weil er noch auf Prüfung wartet. Erfolgreiche Scannerbuchungen zeigen außerdem Produkt und Bestandsänderung im Infobereich der Inventarkarten.
 
 ## 7. Scanverlauf lesen
 

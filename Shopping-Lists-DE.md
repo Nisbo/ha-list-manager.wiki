@@ -73,9 +73,27 @@ Prüfe bei gleichnamigen Produkten Marke, Packungsmenge und EAN. Ein gleicher Na
 
 Öffne einen Artikel zum Bearbeiten:
 
-![Vollständiger deutscher Einkaufsartikel-Dialog mit Anzahl, Menge, Angebotsbedingung, Kategorie, Labels und Aktionen](images/de/shopping-item.png)
+![Vollständiger deutscher Einkaufsartikel-Dialog mit geöffnetem Menü Artikelaktionen](images/de/shopping-actions-b6.jpg)
 
-*Das Beispiel verwendet Anzahl 2 und 250 g je Einheit. Die Zusammenfassung zeigt insgesamt 500 g. Die Angebotsbedingung ist unabhängig von Labels ausgewählt.*
+*Das Drei-Punkte-Menü Artikelaktionen befindet sich neben Schließen. Das Bearbeitungsformular enthält weiterhin Anzahl, Menge, Kategorie, Labels und die unteren Aktionen.*
+
+### Artikelaktionen
+
+Öffne den Bearbeitungsdialog eines vorhandenen Artikels und sein Drei-Punkte-Menü **Artikelaktionen**. Diese Abkürzungen fragen nach einer Bestätigung, bevor etwas angelegt wird:
+
+| Aktion | Wer kann sie nutzen? | Ergebnis |
+| --- | --- | --- |
+| Zu anderer Liste hinzufügen … | Normale Benutzer und Admins | Andere aktivierte lokale Einkaufsliste und Anzahl wählen, zunächst 1. Der gespeicherte Quelleintrag bleibt unverändert. |
+| Chip für diese Liste erstellen | Normale Benutzer und Admins | Wiederverwendbare Schnelleingabe für die aktuelle Liste speichern. Ein vorhandener gleichnamiger Chip wird weiterverwendet. |
+| Kategoriezuordnung erstellen | Admins | Genaue Namensregel in der aktuellen Liste für die ausgewählte gespeicherte Kategorie anlegen. Allgemein und dynamische Kategorien sind dafür nicht geeignet. |
+
+Beispielsweise kannst du **1 × Milch** vom Wocheneinkauf zu einer getrennten Einkaufsliste für eine Feier hinzufügen. Das ist eine zusätzliche Anforderung. Der ursprüngliche Artikel wird nicht verschoben und Inventarbestand wird nicht verändert. Speichere offene Änderungen am Quelleintrag vor dem Senden.
+
+![Vollständiger deutscher Dialog zum Hinzufügen zu einer anderen Liste mit Ziel, Anzahl und Bestätigung](images/de/item-send-b6.jpg)
+
+Ziele sind ausschließlich **lokale Einkaufslisten**, keine Bring!-, Inventar- oder To-do-Listen. Gibt es dort bereits dasselbe verknüpfte Produkt mit passender Beschreibung und Angebotsbedingung, kann dessen Anzahl erhöht werden. Ein gleicher Name allein führt unterschiedliche Produkte oder freie Einträge nicht zusammen. Das Ziel verwendet seine eigenen Kategorievorgaben/-regeln und verfügbaren Labels.
+
+Ein Chip oder eine Namensregel legt kein Produkt an und bucht keinen Bestand. [Chips anlegen](Chips-Dishes-and-Recipes-DE#einen-chip-aus-einem-artikel-erstellen) und [Kategorieregeln anlegen](Categories-DE#eine-regel-aus-einem-artikel-erstellen) erklären Geltungsbereich und Dublettenbehandlung. Die Inventarkarte bietet dieselben Aktionen bei gespeicherten einzelnen Produkten. To-do-Vorlagen behalten ihren eigenen Ablauf.
 
 ### Anzahl, Packungsmenge und Beschreibung
 
@@ -158,6 +176,8 @@ Späteres Löschen des Einkaufsartikels entfernt nicht sein Produkt. Der wiederv
 ### EAN-Abfrage und dynamische Kategorien
 
 **EAN abfragen** lädt Daten zur Prüfung. Gib einen Zahlencode mit 4–32 Ziffern ein. Prüf- und Suchmeldungen stehen unter dem EAN-Bereich. Kontrolliere das Ergebnis vor dem Speichern; externe Angaben können fehlen oder falsch sein.
+
+Beim Aktualisieren eines verknüpften Produkts bleiben ausgefüllte lokale Felder erhalten, wenn Open Food Facts keinen Wert liefert. Geänderte nicht leere Werte werden getrennt zur Prüfung vor dem Speichern angeboten. Siehe [Externe Produktaktualisierungen prüfen](Products-DE#externe-produktaktualisierungen-prüfen).
 
 Ein dynamischer oder unbekannter Kategoriename wird nicht als gespeicherte Produktvorgabe akzeptiert. Der Dialog zeigt eine Warnung und blockiert das Speichern mit diesem Namen. Lass die Kategorie zuerst durch einen Admin dauerhaft anlegen, wähle eine gespeicherte Kategorie oder leere die Produktkategorie. Das Feld bleibt für die Suche nutzbar.
 

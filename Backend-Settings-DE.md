@@ -17,9 +17,11 @@ Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwen
 | Ein Produkt über die Einkaufslisten- oder Inventarkarte speichern bzw. bearbeiten | Ja; das ändert den gemeinsamen Produkteintrag | Ja |
 | Verfügbare Kategorien und Labels auswählen oder eine dynamische Kategorie in einer Liste eingeben | Ja | Ja |
 | Eingerichtete Chips, Aufgabenvorlagen, Gerichte und Rezepte verwenden; Schnelleingabe/Vorlage für die aktuelle Liste speichern | Ja | Ja |
+| Gespeicherten Einkaufs-/Inventarartikel per Artikelaktionen zu einer anderen lokalen Einkaufsliste hinzufügen | Ja; Quelleintrag und Bestand bleiben unverändert | Ja |
+| Genaue Kategorie-Namensregel per Artikelaktionen erstellen | Nein | Ja; nur gespeicherte Kategorien, Regel gehört zur aktuellen Liste |
 | Eine Vorlage für alle To-do-Listen speichern oder gemeinsame Schnelleingabe-Definitionen verwalten | Nein | Ja |
 | Eine Liste manuell an ihre zugeordneten, aktivierten Versandziele senden | Ja; die Auswahl zeigt Namen, aber keine Zieladressen oder Konfiguration | Ja |
-| Eine Inventarkarte als Scannerziel aktivieren, ihren Modus wechseln und dort angebotene Scans bearbeiten | Ja | Ja |
+| Eine Inventarkarte als Scannerziel aktivieren, ihren Modus wechseln und dort angebotene Scans bearbeiten oder wartende Scans nach Bestätigung verwerfen | Ja | Ja |
 | Verwaltung öffnen; Listen anlegen, konfigurieren oder löschen; gespeicherte Kategorie-/Labeldefinitionen verwalten | Nein | Ja |
 | Scanner, Listenstandard für Nachbestellungen, Skripte, Versandziele/-zuordnungen und zentrale Einstellungen konfigurieren | Nein | Ja |
 | Datenbanksicherungen anzeigen/verwalten, Daten wiederherstellen oder aus der ursprünglichen Karte übernehmen | Nein | Ja |
@@ -39,7 +41,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Labels | Zusätzliche gespeicherte Eigenschaften mit Geltungsbereich, Farbe und Symbol. [Labels](Labels-DE). |
 | Chips & Vorlagen | Produkt-/Freitext-Schnelleingaben und getrennte Aufgabenvorlagen. [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE). |
 | Gerichte | Zentrale Zutatenlisten für lokale Einkaufslisten. [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE). |
-| Inventar | Produktzuordnungen, Bestand, Gruppen und Nachbestellungen. [Inventar](Inventory-DE). |
+| Inventar | Produktzuordnungen, Bestand, Gruppen mit getrennter Mitgliederübersicht/-suche und Nachbestellung. [Inventar](Inventory-DE). |
 | Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE). |
 | Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
@@ -89,6 +91,8 @@ Das Löschen einer lokalen Backend-Liste entfernt deren Einträge/Bestandszuordn
 ## Entity-Inventar: Aufzeichnung und Anzeige
 
 Das **Entity-Inventar** hat zwei Tabs: **Hinzufügen** wählt eine Quelle aus, **Verwalten** durchsucht und pflegt vorhandene Archive. Beim Start der Aufzeichnung stehen **Komplett / Auswahl / Nein** für ältere Daten zur Wahl. **Auffüllen** an einer Zeile öffnet die Importeinstellungen als Popup, statt dauerhaft ein Formular unter der Liste einzublenden.
+
+**unknown und unavailable nicht aufzeichnen** ist je Quelle standardmäßig aktiv und gilt für neue Live-Meldungen und Historienimporte. Bereits gespeicherte Werte werden dadurch nicht ausgeblendet. Nutze dafür unter **Messwerte** die Aktion **Vorhandene unknown-/unavailable-Werte ausblenden** und bestätige; der Button erscheint bei passenden sichtbaren Werten. Der HA-Start selbst erzeugt keine Punkte, während getrennte echte Meldungen mit gleichem Wert getrennte Messungen bleiben.
 
 **Messwerte** öffnet gespeicherte Punkte zum Prüfen und Bearbeiten. Originale aus HA/Recorder/Statistiken können ausgeblendet und wieder angezeigt werden; manuell ergänzte Punkte lassen sich nach Bestätigung dauerhaft löschen. Ausgeblendete Originale bleiben auch beim erneuten Import ihres Zeitstempels ausgeschlossen. Pausieren behält das Archiv; ein ganzes Archiv zu löschen entfernt nicht die HA-Entität.
 

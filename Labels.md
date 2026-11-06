@@ -45,6 +45,10 @@ The **scope** describes where a label is available. The **assignment** describes
 
 Product labels belong to the reusable product record. Inventory displays these product labels, filtered to the definitions available in that inventory list; it does not have an independent label set on each stock record. Use Product data editing to change them, remembering that the product is shared.
 
+For example, if Milk has the global Organic label but Pantry disables global labels, Organic is hidden in Pantry's display and selector. Saving product edits through that inventory card retains the hidden assignment for other lists. New definitions and changed list scopes update the open shopping/inventory cards and their pickers without a page reload.
+
+Inventory label badges remain visible when product details are hidden. Groups display the combined labels of their members, each label once; groups do not have a separate editable label assignment.
+
 Shopping and to-do entries have their own label assignments. Product labels can supply defaults when creating a linked shopping entry, but editing that entry's labels does not edit the shared product. Conversely, do not assume a later product-label change retroactively rewrites every existing shopping entry.
 
 ## Group by labels

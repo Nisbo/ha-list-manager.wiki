@@ -27,6 +27,12 @@ Die Kartenoptionen steuern Sichtbarkeit, Position, Filter, Auswahlfenster, Kateg
 
 **Browser-Schnelleingaben sind etwas anderes.** Manche Karten merken sich lokal eingegebene Namen als Browser-Chips; Backend-Definitionen sind dagegen gemeinsame Daten. Ein Browser-Chip ist weder ein dauerhaftes Produkt noch eine Backend-Definition. Die Einkaufskarte kann zusätzlich Browser-Chips für Datenbankprodukte erzeugen. Diese ersetzen die Produktdatenbank nicht.
 
+### Einen Chip aus einem Artikel erstellen
+
+Öffne in der Einkaufslisten- oder Inventarkarte einen vorhandenen Artikel und wähle im Drei-Punkte-Menü **Artikelaktionen → Chip für diese Liste erstellen**. Bestätige Name und Liste. Der Chip gehört zu **dieser Liste**, ist für deren Benutzer gemeinsam verfügbar und behält einen vorhandenen Produktbezug. Gibt es in dieser Liste bereits einen gleichnamigen Chip, bleibt dieser erhalten; es entsteht keine Dublette.
+
+Die Abkürzung ist für normale Benutzer und Admins verfügbar. Sie ergänzt keinen weiteren Artikel, legt kein Produkt an und bucht keinen Bestand. Verwende den neuen Chip später bei Bedarf. Siehe das [Beispiel zu Artikelaktionen](Shopping-Lists-DE#artikelaktionen). Farbe, gemeinsame Bereiche und weitere Definitionseinstellungen bearbeitest du im Verwaltungseditor.
+
 ## Aufgabenvorlagen
 
 To-do-Vorlagen sind eine eigene Art. Sie gelten für alle To-do-Listen oder für eine einzelne Aufgabenliste. Allgemeine Artikel-Chips werden bei To-do nicht angezeigt. Eine Vorlage lässt sich nicht in den Bereich der Einkaufs-/Inventar-Chips verschieben.

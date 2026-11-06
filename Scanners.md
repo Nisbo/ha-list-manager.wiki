@@ -139,11 +139,19 @@ Open **Scanner → Pending** in the administration panel. A matching inventory c
 | Correction without a new stock value | Enter the counted stock value. |
 | An already empty item needs a shopping decision | Handle the offered decision in the interface; do not assume another unit was removed. |
 
-Use **Edit** to open the request. Check its **original action and requested quantity**, as well as the resulting stock shown in the form. The pending scan has already been received; saving resolves that request rather than asking you to scan the same item again.
+Open a request from the pending-scan button in the inventory card or the backend's Pending tab. Several devices can view the same queue and request at the same time. Merely opening a request does not reserve it or book stock.
 
-If the scan was accidental, use **Discard**. This dismisses the pending action without booking it; it is not an undo for stock that was already successfully changed. For a mistaken completed booking, see the inventory card's [60-second undo](Inventory#undo-a-mistaken-booking).
+Choose **Edit** inside the request to make changes. Only one device can edit that request at a time; other devices show **Being edited on another device** and keep its fields read-only. A separate hint shows when the request is also open elsewhere. Different requests can be edited on different devices in parallel. Closing the view releases its editing right; a lost connection releases it automatically, while the request stays pending.
 
-Pending requests are resolved centrally. If another interface already processed or dismissed one, it cannot be applied again as the same request. **Scanning a product twice is still two separate scans**, so avoid repeating a scan just because it is waiting for review.
+![Complete shared scan popup showing that another device is editing the request](images/en/scanner-shared-b6.jpg)
+
+Check the **original action and requested quantity**, as well as the resulting stock shown in the form. The pending scan has already been received; saving resolves that request rather than asking you to scan the same item again. If two pending additions concern the same product, accepting their unchanged proposed quantities adds both amounts rather than replacing the first booking.
+
+![Complete pending scan popup after taking over editing on this device](images/en/scanner-edit-b6.jpg)
+
+If the scan was accidental, use **Discard** in the inventory card's queue or scan popup, or in the backend, and confirm. This dismisses the pending action without booking it, even if someone has its editor open. It is not an undo for stock that was already successfully changed. For a mistaken completed booking, check the actual stock and use **Correct** in the inventory card. If an **Undo** action is offered for that booking, its [60-second limit](Inventory#undo-a-mistaken-booking) applies; a scanner result alone does not provide a new Undo button.
+
+Saving or discarding closes the matching popup on the other connected devices and removes the request from their queues. If another interface already processed or dismissed one, it cannot be applied again as the same request. **Scanning a product twice is still two separate scans**, so avoid repeating a scan just because it is waiting for review. Successful scanner bookings also show the product and stock change in the inventory cards' information area.
 
 ## 7. Read the scan history
 

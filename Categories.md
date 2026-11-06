@@ -102,6 +102,12 @@ For a new entry with no explicit category, an applicable product default takes p
 
 For example, `Milk*` can route a new free-text shopping entry to Drinks. A linked product explicitly defaulting to Chilled products keeps that product default instead. Saving a rule does not itself reorder all historical entries into that category.
 
+### Create a rule from an item
+
+An administrator can open an existing shopping or inventory item and choose **Item actions → Create category assignment** from its three-dot menu. Select a permanently saved category first; the action is unavailable for General or a dynamic name. It confirms an **exact-name rule for this list**, for example “Milk” → “Drinks”. The confirmation does not create a product or reclassify existing entries.
+
+If Drinks currently comes from Global or List type, this shortcut creates or reuses a same-name category **for this list**, preserving its icon and color, and adds the rule there. The broader definitions and product defaults stay unchanged. An existing identical rule is reused; a conflicting rule is reported instead of silently overwritten. See the [item actions example](Shopping-Lists#item-actions).
+
 ## Fixed product assignments for one list
 
 For a **list-specific shopping or inventory category**, its detail page also offers **Product assignments**. Choose **Assign product**, search by identity and select an existing product. To-do categories do not offer product assignments.

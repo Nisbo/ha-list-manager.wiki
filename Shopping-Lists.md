@@ -73,9 +73,27 @@ If two products share a name, check brand, package size and EAN before selecting
 
 Open an existing item to edit it:
 
-![Complete shopping-card Edit item dialog with count, amount, offer condition, category, labels and all actions](images/en/shopping-item.png)
+![Complete shopping-card Edit item dialog with the Item actions menu open](images/en/shopping-actions-b6.jpg)
 
-*This example has count 2 and an amount of 250 g per unit. The summary shows 500 g total. The offer condition is selected independently of labels.*
+*The three-dot Item actions menu sits beside Close. The edit form retains its count, amount, category, labels and bottom actions.*
+
+### Item actions
+
+Open an existing item's edit dialog and use the three-dot **Item actions** menu. These shortcuts ask you to confirm before creating anything:
+
+| Action | Who can use it? | Result |
+| --- | --- | --- |
+| Add to another list… | Normal users and admins | Choose another enabled local shopping list and a count, initially 1. The saved source entry stays unchanged. |
+| Create chip for this list | Normal users and admins | Save a reusable quick-add chip for the current list. An existing same-name chip is reused. |
+| Create category assignment | Admins | Create an exact-name rule in the current list for the selected saved category. General and dynamic categories cannot be used. |
+
+For example, add **1 × Milk** from a weekly shopping list to a separate party shopping list. This is an additional request; it does not move the original entry or change inventory stock. Save any pending source edits before sending.
+
+![Complete Add to another list dialog with destination, count and confirmation controls](images/en/item-send-b6.jpg)
+
+Only **local shopping lists** are destinations, not Bring!, inventories or To-do lists. If the destination already has the same linked product with compatible description and offer condition, its count can increase. A matching name alone does not merge different products or free-text entries. The destination uses its own category defaults/rules and available labels.
+
+Creating a chip or name rule does not create a product or book stock. See [Creating chips](Chips-Dishes-and-Recipes#create-a-chip-from-an-item) and [Creating category rules](Categories#create-a-rule-from-an-item) for scope and duplicate handling. The Inventory card offers the same actions on saved individual products; To-do templates keep their separate workflow.
 
 ### Count, package size and description
 
@@ -158,6 +176,8 @@ Removing the shopping entry later does not remove its linked product. The shared
 ### EAN lookup and dynamic category checks
 
 **Look up EAN** retrieves information to review. Enter a numeric code of 4–32 digits. Validation and lookup messages appear below the EAN area; check the result before saving. External information may be incomplete or incorrect.
+
+Refreshing a linked product preserves filled local fields when Open Food Facts has no value. Changed nonempty values are offered separately for review before saving; see [Review external product updates](Products#review-external-product-updates).
 
 A dynamic or unrecognized category name is not accepted as a saved product default. The dialog shows a warning and blocks saving with that name. Save the category permanently first, choose a saved category or clear the product category. The field remains available for searching.
 

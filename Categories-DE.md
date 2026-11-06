@@ -102,6 +102,12 @@ Bei einem neuen Eintrag ohne explizite Kategorie hat eine passende Produktvorgab
 
 Zum Beispiel kann `Milch*` einen neuen freien Einkaufsartikel unter Getränke einordnen. Ein verknüpftes Produkt mit der ausdrücklichen Vorgabe Kühlprodukte behält stattdessen diese Produktvorgabe. Das Speichern einer Regel verschiebt nicht von sich aus alle historischen Einträge in diese Kategorie.
 
+### Eine Regel aus einem Artikel erstellen
+
+Ein Administrator kann einen vorhandenen Einkaufs- oder Inventarartikel öffnen und im Drei-Punkte-Menü **Artikelaktionen → Kategoriezuordnung erstellen** wählen. Wähle zuerst eine dauerhaft gespeicherte Kategorie. Für Allgemein oder einen dynamischen Namen ist die Aktion nicht verfügbar. Bestätigt wird eine **genaue Namensregel für diese Liste**, etwa „Milch“ → „Getränke“. Dabei wird weder ein Produkt angelegt noch werden vorhandene Einträge neu zugeordnet.
+
+Stammt Getränke bislang aus Global oder dem Listentyp, legt diese Abkürzung eine gleichnamige Kategorie **für diese Liste** mit entsprechendem Symbol und Farbe an oder verwendet eine vorhandene und ergänzt dort die Regel. Allgemeinere Definitionen und Produktvorgaben bleiben unverändert. Eine identische vorhandene Regel wird weiterverwendet; eine widersprüchliche Regel wird gemeldet und nicht still überschrieben. Siehe das [Beispiel zu Artikelaktionen](Shopping-Lists-DE#artikelaktionen).
+
 ## Feste Produktzuordnungen für eine Liste
 
 Für eine **listenspezifische Einkaufs- oder Inventarkategorie** bietet die Detailseite zusätzlich **Produktzuordnungen**. Wähle **Produkt zuordnen**, suche nach der Produktidentität und wähle einen vorhandenen Datensatz aus. To-do-Kategorien haben keine Produktzuordnungen.

@@ -10,7 +10,7 @@ Das Backend bestimmt, **was aufgezeichnet und behalten wird**. Die [Verlaufskart
 
 ## Ausgewählte Entitäten aufzeichnen
 
-Öffne als Administrator das **Entity-Inventar** im Backend. Im Tab **Hinzufügen** wählst du eine vorhandene HA-Entität und startest mit **Protokollieren** ihr Archiv. Danach öffnet die Verwaltung den Tab **Verwalten** und fragt **Historie hinzufügen?**. Die Aufzeichnung erfasst den verfügbaren aktuellen Zustand und neue Meldungen; ältere Daten werden nicht automatisch aufgefüllt.
+Öffne als Administrator das **Entity-Inventar** im Backend. Im Tab **Hinzufügen** wählst du eine vorhandene HA-Entität und startest mit **Protokollieren** ihr Archiv. Danach öffnet die Verwaltung den Tab **Verwalten** und fragt **Historie hinzufügen?**. Aktivierst du eine Quelle im laufenden HA, wird ihr verfügbarer aktueller Zustand erfasst, danach neue Meldungen; dabei gilt ihr Aufzeichnungsfilter. Ältere Daten werden nicht automatisch aufgefüllt.
 
 | Auswahl | Ergebnis |
 | --- | --- |
@@ -24,15 +24,27 @@ Auch das Schließen der Frage lässt die Aufzeichnung aktiv. Beim Fortsetzen ein
 
 Bei einer normalen HA-`todo.*`-Entität ist der aufgezeichnete Zustand die Anzahl unerledigter Aufgaben. So lassen sich beispielsweise **5 → 4 → 6 offene Aufgaben** darstellen. Das Archiv speichert Entitätszustand und Attribute; es fragt keine einzelnen Aufgabeninhalte ab, verwaltet sie nicht, legt keine Produkte an und wandelt die Entität nicht in eine HA-List-Manager-Aufgabenliste um. Diesen getrennten Ablauf beschreibt [To-do-Listen](To-do-Lists-DE).
 
-![Vollständiger deutscher Hinzufügen-Tab mit neutraler Entitätsauswahl und Erklärung der Aufzeichnung](images/de/history-setup.png)
+![Vollständiger deutscher Hinzufügen-Tab mit neutraler Entitätsauswahl und Erklärung der Aufzeichnung](images/de/history-setup-b6.jpg)
 
-*Der Hinzufügen-Tab ist vollständig mit einer neutralen Dokumentationsentität abgebildet. Bestehende Archive liegen im getrennten Verwalten-Tab. Dessen Auffüllen-Aktion öffnet die Importeinstellungen in einem Popup.*
+*Der vollständige Hinzufügen-Tab zeigt Entitätsauswahl und den standardmäßig aktivierten Aufzeichnungsfilter. Bestehende Archive liegen im getrennten Verwalten-Tab. Dessen Auffüllen-Aktion öffnet die Importeinstellungen in einem Popup.*
 
 ### Gleiche Werte und Neustarts
 
-Zustände, Attribute und HA-Zeitstempel werden unabhängig von der Recorder-Aufbewahrung in der eigenen Integrationsdatenbank gespeichert. Jede neue HA-Meldung wird gespeichert, auch wenn Wert und Attribute mit der vorherigen Meldung übereinstimmen. **21 °C um 08:30, 12:30 und 18:30 Uhr** bleiben beispielsweise drei getrennte Punkte. Das funktioniert auch, wenn ein Gerät seinen Wert in einen HA-Zahlenhelfer schreibt.
+Zustände, Attribute und HA-Zeitstempel werden unabhängig von der Recorder-Aufbewahrung in der eigenen Integrationsdatenbank gespeichert. Neue Meldungen bleiben getrennt, auch wenn Wert und Attribute gleich sind. **85 kg um 08:30 und nochmals um 18:30 Uhr** bleiben beispielsweise zwei Messungen. Das funktioniert auch, wenn ein Gerät seinen Wert in einen HA-Zahlenhelfer schreibt.
 
-Nur den unveränderten aktuellen Zustand beim Aufzeichnungsstart einzulesen erzeugt kein Duplikat. Wiederhergestellte Platzhalterzustände werden ignoriert; eine bereits gespeicherte Meldung erneut abzuspielen speichert sie nicht nochmals. Eine nach dem Start von einer Integration aktiv gesendete neue Meldung zählt weiterhin: Das Archiv kann nicht ableiten, ob sie eine weitere physische Messung darstellt.
+Während Home Assistant startet, wird nichts aufgezeichnet. Das Wiederherstellen des Startzustands, Neuladen der Integration oder Umbenennen einer aufgezeichneten Entität erzeugt keinen zusätzlichen Messpunkt. Wiederhergestellte Platzhalterzustände werden ignoriert; eine bereits gespeicherte Meldung erneut abzuspielen speichert sie nicht nochmals. Eine nach dem Start von einer Integration aktiv gesendete neue Meldung zählt weiterhin: Das Archiv kann nicht ableiten, ob sie eine weitere physische Messung darstellt.
+
+### unknown und unavailable ignorieren
+
+**unknown und unavailable nicht aufzeichnen** ist je Entität standardmäßig aktiviert. Du findest die Checkbox beim Hinzufügen und später unter **Verwalten → Messwerte**. Solange sie aktiv ist, werden diese beiden Zustände bei neuen Live-Meldungen und Historienimporten gar nicht gespeichert. Deaktiviere sie, wenn du auch Verfügbarkeitsänderungen archivieren möchtest. Die Einstellung setzt keine pausierte Quelle fort und erzeugt keinen Messpunkt.
+
+Die Checkbox blendet bereits gespeicherte Werte **nicht** aus. Wähle dafür unter **Messwerte** die Aktion **Vorhandene unknown-/unavailable-Werte ausblenden** und bestätige **Werte ausblenden**. Der Button erscheint nur, wenn das Archiv passende sichtbare, aufgezeichnete oder importierte Werte enthält; auch bei bereits aktivierter Checkbox bleibt er verfügbar.
+
+Originaldaten und Importmarkierungen bleiben erhalten. Derselbe Punkt wird deshalb durch einen erneuten Import nicht wieder sichtbar. Manuell ergänzte Werte und auf einen normalen Wert korrigierte Messungen bleiben unverändert. Über **Ausgeblendete Werte anzeigen** findest du einen ausgeblendeten Punkt und kannst ihn im Editor einzeln wieder einblenden.
+
+![Vollständiger Messwertdialog mit Aufzeichnungsfilter und Aktion zum Ausblenden vorhandener Statuswerte](images/de/history-recording-b6.jpg)
+
+![Bestätigung zum Ausblenden vorhandener Statuswerte; Originaldaten bleiben erhalten](images/de/history-hide-b6.jpg)
 
 ## Aufgezeichnete Entitäten verwalten
 
@@ -63,7 +75,7 @@ Wähle mindestens eine Quelle und dann Auffüllen im Popup. Ergebnisse und Fehle
 
 Importe vermeiden doppelte gespeicherte Zeitstempel. Genau verfügbare Recorder-Werte können unkorrigierte Stundenaggregate am selben Zeitstempel ersetzen. Gespeicherte Korrekturen und Ausblendmarkierungen bleiben erhalten. Getrennte Recorder-Zeitstempel bleiben auch bei gleichen Werten getrennt. Meldungen, die Recorder nicht aufbewahrt hat, lassen sich nicht rekonstruieren.
 
-**Importgrenzen:** Das Ergebnis zeigt importierte/bereits vorhandene Werte und eine eventuell erreichte Grenze. Jede Quellabfrage ist aktuell auf **200.000 Datensätze** begrenzt. Grenze den Zeitraum ein, wenn das Limit erreicht wird. Komplett fordert den gesamten verfügbaren Zeitraum an, entfernt aber diese Schutzgrenze nicht.
+**Importgrenzen:** Das Ergebnis zeigt importierte/bereits vorhandene Werte, gegebenenfalls ignorierte Statuswerte und eine eventuell erreichte Grenze. Jede Quellabfrage ist aktuell auf **200.000 Datensätze** begrenzt. Grenze den Zeitraum ein, wenn das Limit erreicht wird. Komplett fordert den gesamten verfügbaren Zeitraum an, entfernt aber diese Schutzgrenze nicht.
 
 Stundenstatistiken sind **Aggregate**. Verwendet wird, soweit vorhanden, der Mittelwert, andernfalls Zustand oder Summe. Sie können weder ursprüngliche Einzelmessungen noch alle ursprünglichen Attribute wiederherstellen. Bereits aus Recorder entfernte Daten entstehen nicht neu, nur weil du einen größeren Zeitraum auswählst.
 

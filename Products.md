@@ -56,9 +56,21 @@ Inventories link their stock to an explicit EAN or an unambiguous name match. Fo
 | Category assignments | Saved category defaults for the relevant scopes and lists. |
 | Labels | Additional properties such as Breakfast or Organic. |
 
-In the administration product dialog, **Fetch** checks the EAN for an existing product and retrieves product data from Open Food Facts. Review the result; fetching does not save the form. Missing external data does not prevent you from entering the product manually.
+In the administration product dialog, **Refresh** checks the EAN for an existing product and retrieves product data from Open Food Facts. Review the result; fetching does not save the form. Missing external data does not prevent you from entering the product manually.
 
 Dashboard display options can append brand and package size. For example, **Example Milk – 1 l** does not need an extra “Example” appended from the brand field when that brand is already in its name.
+
+## Review external product updates
+
+When fetching or refreshing Open Food Facts data in the administration panel or either product dialog in the shopping/inventory cards:
+
+- A missing or empty external value never clears a filled local field. For example, a manually entered **500 ml** remains when the lookup supplies no package quantity.
+- Empty local fields can be filled from the lookup. For a different nonempty value, **Changes from Open Food Facts** shows the current value and proposed replacement with an initially unchecked box.
+- Select only the replacements you want. Your own product name is retained. The form remains a draft until you choose **Save** or the corresponding create/link action.
+
+![Complete product dialog showing optional old-to-new Open Food Facts replacements before saving](images/en/product-refresh-b6.jpg)
+
+*Review each proposed replacement. A successful lookup is not confirmation that the external value is more accurate than your own.*
 
 ## Product category defaults
 
@@ -96,6 +108,8 @@ The Products page searches own/original name, EAN, brand, category and labels, w
 The product dialog's **Brand** and **Quantity** buttons can append those components to the own product name. Central [Settings](Backend-Settings#product-name-defaults) provide defaults for new Open Food Facts results; card display options separately control appended display details. Original product name in the backend is read-only lookup data. An optional EAN must contain 4–32 digits; review any duplicate-EAN warning before saving.
 
 Inventory labels are product properties: editing them in the inventory product dialog changes the shared product. Shopping/to-do entry labels are separate assignments; see [Labels](Labels#assign-labels).
+
+When editing through an inventory card, labels outside that list's enabled scopes remain on the shared product even though that card does not offer them for selection.
 
 ## Remove an assignment or delete the product?
 

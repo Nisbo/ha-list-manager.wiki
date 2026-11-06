@@ -56,9 +56,21 @@ Inventare verknüpfen ihren Bestand über eine ausdrückliche EAN oder einen ein
 | Kategoriezuordnung | Gespeicherte Kategorie-Vorgaben für die jeweiligen Geltungsbereiche und Listen. |
 | Labels | Weitere Eigenschaften, etwa Frühstück oder Bio. |
 
-Im Produktdialog der Verwaltung prüft **Abrufen**, ob die EAN bereits einem Produkt zugeordnet ist, und ruft Produktangaben von Open Food Facts ab. Prüfe das Ergebnis; der Abruf speichert das Formular noch nicht. Fehlende externe Daten verhindern die manuelle Eingabe des Produkts nicht.
+Im Produktdialog der Verwaltung prüft **Aktualisieren**, ob die EAN bereits einem Produkt zugeordnet ist, und ruft Produktangaben von Open Food Facts ab. Prüfe das Ergebnis; der Abruf speichert das Formular noch nicht. Fehlende externe Daten verhindern die manuelle Eingabe des Produkts nicht.
 
 Darstellungsoptionen der Karten können Marke und Packungsmenge ergänzen. Bei **Beispiel-Milch – 1 l** muss die separate Marke „Beispiel“ beispielsweise nicht nochmals angehängt werden, wenn sie bereits im Namen enthalten ist.
+
+## Externe Produktaktualisierungen prüfen
+
+Beim Abrufen oder Aktualisieren von Open-Food-Facts-Daten in der Verwaltung und den Produktdialogen der Einkaufslisten-/Inventarkarte gilt:
+
+- Ein fehlender oder leerer externer Wert leert kein ausgefülltes lokales Feld. Zum Beispiel bleiben manuell eingetragene **500 ml** erhalten, wenn der Abruf keine Packungsmenge liefert.
+- Leere lokale Felder können aus dem Abruf ergänzt werden. Für einen abweichenden nicht leeren Wert zeigt **Änderungen aus Open Food Facts** bisherigen und vorgeschlagenen Wert mit einer zunächst nicht ausgewählten Checkbox.
+- Wähle nur die gewünschten Ersetzungen aus. Dein eigener Produktname bleibt erhalten. Das Formular bleibt ein Entwurf, bis du **Speichern** beziehungsweise die entsprechende Anlegen-/Verknüpfen-Aktion verwendest.
+
+![Vollständiger deutscher Produktdialog mit optionalen Open-Food-Facts-Ersetzungen vor dem Speichern](images/de/product-refresh-b6.jpg)
+
+*Prüfe jeden Änderungsvorschlag. Ein erfolgreicher Abruf bestätigt nicht, dass der externe Wert genauer ist als deine eigene Angabe.*
 
 ## Produktkategorien als Vorgabe
 
@@ -96,6 +108,8 @@ Die Produktseite durchsucht eigenen und originalen Namen, EAN, Marke, Kategorie 
 Die Buttons **Marke** und **Menge** im Produktdialog können diese Angaben an den eigenen Produktnamen anhängen. Zentrale [Einstellungen](Backend-Settings-DE) geben die Vorgaben für neue Open-Food-Facts-Ergebnisse vor. Die Darstellungsoptionen einer Karte steuern unabhängig davon ergänzende Angaben in ihrer Anzeige. Der originale Produktname ist in der Verwaltung ein schreibgeschützter Abrufwert. Eine optionale EAN muss aus 4 bis 32 Ziffern bestehen; prüfe gegebenenfalls die Warnung zu einer bereits vergebenen EAN vor dem Speichern.
 
 Inventarlabels sind Produkteigenschaften. Das Ändern im Produktdialog des Inventars ändert das gemeinsame Produkt. Einkaufs- und To-do-Einträge haben getrennte Zuordnungen. Siehe [Labels](Labels-DE#labels-zuweisen).
+
+Beim Bearbeiten über eine Inventarkarte bleiben Labels außerhalb der dort aktivierten Bereiche am gemeinsamen Produkt erhalten, obwohl diese Karte sie nicht zur Auswahl anbietet.
 
 ## Zuordnung entfernen oder Produkt löschen?
 
