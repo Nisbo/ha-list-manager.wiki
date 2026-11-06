@@ -78,15 +78,15 @@ Der Aufgabenfilter ist in der To-do-Karte standardmäßig ausgeschaltet. Aktivie
 
 Gib in der Karte einen Namen ein und nutze **Hinzufügen** oder Enter. Prüfe das geöffnete Aufgabenformular und speichere mit **Aufgabe anlegen**. Zum Bearbeiten einer vorhandenen Aufgabe klicke auf ihren Namen.
 
-![Vollständiges deutsches Aufgabenformular mit Beschreibung, Termin, Monatsintervall, Kategorie und Labels](images/de/todo-task.png)
+![Vollständiger deutscher Aufgaben-Bearbeitungsdialog mit Beschreibung, Termin, Sechs-Monats-Intervall, Kategorie und Labels](images/de/todo-editor-b7.jpg)
 
-Das Beispiel **Rauchmelder prüfen** hat eine Beschreibung, den Termin **7. November 2026 um 10:00** und das Wiederholungsintervall **ein Monat**. Es ist eine Aufgabe, kein Inventarprodukt.
+Das Beispiel **Rauchmelder prüfen** enthält eine Beschreibung. Sein Aufgabenformular zeigt den Termin **1. Dezember 2026 um 09:00** und das Wiederholungsintervall **sechs Monate**. Es ist eine Aufgabe, kein Inventarprodukt.
 
 ### Das entsprechende Backend-Formular
 
 Öffne **Listen → Aufgaben → Einträge** und lege dort eine Aufgabe an oder bearbeite eine vorhandene:
 
-![Vollständiges deutsches Backend-Aufgabenformular mit gespeicherter und dynamischer Kategorie, Datum, Uhrzeit, Intervall und Labels](images/de/todo-backend-task.png)
+![Vollständiges deutsches Backend-Aufgabenformular mit gespeicherter und dynamischer Kategorie, Datum, Uhrzeit, Intervall und Labels](images/de/backend-todo-editor-b7.jpg)
 
 | Aufgabenfeld | Beispiel und Bedeutung |
 | --- | --- |
@@ -106,6 +106,10 @@ Eine Aufgabe kann einen Termin ohne Wiederholung oder ein Intervall ohne anfäng
 Für verfügbare Definitionen gilt **Global → To-do-Listen → Diese Liste**, mit höherer Priorität nach rechts. Gleichnamige Definitionen werden zur wirksamen Auswahl zusammengeführt. Welche gemeinsamen Bereiche verfügbar sind, bestimmt die Liste.
 
 Eine dynamische Kategorie gehört zu dieser Liste und wird nicht automatisch eine gespeicherte globale oder typweite Definition. Ein Admin kann sie im Backend mit **Dauerhaft speichern** wiederverwendbar machen. Labels ergänzen Eigenschaften über Kategoriegrenzen hinweg und stammen aus gespeicherten Definitionen. Siehe [Kategorien](Categories-DE) und [Labels](Labels-DE).
+
+Ab **1.0.0b7** haben beide Suchfelder einen **Tipp-/Handbutton** für die Ausklappliste und einen **Rasterbutton** für ein durchsuchbares Chip-Popup. Eine Kategorie wählst du direkt; mehrere Labels schaltest du an oder aus und bestätigst **Auswahl übernehmen**. Bis zum Speichern des übergeordneten Formulars ändert das nur den Aufgabenentwurf. **Abbrechen** im Popup behält die vorherige Auswahl. Dieselben Bedienelemente gibt es in den Aufgaben-/Vorlageneditoren der Verwaltung. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
+
+Status- und Fehlermeldungen haben rechts ein **X**. Das Schließen einer Meldung erledigt, öffnet oder löscht keine Aufgabe. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
 
 ## 4. Passende Aufgabenaktion wählen
 
@@ -169,9 +173,9 @@ Das Filterpopup kann seine Auswahl **für diese Liste in diesem Browser** merken
 
 Öffne als Admin **Chips & Vorlagen → To-do-Vorlagen → Vorlage anlegen**. Eine Vorlage kann für **alle To-do-Listen** oder **eine bestimmte Aufgabenliste** gelten. Aktiviere bei Bedarf gemeinsame Vorlagen auf der Zielliste.
 
-![Vollständige deutsche To-do-Vorlage mit Aufgabenfeldern, Wochentagsregel, Intervall, Bereich, Farbe und unteren Aktionen](images/de/todo-template.png)
+![Vollständige deutsche Rauchmelder-Vorlage mit Fälligkeit am Tag des Anklickens, Sechs-Monats-Intervall, Bereich und unteren Aktionen](images/de/backend-todo-template-b7.jpg)
 
-*Das Beispiel verwendet den nächsten ausgewählten Wochentag, Montag um 08:00, ein Sieben-Tage-Intervall und Prüfung vor dem Hinzufügen. Der schmale Auswahlbereich kann die gewählte Regel abkürzen; der Hinweis darunter erklärt sie vollständig.*
+*Die ungespeicherte Vorlage **Rauchmelder** erstellt **Rauchmelder prüfen**, fällig am Tag des Anklickens, ohne feste Uhrzeit. Ihr Wiederholungsintervall beträgt **sechs Monate**. **Vorher bearbeiten** öffnet vor dem Anlegen das Aufgabenformular. Der Hinweis unter dem Fälligkeitsfeld erklärt die Regel vollständig.*
 
 | Vorlagenoption | Bedeutung |
 | --- | --- |
@@ -181,18 +185,18 @@ Das Filterpopup kann seine Auswahl **für diese Liste in diesem Browser** merken
 | Beschreibung, Kategorie und Labels | Werte, die zur Aufgabe kopiert werden, soweit die Zielliste die Definitionen anbietet. |
 | Fälligkeitsregel | Berechnet den anfänglichen Termin bei Verwendung der Vorlage. Siehe unten. |
 | Wiederholungsintervall | Wird für spätere Terminaktionen der Aufgabe übernommen; getrennt von der anfänglichen Terminregel. |
-| Beim Anklicken | Direkt hinzufügen oder vorher das Aufgabenformular zum Prüfen öffnen. Neue Vorlagen beginnen mit vorheriger Prüfung. |
+| Beim Anklicken | **Direkt hinzufügen** erstellt die Aufgabe sofort; **Vorher bearbeiten** öffnet ihr Formular zur Prüfung. Neue Vorlagen beginnen mit Vorher bearbeiten. |
 | Bereich | Alle To-do-Listen oder eine ausgewählte Aufgabenliste. Gemeinsame Vorlagen werden von Admins konfiguriert. |
 
 ### Regeln für die erste Fälligkeit
 
-- **Keine:** Kein Datum und keine Uhrzeit.
+- **Keine Fälligkeit:** Kein Datum und keine Uhrzeit.
 - **Am Tag des Anklickens:** Heute, optional zur eingestellten Uhrzeit.
 - **Am folgenden Tag:** Morgen, optional zu dieser Uhrzeit.
 - **Nach einem Abstand:** Gewählte Anzahl Stunden, Tage oder Monate nach Verwendung. Eine optionale Uhrzeit kann den Uhrzeitanteil ersetzen.
-- **Nächster ausgewählter Wochentag:** Nächste Ausführung dieses Wochentags. Eine Montagsvorlage am Montag führt zum **folgenden Montag**, nicht zum heutigen Tag.
+- **Nächster gewählter Wochentag:** Nächste Ausführung dieses Wochentags. Eine Montagsvorlage am Montag führt zum **folgenden Montag**, nicht zum heutigen Tag.
 
-**Erste Fälligkeitsregel** und **Wiederholungsintervall** erfüllen unterschiedliche Aufgaben. Im Beispiel erzeugt die Vorlage bei Verwendung am Mittwoch eine Aufgabe für den kommenden Montag um 08:00. Ihr Sieben-Tage-Intervall kann später für eine Terminaktion genutzt werden. Erledigen allein verschiebt den Termin nicht.
+**Erste Fälligkeitsregel** und **Wiederholungsintervall** erfüllen unterschiedliche Aufgaben. Im gezeigten Rauchmelderbeispiel erzeugt die Vorlage eine Aufgabe für denselben Tag ohne feste Uhrzeit. Ihr Sechs-Monats-Intervall kann später für eine Terminaktion genutzt werden. Erledigen allein verschiebt den Termin nicht.
 
 Jede Verwendung kann eine weitere Aufgabe erzeugen. Die Vorlage ist keine Verknüpfung zu einer einzigen wiederkehrenden Aufgabe. Prüfe vorhandene Aufgaben vor erneutem Hinzufügen.
 

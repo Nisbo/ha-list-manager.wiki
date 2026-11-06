@@ -53,7 +53,7 @@ Open **Inventory** in the administration panel, select Pantry and choose **Add p
 
 If the product is missing, choose **Record new product**. Save its details first, then complete its inventory assignment. This creates one reusable product plus one stock record in Pantry.
 
-![Complete Add product to inventory dialog](images/en/add-inventory.png)
+![Complete Add product to inventory dialog](images/en/backend-inventory-add-b7.jpg)
 
 | Setting | Meaning | Example |
 | --- | --- | --- |
@@ -66,6 +66,30 @@ If the product is missing, choose **Record new product**. Save its details first
 For **Milk, 1 l**, stock 3 means three units of the product. The package size remains 1 l; entering stock 3 does not change it to a 3 l product.
 
 An item is **below minimum** when stock is strictly lower than the minimum. Stock 2 with minimum 2 is not yet a shortage. A minimum is not an automatic order by itself: the target list and applicable rule must also be configured.
+
+### Create a product through the card
+
+For a new product, the Inventory card's **Record** mode opens the product-and-stock form. Enter the product details, initial stock and optional minimum, then save. This saves the reusable product and its assignment to the selected inventory list. Product details and stock still have their separate roles.
+
+![Complete Inventory card new-product form for Oat drink, initial stock 1 and no minimum](images/en/inventory-add-b7.jpg)
+
+*This unsaved example records Oat drink with an initial stock of 1 and leaves the minimum empty. The Milk example in the backend form above uses stock 3 and minimum 2 instead.*
+
+### Category and label choices
+
+From **1.0.0b7**, category and label search fields offer the **tap/hand button** for the drop-down and the **grid button** for a searchable chip popup. The stock/correction form selects the inventory entry's category; the product dialog edits the shared product's labels.
+
+![Complete stock-correction dialog with both category-field buttons and unchanged stock/minimum fields](images/en/inventory-correction-b7.jpg)
+
+![Complete inventory product editor with the two label-field buttons](images/en/inventory-product-b7.jpg)
+
+Select one category, or select several labels and use **Apply selection**, then save the parent form. Choosing **Use product default** where offered restores category inheritance; it does not change stock. Canceling the form discards these draft edits. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
+
+The admin-only inventory-entry editor offers the same two category-field actions alongside its stock and replenishment settings.
+
+![Complete backend inventory-entry editor with category drop-down and popup buttons](images/en/backend-inventory-editor-b7.jpg)
+
+Shared category, label and chip changes continue to reach open cards without a page reload. Background updates retain the open draft, focus and scroll position.
 
 ## 2. Book stock in or out
 
@@ -94,6 +118,8 @@ The card offers **Undo** for **60 seconds**, with a countdown. Reloading the sam
 
 If the booking also created a shopping order, the undo dialog can offer **stock only** or **stock and order**. Reversing the order requires the affected shopping entry to be unchanged. Review the offered action before confirming. This is a quick undo for the latest booking, not a permanent multi-step history.
 
+Status and error banners can be closed with their right-hand **X** from **1.0.0b7**. This does not reverse the booking. Closing the booking text leaves **Undo** available until its remaining 60-second window expires. See [Dismiss a message](Concepts#dismiss-a-message).
+
 ### Item actions
 
 In an existing item's stock or product-edit dialog, open the three-dot **Item actions** menu. **Add to another list…** adds a chosen quantity to another enabled local shopping list without removing stock. For example, add one pack of Milk to Groceries while leaving Pantry's stock unchanged. It copies the saved item; save pending edits first.
@@ -106,21 +132,21 @@ A group combines variants that can satisfy the same need, such as two brands of 
 
 In the administration panel, select Pantry and choose **Create group**. Enter a name, optionally set a minimum and category, choose the replenishment rule and select at least two members. Save the group.
 
-![Complete inventory group editor with selected members, removal buttons and separate candidate search](images/en/inventory-group-b6.jpg)
+![Complete inventory group editor with selected members, removal buttons and separate candidate search](images/en/backend-inventory-group-b7.jpg)
 
-*The neutral Milk group contains Fresh milk and Long-life milk. Its minimum applies to the members' combined stock.*
+*The neutral **Milk supplies** group contains **Milk (3)** and **Oat drink (2)**, with a combined stock of **5**. Its minimum applies to that combined stock.*
 
-### Example: two kinds of milk
+### Example: two products for one need
 
 | Member | Stock |
 | --- | --- |
-| Fresh milk | 3 |
-| Long-life milk | 2 |
-| **Milk group total** | **5** |
+| Milk | 3 |
+| Oat drink | 2 |
+| **Milk supplies total** | **5** |
 
-Give the group a minimum of **3**. Its combined stock can fall from 5 to 4 to 3 without being below minimum. A further removal leaves **2**, which is below the group minimum.
+Give the group a minimum of **2**. Its combined stock can fall from 5 to 4, 3 and 2 without being below minimum. A further removal leaves **1**, which is below the group minimum.
 
-When using group controls in the card, select the actual variant being booked. A product barcode identifies that variant directly. Stock remains attached to the individual products, so you can still see which kind is available.
+When using group controls in the card, select the actual variant being booked. A product barcode identifies that variant directly. Stock remains attached to the individual products, so you can still see which product is available.
 
 ### Group rules and membership
 

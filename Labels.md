@@ -33,13 +33,19 @@ Labels follow the same priority as saved categories:
 
 **Global → List type → This list** — priority increases to the right.
 
-Same-name definitions are combined in the selection. If **Breakfast** exists globally and specifically for Groceries, Groceries uses its own definition, while other lists can continue using the global one. Icons and colors help distinguish the resulting labels visually.
+In a list's selection, same-name definitions are combined. If **Breakfast** exists globally and specifically for Groceries, Groceries uses its own definition, while other lists can continue using the global one. Icons and colors help distinguish the resulting labels visually.
 
 Each list controls whether global and list-type labels are available. A specific list's own labels remain available there. Defining a label for shopping lists does not make it available in every inventory or to-do list.
 
 ## Assign labels
 
-Use the label selector in the relevant product or entry dialog. Type to search, or use the button inside the field to open the choices. Select the labels you need and save the dialog.
+From **1.0.0b7**, the label search field has two buttons: the **tap/hand symbol** opens the existing drop-down list, while the **grid symbol** opens a searchable chip popup. This applies to the three list cards and the corresponding administration forms. You can continue typing to search.
+
+![Label-chip popup with Breakfast and Organic selected and separate Apply, Clear and Cancel buttons](images/en/label-picker-b7.jpg)
+
+In the popup, toggle several labels and choose **Apply selection** to copy that selection into the open form. **Clear selection** deselects the available labels in this popup; you still need **Apply selection** to use the change. **Cancel** leaves the form's previous selection unchanged. Finally, save the parent form to store its assignments. Closing the popup alone does not save the product or entry.
+
+The popup respects the same list scopes and priorities as the regular selector. Product administration can show definitions from several scopes separately, with their scope/list shown beneath the name, because that editor manages the shared product's assignments across lists.
 
 The **scope** describes where a label is available. The **assignment** describes which product or entry carries it. Creating a global label does not automatically attach it to every product or list entry.
 

@@ -66,6 +66,8 @@ For example, `min_value: 1` and `values_to_show: 30` select the latest 30 matchi
 
 Deliberately choosing a time window, count or filter does **not** produce an incomplete-data warning merely because other archived values exist. A compact warning is reserved for technical query limits that may prevent the requested selection from being complete. Narrow the selection if it appears. Card filters never delete archive data.
 
+From **1.0.0b7**, error and technical-limit banners have an **X on the right**. It hides that message without deleting archived measurements, changing the filter or lifting the query limit. New failures/status changes can show a message again. See [Dismiss a message](Concepts#dismiss-a-message).
+
 ## Chart and chronological list
 
 **Chart** is the initial view by default. **List** displays values newest first, grouped by day, with the series name, timestamp and source/correction information. With the view switch enabled, you can change between them on the card.

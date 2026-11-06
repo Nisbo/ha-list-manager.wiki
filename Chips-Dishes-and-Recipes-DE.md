@@ -41,7 +41,7 @@ Normale Benutzer können eine vorhandene Aufgabe nur für die aktuelle Liste als
 
 Der nur für Admins zugängliche Backend-Editor unterstützt Aufgabenname, Beschreibung, Kategorie, Labels, relative erste Fälligkeit, Intervall, Symbol/Farbe sowie direktes Hinzufügen oder vorherige Prüfung. Siehe die vollständige Anleitung zu [To-do-Vorlagen](To-do-Lists-DE) und den gesamten Dialog dort.
 
-![Vollständiger Aufgabenvorlagen-Editor mit neutralem Haushaltsbeispiel](images/de/todo-template.png)
+![Vollständige Rauchmelder-Vorlage mit Fälligkeit am Tag des Anklickens, Sechs-Monats-Intervall und vorherigem Bearbeiten](images/de/backend-todo-template-b7.jpg)
 
 ## Gerichte
 
@@ -70,6 +70,8 @@ Knoblauch
 ```
 
 Das bedeutet zwei Einheiten Tomaten sowie jeweils eine Einheit Zwiebeln und Knoblauch. Daraus werden keine Packungsgrößen abgeleitet. Speichere das Gericht, aktiviere es für Einkauf und verwende es anschließend bewusst, um die ausgewählten Zutaten hinzuzufügen.
+
+Ab **1.0.0b7** bietet ein bearbeitbares Zutaten-Kategoriefeld den bisherigen Ausklappbutton und einen Rasterbutton für das [Kategorie-Chip-Popup](Categories-DE#eine-kategorie-beim-eintrag-auswählen). Die Kategorieauswahl ändert nur die aktuelle Zutatenprüfung; sie fügt die Zutaten noch nicht hinzu und verändert keine Anzahl. Gesperrte Kategorien bleiben gesperrt. Dieselben Bedienelemente stehen in der Tandoor-Zutatenprüfung zur Verfügung.
 
 ## Tandoor-Rezepte
 

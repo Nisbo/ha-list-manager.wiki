@@ -33,13 +33,19 @@ Labels folgen derselben Priorität wie gespeicherte Kategorien:
 
 **Global → Listentyp → Diese Liste** — die Priorität steigt nach rechts.
 
-Gleichnamige Definitionen werden in der Auswahl zusammengefasst. Existiert **Frühstück** global und speziell für Einkauf, verwendet Einkauf seine eigene Definition. Andere Listen können weiterhin die globale verwenden. Symbole und Farben helfen, die wirksamen Labels optisch zu unterscheiden.
+In der Auswahl einer Liste werden gleichnamige Definitionen zusammengefasst. Existiert **Frühstück** global und speziell für Einkauf, verwendet Einkauf seine eigene Definition. Andere Listen können weiterhin die globale verwenden. Symbole und Farben helfen, die wirksamen Labels optisch zu unterscheiden.
 
 Jede Liste bestimmt, ob globale und typbezogene Labels verfügbar sind. Die eigenen Labels einer bestimmten Liste bleiben dort verfügbar. Ein für Einkaufslisten angelegtes Label ist dadurch nicht automatisch in allen Inventar- oder To-do-Listen verfügbar.
 
 ## Labels zuweisen
 
-Verwende die Label-Auswahl im jeweiligen Produkt- oder Eintragsdialog. Tippe zum Suchen oder öffne die Auswahl über den Button im Feld. Wähle die benötigten Labels und speichere den Dialog.
+Ab **1.0.0b7** hat das Labelsuchfeld zwei Buttons: Das **Tipp-/Handsymbol** öffnet die bisherige Ausklappliste, das **Rastersymbol** ein durchsuchbares Chip-Popup. Das gilt für die drei Listenkarten und die entsprechenden Verwaltungsformulare. Du kannst weiterhin zum Suchen in das Feld tippen.
+
+![Label-Chip-Popup mit ausgewähltem Frühstück und Bio sowie getrennten Buttons für Übernehmen, Leeren und Abbrechen](images/de/label-picker-b7.jpg)
+
+Schalte im Popup mehrere Labels an oder aus und wähle **Auswahl übernehmen**, um sie in das offene Formular zu übertragen. **Auswahl leeren** wählt die in diesem Popup verfügbaren Labels ab; auch dafür ist anschließend **Auswahl übernehmen** erforderlich. **Abbrechen** behält die vorherige Auswahl im Formular. Speichere schließlich das übergeordnete Formular, um dessen Zuordnungen dauerhaft zu übernehmen. Das Schließen des Popups allein speichert weder Produkt noch Eintrag.
+
+Im Popup gelten dieselben Listenbereiche und Prioritäten wie in der normalen Auswahl. Die Produktverwaltung kann Definitionen verschiedener Bereiche mit Bereich beziehungsweise Liste unter dem Namen getrennt zeigen, weil dieser Editor die Zuordnungen des gemeinsamen Produkts über mehrere Listen hinweg verwaltet.
 
 Der **Geltungsbereich** beschreibt, wo ein Label verfügbar ist. Die **Zuordnung** beschreibt, welches Produkt oder welcher Eintrag es trägt. Ein globales Label anzulegen weist es nicht automatisch jedem Produkt oder Listeneintrag zu.
 

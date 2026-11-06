@@ -49,6 +49,16 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder Inventar in neue Listen kopieren, beim Inventar optional mit EAN-Produkten. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
 
+## Kategorie- und Labelfelder
+
+Ab **1.0.0b7** enthalten die entsprechenden Kategorie- und Labelsuchfelder zwei Buttons: Das **Tipp-/Handsymbol** öffnet die normale Ausklappliste, das **Rastersymbol** ein durchsuchbares Chip-Popup. Sie stehen in den jeweiligen Formularen für Produkte, Listeneinträge, Inventareinträge, Gruppen und Aufgabenvorlagen zur Verfügung.
+
+Eine Kategorie ist eine Einzelauswahl. Label-Chips unterstützen Mehrfachauswahl mit anschließendem **Auswahl übernehmen**. **Abbrechen** behält die vorherige Auswahl im Formular; das übergeordnete Formular muss weiterhin **gespeichert** werden. Die Felder behalten ihre jeweiligen Bereiche und Auswahlmöglichkeiten: Das globale Kategoriefeld eines Produkts bietet globale Kategorien an; beim Inventareintrag kann **Produktvorgabe verwenden** angeboten werden. Diese Bedienhilfen ändern weder Berechtigungen noch legen sie Kategorie-/Labeldefinitionen an.
+
+![Vollständiger Produkteditor mit Kategoriezuordnung und Labelsuche sowie beiden Feldbuttons](images/de/backend-product-editor-b7.jpg)
+
+Die Popup-Beispiele, Priorität und Regeln für dynamische Kategorien erklären [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
+
 ## Zentrale Einstellungen
 
 Öffne Einstellungen, prüfe die Bereiche und klicke unten auf **Einstellungen speichern**. Ein Feld auszufüllen oder eine Verbindung zu testen speichert die Einstellungen noch nicht.

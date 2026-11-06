@@ -87,11 +87,23 @@ Labels use the same scopes and priority:
 
 **Global → List type → This list**
 
-Equal names are combined in the selection, with the most specific available definition taking priority. Each list controls whether global and list-type labels are offered; list-specific labels remain available.
+In a list's selection, equal names are combined, with the most specific available definition taking priority. Each list controls whether global and list-type labels are offered; list-specific labels remain available.
 
 Use a **category** for the main section and **labels** for additional properties. For example, milk can belong to **Drinks** and carry both **Breakfast** and **Organic** labels.
 
 From **1.0.0b4**, each of the three list cards can optionally switch its visible sections from categories to labels. Milk then appears under both Breakfast and Organic while retaining its one category and one entry identity. Changes to either representation update the same record; viewing it twice does not double the shopping quantity or inventory stock. See [Group by labels](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
+
+## Selection popups and unsaved forms
+
+From **1.0.0b7**, category and label search fields offer both the original drop-down button and a grid button for a chip popup. Choose one category directly; select several labels and use **Apply selection**. These choices change the open form's draft. Its **Save** button still stores the changes. See the illustrated [category](Categories#select-a-category-on-an-entry) and [label](Labels#assign-labels) instructions.
+
+## Dismiss a message
+
+From **1.0.0b7**, status and error banners in the Shopping, Inventory, To-do and Entity History cards have an **X on the right**. It hides the current message without undoing the action, fixing an error's cause or deleting data. A new action result or error can display a message again; this is not a permanent notification-disable setting.
+
+![Complete shopping card showing a successful list-send message and its close button](images/en/dismissible-notice-b7.jpg)
+
+The same close control is used for card and dialog feedback where offered. Use the action itself when you want to correct data; see [inventory Undo](Inventory#undo-a-mistaken-booking) for a mistaken stock booking.
 
 ## Product defaults and list-specific choices
 

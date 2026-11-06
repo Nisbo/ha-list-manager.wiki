@@ -29,9 +29,15 @@ You can start in any of these places:
 | Inventory card → Add stock / Record | Select an existing product or review and save a new product and its inventory assignment. |
 | Shopping card → Edit item | Choose **Save to product DB**. Review the product details and choose **Create and link product**. |
 
-![Complete inventory assignment dialog with product search and stock settings](images/en/add-inventory.png)
+![Complete inventory assignment dialog with product search and stock settings](images/en/backend-inventory-add-b7.jpg)
 
 *The inventory dialog links a product to one inventory list. The product search shows at most 100 matches; narrow the search when needed. The button inside the field opens the choices.*
+
+The Inventory card also offers a new-product form through **Record**:
+
+![Complete Inventory card new-product form with Oat drink, initial stock 1 and no minimum](images/en/inventory-add-b7.jpg)
+
+*This form creates a product and its inventory assignment together. It differs from the backend product-search form above, which assigns a selected product. The unsaved Oat drink example uses initial stock 1 and no minimum.*
 
 Search by name, brand or EAN before creating another product. Products with the same name can represent different brands or package sizes; review those details before selecting one. The shopping-card workflow offers matching existing products so you can link one instead of creating a duplicate.
 
@@ -92,6 +98,12 @@ Clearing a list-specific product assignment does not remove broader defaults; th
 The backend's **Category → Product assignments** manager deliberately keeps its different behavior: a fixed list-specific reassignment there synchronizes linked entries in that list. That bulk reassignment is not used by the shopping-card product dialog.
 
 **Dynamic categories cannot be used as saved product defaults.** In the shopping-card transfer dialog, an unsaved category name produces a warning and prevents saving until you choose a saved category, clear the category, or save the category permanently first. See [Categories and dynamic categories](Categories#dynamic-categories).
+
+From **1.0.0b7**, product category/label search fields offer both a drop-down button and a grid button for a chip popup. Product administration retains separate Global, list-type and per-list category assignments; the popup in each field only offers that field's categories. Product labels may be shown from several scopes, with scope/list hints, because they belong to the shared product. Popup **Apply selection** updates the form's draft; **Save** stores the product.
+
+![Complete backend product editor with category assignments and the two label-field actions](images/en/backend-product-editor-b7.jpg)
+
+See the illustrated [category](Categories#select-a-category-on-an-entry) and [label](Labels#assign-labels) instructions. The shopping product-transfer checkbox described above still controls whether only the current shopping item moves.
 
 ## What to edit where
 

@@ -28,7 +28,7 @@ Open **Inventory**, select **Pantry** and choose **Add product**.
 
 Search for **Milk** by name, brand or EAN. The field's button opens the choices; at most **100 matches** are displayed. Narrow the search if needed. If the product is missing, choose **Record new product**, save its details, then finish the inventory assignment. An EAN is optional; our example is Milk with a package size of **1 l**.
 
-![Complete English inventory-assignment form for Milk with stock 3 and minimum 2](images/en/add-inventory.png)
+![Complete English inventory-assignment form for Milk with stock 3 and minimum 2](images/en/backend-inventory-add-b7.jpg)
 
 - Set **Stock** to **3** and **Minimum stock** to **2**. These are product units: three one-litre cartons, not a three-litre product.
 - For this first example, choose **No automatic restocking**. A minimum alone does not place orders. Leave the minimum empty if you do not want a threshold.

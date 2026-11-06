@@ -66,6 +66,8 @@ Nutze die getrennten numerischen **Filter**-Felder, wenn du Werte ausschließen 
 
 Ein bewusst gewählter Zeitraum, eine Anzahl oder ein Filter erzeugt **keinen** Unvollständigkeitshinweis, nur weil es weitere Archivwerte gibt. Ein kompakter Hinweis ist technischen Abfragegrenzen vorbehalten, die eine vollständige gewünschte Auswahl verhindern könnten. Grenze die Auswahl ein, wenn er erscheint. Kartenfilter löschen keine Archivdaten.
 
+Ab **1.0.0b7** haben Fehler- und technische Begrenzungshinweise rechts ein **X**. Es blendet die Meldung aus, ohne archivierte Messwerte zu löschen, den Filter zu ändern oder die Abfragegrenze aufzuheben. Neue Fehler beziehungsweise Statusänderungen können wieder eine Meldung anzeigen. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
+
 ## Diagramm und chronologische Liste
 
 **Diagramm** ist standardmäßig die erste Ansicht. **Liste** zeigt Werte neueste zuerst, nach Tag gruppiert, mit Reihenname, Zeitpunkt und Angaben zu Quelle/Korrektur. Bei aktiviertem Ansichtswechsel kannst du direkt in der Karte umschalten.

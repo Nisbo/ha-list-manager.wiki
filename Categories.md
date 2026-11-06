@@ -27,7 +27,7 @@ To create a saved category, choose the appropriate scope and **Create category**
 
 **Global → List type → This list**
 
-Priority increases to the right. Same-name categories are combined in the picker; the most specific available definition supplies the effective category, including its icon and color.
+Priority increases to the right. In a list's picker, same-name categories are combined; the most specific available definition supplies the effective category, including its icon and color.
 
 | Available definitions named Drinks | Definition used in Groceries |
 | --- | --- |
@@ -41,9 +41,24 @@ This priority also matters for product defaults: a more specific product assignm
 
 ## Select a category on an entry
 
-Type in the category field to search. The button inside the field opens the choices without requiring a search term. The choices show their scope, icon and color where configured.
+From **1.0.0b7**, category search fields in the three list cards and the administration panel contain **two buttons**:
 
-Selecting a saved category uses that definition. Entering a new name where free-text categories are supported creates a dynamic category in that list. The product-default workflow is more restrictive, as explained below.
+| Button | What it opens |
+| --- | --- |
+| Tap/hand symbol | The existing drop-down list, also without a search term. It closes the on-screen keyboard. |
+| Grid symbol | A separate popup with searchable category chips. |
+
+You can still type directly in the field. Choices show their icon, color and scope where applicable. The popup uses the same available definitions as the field; it does not bypass list settings or category priority.
+
+![Complete shopping-item dialog with both buttons inside its category and label search fields](images/en/shopping-editor-b7.jpg)
+
+In the popup, select **one category** to return to the open form. **Cancel** leaves its previous category unchanged. The parent form is still an unsaved draft: use its **Save** button to commit the change, or cancel that form to discard it.
+
+![Searchable category-chip popup with General, saved categories and a dynamic category](images/en/category-picker-b7.jpg)
+
+Where offered, **General** clears the entry's category and **Use product default** restores inheritance for an inventory entry. Existing dynamic categories can appear in the list-card popup. To create a new dynamic name, type it in the original category field; a popup chip does not create a permanent definition.
+
+Product-default selectors only accept saved categories, as explained below.
 
 ## Header colors and search results
 

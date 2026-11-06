@@ -22,6 +22,8 @@ The administration panel also provides scanner configuration, list-specific scri
 
 **Label grouping (from 1.0.0b4):** Optionally switch any list card between category and label sections. An entry can appear under several labels while its quantity, completion and edits stay shared. See the [label guide](Labels#group-by-labels) and [worked example](Categories-and-Labels-Example).
 
+**Category/label pickers and messages (from 1.0.0b7):** Open a drop-down or a searchable chip popup directly from the field. Select one category or several labels, then save the form. Card feedback can be closed with its X. See [Categories](Categories#select-a-category-on-an-entry), [Labels](Labels#assign-labels) and [Messages](Concepts#dismiss-a-message).
+
 **Entity history:** Long-term entity history with its own dashboard card, separate from the three list workflows. See the [backend archive guide](Entity-History) and [History Card guide](Entity-History-Card) for its controls and limitations.
 
 ## Who can use it?

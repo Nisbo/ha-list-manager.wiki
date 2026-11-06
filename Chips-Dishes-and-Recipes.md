@@ -41,7 +41,7 @@ Normal users saving an existing task as a template can choose only the current l
 
 The admin-only backend editor supports task name, description, category, labels, relative first-due rule, interval, icon/color and direct versus review-first adding. See the complete [To-do template guide](To-do-Lists#6-create-reusable-to-do-templates) and its full dialog screenshot.
 
-![Complete task-template editor with a neutral household-task example](images/en/todo-template.png)
+![Complete Smoke alarms template with due-on-click rule, six-month recurrence and review before adding](images/en/backend-todo-template-b7.jpg)
 
 ## Dishes
 
@@ -70,6 +70,8 @@ Garlic
 ```
 
 This describes two Tomatoes units and one each of Onions and Garlic. It does not infer package sizes. Save the dish, enable it for Groceries, then deliberately use it to add the selected ingredients.
+
+From **1.0.0b7**, an editable ingredient-category field offers both the existing drop-down button and a grid button for the [category-chip popup](Categories#select-a-category-on-an-entry). The category choice changes the current ingredient review only; it does not add the ingredients or alter their counts. Locked categories remain locked. The same field controls are available in the Tandoor ingredient review.
 
 ## Tandoor recipes
 

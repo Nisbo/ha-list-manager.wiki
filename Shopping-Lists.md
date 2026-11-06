@@ -73,9 +73,11 @@ If two products share a name, check brand, package size and EAN before selecting
 
 Open an existing item to edit it:
 
-![Complete shopping-card Edit item dialog with the Item actions menu open](images/en/shopping-actions-b6.jpg)
+![Complete shopping-card Edit item dialog with both category and label field buttons](images/en/shopping-editor-b7.jpg)
 
 *The three-dot Item actions menu sits beside Close. The edit form retains its count, amount, category, labels and bottom actions.*
+
+From **1.0.0b7**, the **tap/hand button** in a category or label field opens the drop-down, and the **grid button** opens its chip popup. Choose a category directly; for labels, select several chips and use **Apply selection**. Save the item form afterwards. **Cancel** in the popup or parent form has its corresponding draft-only effect. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
 
 ### Item actions
 
@@ -112,11 +114,11 @@ For linked products, the product's package quantity comes from its reusable reco
 
 Open **Lists → Groceries → Entries**, then choose the entry, or use **Create entry** for a new one.
 
-![Complete backend shopping-entry form with offer condition, description, count, saved and dynamic categories, labels and Save and Cancel](images/en/shopping-backend-item.png)
+![Complete backend shopping-entry form with offer condition, description, count, saved and dynamic categories, labels and Save and Cancel](images/en/shopping-backend-item-b7.jpg)
 
 The local shopping form contains **name**, **Only buy on offer**, optional **description**, **count**, saved **category**, an optional **dynamic category name**, and **labels**. It does not ask for inventory stock or to-do recurrence settings.
 
-Use the saved-category search or its button to open the choices. A dynamic category is a one-off name in this list; **Save permanently** is a separate action if it should become reusable. An entry can have one effective category and several labels.
+Use the saved-category search, the drop-down button or the grid button for the chip popup. A dynamic category is a one-off name in this list; **Save permanently** is a separate action if it should become reusable. An entry can have one effective category and several labels.
 
 From **1.0.0b5**, colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
 
@@ -167,7 +169,7 @@ Suppose you add Bananas occasionally and want it available as a reusable product
 4. Choose a saved category if you want a product category assignment. If the entry category differs, review the checkbox to move the shopping item too.
 5. Choose **Create and link product**. For an already linked product, the action opens product editing instead.
 
-![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/en/shopping-product-transfer.png)
+![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/en/shopping-product-transfer-b7.jpg)
 
 *This example selects a saved list-specific Fruit & vegetables category. The yellow section compares General with the new product category. Its checkbox is deliberately not selected: the product default is saved without moving this shopping item. The same rule applies when editing an already linked product.*
 
@@ -241,6 +243,8 @@ The PDF is generated from the **full shopping list**, including completed entrie
 No Share button appears if there is no enabled destination assigned for manual sending. Optional header actions can be placed in the three-dot menu when the card is narrow.
 
 **Notification output differs from PDF:** a full-list notification contains open entries only. The destination, format, automatic delay and event selection are explained in [Notifications](Notifications).
+
+Status and error banners have a right-hand **X** from **1.0.0b7**. Closing a send confirmation does not send again or undo the send. See [Dismiss a message](Concepts#dismiss-a-message).
 
 ## Example: from an occasional purchase to a reusable product
 

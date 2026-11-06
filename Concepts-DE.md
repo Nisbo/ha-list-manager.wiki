@@ -87,11 +87,23 @@ Für Labels gelten dieselben Geltungsbereiche und dieselbe Priorität:
 
 **Global → Listentyp → Diese Liste**
 
-Gleichnamige Definitionen werden in der Auswahl zusammengefasst; die spezifischste verfügbare Definition hat Vorrang. Jede Liste bestimmt, ob globale und typbezogene Labels angeboten werden. Listenspezifische Labels bleiben verfügbar.
+In der Auswahl einer Liste werden gleichnamige Definitionen zusammengefasst; die spezifischste verfügbare Definition hat Vorrang. Jede Liste bestimmt, ob globale und typbezogene Labels angeboten werden. Listenspezifische Labels bleiben verfügbar.
 
 Nutze eine **Kategorie** für den Hauptabschnitt und **Labels** für weitere Eigenschaften. Milch kann zum Beispiel zur Kategorie **Getränke** gehören und zusätzlich die Labels **Frühstück** und **Bio** tragen.
 
 Ab **1.0.0b4** können alle drei Listenkarten ihre sichtbaren Abschnitte optional von Kategorien auf Labels umschalten. Milch erscheint dann unter Frühstück und Bio, behält aber ihre eine Kategorie und bleibt derselbe Eintrag. Änderungen an einer Darstellung aktualisieren denselben Datensatz. Die doppelte Anzeige verdoppelt weder Einkaufsmenge noch Inventarbestand. Siehe [Nach Labels gruppieren](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
+
+## Auswahlpopups und ungespeicherte Formulare
+
+Ab **1.0.0b7** bieten Kategorie- und Labelsuchfelder den bisherigen Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Eine Kategorie wählst du direkt; mehrere Labels stellst du zusammen und bestätigst **Auswahl übernehmen**. Das ändert den Entwurf des offenen Formulars. Erst dessen **Speichern** übernimmt die Änderungen dauerhaft. Siehe die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
+
+## Eine Meldung schließen
+
+Ab **1.0.0b7** haben Status- und Fehlermeldungen in Einkaufslisten-, Inventar-, To-do- und Entity-Verlaufskarte ein **X rechts**. Es blendet die aktuelle Meldung aus, ohne die Aktion rückgängig zu machen, die Fehlerursache zu beheben oder Daten zu löschen. Ein neues Aktionsergebnis oder ein neuer Fehler kann wieder eine Meldung anzeigen. Das ist keine dauerhafte Einstellung zum Abschalten von Benachrichtigungen.
+
+![Vollständige Einkaufskarte mit erfolgreicher Versandmeldung und ihrem Schließenbutton](images/de/dismissible-notice-b7.jpg)
+
+Der Schließenbutton wird auch für entsprechende Rückmeldungen in Kartendialogen angeboten. Verwende die eigentliche Aktion, wenn du Daten korrigieren möchtest; eine falsche Bestandsbuchung korrigierst du über [Rückgängig im Inventar](Inventory-DE#fehlerhafte-buchung-rückgängig-machen).
 
 ## Produktvorgaben und Entscheidungen für einzelne Listen
 

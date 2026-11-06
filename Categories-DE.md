@@ -41,9 +41,24 @@ Diese Priorität gilt auch bei Produktvorgaben: Eine spezifischere Produktzuordn
 
 ## Eine Kategorie beim Eintrag auswählen
 
-Tippe zum Suchen in das Kategoriefeld. Der Button im Feld öffnet die Auswahl auch ohne Suchbegriff. Bei entsprechender Konfiguration zeigen die Einträge ihren Geltungsbereich, ihr Symbol und ihre Farbe.
+Ab **1.0.0b7** enthalten die Kategoriesuchfelder der drei Listenkarten und der Verwaltung **zwei Buttons**:
 
-Eine ausgewählte gespeicherte Kategorie verwendet ihre Definition. Wo freie Kategorienamen unterstützt werden, erzeugt ein neuer Name eine dynamische Kategorie dieser Liste. Für Produktvorgaben gelten die strengeren Regeln weiter unten.
+| Button | Geöffnete Auswahl |
+| --- | --- |
+| Tipp-/Handsymbol | Die bisherige Ausklappliste, auch ohne Suchbegriff. Dabei wird die Bildschirmtastatur geschlossen. |
+| Rastersymbol | Ein eigenes Popup mit durchsuchbaren Kategorie-Chips. |
+
+Du kannst weiterhin direkt in das Feld tippen. Die Einträge zeigen bei entsprechender Konfiguration Symbol, Farbe und Geltungsbereich. Das Popup verwendet dieselben verfügbaren Definitionen wie das Feld; Listeneinstellungen und Kategoriepriorität gelten unverändert.
+
+![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b7.jpg)
+
+Wähle im Popup **eine Kategorie**, um zum offenen Formular zurückzukehren. **Abbrechen** behält dessen vorherige Kategorie. Das übergeordnete Formular ist weiterhin ein ungespeicherter Entwurf: Erst sein **Speichern** übernimmt die Änderung; das Abbrechen dieses Formulars verwirft sie.
+
+![Durchsuchbares Kategorie-Chip-Popup mit Allgemein, gespeicherten Kategorien und einer dynamischen Kategorie](images/de/category-picker-b7.jpg)
+
+Wo angeboten, entfernt **Allgemein** die Kategorie des Eintrags und **Produktvorgabe verwenden** stellt beim Inventareintrag die Vererbung wieder her. Vorhandene dynamische Kategorien können im Popup der Listenkarten erscheinen. Einen neuen dynamischen Namen gibst du im ursprünglichen Kategoriefeld ein; ein Popup-Chip legt keine dauerhafte Definition an.
+
+Die Auswahl für Produktvorgaben akzeptiert nur gespeicherte Kategorien; die Einzelheiten stehen weiter unten.
 
 ## Kopffarben und Suchtreffer
 

@@ -29,9 +29,15 @@ Du kannst an folgenden Stellen beginnen:
 | Inventarkarte → Einlagern / Erfassen | Wähle ein vorhandenes Produkt oder prüfe und speichere ein neues Produkt mit seiner Inventarzuordnung. |
 | Einkaufskarte → Artikel bearbeiten | Wähle **In Produkt-DB übernehmen**. Prüfe die Produktangaben und wähle **Produkt anlegen und verknüpfen**. |
 
-![Vollständiger Inventarzuordnungsdialog mit Produktsuche und Bestandsangaben](images/de/add-inventory.png)
+![Vollständiger Inventarzuordnungsdialog mit Produktsuche und Bestandsangaben](images/de/backend-inventory-add-b7.jpg)
 
 *Der Inventardialog verknüpft ein Produkt mit einer Inventarliste. Die Produktsuche zeigt höchstens 100 Treffer; grenze die Suche bei Bedarf ein. Der Button im Feld öffnet die Auswahl.*
+
+Die Inventarkarte bietet außerdem über **Erfassen** ein Neuproduktformular:
+
+![Vollständiges Neuproduktformular der Inventarkarte mit Haferdrink, Anfangsbestand 1 und ohne Mindestbestand](images/de/inventory-add-b7.jpg)
+
+*Dieses Formular erstellt ein Produkt mit seiner Inventarzuordnung. Es unterscheidet sich von der Backend-Produktsuche weiter oben, die ein ausgewähltes Produkt zuordnet. Das ungespeicherte Haferdrinkbeispiel verwendet Anfangsbestand 1 und keinen Mindestbestand.*
 
 Suche vor dem Anlegen eines weiteren Produkts nach Name, Marke oder EAN. Gleichnamige Produkte können unterschiedliche Marken oder Packungsgrößen darstellen. Prüfe diese Angaben vor der Auswahl. Der Ablauf in der Einkaufskarte bietet passende vorhandene Produkte an, damit du einen Datensatz verknüpfen kannst, anstatt eine Dublette anzulegen.
 
@@ -92,6 +98,12 @@ Das Entfernen einer listenspezifischen Produktzuordnung entfernt keine allgemein
 Die Verwaltung **Kategorie → Produktzuordnungen** behält bewusst ihr anderes Verhalten: Eine feste listenspezifische Neuzuordnung dort synchronisiert verknüpfte Einträge dieser Liste. Diese Sammelzuordnung wird im Produktdialog der Einkaufskarte nicht verwendet.
 
 **Dynamische Kategorien können nicht als gespeicherte Produktvorgabe dienen.** Im Übernahmedialog der Einkaufskarte führt ein nicht dauerhaft angelegter Kategoriename zu einer Warnung und verhindert das Speichern. Wähle eine gespeicherte Kategorie, lasse die Kategorie leer oder lass sie vorher durch einen Administrator dauerhaft anlegen. Siehe [Kategorien und dynamische Kategorien](Categories-DE#dynamische-kategorien).
+
+Ab **1.0.0b7** bieten die Kategorie-/Labelsuchfelder eines Produkts den Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Die Produktverwaltung behält getrennte Kategoriezuordnungen für Global, Listentyp und einzelne Listen; das Popup eines Felds bietet nur dessen Kategorien an. Produktlabels können aus mehreren Bereichen mit Bereichs-/Listenhinweisen angezeigt werden, weil sie zum gemeinsamen Produkt gehören. **Auswahl übernehmen** im Popup ändert den Formularentwurf; **Speichern** speichert das Produkt.
+
+![Vollständiger Backend-Produkteditor mit Kategoriezuordnungen und beiden Aktionen im Labelsuchfeld](images/de/backend-product-editor-b7.jpg)
+
+Die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen) erklären die Auswahl. Die oben beschriebene Checkbox bei der Einkaufsproduktübernahme bestimmt weiterhin, ob nur der aktuelle Einkaufsartikel mitverschoben wird.
 
 ## Was du wo bearbeitest
 

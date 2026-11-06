@@ -49,6 +49,16 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or inventory into new lists, optionally including inventory EAN products. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |
 
+## Category and label fields
+
+From **1.0.0b7**, the applicable category and label search fields contain two buttons: the **tap/hand symbol** opens the regular drop-down, and the **grid symbol** opens a searchable chip popup. They are available on the corresponding product, list-entry, inventory-entry, group and task-template forms.
+
+A category is a single choice. Label chips support multiple selection followed by **Apply selection**. **Cancel** leaves the form's previous selection intact; the parent form still needs **Save**. The fields continue to use their own scopes and choices: a product's Global category field offers global categories, while an inventory-entry category field can offer **Use product default**. These UI shortcuts do not change permissions or create category/label definitions.
+
+![Complete product editor showing category assignment and label search with both field buttons](images/en/backend-product-editor-b7.jpg)
+
+See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels) for the popup examples, priority and dynamic-category rules.
+
 ## Central settings
 
 Open Settings, review the sections and use **Save settings** at the bottom. Merely filling a field or testing a connection does not save the settings.

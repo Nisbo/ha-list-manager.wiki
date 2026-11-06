@@ -78,15 +78,15 @@ Task filtering is off by default on the To-do card. Enable **Filter tasks while 
 
 Type a name in the card and choose **Add** or press Enter. This opens the task form; review it and choose **Create task** to save. Click an existing task's name to edit it.
 
-![Complete dashboard Create task dialog with description, date, time, monthly interval, category, labels and actions](images/en/todo-task.png)
+![Complete dashboard Edit task dialog with description, due date, six-month interval, category, labels and actions](images/en/todo-editor-b7.jpg)
 
-The example **Check smoke alarms** has a description, a due date of **7 November 2026 at 10:00**, and a repeat interval of **one month**. It is a task, not an inventory product.
+The **Check smoke alarms** example includes a description. Its task form shows **1 December 2026 at 09:00** and a repeat interval of **six months**. It is a task, not an inventory product.
 
 ### The corresponding backend form
 
 Open **Lists → Household tasks → Entries** and create or edit an entry there:
 
-![Complete backend Create task form with saved and dynamic categories, due date, time, interval, labels and actions](images/en/todo-backend-task.png)
+![Complete backend task editor with saved and dynamic categories, due date, time, interval, labels and actions](images/en/backend-todo-editor-b7.jpg)
 
 | Task field | Example and meaning |
 | --- | --- |
@@ -106,6 +106,10 @@ A task can have a due date without repeating, or an interval without an initial 
 Available definitions follow **Global → To-do lists → This list**, with higher priority to the right. Same-name definitions are resolved into the effective choice. The list's scope switches determine which shared definitions are available.
 
 A dynamic category belongs to this list; it is not automatically a saved global or type-wide definition. In the backend, **Save permanently** makes it reusable. Labels provide additional properties across categories and are selected from saved definitions. See [Categories](Categories) and [Labels](Labels).
+
+From **1.0.0b7**, both search fields have a **tap/hand button** for the drop-down and a **grid button** for a searchable chip popup. Select one category directly; toggle several labels and use **Apply selection**. These choices update only the task draft until you save its parent form. Canceling the popup leaves the previous selection unchanged. The same controls are available in the backend task/template editors. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
+
+Status and error banners have a right-hand **X**. Closing a message does not complete, reopen or delete a task. See [Dismiss a message](Concepts#dismiss-a-message).
 
 ## 4. Choose the right task action
 
@@ -169,30 +173,30 @@ The filter popup can remember a choice **for this list in this browser**. It doe
 
 Open **Chips & templates → To-do templates** in the backend, then **Create template**. A template can apply to **all to-do lists** or **one specific to-do list**. Enable shared templates on the target list when needed.
 
-![Complete backend To-do template dialog with task fields, next-weekday rule, recurrence, scope, color and bottom actions](images/en/todo-template.png)
+![Complete backend Smoke alarms template with due-on-click rule, six-month recurrence, scope and bottom actions](images/en/backend-todo-template-b7.jpg)
 
-*This unsaved example uses Next selected weekday, Monday at 08:00, a seven-day repeat interval and Review before adding. The narrow date-rule control abbreviates its selected label; the explanatory text below it describes the full rule.*
+*The unsaved **Smoke alarms** template creates **Check smoke alarms**, due on the day the chip is clicked, with no fixed time. Its repeat interval is **six months**, and **Edit first** opens the task form before creation. The explanation below the due-rule field describes its full meaning.*
 
 | Template option | Meaning |
 | --- | --- |
 | Chip name | The shortcut's visible name, for example Bins on Monday. |
 | Task name | The created task's name, for example Take out the bins. It can differ from the shortcut name. |
-| Icon and color | Appearance of the template. Use Standard color to clear a backend color override. |
+| Icon and color | Appearance of the template. Use **Use default color** to clear a backend color override. |
 | Description, category and labels | Values copied to the new task, subject to the target list's available definitions. |
 | Due rule | Calculates the initial date when the template is used. See the rules below. |
 | Repeat interval | Copied to the new task for its later next-due actions; separate from the initial due rule. |
-| On click | Add directly, or open the task form for review first. New templates default to review first. |
+| On click | **Add directly** creates the task immediately; **Edit first** opens its form for review. New templates default to Edit first. |
 | Scope | All to-do lists or one selected task list; shared template configuration requires an administrator. |
 
 ### Initial due-date rules
 
-- **None:** no date or time.
-- **On the day of clicking:** today, optionally at the configured time.
+- **No due date:** no date or time.
+- **On the day it is clicked:** today, optionally at the configured time.
 - **On the following day:** tomorrow, optionally at that time.
-- **After an offset:** a chosen number of hours, days or months from use; an optional time can override the time component.
+- **After an interval:** a chosen number of hours, days or months from use; an optional time can override the time component.
 - **Next selected weekday:** the next occurrence of that weekday. Using a Monday template on Monday means **the following Monday**, not today.
 
-The **initial due rule** and **repeat interval** solve different problems. In the example, using the template on Wednesday creates a task for the coming Monday at 08:00. Its seven-day interval is then available for rescheduling that task. Completion alone does not advance it.
+The **initial due rule** and **repeat interval** solve different problems. In the shown Smoke alarms example, using the template creates a task due that same day, without a fixed time. Its six-month interval is then available for rescheduling that task. Completion alone does not advance it.
 
 Each use can create another task; a template is not a link to one unique recurring task. Review existing tasks before adding the same template again.
 

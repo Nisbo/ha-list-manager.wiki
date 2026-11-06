@@ -28,7 +28,7 @@ Du kannst zunächst ohne Kategorien oder Labels starten. Lege bei Bedarf später
 
 Suche **Milch** über Name, Marke oder EAN. Der Button im Feld öffnet die Auswahl; angezeigt werden höchstens **100 Treffer**. Grenze die Suche bei Bedarf ein. Fehlt das Produkt, wähle **Neues Produkt erfassen**, speichere seine Daten und vervollständige danach die Inventarzuordnung. Eine EAN ist optional; unser Beispiel ist Milch mit einer Packungsmenge von **1 l**.
 
-![Vollständiges deutsches Inventarformular für Milch mit Bestand 3 und Mindestbestand 2](images/de/add-inventory.png)
+![Vollständiges deutsches Inventarformular für Milch mit Bestand 3 und Mindestbestand 2](images/de/backend-inventory-add-b7.jpg)
 
 - Setze **Bestand** auf **3** und **Mindestbestand** auf **2**. Gemeint sind Produkteinheiten: drei Ein-Liter-Packungen, kein Drei-Liter-Produkt.
 - Wähle für dieses erste Beispiel **Keine automatische Nachbestellung**. Ein Mindestbestand allein löst keine Bestellung aus. Lass den Mindestbestand leer, wenn du keinen Schwellenwert möchtest.

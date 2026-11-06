@@ -73,9 +73,11 @@ Prüfe bei gleichnamigen Produkten Marke, Packungsmenge und EAN. Ein gleicher Na
 
 Öffne einen Artikel zum Bearbeiten:
 
-![Vollständiger deutscher Einkaufsartikel-Dialog mit geöffnetem Menü Artikelaktionen](images/de/shopping-actions-b6.jpg)
+![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b7.jpg)
 
 *Das Drei-Punkte-Menü Artikelaktionen befindet sich neben Schließen. Das Bearbeitungsformular enthält weiterhin Anzahl, Menge, Kategorie, Labels und die unteren Aktionen.*
+
+Ab **1.0.0b7** öffnet der **Tipp-/Handbutton** im Kategorie- oder Labelfeld die Ausklappliste, der **Rasterbutton** das zugehörige Chip-Popup. Eine Kategorie wählst du direkt; bei Labels kannst du mehrere Chips auswählen und **Auswahl übernehmen** verwenden. Speichere anschließend das Artikelformular. **Abbrechen** im Popup beziehungsweise im übergeordneten Formular verwirft den jeweiligen Entwurf. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
 
 ### Artikelaktionen
 
@@ -112,11 +114,11 @@ Bei verknüpften Produkten stammt die Packungsmenge aus dem Produktdatensatz. Be
 
 Öffne **Listen → Einkauf → Einträge** und wähle einen Artikel oder **Eintrag anlegen**.
 
-![Vollständiges deutsches Backend-Einkaufsformular mit Angebotsbedingung, Anzahl, gespeicherter oder dynamischer Kategorie und Labels](images/de/shopping-backend-item.png)
+![Vollständiges deutsches Backend-Einkaufsformular mit Angebotsbedingung, Anzahl, gespeicherter oder dynamischer Kategorie und Labels](images/de/shopping-backend-item-b7.jpg)
 
 Das lokale Einkaufsformular enthält **Name**, **Nur kaufen, wenn im Angebot**, optionale **Beschreibung**, **Anzahl**, gespeicherte **Kategorie**, einen optionalen **dynamischen Kategorienamen** und **Labels**. Es fragt weder Inventarbestand noch To-do-Wiederholungen ab.
 
-Öffne die gespeicherte Kategorieauswahl über Suche oder Feldbutton. Eine dynamische Kategorie ist ein Name nur für diese Liste. **Dauerhaft speichern** ist eine getrennte Admin-Aktion, wenn sie wiederverwendbar werden soll. Ein Eintrag hat eine wirksame Kategorie und kann mehrere Labels tragen.
+Verwende die Suche nach gespeicherten Kategorien, den Ausklappbutton oder den Rasterbutton für das Chip-Popup. Eine dynamische Kategorie ist ein Name nur für diese Liste. **Dauerhaft speichern** ist eine getrennte Admin-Aktion, wenn sie wiederverwendbar werden soll. Ein Eintrag hat eine wirksame Kategorie und kann mehrere Labels tragen.
 
 Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
 
@@ -167,7 +169,7 @@ Du kaufst gelegentlich Bananen und möchtest sie unabhängig vom aktuellen Einka
 4. Wähle bei Bedarf eine gespeicherte Kategorie. Weicht sie von der Eintragskategorie ab, prüfe die Checkbox zum zusätzlichen Verschieben des Einkaufsartikels.
 5. Wähle **Produkt anlegen und verknüpfen**. Bei bereits verknüpften Produkten öffnet die Aktion stattdessen die Produktbearbeitung.
 
-![Vollständiger deutscher Produktübernahme-Dialog mit gespeicherter Kategorie und separater Verschiebe-Checkbox](images/de/shopping-product-transfer.png)
+![Vollständiger deutscher Produktübernahme-Dialog mit gespeicherter Kategorie und separater Verschiebe-Checkbox](images/de/shopping-product-transfer-b7.jpg)
 
 *Das Beispiel wählt eine gespeicherte listenbezogene Kategorie Obst & Gemüse. Der gelbe Bereich vergleicht Allgemein mit der neuen Produktkategorie. Seine Checkbox ist nicht ausgewählt: Die Produktvorgabe wird gespeichert, ohne diesen Einkaufsartikel zu verschieben. Dasselbe gilt beim Bearbeiten eines bereits verknüpften Produkts.*
 
@@ -241,6 +243,8 @@ Das PDF wird aus der **vollständigen Einkaufsliste** einschließlich erledigter
 Ohne aktiviertes, für manuelles Senden zugeordnetes Ziel erscheint kein Teilen-Button. Bei schmalen Karten können optionale Kopfaktionen ins Drei-Punkte-Menü wandern.
 
 **Benachrichtigungen unterscheiden sich vom PDF:** Eine vollständige Listenbenachrichtigung enthält nur offene Einträge. Ziele, Formate, automatische Wartezeit und Ereignisse erklärt [Benachrichtigungen](Notifications-DE).
+
+Status- und Fehlermeldungen haben ab **1.0.0b7** rechts ein **X**. Das Schließen einer Versandbestätigung sendet weder erneut noch macht es den Versand rückgängig. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
 
 ## Beispiel: vom gelegentlichen Einkauf zum wiederverwendbaren Produkt
 

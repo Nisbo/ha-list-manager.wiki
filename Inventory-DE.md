@@ -53,7 +53,7 @@ Schalte **Gruppen bei Suche automatisch öffnen** aus, um Abschnitte auch bei de
 
 Fehlt das Produkt, wähle **Neues Produkt erfassen**. Speichere zuerst seine Daten und vervollständige danach die Inventarzuordnung. So entstehen ein wiederverwendbares Produkt und ein Bestandsdatensatz in Vorrat.
 
-![Vollständiger deutscher Dialog zum Hinzufügen eines Produkts zum Inventar](images/de/add-inventory.png)
+![Vollständiger deutscher Dialog zum Hinzufügen eines Produkts zum Inventar](images/de/backend-inventory-add-b7.jpg)
 
 | Einstellung | Bedeutung | Beispiel |
 | --- | --- | --- |
@@ -66,6 +66,30 @@ Fehlt das Produkt, wähle **Neues Produkt erfassen**. Speichere zuerst seine Dat
 Bei **Milch, 1 l** bedeutet Bestand 3 drei Einheiten dieses Produkts. Die Packungsmenge bleibt 1 l; aus dem Produkt wird dadurch kein Drei-Liter-Produkt.
 
 Ein Artikel liegt **unter Mindestbestand**, wenn sein Bestand streng kleiner als der Mindestbestand ist. Bestand 2 bei Minimum 2 ist noch kein Fehlbestand. Ein Mindestbestand allein bestellt nichts: Ziel-Einkaufsliste und wirksame Regel müssen ebenfalls konfiguriert sein.
+
+### Ein Produkt über die Karte erfassen
+
+Bei einem neuen Produkt öffnet der Modus **Erfassen** der Inventarkarte das Produkt-/Bestandsformular. Trage Produktangaben, Anfangsbestand und bei Bedarf einen Mindestbestand ein und speichere. Damit werden das wiederverwendbare Produkt und seine Zuordnung zur ausgewählten Inventarliste gespeichert. Produktdaten und Bestand behalten ihre getrennten Aufgaben.
+
+![Vollständiges Neuproduktformular der Inventarkarte für Haferdrink mit Anfangsbestand 1 und ohne Mindestbestand](images/de/inventory-add-b7.jpg)
+
+*Das ungespeicherte Beispiel erfasst Haferdrink mit Anfangsbestand 1 und lässt den Mindestbestand leer. Das Milchbeispiel im Backend-Formular weiter oben verwendet dagegen Bestand 3 und Mindestbestand 2.*
+
+### Kategorien und Labels auswählen
+
+Ab **1.0.0b7** bieten Kategorie- und Labelsuchfelder den **Tipp-/Handbutton** für die Ausklappliste und den **Rasterbutton** für ein durchsuchbares Chip-Popup. Im Bestands-/Korrekturformular wählst du die Kategorie des Inventareintrags; im Produktdialog bearbeitest du die Labels des gemeinsamen Produkts.
+
+![Vollständiger Bestandskorrekturdialog mit beiden Kategoriebuttons sowie unverändertem Bestand und Mindestbestand](images/de/inventory-correction-b7.jpg)
+
+![Vollständiger Produkteditor der Inventarkarte mit beiden Buttons im Labelsuchfeld](images/de/inventory-product-b7.jpg)
+
+Wähle eine Kategorie oder mehrere Labels mit **Auswahl übernehmen** und speichere anschließend das übergeordnete Formular. Wo angeboten, stellt **Produktvorgabe verwenden** die Kategorievererbung wieder her; der Bestand bleibt dabei unverändert. Das Abbrechen des Formulars verwirft diese Entwurfsänderungen. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
+
+Der Inventareintragseditor in der nur für Admins zugänglichen Verwaltung bietet dieselben beiden Kategorieaktionen neben seinen Bestands- und Nachbestelleinstellungen.
+
+![Vollständiger Backend-Editor eines Inventareintrags mit Ausklapp- und Popupbutton für Kategorien](images/de/backend-inventory-editor-b7.jpg)
+
+Gemeinsame Änderungen an Kategorien, Labels und Chips erreichen geöffnete Karten weiterhin ohne Neuladen. Hintergrundaktualisierungen erhalten den offenen Entwurf, Fokus und Scrollposition.
 
 ## 2. Einlagern und entnehmen
 
@@ -94,6 +118,8 @@ Die Karte bietet **Rückgängig** für **60 Sekunden** mit Countdown an. Beim Ne
 
 Hat die Buchung zusätzlich eine Einkaufsanforderung erzeugt, kann der Dialog **nur Bestand** oder **Bestand und Bestellung** anbieten. Zum Zurücknehmen der Bestellung muss der betroffene Einkaufsartikel unverändert sein. Prüfe die angebotene Aktion vor der Bestätigung. Das ist eine schnelle Korrektur der letzten Buchung, kein dauerhaftes mehrstufiges Änderungsarchiv.
 
+Status- und Fehlermeldungen lassen sich ab **1.0.0b7** über ihr **X rechts** schließen. Das macht die Buchung nicht rückgängig. Beim Schließen des Buchungstexts bleibt **Rückgängig** bis zum Ablauf der verbleibenden 60-Sekunden-Frist verfügbar. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
+
 ### Artikelaktionen
 
 Öffne im Bestands- oder Produktbearbeitungsdialog eines vorhandenen Artikels das Drei-Punkte-Menü **Artikelaktionen**. **Zu anderer Liste hinzufügen …** ergänzt eine gewählte Anzahl auf einer anderen aktivierten lokalen Einkaufsliste, ohne Bestand zu entnehmen. Zum Beispiel kannst du eine Packung Milch zu Einkauf hinzufügen, während der Bestand in Vorrat unverändert bleibt. Übernommen wird der gespeicherte Artikel; speichere offene Änderungen vorher.
@@ -106,21 +132,21 @@ Eine Gruppe fasst Varianten zusammen, die denselben Bedarf decken können, etwa 
 
 Wähle in der Verwaltung Vorrat und **Gruppe anlegen**. Gib einen Namen ein, lege bei Bedarf Mindestbestand und Kategorie fest, wähle die Nachbestellregel und mindestens zwei Mitglieder. Speichere die Gruppe.
 
-![Vollständiger deutscher Gruppeneditor mit ausgewählten Mitgliedern, Entfernenbuttons und getrennter Kandidatensuche](images/de/inventory-group-b6.jpg)
+![Vollständiger deutscher Gruppeneditor mit ausgewählten Mitgliedern, Entfernenbuttons und getrennter Kandidatensuche](images/de/backend-inventory-group-b7.jpg)
 
-*Die neutrale Gruppe Milch enthält Frischmilch und Haltbare Milch. Ihr Mindestbestand bezieht sich auf den gemeinsamen Bestand der Mitglieder.*
+*Die neutrale Gruppe **Milchvorrat** enthält **Milch (3)** und **Haferdrink (2)**, zusammen also **5** Einheiten. Ihr Mindestbestand bezieht sich auf diesen gemeinsamen Bestand.*
 
-### Beispiel: zwei Milchsorten
+### Beispiel: zwei Produkte für einen Bedarf
 
 | Mitglied | Bestand |
 | --- | --- |
-| Frischmilch | 3 |
-| Haltbare Milch | 2 |
-| **Gruppe Milch gesamt** | **5** |
+| Milch | 3 |
+| Haferdrink | 2 |
+| **Milchvorrat gesamt** | **5** |
 
-Gib der Gruppe einen Mindestbestand von **3**. Ihr Gesamtbestand kann von 5 auf 4 und 3 fallen, ohne unter dem Minimum zu liegen. Eine weitere Entnahme hinterlässt **2**, also einen Fehlbestand.
+Gib der Gruppe einen Mindestbestand von **2**. Ihr Gesamtbestand kann von 5 auf 4, 3 und 2 fallen, ohne unter dem Minimum zu liegen. Eine weitere Entnahme hinterlässt **1**, also einen Fehlbestand.
 
-Bei einer Gruppenbuchung in der Karte wählst du die tatsächlich entnommene oder eingelagerte Variante. Ein Produktbarcode bestimmt diese Variante direkt. Der Bestand bleibt am jeweiligen Produkt erhalten; du kannst weiterhin sehen, welche Milchsorte verfügbar ist.
+Bei einer Gruppenbuchung in der Karte wählst du die tatsächlich entnommene oder eingelagerte Variante. Ein Produktbarcode bestimmt diese Variante direkt. Der Bestand bleibt am jeweiligen Produkt erhalten; du kannst weiterhin sehen, welches Produkt verfügbar ist.
 
 ### Gruppenregeln und Mitgliedschaft
 
