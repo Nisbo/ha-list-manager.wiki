@@ -77,11 +77,19 @@ Bei einem neuen Produkt öffnet der Modus **Erfassen** der Inventarkarte das Pro
 
 ### Kategorien und Labels auswählen
 
-Ab **1.0.0b7** bieten Kategorie- und Labelsuchfelder den **Tipp-/Handbutton** für die Ausklappliste und den **Rasterbutton** für ein durchsuchbares Chip-Popup. Im Bestands-/Korrekturformular wählst du die Kategorie des Inventareintrags; im Produktdialog bearbeitest du die Labels des gemeinsamen Produkts.
+Kategorie- und Labelsuchfelder bieten den **Tipp-/Handbutton** für die Ausklappliste und den **Rasterbutton** für ein durchsuchbares Chip-Popup. **Bestand korrigieren** enthält Labels zwischen Kategorie und Gruppenauswahl. Die Kategorie gehört zum Inventareintrag; die Labels gehören zum gemeinsamen Produkt.
 
-![Vollständiger Bestandskorrekturdialog mit beiden Kategoriebuttons sowie unverändertem Bestand und Mindestbestand](images/de/inventory-correction-b7.jpg)
+Ordne hier beispielsweise Milch das Label **Frühstück** zu, ändert sich die Labelzuordnung dieses Produkts auch an anderer Stelle. Labels außerhalb der für dieses Inventar aktivierten Bereiche bleiben gespeichert, obwohl dieses Formular sie nicht anbietet. Einkaufs- und To-do-Einträge behalten ihre getrennten Labelzuordnungen.
 
-![Vollständiger Produkteditor der Inventarkarte mit beiden Buttons im Labelsuchfeld](images/de/inventory-product-b7.jpg)
+![Vollständiger Bestandskorrekturdialog mit Schnellaktionen, Kategorie, Produktlabels und Gruppenauswahl](images/de/inventory-editor-b8.jpg)
+
+![Vollständiger aus dem Inventar geöffneter Produkteditor mit Rückweg](images/de/product-editor-b8.jpg)
+
+**Produkt bearbeiten** öffnet die Produktangaben. **Zurück zum Inventarartikel** führt zum offenen Bestands-/Korrekturformular zurück; Bestand, Mindestbestand und weitere Entwurfsauswahlen bleiben erhalten. Auch das Speichern des Produkts aktualisiert das gemeinsame Produkt und führt zurück. Eine offene Bestandskorrektur wird dadurch nicht gespeichert: Speichere das übergeordnete Formular getrennt.
+
+Die Symbolleiste im Korrekturformular öffnet Kategorie, Labels und Aktionen des gespeicherten Artikels direkt. Admins können zusätzlich eine Kategoriezuordnung anlegen. **Schnellleiste beim Bearbeiten anzeigen** im nativen Karteneditor ist standardmäßig eingeschaltet. Ohne sie bleiben die bisherigen Felder und das Menü Artikelaktionen erreichbar. Für die Symbole gelten dieselben Berechtigungen und Bestätigungen wie im Menü.
+
+Geänderte Inventar- oder Produktangaben zeigen **Noch nicht gespeichert**. Schließen oder Abbrechen eines geänderten Formulars fragt nach dem Verwerfen; beim Abbrechen der Rückfrage bleibt der Entwurf erhalten. Produktbearbeitung und Bestandskorrektur bleiben getrennte Formulare.
 
 Wähle eine Kategorie oder mehrere Labels mit **Auswahl übernehmen** und speichere anschließend das übergeordnete Formular. Wo angeboten, stellt **Produktvorgabe verwenden** die Kategorievererbung wieder her; der Bestand bleibt dabei unverändert. Das Abbrechen des Formulars verwirft diese Entwurfsänderungen. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
 

@@ -83,7 +83,15 @@ Stundenstatistiken sind **Aggregate**. Verwendet wird, soweit vorhanden, der Mit
 
 Öffne **Messwerte** an der gewünschten Entitätszeile. Der Dialog zeigt bis zu 100 Messungen pro Seite, neueste zuerst und jeweils mit ihrer Quelle. Blättere mit **Ältere Messwerte** / **Neuere Messwerte** oder klappe **Zeitraum eingrenzen** auf.
 
-![Vollständiger deutscher Messwertdialog mit Quellen, ausgeblendeten Werten und Seitensteuerung](images/de/history-measurements.png)
+![Vollständiger deutscher Messwertdialog mit Quellen, ausgeblendeten Werten und Seitensteuerung](images/de/history-precision-b8.jpg)
+
+### Anzeigegenauigkeit
+
+Die Checkbox **HA-Anzeigepräzision verwenden** gilt für das Archiv dieser Entität. Der Hilfetext darunter nennt die aktuell verfügbare Anzahl der HA-Nachkommastellen. Mit zwei Stellen wird beispielsweise ein gespeichertes **21,349999** als **21,35** angezeigt. Ohne Häkchen zeigt dieser Dialog den ursprünglichen Wert; ist keine HA-Präzision verfügbar, bleibt die Anzeige unverändert.
+
+Das ist eine Darstellungsvorgabe: Gespeicherte Messungen werden weder gerundet noch ersetzt, HA-Entitätseinstellungen werden nicht geändert, eine pausierte Aufzeichnung wird nicht gestartet und kein Verlauf importiert. Beim Korrigieren öffnet sich weiterhin der tatsächlich gespeicherte Wert.
+
+Die [Verlaufskarte](Entity-History-Card-DE#darstellungsoptionen) kann diese Einstellung als Vorgabe nutzen. Eine ausdrücklich in der Karte eingestellte Anzahl der Wert-Nachkommastellen hat Vorrang.
 
 Mit **Messwert ergänzen** trägst du eine fehlende Messung ein. Der Stift neben einer vorhandenen Messung öffnet ihre Korrektur. Zustand/Wert und Zeitpunkt werden in der lokalen Zeitzone deines Browsers eingegeben. Zahlen akzeptieren Punkt oder Komma als Dezimaltrennzeichen. Der optionale Attribute-Bereich enthält zusätzliche Werte bzw. Einheiten der Momentaufnahme; vorhandene Attribute bleiben erhalten, sofern du sie nicht änderst.
 

@@ -78,9 +78,19 @@ Task filtering is off by default on the To-do card. Enable **Filter tasks while 
 
 Type a name in the card and choose **Add** or press Enter. This opens the task form; review it and choose **Create task** to save. Click an existing task's name to edit it.
 
-![Complete dashboard Edit task dialog with description, due date, six-month interval, category, labels and actions](images/en/todo-editor-b7.jpg)
+![Complete dashboard task editor with quick icons, due date, recurrence, category, labels and actions](images/en/todo-editor-b8.jpg)
 
-The **Check smoke alarms** example includes a description. Its task form shows **1 December 2026 at 09:00** and a repeat interval of **six months**. It is a task, not an inventory product.
+The **Check smoke alarms** example includes a description, an optional due date/time and a repeat interval. It is a task, not an inventory product. On narrow screens, date and time use separate full-width rows; the recurrence value and unit stay aligned.
+
+![Complete mobile task editor with separate date and time rows, aligned recurrence fields and pending-change indicator](images/en/todo-editor-mobile-b8.jpg)
+
+*Check smoke alarms is due on 1 December at 09:00, repeating every six months. The edited description is still a draft.*
+
+The three quick icons below the title open **category**, **labels** and **Save as template**. **Show edit shortcuts** in the native card editor is on by default. Disabling it keeps the normal category/label fields and the template action at the bottom.
+
+When an existing task changes, **Not saved yet** appears. **Cancel** or Close asks whether to discard the pending changes; canceling that question keeps the draft, focus and scroll position. Saving updates the task without an extra discard question. Changing date, time, recurrence, category or labels counts as an edit too.
+
+**Save as template** from the editor uses the current draft, including its description, category, labels and recurrence. Returning from the template form, after saving or canceling it, preserves the task draft. Saving a template does not save the edited task or create another task; choose **Save** in the task form separately.
 
 ### The corresponding backend form
 

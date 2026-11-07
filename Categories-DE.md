@@ -50,7 +50,7 @@ Ab **1.0.0b7** enthalten die Kategoriesuchfelder der drei Listenkarten und der V
 
 Du kannst weiterhin direkt in das Feld tippen. Die Einträge zeigen bei entsprechender Konfiguration Symbol, Farbe und Geltungsbereich. Das Popup verwendet dieselben verfügbaren Definitionen wie das Feld; Listeneinstellungen und Kategoriepriorität gelten unverändert.
 
-![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b7.jpg)
+![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b8.jpg)
 
 Wähle im Popup **eine Kategorie**, um zum offenen Formular zurückzukehren. **Abbrechen** behält dessen vorherige Kategorie. Das übergeordnete Formular ist weiterhin ein ungespeicherter Entwurf: Erst sein **Speichern** übernimmt die Änderung; das Abbrechen dieses Formulars verwirft sie.
 
@@ -144,7 +144,9 @@ Wähle unter Kategorien **Reihenfolge bearbeiten**:
 
 Verschiebe Zeilen mit dem Griff, den Pfeilen oder der numerischen Position und wähle **Reihenfolge speichern**. Positionen beginnen bei 1. Eine gespeicherte kombinierte Ausnahme bleibt von späteren Änderungen der Grundreihenfolgen unabhängig, bis du **Grundreihenfolgen wieder verwenden** wählst. **Änderungen verwerfen** verwirft die aktuelle noch nicht gespeicherte Sortierung; das ist nicht dasselbe wie das Entfernen einer gespeicherten Ausnahme.
 
-Wähle in der Karte eine positions-/reihenfolgebasierte Kategoriesortierung, um die Backend-Reihenfolge zu nutzen. Bei alphabetischer Kartensortierung wird weiterhin alphabetisch sortiert. Reihenfolge und Priorität sind getrennt: Eine optisch zuerst angezeigte globale Kategorie erhält dadurch keinen Vorrang vor einer gleichnamigen listenspezifischen Definition. Dynamische Kategorien sind keine dauerhaften Zeilen in diesem Reihenfolgeeditor.
+Wähle im Karteneditor **Manuelle Position**, um die Backend-Reihenfolge zu nutzen. Einkaufslisten-, Inventar- und To-do-Karte verwenden die wirksame Reihenfolge einschließlich einer gespeicherten kombinierten Ausnahme für diese Liste. Die Ausnahme **Getränke → Obst → Haushalt** behält beispielsweise diese Folge, auch wenn die Definitionen aus unterschiedlichen Bereichen stammen. Eine neue gespeicherte Reihenfolge erreicht geöffnete Karten; das Entfernen der Ausnahme stellt die Grundreihenfolgen wieder her. PDF-Ausgabe nach Kategorien und gruppierte Chips/Vorlagen folgen derselben Reihenfolge.
+
+Bei alphabetischer Kartensortierung wird weiterhin alphabetisch sortiert. Reihenfolge und Priorität sind getrennt: Eine optisch zuerst angezeigte globale Kategorie erhält dadurch keinen Vorrang vor einer gleichnamigen listenspezifischen Definition. Dynamische Kategorien sind keine dauerhaften Zeilen in diesem Reihenfolgeeditor.
 
 Eine gespeicherte Kategorie zu löschen ist etwas anderes, als ihren Geltungsbereich in einer Liste auszublenden. Beim Löschen werden ihre Regeln und Produktzuordnungen entfernt. Betroffene verknüpfte Einträge können auf die nächste passende Produktkategorie zurückfallen oder unter Allgemein erscheinen, falls es keine gibt. Lies vor dem Löschen die Bestätigung.
 

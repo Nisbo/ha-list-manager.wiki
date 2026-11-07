@@ -115,13 +115,15 @@ Under **Card behavior**, the whole card is collapsible by default and initially 
 | View | Chart; List is also available. |
 | Show view switch | On. |
 | Header value | Main entity; choose another configured entity or hide it. |
-| Value decimals | Up to **2** decimal places for the header, legend and list. |
+| Value decimals | Leave empty to use the entity's enabled HA display precision; otherwise the fallback is up to **2** decimal places. An explicit value overrides that default for the header, legend and list. |
 | Fixed value decimals | Off; enable to retain trailing zeros. |
 | Axis decimals | Up to **2** decimal places, independent of value formatting. |
 | Fixed axis decimals | Off. |
 | List rows before scrolling | **8**; configurable from 3 to 100. Longer lists get an internal scroll area. |
 
-Decimal settings affect formatting, not saved values. Choose up to six decimal places where needed.
+Decimal settings affect formatting, not saved values. Choose up to six decimal places where needed. For example, the backend's enabled HA precision might supply **2** decimal places; explicitly setting the card to **1** shows **21.3**, while **3** shows **21.350** with fixed value decimals enabled. Clear the card's decimal field to use the backend preference again.
+
+HA precision is resolved separately for each entity's state. Attribute-based series use the card's explicit value decimals, or the two-place fallback; they do not inherit the state sensor's precision. Axis decimals remain independent. See [Display precision](Entity-History#display-precision).
 
 ## YAML examples
 

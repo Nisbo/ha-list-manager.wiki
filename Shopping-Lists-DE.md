@@ -73,15 +73,25 @@ Prüfe bei gleichnamigen Produkten Marke, Packungsmenge und EAN. Ein gleicher Na
 
 Öffne einen Artikel zum Bearbeiten:
 
-![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b7.jpg)
+![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b8.jpg)
 
-*Das Drei-Punkte-Menü Artikelaktionen befindet sich neben Schließen. Das Bearbeitungsformular enthält weiterhin Anzahl, Menge, Kategorie, Labels und die unteren Aktionen.*
+*Die Symbolleiste unter dem Titel führt direkt zu Kategorie, Labels und Artikelaktionen. Das Drei-Punkte-Menü Artikelaktionen bleibt neben Schließen erreichbar.*
+
+**Schnellleiste beim Bearbeiten anzeigen** im nativen Karteneditor ist standardmäßig eingeschaltet. In einer lokalen Einkaufsliste öffnen die Symbole Kategorieauswahl, Labelauswahl, das Hinzufügen zu einer anderen Liste und die Chip-Erstellung; Admins sehen zusätzlich die Kategoriezuordnung. Die bisherigen Berechtigungen und Bestätigungen gelten weiterhin. Ohne Schnellleiste bleiben die Felder und das Drei-Punkte-Menü erreichbar. Bring!-Listen bieten die Schnellaktionssymbole für **Kategorie** und **Labels**; die Produktbearbeitung bleibt im Formular erreichbar.
+
+Am großen Bildschirm stehen Anzahl, Plus-/Minusbuttons und Packungsmenge in einer Zeile. Auf dem Handy teilen sich Anzahl und ihre Buttons die erste Zeile; Packungsmenge beziehungsweise Beschreibung stehen darunter. Kategorie- und Labelfelder verwenden dasselbe Layout über die volle Breite.
+
+![Vollständiger mobiler Einkaufsartikeldialog mit Anzahl und Plus-/Minusbuttons über der Packungsmenge](images/de/shopping-editor-mobile-b8.jpg)
+
+*Der noch nicht gespeicherte Entwurf fordert drei Einheiten Milch mit je 1 l Packungsmenge an.*
+
+Beim Bearbeiten eines vorhandenen Artikels erscheint **Noch nicht gespeichert**, sobald gespeicherte Angaben verändert wurden. **Abbrechen** oder Schließen fragt dann nach dem Verwerfen. Brichst du diese Rückfrage ab, bleiben Formular und aktuelle Position erhalten; **Speichern** übernimmt die Änderungen. Dieser Schutz und die angepassten Felder gelten auch beim Bearbeiten von Bring!-Artikeln.
 
 Ab **1.0.0b7** öffnet der **Tipp-/Handbutton** im Kategorie- oder Labelfeld die Ausklappliste, der **Rasterbutton** das zugehörige Chip-Popup. Eine Kategorie wählst du direkt; bei Labels kannst du mehrere Chips auswählen und **Auswahl übernehmen** verwenden. Speichere anschließend das Artikelformular. **Abbrechen** im Popup beziehungsweise im übergeordneten Formular verwirft den jeweiligen Entwurf. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
 
 ### Artikelaktionen
 
-Öffne den Bearbeitungsdialog eines vorhandenen Artikels und sein Drei-Punkte-Menü **Artikelaktionen**. Diese Abkürzungen fragen nach einer Bestätigung, bevor etwas angelegt wird:
+Öffne in einer lokalen Einkaufsliste den Bearbeitungsdialog eines vorhandenen Artikels und sein Drei-Punkte-Menü **Artikelaktionen** oder das entsprechende Schnellaktionssymbol. Diese Abkürzungen fragen nach einer Bestätigung, bevor etwas angelegt wird:
 
 | Aktion | Wer kann sie nutzen? | Ergebnis |
 | --- | --- | --- |
@@ -169,7 +179,7 @@ Du kaufst gelegentlich Bananen und möchtest sie unabhängig vom aktuellen Einka
 4. Wähle bei Bedarf eine gespeicherte Kategorie. Weicht sie von der Eintragskategorie ab, prüfe die Checkbox zum zusätzlichen Verschieben des Einkaufsartikels.
 5. Wähle **Produkt anlegen und verknüpfen**. Bei bereits verknüpften Produkten öffnet die Aktion stattdessen die Produktbearbeitung.
 
-![Vollständiger deutscher Produktübernahme-Dialog mit gespeicherter Kategorie und separater Verschiebe-Checkbox](images/de/shopping-product-transfer-b7.jpg)
+![Vollständiger deutscher Produktübernahme-Dialog mit gespeicherter Kategorie und separater Verschiebe-Checkbox](images/de/shopping-product-transfer-b8.jpg)
 
 *Das Beispiel wählt eine gespeicherte listenbezogene Kategorie Obst & Gemüse. Der gelbe Bereich vergleicht Allgemein mit der neuen Produktkategorie. Seine Checkbox ist nicht ausgewählt: Die Produktvorgabe wird gespeichert, ohne diesen Einkaufsartikel zu verschieben. Dasselbe gilt beim Bearbeiten eines bereits verknüpften Produkts.*
 

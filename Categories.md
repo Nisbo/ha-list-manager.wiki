@@ -50,7 +50,7 @@ From **1.0.0b7**, category search fields in the three list cards and the adminis
 
 You can still type directly in the field. Choices show their icon, color and scope where applicable. The popup uses the same available definitions as the field; it does not bypass list settings or category priority.
 
-![Complete shopping-item dialog with both buttons inside its category and label search fields](images/en/shopping-editor-b7.jpg)
+![Complete shopping-item dialog with both buttons inside its category and label search fields](images/en/shopping-editor-b8.jpg)
 
 In the popup, select **one category** to return to the open form. **Cancel** leaves its previous category unchanged. The parent form is still an unsaved draft: use its **Save** button to commit the change, or cancel that form to discard it.
 
@@ -144,7 +144,9 @@ Choose **Edit order** from Categories:
 
 Move rows with the handle, arrows or numeric position, then **Save order**. Positions start at 1. A saved combined exception stays independent of later base-order edits until you choose **Use base orders again**. **Discard changes** discards the current unsaved reorder; it is not the same as removing a saved exception.
 
-In the card, choose the position/order-based category sorting option to use the backend order. An alphabetical card setting still sorts alphabetically. Order is separate from scope priority: placing Global first visually does not give it precedence over a same-name list-specific definition. Dynamic categories are not permanent rows in this order editor.
+In the card editor, choose **Manual position** to use the backend order. Shopping, inventory and To-do cards use the effective order, including a saved combined exception for that list. For example, a list exception **Drinks → Fruit → Household** keeps that sequence even when its definitions come from different scopes. Saving a new order updates open cards; removing the exception restores the base orders. Category-based PDF output and grouped chips/templates follow the same order.
+
+An alphabetical card setting still sorts alphabetically. Order is separate from scope priority: placing Global first visually does not give it precedence over a same-name list-specific definition. Dynamic categories are not permanent rows in this order editor.
 
 Deleting a saved category is different from hiding its scope in one list. Deletion removes its rules and product assignments. Affected linked entries can fall back to the next applicable product category, or General if none applies. Read the deletion confirmation before proceeding.
 

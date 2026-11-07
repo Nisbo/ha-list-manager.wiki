@@ -115,13 +115,15 @@ Unter **Kartenverhalten** ist die ganze Karte standardmäßig einklappbar und zu
 | Ansicht | Diagramm; Liste ist ebenfalls verfügbar. |
 | Ansichtswechsel anzeigen | An. |
 | Wert im Kopf | Hauptentität; wähle eine andere konfigurierte Entität oder blende den Wert aus. |
-| Nachkommastellen für Werte | Bis zu **2** Stellen für Kopf, Legende und Liste. |
+| Nachkommastellen für Werte | Leer nutzt die aktivierte HA-Anzeigepräzision der Entität; andernfalls gelten bis zu **2** Stellen als Rückfallwert. Eine ausdrückliche Zahl überschreibt diese Vorgabe für Kopf, Legende und Liste. |
 | Feste Nachkommastellen für Werte | Aus; einschalten, um abschließende Nullen beizubehalten. |
 | Nachkommastellen für Achse | Bis zu **2**, unabhängig von der Wertformatierung. |
 | Feste Nachkommastellen für Achse | Aus. |
 | Listenzeilen vor dem Scrollen | **8**; von 3 bis 100 einstellbar. Längere Listen erhalten einen internen Scrollbereich. |
 
-Nachkommastellen ändern die Darstellung und nicht die gespeicherten Werte. Bei Bedarf sind bis zu sechs Stellen möglich.
+Nachkommastellen ändern die Darstellung und nicht die gespeicherten Werte. Bei Bedarf sind bis zu sechs Stellen möglich. Beispielsweise kann die aktivierte HA-Präzision im Backend **2** Stellen vorgeben. Eine ausdrückliche Karteneinstellung von **1** zeigt **21,3**; **3** zeigt mit aktivierten festen Nachkommastellen **21,350**. Leere das Nachkommastellenfeld der Karte, um wieder die Backend-Vorgabe zu nutzen.
+
+Die HA-Präzision wird für den Zustand jeder Entität getrennt ermittelt. Attributreihen verwenden die ausdrücklich eingestellte Stellenzahl der Karte oder den Rückfallwert zwei; sie übernehmen nicht die Präzision des Sensorzustands. Die Achsen-Nachkommastellen bleiben unabhängig. Siehe [Anzeigegenauigkeit](Entity-History-DE#anzeigegenauigkeit).
 
 ## YAML-Beispiele
 

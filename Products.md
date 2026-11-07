@@ -64,6 +64,14 @@ Inventories link their stock to an explicit EAN or an unambiguous name match. Fo
 
 In the administration product dialog, **Refresh** checks the EAN for an existing product and retrieves product data from Open Food Facts. Review the result; fetching does not save the form. Missing external data does not prevent you from entering the product manually.
 
+The product editor provides the same product fields and lookup behavior in shopping, inventory and administration. The surrounding category choices and save actions depend on where you opened it.
+
+![Complete product editor with shared product details and return to the inventory item](images/en/product-editor-b8.jpg)
+
+When opened from an inventory correction, **Back to inventory item** returns to that unfinished form, and **Save** updates the product before returning. Pending stock, minimum and inventory-specific choices remain in the parent draft; saving the product does not book them. When opened from a shopping item, **Back to item** retains the shopping draft. In administration, saving updates the product directly.
+
+Changed product fields show **Not saved yet**, including when first saving a shopping entry to the product database. Returning or canceling asks before discarding unsaved edits. Saving the product remains separate from saving pending changes to its shopping or inventory entry.
+
 Dashboard display options can append brand and package size. For example, **Example Milk – 1 l** does not need an extra “Example” appended from the brand field when that brand is already in its name.
 
 ## Review external product updates
@@ -101,7 +109,7 @@ The backend's **Category → Product assignments** manager deliberately keeps it
 
 From **1.0.0b7**, product category/label search fields offer both a drop-down button and a grid button for a chip popup. Product administration retains separate Global, list-type and per-list category assignments; the popup in each field only offers that field's categories. Product labels may be shown from several scopes, with scope/list hints, because they belong to the shared product. Popup **Apply selection** updates the form's draft; **Save** stores the product.
 
-![Complete backend product editor with category assignments and the two label-field actions](images/en/backend-product-editor-b7.jpg)
+![Complete backend product editor with category assignments and the two label-field actions](images/en/backend-product-editor-b8.jpg)
 
 See the illustrated [category](Categories#select-a-category-on-an-entry) and [label](Labels#assign-labels) instructions. The shopping product-transfer checkbox described above still controls whether only the current shopping item moves.
 

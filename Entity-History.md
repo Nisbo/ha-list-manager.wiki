@@ -83,7 +83,15 @@ Hourly statistics are **aggregates**, using mean where available, otherwise stat
 
 Choose **Measurements** on the intended entity row. The dialog shows up to 100 measurements per page, newest first, including each measurement's source. Use **Older measurements** / **Newer measurements** to browse, or expand **Limit date range**.
 
-![Complete measurement dialog with source labels, Show hidden values and visible page controls](images/en/history-measurements.png)
+![Complete measurement dialog with source labels, Show hidden values and visible page controls](images/en/history-precision-b8.jpg)
+
+### Display precision
+
+The **Use HA display precision** checkbox applies to this entity's archive. The help below it shows the currently available HA decimal precision. For example, with two decimal places a stored **21.349999** is displayed as **21.35**. Turning the checkbox off displays the original value in this dialog; if HA has no precision information, the value is displayed unchanged.
+
+This is a display preference: it does not round or replace stored measurements, change HA's entity settings, resume paused recording or import history. A measurement's correction form still opens its original stored value for editing.
+
+The [history card](Entity-History-Card#appearance-options) can use this preference as its default. An explicit card setting for value decimal places takes priority.
 
 Choose **Add measurement** for a missing measurement, or the pencil beside an existing measurement to correct it. Enter the state/value and its time in your browser's local time zone. Numbers accept a decimal point or comma. The optional Attributes section is for additional values or units stored in the snapshot; existing attributes are retained unless you change them.
 

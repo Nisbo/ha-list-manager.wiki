@@ -77,11 +77,19 @@ For a new product, the Inventory card's **Record** mode opens the product-and-st
 
 ### Category and label choices
 
-From **1.0.0b7**, category and label search fields offer the **tap/hand button** for the drop-down and the **grid button** for a searchable chip popup. The stock/correction form selects the inventory entry's category; the product dialog edits the shared product's labels.
+Category and label search fields offer the **tap/hand button** for the drop-down and the **grid button** for a searchable chip popup. **Correct stock** includes labels between category and group selection. Its category belongs to the inventory entry; its labels belong to the shared product.
 
-![Complete stock-correction dialog with both category-field buttons and unchanged stock/minimum fields](images/en/inventory-correction-b7.jpg)
+For example, assigning **Breakfast** to Milk here also changes that product's label assignment elsewhere. Labels outside this inventory list's enabled scopes remain saved even though this form does not offer them. Shopping and To-do entry labels remain separate.
 
-![Complete inventory product editor with the two label-field buttons](images/en/inventory-product-b7.jpg)
+![Complete Correct stock dialog with quick icons, category, product labels and group selection](images/en/inventory-editor-b8.jpg)
+
+![Complete product editor opened from inventory with its return button](images/en/product-editor-b8.jpg)
+
+**Edit product** opens the product details. **Back to inventory item** returns to the pending stock/correction form; its stock, minimum and other draft choices are retained. Saving the product updates the shared product and returns there too. It does not save a pending stock correction: save that parent form separately.
+
+The correction form's icon bar opens category, labels and the saved item's actions directly. Admins also get category-rule creation. **Show edit shortcuts** in the native card editor is on by default; the existing fields and Item actions menu remain available when it is off. The icons have the same permissions and confirmations as the menu.
+
+Changed inventory or product fields show **Not saved yet**. Closing or canceling a changed form asks whether to discard its edits; canceling the question keeps the draft. Product editing and inventory stock correction remain separate forms.
 
 Select one category, or select several labels and use **Apply selection**, then save the parent form. Choosing **Use product default** where offered restores category inheritance; it does not change stock. Canceling the form discards these draft edits. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
 

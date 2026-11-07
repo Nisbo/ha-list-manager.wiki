@@ -49,7 +49,7 @@ Im Popup gelten dieselben Listenbereiche und Prioritäten wie in der normalen Au
 
 Der **Geltungsbereich** beschreibt, wo ein Label verfügbar ist. Die **Zuordnung** beschreibt, welches Produkt oder welcher Eintrag es trägt. Ein globales Label anzulegen weist es nicht automatisch jedem Produkt oder Listeneintrag zu.
 
-Produktlabels gehören zum wiederverwendbaren Produktdatensatz. Das Inventar zeigt diese Produktlabels, gefiltert auf die in der jeweiligen Inventarliste verfügbaren Definitionen. Ein Bestandsdatensatz hat keinen eigenen unabhängigen Label-Satz. Ändere Produktlabels über die Produktdatenbearbeitung und beachte dabei, dass das Produkt gemeinsam genutzt wird.
+Produktlabels gehören zum wiederverwendbaren Produktdatensatz. Das Inventar zeigt diese Produktlabels, gefiltert auf die in der jeweiligen Inventarliste verfügbaren Definitionen. Ein Bestandsdatensatz hat keinen eigenen unabhängigen Label-Satz. Ändere sie im Formular **Bestand korrigieren** der Inventarkarte oder über **Produkt bearbeiten** und beachte dabei, dass das Produkt gemeinsam genutzt wird. Im Korrekturformular stehen Labels zwischen Kategorie und Gruppe; seine Labeländerungen werden mit diesem Formular gespeichert, während Labels außerhalb der für die Liste aktivierten Bereiche erhalten bleiben.
 
 Trägt Milch beispielsweise das globale Label Bio, Vorrat erlaubt aber keine globalen Labels, ist Bio dort in Anzeige und Auswahl ausgeblendet. Das Speichern von Produktänderungen über diese Inventarkarte erhält die verborgene Zuordnung für andere Listen. Neue Definitionen und geänderte Listenbereiche aktualisieren geöffnete Einkaufslisten-/Inventarkarten und ihre Auswahlfelder ohne Neuladen der Seite.
 

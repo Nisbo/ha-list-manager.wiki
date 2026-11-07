@@ -64,6 +64,14 @@ Inventare verknüpfen ihren Bestand über eine ausdrückliche EAN oder einen ein
 
 Im Produktdialog der Verwaltung prüft **Aktualisieren**, ob die EAN bereits einem Produkt zugeordnet ist, und ruft Produktangaben von Open Food Facts ab. Prüfe das Ergebnis; der Abruf speichert das Formular noch nicht. Fehlende externe Daten verhindern die manuelle Eingabe des Produkts nicht.
 
+Der Produkteditor bietet in Einkauf, Inventar und Verwaltung dieselben Produktfelder und denselben Abrufablauf. Die umgebende Kategorieauswahl und die Speicheraktionen richten sich danach, wo du ihn geöffnet hast.
+
+![Vollständiger Produkteditor mit gemeinsamen Produktangaben und Rückweg zum Inventarartikel](images/de/product-editor-b8.jpg)
+
+Aus einer Bestandskorrektur führt **Zurück zum Inventarartikel** zu deren offenem Formular zurück. **Speichern** aktualisiert vorher das Produkt und führt ebenfalls zurück. Offene Angaben zu Bestand, Mindestbestand und Inventar bleiben im übergeordneten Entwurf; das Speichern des Produkts bucht sie nicht. Aus einem Einkaufsartikel erhält **Zurück zum Artikel** dessen Entwurf. In der Verwaltung aktualisiert Speichern das Produkt direkt.
+
+Geänderte Produktfelder zeigen **Noch nicht gespeichert**, auch bei der ersten Übernahme eines Einkaufsartikels in die Produktdatenbank. Zurück oder Abbrechen fragt vor dem Verwerfen ungespeicherter Änderungen. Das Produkt zu speichern bleibt vom Speichern offener Änderungen seines Einkaufs- oder Inventareintrags getrennt.
+
 Darstellungsoptionen der Karten können Marke und Packungsmenge ergänzen. Bei **Beispiel-Milch – 1 l** muss die separate Marke „Beispiel“ beispielsweise nicht nochmals angehängt werden, wenn sie bereits im Namen enthalten ist.
 
 ## Externe Produktaktualisierungen prüfen
@@ -101,7 +109,7 @@ Die Verwaltung **Kategorie → Produktzuordnungen** behält bewusst ihr anderes 
 
 Ab **1.0.0b7** bieten die Kategorie-/Labelsuchfelder eines Produkts den Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Die Produktverwaltung behält getrennte Kategoriezuordnungen für Global, Listentyp und einzelne Listen; das Popup eines Felds bietet nur dessen Kategorien an. Produktlabels können aus mehreren Bereichen mit Bereichs-/Listenhinweisen angezeigt werden, weil sie zum gemeinsamen Produkt gehören. **Auswahl übernehmen** im Popup ändert den Formularentwurf; **Speichern** speichert das Produkt.
 
-![Vollständiger Backend-Produkteditor mit Kategoriezuordnungen und beiden Aktionen im Labelsuchfeld](images/de/backend-product-editor-b7.jpg)
+![Vollständiger Backend-Produkteditor mit Kategoriezuordnungen und beiden Aktionen im Labelsuchfeld](images/de/backend-product-editor-b8.jpg)
 
 Die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen) erklären die Auswahl. Die oben beschriebene Checkbox bei der Einkaufsproduktübernahme bestimmt weiterhin, ob nur der aktuelle Einkaufsartikel mitverschoben wird.
 

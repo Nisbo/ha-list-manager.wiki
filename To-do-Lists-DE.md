@@ -78,9 +78,19 @@ Der Aufgabenfilter ist in der To-do-Karte standardmäßig ausgeschaltet. Aktivie
 
 Gib in der Karte einen Namen ein und nutze **Hinzufügen** oder Enter. Prüfe das geöffnete Aufgabenformular und speichere mit **Aufgabe anlegen**. Zum Bearbeiten einer vorhandenen Aufgabe klicke auf ihren Namen.
 
-![Vollständiger deutscher Aufgaben-Bearbeitungsdialog mit Beschreibung, Termin, Sechs-Monats-Intervall, Kategorie und Labels](images/de/todo-editor-b7.jpg)
+![Vollständiger deutscher Aufgabeneditor mit Schnellaktionen, Fälligkeit, Intervall, Kategorie, Labels und Aktionen](images/de/todo-editor-b8.jpg)
 
-Das Beispiel **Rauchmelder prüfen** enthält eine Beschreibung. Sein Aufgabenformular zeigt den Termin **1. Dezember 2026 um 09:00** und das Wiederholungsintervall **sechs Monate**. Es ist eine Aufgabe, kein Inventarprodukt.
+Das Beispiel **Rauchmelder prüfen** enthält eine Beschreibung, eine optionale Fälligkeit mit Uhrzeit und ein Wiederholungsintervall. Es ist eine Aufgabe, kein Inventarprodukt. Auf schmalen Bildschirmen stehen Datum und Uhrzeit in getrennten Zeilen über die volle Breite; Intervall und Einheit bleiben ausgerichtet.
+
+![Vollständiger mobiler Aufgabeneditor mit getrennten Datums- und Uhrzeitzeilen, ausgerichtetem Intervall und Änderungsanzeige](images/de/todo-editor-mobile-b8.jpg)
+
+*Rauchmelder prüfen ist am 1. Dezember um 09:00 fällig und wiederholt sich alle sechs Monate. Die geänderte Beschreibung ist noch ein Entwurf.*
+
+Die drei Schnellaktionssymbole unter dem Titel öffnen **Kategorie**, **Labels** und **Als Vorlage speichern**. **Schnellleiste beim Bearbeiten anzeigen** im nativen Karteneditor ist standardmäßig eingeschaltet. Ohne die Leiste bleiben die normalen Kategorie-/Labelfelder und die Vorlagenaktion am unteren Rand verfügbar.
+
+Sobald sich eine vorhandene Aufgabe ändert, erscheint **Noch nicht gespeichert**. **Abbrechen** oder Schließen fragt nach dem Verwerfen der Änderungen. Brichst du diese Rückfrage ab, bleiben Entwurf, Fokus und Scrollposition erhalten. Speichern übernimmt die Aufgabe ohne zusätzliche Verwerfungsfrage. Auch Datum, Uhrzeit, Intervall, Kategorie und Labels werden dabei berücksichtigt.
+
+**Als Vorlage speichern** aus dem Editor verwendet den aktuellen Entwurf mit Beschreibung, Kategorie, Labels und Wiederholung. Nach dem Speichern oder Abbrechen des Vorlagenformulars kommst du zum unveränderten Aufgabenentwurf zurück. Eine Vorlage zu speichern speichert nicht die bearbeitete Aufgabe und legt keine weitere Aufgabe an; nutze dafür getrennt **Speichern** im Aufgabenformular.
 
 ### Das entsprechende Backend-Formular
 

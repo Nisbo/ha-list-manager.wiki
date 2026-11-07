@@ -49,7 +49,7 @@ The popup respects the same list scopes and priorities as the regular selector. 
 
 The **scope** describes where a label is available. The **assignment** describes which product or entry carries it. Creating a global label does not automatically attach it to every product or list entry.
 
-Product labels belong to the reusable product record. Inventory displays these product labels, filtered to the definitions available in that inventory list; it does not have an independent label set on each stock record. Use Product data editing to change them, remembering that the product is shared.
+Product labels belong to the reusable product record. Inventory displays these product labels, filtered to the definitions available in that inventory list; it does not have an independent label set on each stock record. Change them in the Inventory card's **Correct stock** form or through **Edit product**, remembering that the product is shared. The correction form puts labels between category and group selection; its label edits are saved with that form, while labels outside the list's enabled scopes are retained.
 
 For example, if Milk has the global Organic label but Pantry disables global labels, Organic is hidden in Pantry's display and selector. Saving product edits through that inventory card retains the hidden assignment for other lists. New definitions and changed list scopes update the open shopping/inventory cards and their pickers without a page reload.
 

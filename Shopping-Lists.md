@@ -73,15 +73,25 @@ If two products share a name, check brand, package size and EAN before selecting
 
 Open an existing item to edit it:
 
-![Complete shopping-card Edit item dialog with both category and label field buttons](images/en/shopping-editor-b7.jpg)
+![Complete shopping-card Edit item dialog with both category and label field buttons](images/en/shopping-editor-b8.jpg)
 
-*The three-dot Item actions menu sits beside Close. The edit form retains its count, amount, category, labels and bottom actions.*
+*The icon bar below the title gives direct access to category, labels and item actions. The three-dot Item actions menu remains available beside Close.*
+
+**Show edit shortcuts** in the native card editor is on by default. On a local shopping list, its icons open the category picker, label picker, send-to-list dialog and chip creation; admins also see category-rule creation. The existing permission and confirmation rules still apply. Turning off the bar retains the fields and the three-dot menu. Bring! lists provide the **category** and **label** quick icons; their product editing remains available in the form.
+
+On a wide screen, count, plus/minus buttons and package quantity sit in one row. On a phone, count and its buttons share the first row, with package quantity or description underneath. Category and label fields use the same full-width layout.
+
+![Complete mobile shopping-item editor with count and plus/minus buttons above package quantity](images/en/shopping-editor-mobile-b8.jpg)
+
+*The pending example requests three units of Milk, each with a package quantity of 1 l.*
+
+Editing an existing item shows **Not saved yet** when its saved fields change. **Cancel** or Close then asks whether to discard those edits. Canceling that question keeps the form and its current position; **Save** stores the changes. These safeguards and the responsive fields also apply to Bring! item editing.
 
 From **1.0.0b7**, the **tap/hand button** in a category or label field opens the drop-down, and the **grid button** opens its chip popup. Choose a category directly; for labels, select several chips and use **Apply selection**. Save the item form afterwards. **Cancel** in the popup or parent form has its corresponding draft-only effect. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
 
 ### Item actions
 
-Open an existing item's edit dialog and use the three-dot **Item actions** menu. These shortcuts ask you to confirm before creating anything:
+For a local shopping list, open an existing item's edit dialog and use the three-dot **Item actions** menu or its corresponding quick icon. These shortcuts ask you to confirm before creating anything:
 
 | Action | Who can use it? | Result |
 | --- | --- | --- |
@@ -169,7 +179,7 @@ Suppose you add Bananas occasionally and want it available as a reusable product
 4. Choose a saved category if you want a product category assignment. If the entry category differs, review the checkbox to move the shopping item too.
 5. Choose **Create and link product**. For an already linked product, the action opens product editing instead.
 
-![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/en/shopping-product-transfer-b7.jpg)
+![Complete Save to product DB dialog showing a saved category and separate checkbox to move the shopping entry](images/en/shopping-product-transfer-b8.jpg)
 
 *This example selects a saved list-specific Fruit & vegetables category. The yellow section compares General with the new product category. Its checkbox is deliberately not selected: the product default is saved without moving this shopping item. The same rule applies when editing an already linked product.*
 
