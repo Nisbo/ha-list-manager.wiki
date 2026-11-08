@@ -50,13 +50,15 @@ Ab **1.0.0b7** enthalten die Kategoriesuchfelder der drei Listenkarten und der V
 
 Du kannst weiterhin direkt in das Feld tippen. Die Einträge zeigen bei entsprechender Konfiguration Symbol, Farbe und Geltungsbereich. Das Popup verwendet dieselben verfügbaren Definitionen wie das Feld; Listeneinstellungen und Kategoriepriorität gelten unverändert.
 
-![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b8.jpg)
+![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-product-defaults-b9.jpg)
 
 Wähle im Popup **eine Kategorie**, um zum offenen Formular zurückzukehren. **Abbrechen** behält dessen vorherige Kategorie. Das übergeordnete Formular ist weiterhin ein ungespeicherter Entwurf: Erst sein **Speichern** übernimmt die Änderung; das Abbrechen dieses Formulars verwirft sie.
 
 ![Durchsuchbares Kategorie-Chip-Popup mit Allgemein, gespeicherten Kategorien und einer dynamischen Kategorie](images/de/category-picker-b7.jpg)
 
 Wo angeboten, entfernt **Allgemein** die Kategorie des Eintrags und **Produktvorgabe verwenden** stellt beim Inventareintrag die Vererbung wieder her. Vorhandene dynamische Kategorien können im Popup der Listenkarten erscheinen. Einen neuen dynamischen Namen gibst du im ursprünglichen Kategoriefeld ein; ein Popup-Chip legt keine dauerhafte Definition an.
+
+Ab **1.0.0b9** sind **Kategorie** und **Labels** in den Bearbeitungsdialogen von Einkaufslisten-, Inventar- und To-do-Karte getrennt einklappbar. Die Überschrift zeigt die aktuelle Kategorie beziehungsweise Labelanzahl. Ein Klick darauf öffnet oder schließt nur den Bereich. Der Browser merkt sich beide Zustände für Karte und Benutzer. Die Schnellbuttons öffnen die Auswahl auch bei geschlossenem Bereich; der Entwurf bleibt erhalten.
 
 Die Auswahl für Produktvorgaben akzeptiert nur gespeicherte Kategorien; die Einzelheiten stehen weiter unten.
 
@@ -100,6 +102,12 @@ Wird unter **In Produkt-DB übernehmen** eine dynamische Kategorie ausgewählt o
 Ein Einkaufsprodukt mit geänderter Kategorie zu speichern und seinen vorhandenen Einkaufsartikel zu verschieben sind getrennte Entscheidungen. Bei unterschiedlichen Kategorien bietet der Übernahmedialog eine Checkbox an.
 
 Sie gilt nur für den aktuellen Einkaufsartikel, auch beim Bearbeiten eines bereits verknüpften Produkts. Andere Einträge werden nicht verschoben. Die Verwaltung für feste Produktzuordnungen synchronisiert dagegen absichtlich verknüpfte Einträge der gewählten Liste. Siehe [Produkte](Products-DE#produktkategorien-als-vorgabe).
+
+### Eine Kategorie direkt aus dem Einkaufsartikel merken
+
+Ab **1.0.0b9** bietet ein verknüpfter lokaler Einkaufsartikel **Für dieses Produkt in dieser Liste als Vorgabe speichern**, zunächst ohne Häkchen. Anders als der oben beschriebene getrennte Produkteditor speichert diese Abkürzung immer eine Vorgabe für **diese Liste**, auch wenn die gewählte gespeicherte Kategorie aus Global oder Listentyp stammt. Eine passende listenspezifische Definition wird weiterverwendet oder angelegt; die allgemeinere Definition und ihre Vorgaben bleiben erhalten. Speichere den Artikel, um die Vorgabe zu übernehmen.
+
+Damit ändern sich der aktuelle Artikel und die künftige Produktvorgabe, ohne andere vorhandene Einträge zu verschieben. Allgemein und dynamische Kategorien sind dafür nicht geeignet. Ein freier Artikel ohne gespeichertes Produkt zeigt die deaktivierte Option mit dem Hinweis auf die vorherige Übernahme in die Produktdatenbank. Siehe [Kategorie und Labels als Produktvorgabe merken](Shopping-Lists-DE#kategorie-und-labels-als-produktvorgabe-merken).
 
 ## Automatische Namensregeln
 

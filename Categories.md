@@ -50,13 +50,15 @@ From **1.0.0b7**, category search fields in the three list cards and the adminis
 
 You can still type directly in the field. Choices show their icon, color and scope where applicable. The popup uses the same available definitions as the field; it does not bypass list settings or category priority.
 
-![Complete shopping-item dialog with both buttons inside its category and label search fields](images/en/shopping-editor-b8.jpg)
+![Complete shopping-item dialog with both buttons inside its category and label search fields](images/en/shopping-product-defaults-b9.jpg)
 
 In the popup, select **one category** to return to the open form. **Cancel** leaves its previous category unchanged. The parent form is still an unsaved draft: use its **Save** button to commit the change, or cancel that form to discard it.
 
 ![Searchable category-chip popup with General, saved categories and a dynamic category](images/en/category-picker-b7.jpg)
 
 Where offered, **General** clears the entry's category and **Use product default** restores inheritance for an inventory entry. Existing dynamic categories can appear in the list-card popup. To create a new dynamic name, type it in the original category field; a popup chip does not create a permanent definition.
+
+From **1.0.0b9**, **Category** and **Labels** are separate collapsible sections in the shopping, inventory and To-do card editors. Each heading shows the current category or label count; clicking the heading only opens/closes the section. The browser remembers both states for the card and user. Their quick icons still open the pickers while the sections are closed, and the draft is retained.
 
 Product-default selectors only accept saved categories, as explained below.
 
@@ -100,6 +102,12 @@ In **Save to product DB**, choosing or typing a dynamic category shows a warning
 Saving a shopping product with a changed category and moving its existing shopping entry are separate choices. The transfer dialog offers a checkbox when the categories differ.
 
 This checkbox controls only the current shopping item, including when editing an already linked product. Other entries are not moved. The backend's fixed product-assignment manager intentionally synchronizes linked entries in its selected list; see [Products](Products#product-category-defaults).
+
+### Remember a category from the shopping-item form
+
+From **1.0.0b9**, a linked local shopping item offers **Use as the product category for this list**, initially unchecked. Unlike the separate product editor described above, this shortcut always stores a preference for **this list**, even when the chosen saved category comes from Global or List type. A matching list-specific definition is reused or created; the broader definition and its defaults are retained. Save the item to apply the preference.
+
+It changes the current item and its future product default without moving other existing entries. General and dynamic categories cannot be stored as this preference. A free-text item without a saved product shows the disabled option and a hint to save it in the product database first. See [Keep category and labels as product defaults](Shopping-Lists#keep-category-and-labels-as-product-defaults).
 
 ## Automatic name rules
 

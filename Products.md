@@ -113,6 +113,15 @@ From **1.0.0b7**, product category/label search fields offer both a drop-down bu
 
 See the illustrated [category](Categories#select-a-category-on-an-entry) and [label](Labels#assign-labels) instructions. The shopping product-transfer checkbox described above still controls whether only the current shopping item moves.
 
+### Save product defaults from a shopping item
+
+From **1.0.0b9**, the **item form** of a local shopping list offers two initially unchecked shortcuts when it is linked to a saved product:
+
+- **Use as the product category for this list** saves the selected permanent category as a preference for this list only. Global/type product defaults and other existing shopping entries are retained. This differs from selecting a scoped category in the separate product editor above.
+- **Also save labels on the product** saves the labels offered in this list on the shared product. The preview names additions and removals with their scopes. Changing a global or list-type product assignment can affect defaults in other lists; other existing shopping entries are not rewritten. Unavailable or shadowed product assignments are retained.
+
+Both options take effect with the item's **Save** action. An item without a saved product shows them disabled with a save-to-product-database hint. This is an explicit opt-in, not automatic product creation. See the [shopping workflow and screenshot](Shopping-Lists#keep-category-and-labels-as-product-defaults) and [label example](Labels#save-shopping-labels-on-the-product).
+
 ## What to edit where
 
 - Edit shared product details in the shopping/inventory card's product dialog, or under **Products** in the admin-only panel. They belong to the reusable product record.
@@ -127,7 +136,7 @@ The Products page searches own/original name, EAN, brand, category and labels, w
 
 The product dialog's **Brand** and **Quantity** buttons can append those components to the own product name. Central [Settings](Backend-Settings#product-name-defaults) provide defaults for new Open Food Facts results; card display options separately control appended display details. Original product name in the backend is read-only lookup data. An optional EAN must contain 4–32 digits; review any duplicate-EAN warning before saving.
 
-Inventory labels are product properties: editing them in the inventory product dialog changes the shared product. Shopping/to-do entry labels are separate assignments; see [Labels](Labels#assign-labels).
+Inventory labels are product properties: editing them in the inventory product dialog changes the shared product. Shopping/to-do entry labels are separate assignments; the optional shopping product-save checkbox additionally changes the shared product. See [Labels](Labels#assign-labels).
 
 When editing through an inventory card, labels outside that list's enabled scopes remain on the shared product even though that card does not offer them for selection.
 

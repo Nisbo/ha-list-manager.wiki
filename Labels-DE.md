@@ -55,7 +55,19 @@ Trägt Milch beispielsweise das globale Label Bio, Vorrat erlaubt aber keine glo
 
 Inventarlabels bleiben sichtbar, wenn Produktdetails ausgeblendet sind. Gruppen zeigen die vereinigten Labels ihrer Mitglieder, jedes Label einmal. Gruppen haben keine getrennt bearbeitbare Label-Zuordnung.
 
-Einkaufs- und To-do-Einträge haben eigene Label-Zuordnungen. Produktlabels können beim Anlegen eines verknüpften Einkaufsartikels als Vorgabe dienen. Das Bearbeiten der Labels dieses Einkaufsartikels ändert aber nicht das gemeinsame Produkt. Umgekehrt solltest du nicht davon ausgehen, dass eine spätere Änderung der Produktlabels rückwirkend alle vorhandenen Einkaufsartikel umschreibt.
+Einkaufs- und To-do-Einträge haben eigene Label-Zuordnungen. Produktlabels können beim Anlegen eines verknüpften Einkaufsartikels als Vorgabe dienen. Standardmäßig ändern bearbeitete Eintragslabels nur diesen Eintrag; das lokale Einkaufsformular bietet dafür die unten beschriebene optionale Produkt-Checkbox. Eine spätere Änderung der Produktlabels schreibt nicht rückwirkend alle vorhandenen Einkaufsartikel um.
+
+### Einkaufslabels am Produkt speichern
+
+Ab **1.0.0b9** aktivierst du **Labels auch am Produkt speichern** im Labelbereich eines verknüpften lokalen Einkaufsartikels, um die angebotene Auswahl zusätzlich am Produkt zu speichern. Die Option ist **standardmäßig aus**. Die Vorschau nennt ergänzte und entfernte Labels samt Geltungsbereich. **Speichern** übernimmt Eintragsänderungen und Produktänderungen gemeinsam; Abbrechen verwirft sie.
+
+Beispiel: Cola hat am Produkt die globalen Labels **Getränke** und **Alkoholfrei**; **Zuckerfrei** ist für diese Einkaufsliste angelegt. Wähle Getränke ab, Zuckerfrei dazu und aktiviere die Produktoption. Speichern erhält Alkoholfrei, entfernt die globale Getränkezuordnung bei Cola und ergänzt die listenspezifische Zuckerfreizuordnung. Auch späteren Ergänzungen in anderen Listen kann dadurch Getränke als Vorgabe fehlen; Zuckerfrei wird nur in seiner eigenen Liste angeboten. Andere vorhandene Einkaufsartikel behalten ihre eigenen Zuordnungen.
+
+Geändert werden nur Labels, die diese Liste anbietet. Produktzuordnungen außerhalb aktivierter Bereiche, durch spezifischere Definitionen überlagerte Zuordnungen und ausschließlich anderen Listen zugehörige Labels bleiben erhalten. Die Checkbox löscht keine Label-Definitionen.
+
+![Verknüpfter Einkaufsartikel mit optionalem Speichern der Produktlabels und Vorschau der Ergänzungen/Entfernungen samt Geltungsbereich](images/de/shopping-product-defaults-b9.jpg)
+
+Ein freier Artikel zeigt die deaktivierte Checkbox mit dem Hinweis auf die vorherige Übernahme in die Produktdatenbank. Bring!- und To-do-Einträge bieten diese Abkürzung nicht. **Labels** lassen sich getrennt von Kategorie einklappen; der Browser merkt sich den Zustand. Die schnelle Labelauswahl funktioniert auch geschlossen. Wichtige Bereichshinweise und vorgemerkte Produktänderungen bleiben sichtbar; der Hinweis zur vorherigen Produktübernahme klappt mit seinem Bereich ein.
 
 ## Nach Labels gruppieren
 

@@ -78,7 +78,9 @@ Task filtering is off by default on the To-do card. Enable **Filter tasks while 
 
 Type a name in the card and choose **Add** or press Enter. This opens the task form; review it and choose **Create task** to save. Click an existing task's name to edit it.
 
-![Complete dashboard task editor with quick icons, due date, recurrence, category, labels and actions](images/en/todo-editor-b8.jpg)
+![Complete dashboard task editor with quick icons, due date, recurrence and separate collapsible category and label sections](images/en/todo-editor-b9.jpg)
+
+From **1.0.0b9**, **Category** and **Labels** are separate collapsible sections. Click a heading to open or close only that section; the category heading does not open its drop-down. The browser remembers each state for this card and user. A closed heading shows the category or label count. Quick icons still change the selection while closed, without losing the draft or disabling the unsaved-change check.
 
 The **Check smoke alarms** example includes a description, an optional due date/time and a repeat interval. It is a task, not an inventory product. On narrow screens, date and time use separate full-width rows; the recurrence value and unit stay aligned.
 

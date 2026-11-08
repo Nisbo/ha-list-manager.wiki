@@ -69,13 +69,17 @@ Gib einen Namen oder eine EAN ein, wähle bei Bedarf ein passendes Produkt, stel
 | Konfigurierten Artikel-Chip verwenden | Führt dessen Schnellaktion aus. Ein Chip kann ein Produkt oder einen freien Namen verwenden. |
 | Gericht oder Rezept verwenden | Kann mehrere ausgewählte Zutaten hinzufügen. Prüfe vorher Auswahl und Mengen. |
 
+Erfolgreiches Hinzufügen oder Erhöhen der Anzahl zeigt eine passende Bestätigung und ersetzt eine ältere Entfernen-Meldung. Das rechte **X** blendet die Meldung aus, ohne die Aktion rückgängig zu machen.
+
 Prüfe bei gleichnamigen Produkten Marke, Packungsmenge und EAN. Ein gleicher Name macht verschiedene Produkte nicht austauschbar. Für wiederkehrende Einkäufe ist die gezielte Produktauswahl zuverlässiger als alle gleichnamigen Einträge als dasselbe Produkt zu behandeln.
 
 Öffne einen Artikel zum Bearbeiten:
 
-![Vollständiger Einkaufsartikeldialog mit beiden Buttons direkt im Kategorie- und Labelsuchfeld](images/de/shopping-editor-b8.jpg)
+![Vollständiger kompakter Einkaufsartikeldialog mit Schnellaktionen und getrennt einklappbarer Kategorie und Labels](images/de/shopping-editor-b9.jpg)
 
-*Die Symbolleiste unter dem Titel führt direkt zu Kategorie, Labels und Artikelaktionen. Das Drei-Punkte-Menü Artikelaktionen bleibt neben Schließen erreichbar.*
+*Die Symbolleiste unter dem Titel führt direkt zu Kategorie, Labels und Artikelaktionen. Kategorie und Labels sind getrennt einklappbare Bereiche; das Drei-Punkte-Menü Artikelaktionen bleibt neben Schließen erreichbar.*
+
+Ab **1.0.0b9** öffnest oder schließt du jeden Bereich über seine Überschrift. Der Browser merkt sich beide Zustände getrennt für diese Karte und diesen Benutzer. Geschlossene Überschriften zeigen weiterhin die gewählte Kategorie beziehungsweise die Anzahl der Labels. Die Schnellbuttons ändern Kategorie oder Labels auch bei geschlossenem Bereich; Entwurfswerte und Änderungsüberwachung bleiben aktiv. Wichtige Hinweise zu Produktzuordnungen und vorgemerkte Ergänzungen/Entfernungen bleiben außerhalb der eingeklappten Felder sichtbar. Der Hinweis, einen freien Artikel zuerst als Produkt zu speichern, klappt mit seinem Bereich ein. Diese kompakte Bearbeitung gibt es auch für Bring!-Artikel.
 
 **Schnellleiste beim Bearbeiten anzeigen** im nativen Karteneditor ist standardmäßig eingeschaltet. In einer lokalen Einkaufsliste öffnen die Symbole Kategorieauswahl, Labelauswahl, das Hinzufügen zu einer anderen Liste und die Chip-Erstellung; Admins sehen zusätzlich die Kategoriezuordnung. Die bisherigen Berechtigungen und Bestätigungen gelten weiterhin. Ohne Schnellleiste bleiben die Felder und das Drei-Punkte-Menü erreichbar. Bring!-Listen bieten die Schnellaktionssymbole für **Kategorie** und **Labels**; die Produktbearbeitung bleibt im Formular erreichbar.
 
@@ -103,9 +107,28 @@ Beispielsweise kannst du **1 × Milch** vom Wocheneinkauf zu einer getrennten Ei
 
 ![Vollständiger deutscher Dialog zum Hinzufügen zu einer anderen Liste mit Ziel, Anzahl und Bestätigung](images/de/item-send-b6.jpg)
 
+Ab **1.0.0b9** merkt sich der Browser das zuletzt erfolgreich verwendete Ziel für diesen Benutzer und diese Quellliste und wählt es beim nächsten Mal vor, sofern es noch verfügbar ist. Prüfe das Ziel vor dem Senden. Eine erfolgreiche Übertragung erscheint oben im Artikeldialog unter den Schnellbuttons und lässt sich mit **X** ausblenden.
+
 Ziele sind ausschließlich **lokale Einkaufslisten**, keine Bring!-, Inventar- oder To-do-Listen. Gibt es dort bereits dasselbe verknüpfte Produkt mit passender Beschreibung und Angebotsbedingung, kann dessen Anzahl erhöht werden. Ein gleicher Name allein führt unterschiedliche Produkte oder freie Einträge nicht zusammen. Das Ziel verwendet seine eigenen Kategorievorgaben/-regeln und verfügbaren Labels.
 
 Ein Chip oder eine Namensregel legt kein Produkt an und bucht keinen Bestand. [Chips anlegen](Chips-Dishes-and-Recipes-DE#einen-chip-aus-einem-artikel-erstellen) und [Kategorieregeln anlegen](Categories-DE#eine-regel-aus-einem-artikel-erstellen) erklären Geltungsbereich und Dublettenbehandlung. Die Inventarkarte bietet dieselben Aktionen bei gespeicherten einzelnen Produkten. To-do-Vorlagen behalten ihren eigenen Ablauf.
+
+### Kategorie und Labels als Produktvorgabe merken
+
+Ab **1.0.0b9** bietet das lokale Einkaufsartikelformular zwei getrennte, zunächst ausgeschaltete Optionen für einen mit einem gespeicherten Produkt verknüpften Artikel:
+
+| Option | Was Speichern ändert |
+| --- | --- |
+| **Für dieses Produkt in dieser Liste als Vorgabe speichern** | Speichert die gewählte dauerhaft angelegte Kategorie als Vorgabe dieses Produkts für diese Einkaufsliste. Ersetzt eine vorhandene Vorgabe dieser Liste; allgemeinere Vorgaben und andere vorhandene Einträge bleiben unverändert. |
+| **Labels auch am Produkt speichern** | Ergänzt oder entfernt die in dieser Liste angebotenen Labels am gemeinsamen Produkt und speichert zugleich die eigenen Labels des Artikels. Die Vorschau nennt Ergänzungen/Entfernungen samt Geltungsbereich. |
+
+![Vollständiger Einkaufsartikeldialog mit optionalen Produktvorgaben für Kategorie und Labels sowie Vorschau der Labeländerungen](images/de/shopping-product-defaults-b9.jpg)
+
+Beispiel: Wähle bei einem verknüpften Milchartikel **Getränke** und aktiviere die Kategorieoption. Nach **Speichern** landen spätere Ergänzungen dieses Produkts in dieser Liste unter Getränke. Wählst du später eine andere gespeicherte Kategorie und aktivierst die Option erneut, ersetzt das die Vorgabe dieser Liste. Ohne Häkchen änderst du nur diesen Einkaufsartikel. Eine dynamische Kategorie muss zuerst dauerhaft gespeichert werden; Allgemein ist keine gespeicherte Produktkategorie.
+
+**Produktlabels behalten ihren Geltungsbereich.** Eine hier geänderte globale oder typbezogene Zuordnung kann die Produktvorgaben anderer Listen betreffen. Ein nur für diese Liste angelegtes Label bleibt listenspezifisch. Produktzuordnungen, die durch die Listeneinstellungen ausgeblendet, durch spezifischere Definitionen überlagert oder nur für andere Listen verfügbar sind, bleiben erhalten. Andere vorhandene Einkaufsartikel werden nicht umgeschrieben. Siehe das [Labelbeispiel](Labels-DE#einkaufslabels-am-produkt-speichern).
+
+Beide Checkboxen wirken erst mit **Speichern**, nicht beim Anhaken oder beim Schließen der Auswahl. Ohne verknüpftes gespeichertes Produkt sind sie deaktiviert und erklären die vorherige Übernahme in die Produktdatenbank. Sie legen kein Produkt im Hintergrund an. Bring!- und To-do-Einträge bieten diese Produktvorgaben nicht an.
 
 ### Anzahl, Packungsmenge und Beschreibung
 
@@ -166,6 +189,20 @@ Die gespeicherte Kategorie bleibt erhalten. PDF und Listenbenachrichtigungen beh
 Ein neu eingegebener Kategoriename kann eine **dynamische Kategorie dieser Liste** erzeugen. Er wird weder automatisch eine globale Definition noch eine gespeicherte Produktvorgabe. Siehe [Kategorien](Categories-DE).
 
 **Nur kaufen, wenn im Angebot** ist eine separate Checkbox. Sie zeigt die Kennzeichnung **Angebot** hinter dem Namen an und wird von unterstützten Listenbenachrichtigungen und PDF-Ausgaben übernommen. Sie funktioniert auch ohne Labels. Das ist ein Einkaufshinweis: HA List Manager prüft keine Ladenpreise und verhindert nicht, den Artikel trotzdem als gekauft zu markieren.
+
+### Angebotsartikel filtern
+
+Ab **1.0.0b9** enthält die Optionsleiste der lokalen Einkaufskarte den **Angebotsfilter** mit drei Auswahlmöglichkeiten:
+
+| Auswahl | Anzeige in der Karte |
+| --- | --- |
+| **Alle Artikel** | Standard: Artikel mit und ohne Angebotsbedingung. |
+| **Ohne Angebotsartikel** | Nur Artikel ohne Angebotsbedingung. |
+| **Nur Angebotsartikel** | Nur Artikel mit Nur kaufen, wenn im Angebot. |
+
+![Lokale Einkaufskarte mit geöffnetem Angebotsfilter und seinen drei Auswahlmöglichkeiten](images/de/shopping-offer-filter-b9.jpg)
+
+Der Browser merkt sich die Auswahl für den aktuellen Benutzer und die Liste. Suche und Anzeige erledigter Artikel gelten zusätzlich. Der Filter verändert nur die sichtbaren Einträge der Karte; PDF, Listenversand und **Erledigte Einträge löschen** behalten ihr Verhalten für die gesamte Liste. Er entfernt keine ausgeblendeten Artikel und prüft keine aktuellen Ladenangebote. Bring!-Karten zeigen diesen Filter nicht.
 
 Bei Bring!-Listen speichert HA List Manager diese Kennzeichnung als lokale Metadaten. Das bedeutet nicht, dass Bring!s eigene Angebotsmarkierung synchronisiert wird. Dasselbe gilt für lokale Kategorien und Labels von HA List Manager.
 

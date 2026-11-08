@@ -81,7 +81,9 @@ Kategorie- und Labelsuchfelder bieten den **Tipp-/Handbutton** für die Ausklapp
 
 Ordne hier beispielsweise Milch das Label **Frühstück** zu, ändert sich die Labelzuordnung dieses Produkts auch an anderer Stelle. Labels außerhalb der für dieses Inventar aktivierten Bereiche bleiben gespeichert, obwohl dieses Formular sie nicht anbietet. Einkaufs- und To-do-Einträge behalten ihre getrennten Labelzuordnungen.
 
-![Vollständiger Bestandskorrekturdialog mit Schnellaktionen, Kategorie, Produktlabels und Gruppenauswahl](images/de/inventory-editor-b8.jpg)
+![Vollständiger Bestandskorrekturdialog mit Schnellaktionen, getrennt einklappbarer Kategorie und Labels sowie Gruppenauswahl](images/de/inventory-editor-b9.jpg)
+
+Ab **1.0.0b9** lassen sich **Kategorie** und **Labels** unabhängig auf- und zuklappen. Der Browser merkt sich ihre Zustände für Karte und Benutzer. Geschlossene Überschriften zeigen Kategorie und Labelanzahl. Die Schnellbuttons ändern beide Auswahlen auch ohne Aufklappen. Einklappen verwirft keine Änderungen und umgeht nicht die Änderungsüberwachung.
 
 ![Vollständiger aus dem Inventar geöffneter Produkteditor mit Rückweg](images/de/product-editor-b8.jpg)
 
@@ -130,7 +132,7 @@ Status- und Fehlermeldungen lassen sich ab **1.0.0b7** über ihr **X rechts** sc
 
 ### Artikelaktionen
 
-Öffne im Bestands- oder Produktbearbeitungsdialog eines vorhandenen Artikels das Drei-Punkte-Menü **Artikelaktionen**. **Zu anderer Liste hinzufügen …** ergänzt eine gewählte Anzahl auf einer anderen aktivierten lokalen Einkaufsliste, ohne Bestand zu entnehmen. Zum Beispiel kannst du eine Packung Milch zu Einkauf hinzufügen, während der Bestand in Vorrat unverändert bleibt. Übernommen wird der gespeicherte Artikel; speichere offene Änderungen vorher.
+Öffne im Bestands- oder Produktbearbeitungsdialog eines vorhandenen Artikels das Drei-Punkte-Menü **Artikelaktionen**. **Zu anderer Liste hinzufügen …** ergänzt eine gewählte Anzahl auf einer anderen aktivierten lokalen Einkaufsliste, ohne Bestand zu entnehmen. Zum Beispiel kannst du eine Packung Milch zu Einkauf hinzufügen, während der Bestand in Vorrat unverändert bleibt. Übernommen wird der gespeicherte Artikel; speichere offene Änderungen vorher. Ab **1.0.0b9** wählt der Browser das zuletzt erfolgreich verwendete Ziel für diesen Benutzer und diese Quellliste vor, sofern es noch verfügbar ist. Die Erfolgsmeldung steht oben im Korrekturdialog unter den Schnellbuttons und hat ein **X** zum Ausblenden.
 
 Dasselbe Menü bietet **Chip für diese Liste erstellen**. Administratoren können zusätzlich eine genaue Namensregel für diese Liste anlegen, wenn eine dauerhaft gespeicherte Kategorie ausgewählt ist. Siehe [Aktionsübersicht und Zielbeispiel](Shopping-Lists-DE#artikelaktionen), [Chips](Chips-Dishes-and-Recipes-DE#einen-chip-aus-einem-artikel-erstellen) und [Kategorieregeln](Categories-DE#eine-regel-aus-einem-artikel-erstellen). Diese Aktionen gibt es bei gespeicherten einzelnen Artikeln, nicht bei Gruppen, ungespeicherten neuen Produkten oder wartenden Scannerdialogen.
 

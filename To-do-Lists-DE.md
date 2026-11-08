@@ -78,7 +78,9 @@ Der Aufgabenfilter ist in der To-do-Karte standardmäßig ausgeschaltet. Aktivie
 
 Gib in der Karte einen Namen ein und nutze **Hinzufügen** oder Enter. Prüfe das geöffnete Aufgabenformular und speichere mit **Aufgabe anlegen**. Zum Bearbeiten einer vorhandenen Aufgabe klicke auf ihren Namen.
 
-![Vollständiger deutscher Aufgabeneditor mit Schnellaktionen, Fälligkeit, Intervall, Kategorie, Labels und Aktionen](images/de/todo-editor-b8.jpg)
+![Vollständiger deutscher Aufgabeneditor mit Schnellaktionen, Fälligkeit, Intervall und getrennt einklappbarer Kategorie und Labels](images/de/todo-editor-b9.jpg)
+
+Ab **1.0.0b9** sind **Kategorie** und **Labels** getrennt einklappbar. Ein Klick auf eine Überschrift öffnet oder schließt nur diesen Bereich; die Kategorieüberschrift öffnet keine Ausklappliste. Der Browser merkt sich jeden Zustand für diese Karte und diesen Benutzer. Geschlossene Überschriften zeigen die Kategorie beziehungsweise Labelanzahl. Die Schnellbuttons ändern die Auswahl auch geschlossen, ohne den Entwurf zu verlieren oder die Änderungsüberwachung abzuschalten.
 
 Das Beispiel **Rauchmelder prüfen** enthält eine Beschreibung, eine optionale Fälligkeit mit Uhrzeit und ein Wiederholungsintervall. Es ist eine Aufgabe, kein Inventarprodukt. Auf schmalen Bildschirmen stehen Datum und Uhrzeit in getrennten Zeilen über die volle Breite; Intervall und Einheit bleiben ausgerichtet.
 

@@ -113,6 +113,15 @@ Ab **1.0.0b7** bieten die Kategorie-/Labelsuchfelder eines Produkts den Ausklapp
 
 Die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen) erklären die Auswahl. Die oben beschriebene Checkbox bei der Einkaufsproduktübernahme bestimmt weiterhin, ob nur der aktuelle Einkaufsartikel mitverschoben wird.
 
+### Produktvorgaben direkt aus dem Einkaufsartikel speichern
+
+Ab **1.0.0b9** bietet das **Artikelformular** einer lokalen Einkaufsliste zwei zunächst ausgeschaltete Abkürzungen, wenn es mit einem gespeicherten Produkt verknüpft ist:
+
+- **Für dieses Produkt in dieser Liste als Vorgabe speichern** merkt sich die gewählte dauerhaft angelegte Kategorie nur für diese Liste. Globale/typbezogene Produktvorgaben und andere vorhandene Einkaufsartikel bleiben erhalten. Das unterscheidet sich von der Bereichsauswahl im oben beschriebenen getrennten Produkteditor.
+- **Labels auch am Produkt speichern** übernimmt die in dieser Liste angebotenen Labels am gemeinsamen Produkt. Die Vorschau nennt Ergänzungen und Entfernungen samt Geltungsbereich. Eine globale oder typbezogene Produktzuordnung zu ändern kann Vorgaben anderer Listen betreffen; andere vorhandene Einkaufsartikel werden nicht umgeschrieben. Nicht verfügbare oder überlagerte Produktzuordnungen bleiben erhalten.
+
+Beide Optionen wirken erst mit **Speichern** des Artikels. Ohne gespeichertes Produkt sind sie deaktiviert und verweisen auf die vorherige Übernahme in die Produktdatenbank. Das ist eine bewusste Auswahl, keine automatische Produktanlage. Siehe [Einkaufsablauf mit Screenshot](Shopping-Lists-DE#kategorie-und-labels-als-produktvorgabe-merken) und [Labelbeispiel](Labels-DE#einkaufslabels-am-produkt-speichern).
+
 ## Was du wo bearbeitest
 
 - Gemeinsame Produktangaben bearbeitest du im Produktdialog der Einkaufslisten-/Inventarkarte oder unter **Produkte** in der Admin-Verwaltung. Sie gehören zum wiederverwendbaren Produktdatensatz.
@@ -127,7 +136,7 @@ Die Produktseite durchsucht eigenen und originalen Namen, EAN, Marke, Kategorie 
 
 Die Buttons **Marke** und **Menge** im Produktdialog können diese Angaben an den eigenen Produktnamen anhängen. Zentrale [Einstellungen](Backend-Settings-DE) geben die Vorgaben für neue Open-Food-Facts-Ergebnisse vor. Die Darstellungsoptionen einer Karte steuern unabhängig davon ergänzende Angaben in ihrer Anzeige. Der originale Produktname ist in der Verwaltung ein schreibgeschützter Abrufwert. Eine optionale EAN muss aus 4 bis 32 Ziffern bestehen; prüfe gegebenenfalls die Warnung zu einer bereits vergebenen EAN vor dem Speichern.
 
-Inventarlabels sind Produkteigenschaften. Das Ändern im Produktdialog des Inventars ändert das gemeinsame Produkt. Einkaufs- und To-do-Einträge haben getrennte Zuordnungen. Siehe [Labels](Labels-DE#labels-zuweisen).
+Inventarlabels sind Produkteigenschaften. Das Ändern im Produktdialog des Inventars ändert das gemeinsame Produkt. Einkaufs- und To-do-Einträge haben getrennte Zuordnungen; die optionale Produkt-Checkbox der Einkaufskarte ändert zusätzlich das gemeinsame Produkt. Siehe [Labels](Labels-DE#labels-zuweisen).
 
 Beim Bearbeiten über eine Inventarkarte bleiben Labels außerhalb der dort aktivierten Bereiche am gemeinsamen Produkt erhalten, obwohl diese Karte sie nicht zur Auswahl anbietet.
 

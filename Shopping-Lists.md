@@ -69,13 +69,17 @@ In the card, enter an item name or EAN, choose a matching product when appropria
 | Use a configured item chip | Performs its quick-entry action; a chip can refer to a product or to a free-text name. |
 | Use a dish or recipe | Can add several selected ingredients. Review the selection and quantities first. |
 
+Successful additions and quantity increases show their own confirmation, replacing an older removal message. Closing its right-hand **X** hides the message without undoing the action.
+
 If two products share a name, check brand, package size and EAN before selecting one. Equal names do not make different product records interchangeable. For repeated purchases, selecting the intended product is more reliable than treating every same-name entry as the same thing.
 
 Open an existing item to edit it:
 
-![Complete shopping-card Edit item dialog with both category and label field buttons](images/en/shopping-editor-b8.jpg)
+![Complete compact shopping-item editor with quick actions and separately collapsible category and label sections](images/en/shopping-editor-b9.jpg)
 
-*The icon bar below the title gives direct access to category, labels and item actions. The three-dot Item actions menu remains available beside Close.*
+*The icon bar below the title gives direct access to category, labels and item actions. Category and Labels are separate collapsible sections; the three-dot Item actions menu remains available beside Close.*
+
+From **1.0.0b9**, click either section heading to open or close it. The browser remembers each section separately for this card and user. Closed headings still show the selected category or label count. The quick icons can change a category or labels while their sections are closed; draft values and the unsaved-change check remain active. Important product-assignment warnings and pending additions/removals stay visible outside the collapsed fields. Guidance about first saving a free-text item as a product collapses with its section. This compact editing view is also available for Bring! items.
 
 **Show edit shortcuts** in the native card editor is on by default. On a local shopping list, its icons open the category picker, label picker, send-to-list dialog and chip creation; admins also see category-rule creation. The existing permission and confirmation rules still apply. Turning off the bar retains the fields and the three-dot menu. Bring! lists provide the **category** and **label** quick icons; their product editing remains available in the form.
 
@@ -103,9 +107,28 @@ For example, add **1 × Milk** from a weekly shopping list to a separate party s
 
 ![Complete Add to another list dialog with destination, count and confirmation controls](images/en/item-send-b6.jpg)
 
+From **1.0.0b9**, the browser remembers the last successfully used destination for this user and source list and preselects it next time, provided it is still available. Review the destination before sending. A successful send appears near the top of the item editor, below its quick icons, and can be dismissed with **X**.
+
 Only **local shopping lists** are destinations, not Bring!, inventories or To-do lists. If the destination already has the same linked product with compatible description and offer condition, its count can increase. A matching name alone does not merge different products or free-text entries. The destination uses its own category defaults/rules and available labels.
 
 Creating a chip or name rule does not create a product or book stock. See [Creating chips](Chips-Dishes-and-Recipes#create-a-chip-from-an-item) and [Creating category rules](Categories#create-a-rule-from-an-item) for scope and duplicate handling. The Inventory card offers the same actions on saved individual products; To-do templates keep their separate workflow.
+
+### Keep category and labels as product defaults
+
+From **1.0.0b9**, the local shopping-item form offers two separate, initially unchecked options for an item linked to a saved product:
+
+| Option | What Save changes |
+| --- | --- |
+| **Use as the product category for this list** | Stores the selected saved category as this product's preference for this shopping list. It replaces an existing preference for this list; broader defaults and other existing entries stay unchanged. |
+| **Also save labels on the product** | Adds or removes the labels offered in this list on the shared product, as well as saving the item's own labels. The preview lists the additions/removals and their scopes. |
+
+![Complete shopping-item form with optional product-category and product-label defaults and the label-change preview](images/en/shopping-product-defaults-b9.jpg)
+
+For example, choose **Drinks** for a linked Milk item and check the category option. After **Save**, future additions of that product to this list use Drinks. Selecting a different saved category later and checking the option replaces that list-specific preference. Leaving it unchecked changes only this shopping entry. A dynamic category must be saved permanently before it can be a product preference; General is not a saved product category.
+
+**Product labels retain their own scopes.** A global or list-type assignment changed here can affect the product's defaults in other lists. A label belonging only to this list remains list-specific. Product assignments hidden by this list's settings, shadowed by a more specific definition, or belonging only to another list are retained. Existing shopping entries elsewhere are not rewritten. See the [label example](Labels#save-shopping-labels-on-the-product).
+
+Both checkboxes take effect only with **Save**, not when ticking them or closing a picker. Without a saved linked product, they are disabled and explain how to save the item in the product database first. They do not silently create a product. Bring! and To-do entries do not offer these product-default options.
 
 ### Count, package size and description
 
@@ -166,6 +189,20 @@ The saved category is unchanged. PDF and list notifications retain their existin
 Typing a new category name can create a **dynamic category in this list**. It does not automatically become a global definition or a saved product default. See [Categories](Categories#dynamic-categories).
 
 **Only buy on offer** is a separate checkbox. It adds the **Offer** badge next to the item name and is included in supported list notifications and PDF output. It works even if you do not use labels. It is a purchase hint: HA List Manager does not check shop prices or stop you ticking the item as bought.
+
+### Filter offer items
+
+From **1.0.0b9**, the local shopping card's options bar contains **Offer filter** with three choices:
+
+| Selection | Shown in the card |
+| --- | --- |
+| **All items** | Default: items with and without the offer condition. |
+| **Without offer items** | Only items without the offer condition. |
+| **Only offer items** | Only items marked Only buy when on offer. |
+
+![Local shopping card with the offer-filter menu and all three choices](images/en/shopping-offer-filter-b9.jpg)
+
+The browser remembers this selection for the current user and list. Search and completed-item visibility still apply. The filter only changes the card's displayed entries; PDF, list sending and **Delete completed items** retain their full-list behavior. It does not remove hidden items or check whether a shop currently has an offer. Bring! cards do not show this filter.
 
 For Bring! lists, this marker is HA List Manager's local metadata; it is not a promise to synchronize Bring!'s own offer badge. The same distinction applies to HA List Manager's local categories and labels.
 

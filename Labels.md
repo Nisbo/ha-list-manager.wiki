@@ -55,7 +55,19 @@ For example, if Milk has the global Organic label but Pantry disables global lab
 
 Inventory label badges remain visible when product details are hidden. Groups display the combined labels of their members, each label once; groups do not have a separate editable label assignment.
 
-Shopping and to-do entries have their own label assignments. Product labels can supply defaults when creating a linked shopping entry, but editing that entry's labels does not edit the shared product. Conversely, do not assume a later product-label change retroactively rewrites every existing shopping entry.
+Shopping and to-do entries have their own label assignments. Product labels can supply defaults when creating a linked shopping entry. By default, changing an entry's labels only changes that entry; the local shopping form has an optional product-save checkbox as explained below. A later product-label change does not retroactively rewrite every existing shopping entry.
+
+### Save shopping labels on the product
+
+From **1.0.0b9**, enable **Also save labels on the product** in the linked local shopping item's Labels section to save the offered selection on its product too. It is **off by default**. The preview names labels being added or removed and their scopes. **Save** applies both the entry edits and these product changes; Cancel discards them.
+
+For example, Cola has the global product labels **Drinks** and **Alcohol-free**, and **Sugar-free** exists for this shopping list. Remove Drinks, add Sugar-free and check the product option. Saving retains Alcohol-free, removes the global Drinks assignment from Cola and adds this list's Sugar-free assignment. Future additions in other lists can lose the Drinks default too; Sugar-free is offered only in its own list. Existing shopping entries elsewhere keep their own assignments.
+
+Only labels offered by this list are changed. Product assignments hidden by disabled scopes, shadowed by more specific definitions, or belonging only to other lists are retained. Label definitions themselves are never deleted by this checkbox.
+
+![Linked shopping-item editor showing optional product label saving and additions/removals with scopes](images/en/shopping-product-defaults-b9.jpg)
+
+A free-text item shows the disabled checkbox and a hint to save it in the product database first. Bring! and To-do entries do not offer this shortcut. **Labels** can be collapsed independently of Category, with its state remembered in the browser. Quick label selection still works while closed. Important scope warnings and pending product changes remain visible; the free-item save-first hint collapses with its section.
 
 ## Group by labels
 

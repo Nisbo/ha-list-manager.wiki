@@ -81,7 +81,9 @@ Category and label search fields offer the **tap/hand button** for the drop-down
 
 For example, assigning **Breakfast** to Milk here also changes that product's label assignment elsewhere. Labels outside this inventory list's enabled scopes remain saved even though this form does not offer them. Shopping and To-do entry labels remain separate.
 
-![Complete Correct stock dialog with quick icons, category, product labels and group selection](images/en/inventory-editor-b8.jpg)
+![Complete Correct stock dialog with quick icons, separate collapsible category and label sections, and group selection](images/en/inventory-editor-b9.jpg)
+
+From **1.0.0b9**, **Category** and **Labels** open and close independently. The browser remembers their states for the card and user; the headings show the category and label count while closed. The quick icons still change either selection without expanding its section. Collapsing does not discard edits or bypass the unsaved-change check.
 
 ![Complete product editor opened from inventory with its return button](images/en/product-editor-b8.jpg)
 
@@ -130,7 +132,7 @@ Status and error banners can be closed with their right-hand **X** from **1.0.0b
 
 ### Item actions
 
-In an existing item's stock or product-edit dialog, open the three-dot **Item actions** menu. **Add to another list…** adds a chosen quantity to another enabled local shopping list without removing stock. For example, add one pack of Milk to Groceries while leaving Pantry's stock unchanged. It copies the saved item; save pending edits first.
+In an existing item's stock or product-edit dialog, open the three-dot **Item actions** menu. **Add to another list…** adds a chosen quantity to another enabled local shopping list without removing stock. For example, add one pack of Milk to Groceries while leaving Pantry's stock unchanged. It copies the saved item; save pending edits first. From **1.0.0b9**, the browser preselects the last successfully used destination for this user and source list if it is still available. The success message appears near the top of the correction dialog, below the quick icons, with an **X** to dismiss it.
 
 The same menu offers **Create chip for this list**. Administrators can also create an exact-name category rule for this list when a permanently saved category is selected. See the [action table and destination example](Shopping-Lists#item-actions), [Chips](Chips-Dishes-and-Recipes#create-a-chip-from-an-item) and [Category rules](Categories#create-a-rule-from-an-item). These actions are for saved individual items, not groups, unsaved new products or pending scanner dialogs.
 
