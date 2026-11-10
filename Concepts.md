@@ -113,6 +113,12 @@ For inventory, **Use product default** inherits the effective product category f
 
 When creating or editing a product from a shopping item, the saved category keeps its own scope: Global, List type or This list. Choose a list-specific category when the default should apply only there. The checkbox additionally moves **only the current shopping item**; unchecked, it moves no existing items. The separate backend category/product-assignment manager can intentionally synchronize linked entries in that list; see [Products](Products#product-category-defaults).
 
+## Formatting free names
+
+From **1.0.0b11**, a shopping/To-do/Bring! backend list can optionally **capitalize the first letter of free items**. The default is off. It formats names when creating or editing free entries, including Alexa imports without a card open. Enabling it does not rename all existing entries, and names from linked product records remain unchanged. This list setting is separate from card display options and central product-name defaults. See [list options](Shopping-Lists#capitalize-free-item-names).
+
+[Alexa](Alexa) can feed one local shopping list. Recommended One Way imports only; experimental linked mode also synchronizes existing links. Creating an unrelated local item never creates an Alexa entry. Category, label and product rules still belong to the target list.
+
 ## A small example
 
 1. As an administrator, create a global category **Drinks** and a global label **Breakfast**.

@@ -113,6 +113,12 @@ Im Inventar übernimmt **Produktvorgabe verwenden** die wirksame Produktkategori
 
 Beim Anlegen oder Bearbeiten eines Produkts aus einem Einkaufsartikel behält die gespeicherte Kategorie ihren Geltungsbereich: Global, Listentyp oder Diese Liste. Wähle eine listenspezifische Kategorie, wenn die Vorgabe nur dort gelten soll. Die Checkbox verschiebt zusätzlich **nur den aktuellen Einkaufsartikel**; ohne Häkchen werden keine vorhandenen Artikel verschoben. Die separate Kategorie-/Produktzuordnung in der Verwaltung kann verknüpfte Einträge dieser Liste gezielt synchronisieren. Siehe [Produkte](Products-DE#produktkategorien-als-vorgabe).
 
+## Freie Namen formatieren
+
+Ab **1.0.0b11** kann eine Einkaufs-/To-do-/Bring!-Liste optional den **ersten Buchstaben freier Einträge großschreiben**. Die Vorgabe ist aus. Sie formatiert Namen beim Anlegen oder Bearbeiten freier Einträge, auch beim Alexa-Import ohne geöffnete Karte. Das Aktivieren benennt nicht alle vorhandenen Einträge um; Namen verknüpfter Produkte bleiben unverändert. Die Listeneinstellung ist von Kartenanzeige und zentralen Produktnamenvorgaben getrennt. Siehe [Listenoptionen](Shopping-Lists-DE#freie-namen-großschreiben).
+
+[Alexa](Alexa-DE) kann eine lokale Einkaufsliste befüllen. Das empfohlene One Way übernimmt nur; der experimentelle gekoppelte Modus gleicht zusätzlich bestehende Verknüpfungen ab. Ein unabhängiger neuer lokaler Artikel erzeugt keinen Alexa-Eintrag. Kategorie-, Label- und Produktregeln gehören weiterhin zur Zielliste.
+
 ## Ein kleines Beispiel
 
 1. Lege als Administrator eine globale Kategorie **Getränke** und ein globales Label **Frühstück** an.

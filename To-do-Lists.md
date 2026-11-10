@@ -16,7 +16,7 @@ Tasks from the original card can be copied with their categories, configured chi
 
 As an administrator, open **HA List Manager → Lists**, choose **Create list** and select **Task list**. Enter a name, review the available content and save.
 
-![Complete Create task list dialog with category, label and template availability and bottom actions](images/en/todo-list.png)
+![Complete Create task list dialog with category, label and template availability and bottom actions](images/en/todo-list-b11.jpg)
 
 ### Backend list options
 
@@ -25,11 +25,14 @@ As an administrator, open **HA List Manager → Lists**, choose **Create list** 
 | Name | The shared backend list name. A dashboard card can use a separate display title. |
 | List type | Choose Task list when creating it. The type cannot be changed afterwards. |
 | Icon | An optional list icon; otherwise the list-type icon is used. |
+| Capitalize the first letter of free items (from b11) | Off by default. Capitalizes task names when creating or editing them; enabling it does not retroactively rename tasks. |
 | Global categories | Offers saved categories available to all list types. |
 | Categories of this list type | Offers categories defined for to-do lists. The list's own categories remain available. |
 | Global labels | Offers labels defined for all lists. |
 | Labels for this list type | Offers to-do-type labels. The list's own labels remain available. |
 | Templates for all to-do lists | Offers shared task templates in addition to this list's own templates. Shopping/inventory item chips are separate and are not offered as task templates. |
+
+From **1.0.0b11**, this capitalization setting belongs to the backend list, so it applies when creating or editing free task names even without a dashboard open. For example, `clean the fridge` can become **Clean the fridge**. It creates no product record. See the [shared list-setting explanation](Shopping-Lists#capitalize-free-item-names).
 
 Open the saved list to reach its **Overview** and **Entries**. The overview contains its own categories, labels and templates, available-content switches and dashboard usage. Use **Edit list** for configuration, **Create entry** for a task and **Script connection** for its optional script.
 

@@ -46,7 +46,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Entity inventory | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card). |
 | Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
-| Alexa | One-way input from Alexa Devices into a fixed local shopping list, optional counts/units and product matching, plus read-only testing. [Alexa Shopping Input](Alexa). |
+| Alexa | Recommended One Way input or experimental linked lists for one fixed local shopping target, optional counts/units and product matching, plus read-only testing. [Alexa Shopping Input](Alexa). |
 | Settings | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
 | Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or inventory into new lists, optionally including inventory EAN products. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |
@@ -92,11 +92,17 @@ After saving, enable Tandoor separately on each desired **local shopping list**.
 
 The central Tandoor address/token and scanner fallback are integration options stored by Home Assistant. Keep a Home Assistant configuration backup for these options; the standalone [database snapshot](Backup-and-Restore) covers the integration database, not all HA configuration.
 
+## Free-name formatting by list
+
+From **1.0.0b11**, **Lists → Create list / Edit list** offers **Capitalize the first letter of free items** for shopping, To-do and Bring! lists, off by default. It applies when creating or editing free names, including backend/Alexa processing without an open card. Enabling it does not retroactively rename existing entries; linked product names stay unchanged. This is separate from the Open Food Facts defaults above. See [Shopping list options](Shopping-Lists#capitalize-free-item-names) and [To-do lists](To-do-Lists).
+
 ## Alexa input settings
 
 From **1.0.0b10**, **Alexa** has its own administration section with **Connection**, **Quantities**, **Units** and **Test** tabs. It is separate from central Settings and from outbound notification destinations. Configure one Alexa Devices source and one enabled local shopping target; the backend imports new entries even with no card open.
 
-Save each changed configuration tab separately. The Test tab instead uses the current combined draft, reports active/effective options and does not save or contact Amazon. Product recognition can be tested without a target; adding or increasing an actual item requires one. See [Alexa Shopping Input](Alexa) for defaults, cleanup, rule selection and examples.
+From **1.0.0b11**, use **One Way – recommended** with **Delete – default, recommended** for simple intake. Keeping or checking off source entries is available for separate additional use of Alexa. **Linked lists – experimental** has explicit Alexa check-off rules, two source-specific flow tables and an independently switchable quantity sync, on by default in a new linked setup. It affects linked items only and can be error-prone with concurrent/cloud changes.
+
+Save each changed configuration tab separately. Flow examples and the Test tab use the current combined draft and identify unsaved changes; neither saves settings. The Test tab reports active/effective options and does not contact Amazon. Product recognition can be tested without a target; adding or increasing an actual item requires one. See [Alexa Shopping Input](Alexa) for defaults, cleanup, rule selection and examples.
 
 ## Overview favorites and dashboard usage
 

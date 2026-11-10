@@ -20,7 +20,9 @@ HA List Manager combines a shared product database, an administration panel and 
 
 The administration panel also provides scanner configuration, list-specific script connections, notifications and database backups. Bring! can be connected as an external shopping-list provider.
 
-**Alexa input (from 1.0.0b10):** Connect an existing Alexa Devices list to one local shopping list. Optional number/unit recognition and exact product matching can be tested without Amazon; cleanup of imported Alexa entries is optional. See [Alexa Shopping Input](Alexa).
+**Alexa lists (extended in 1.0.0b11):** Connect an existing Alexa Devices list to one local shopping list. **One Way – recommended** imports entries and deletes their Alexa sources after success by default. The optional **Linked lists – experimental** mode synchronizes linked items, with explicit completion/deletion rules and optional quantity consolidation. Number/unit recognition and exact product matching can be tested without Amazon. See [Alexa Shopping Input](Alexa).
+
+**Free item names (from 1.0.0b11):** An optional backend-list setting capitalizes the first letter when creating or editing free shopping/task names. It is off by default; enabling it does not retroactively rename entries or alter linked product names. See [list options](Shopping-Lists#capitalize-free-item-names).
 
 **Label grouping (from 1.0.0b4):** Optionally switch any list card between category and label sections. An entry can appear under several labels while its quantity, completion and edits stay shared. See the [label guide](Labels#group-by-labels) and [worked example](Categories-and-Labels-Example).
 
@@ -44,7 +46,7 @@ Cards and administration use the same backend data. Adding a second card for Gro
 | [Concepts](Concepts) | How products, lists, categories, labels and dynamic categories work together. |
 | [Products](Products) | Create or reuse products, understand EAN lookup and keep product details separate from stock. |
 | [Shopping Lists](Shopping-Lists) | Configure backend options, manage purchases, save products and use Bring!, sharing and PDF export. |
-| [Alexa Shopping Input](Alexa) | Connect an Alexa Devices list, recognize counts/units, optionally match products and test settings without changing data. |
+| [Alexa Shopping Input](Alexa) | Choose recommended One Way or experimental linked lists, recognize counts/units, optionally match products and test without changing data. |
 | [Inventory](Inventory) | Book stock, undo mistakes, group variants and configure automatic or manual replenishment. |
 | [To-do Lists](To-do-Lists) | Manage tasks, due dates, repeat actions, filters and reusable templates, including backend options. |
 | [Script Connection](Script-Connection) | Select events, pass list data to a Home Assistant script and try notification or speech examples. |

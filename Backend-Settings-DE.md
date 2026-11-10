@@ -46,7 +46,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE). |
 | Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
-| Alexa | Eingang aus Alexa Devices in eine feste lokale Einkaufsliste, optionale Anzahl-/Einheitenerkennung, Produktabgleich und lesender Test. [Alexa-Einkaufseingang](Alexa-DE). |
+| Alexa | Empfohlenes One Way oder experimentelle Kopplung mit einer festen lokalen Einkaufsliste, optionale Anzahl-/Einheitenerkennung, Produktabgleich und lesender Test. [Alexa-Einkaufseingang](Alexa-DE). |
 | Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
 | Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder Inventar in neue Listen kopieren, beim Inventar optional mit EAN-Produkten. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
@@ -92,11 +92,17 @@ Aktiviere Tandoor nach dem Speichern getrennt für jede gewünschte **lokale Ein
 
 Die zentrale Tandoor-Adresse samt Token und das Scanner-Standardziel sind Integrationsoptionen in Home Assistant. Sichere diese mit einer HA-Konfigurationssicherung. Die separate [Datenbanksicherung](Backup-and-Restore-DE) erfasst die Integrationsdatenbank, nicht die gesamte HA-Konfiguration.
 
+## Freie Namen pro Liste formatieren
+
+Ab **1.0.0b11** bietet **Listen → Liste anlegen / Liste bearbeiten** für Einkaufs-, To-do- und Bring!-Listen **Ersten Buchstaben freier Einträge großschreiben**, standardmäßig aus. Das gilt beim Anlegen oder Bearbeiten freier Namen, auch im Backend/Alexa-Ablauf ohne geöffnete Karte. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um; verknüpfte Produktnamen bleiben unverändert. Die Einstellung ist von den Open-Food-Facts-Vorgaben oben getrennt. Siehe [Einkaufslistenoptionen](Shopping-Lists-DE#freie-namen-großschreiben) und [To-do-Listen](To-do-Lists-DE).
+
 ## Einstellungen für den Alexa-Eingang
 
 Ab **1.0.0b10** besitzt **Alexa** einen eigenen Verwaltungsbereich mit **Verbindung**, **Mengen**, **Einheiten** und **Test**. Er ist von den zentralen Einstellungen und ausgehenden Benachrichtigungszielen getrennt. Konfiguriere eine Alexa-Devices-Quelle und eine aktive lokale Einkaufsliste als Ziel. Das Backend übernimmt neue Einträge auch ohne geöffnete Karte.
 
-Speichere jeden geänderten Konfigurationstab getrennt. Der Test verwendet stattdessen den aktuellen gemeinsamen Entwurf, zeigt aktive/wirksame Optionen, speichert nichts und kontaktiert Amazon nicht. Produkte lassen sich ohne Ziel erkennen; zum tatsächlichen Hinzufügen oder Erhöhen wird eine Zielliste benötigt. [Alexa-Einkaufseingang](Alexa-DE) erklärt Vorgaben, Bereinigung, Regelauswahl und Beispiele.
+Ab **1.0.0b11** ist **One Way – empfohlen** mit **Löschen – Standard, empfohlen** der einfache Eingang. Behalten oder Abhaken ist für eine zusätzliche anderweitige Nutzung von Alexa verfügbar. **Listen gekoppelt – experimentell** bietet ausdrückliche Regeln für das Abhaken bei Alexa, zwei nach Ausgangspunkt getrennte Ablauftabellen und einen separat abschaltbaren Mengenabgleich, bei einer neuen Kopplung standardmäßig ein. Der Modus betrifft nur verknüpfte Artikel und kann bei gleichzeitigen Änderungen oder Cloudproblemen fehleranfällig sein.
+
+Speichere jeden geänderten Konfigurationstab getrennt. Ablaufbeispiele und Test verwenden den aktuellen gemeinsamen Entwurf und zeigen ungespeicherte Änderungen; sie speichern keine Einstellung. Der Test zeigt aktive/wirksame Optionen und kontaktiert Amazon nicht. Produkte lassen sich ohne Ziel erkennen; zum tatsächlichen Hinzufügen oder Erhöhen wird eine Zielliste benötigt. [Alexa-Einkaufseingang](Alexa-DE) erklärt Vorgaben, Bereinigung, Regelauswahl und Beispiele.
 
 ## Übersichts-Favoriten und Dashboard-Verwendung
 

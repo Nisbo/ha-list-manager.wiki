@@ -48,7 +48,7 @@ Die Checkboxen haben lesbare Beschreibungen. Dein Skript erhält in **`event`** 
 
 Das Erledigen einer wiederkehrenden Aufgabe und eine getrennte Terminänderung sind unterschiedliche Änderungen. Die Terminänderung ist `item_updated` mit `due_at` in `changed_fields`. Eine Aktion mit mehreren Zutaten kann pro geänderter Zutat einen Aufruf erzeugen.
 
-Ab **1.0.0b10** verwendet auch eine gespeicherte [Alexa-Übernahme](Alexa-DE) diese normalen Einkaufslistenereignisse: `item_added` bei einem neuen Eintrag oder `item_quantity_changed` beim Erhöhen einer vorhandenen Anzahl. Aktiviere das passende Ereignis an der Skript-Anbindung der Zielliste. Der Offline-Test und die Regelanzeige für Alexa erzeugen weder gespeicherte Eintragsänderungen noch Skriptaufrufe. Das anschließende Abhaken/Löschen der Alexa-Quelle entfernt den Einkaufsartikel in HA List Manager nicht.
+Ab **1.0.0b10** verwendet auch eine gespeicherte [Alexa-Übernahme](Alexa-DE) diese normalen Einkaufslistenereignisse: `item_added` bei einem neuen Eintrag oder `item_quantity_changed` beim Erhöhen einer vorhandenen Anzahl. Aktiviere das passende Ereignis an der Skript-Anbindung der Zielliste. Der Offline-Test und die Regelanzeige für Alexa erzeugen weder gespeicherte Eintragsänderungen noch Skriptaufrufe. Die One-Way-Bereinigung der Alexa-Quelle nach der Übernahme erhält den lokalen Einkaufsartikel. Ab b11 hat der experimentelle gekoppelte Modus eigene Regeln für Erledigen/Löschen, die die gesamte verknüpfte Position betreffen können. Siehe [Alexa-Anleitung](Alexa-DE#2-den-betriebsmodus-wählen).
 
 ### Inventarlisten
 

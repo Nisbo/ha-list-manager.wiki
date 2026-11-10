@@ -16,7 +16,7 @@ Einträge, Kategorien und konfigurierte Chips der ursprünglichen Karte kannst d
 
 Wähle für eine lokale Liste den Typ **Einkaufsliste**. **Bring!** ist für die Verknüpfung einer vorhandenen Liste aus der offiziellen Bring!-Integration von Home Assistant gedacht; dazu später mehr.
 
-![Vollständiges deutsches Einkaufslistenformular mit Kategorien, Labels, Chips, Gerichten, Rezeptoptionen und unteren Aktionen](images/de/create-list.png)
+![Vollständiges deutsches Einkaufslistenformular mit Kategorien, Labels, Chips, Gerichten, Rezeptoptionen und unteren Aktionen](images/de/list-capitalization-b11.jpg)
 
 *Das vollständige Formular enthält auch die unteren Aktionen. Beim Bearbeiten gibt es die entsprechenden Einstellungen; der bereits festgelegte Listentyp lässt sich nicht mehr ändern.*
 
@@ -27,6 +27,7 @@ Wähle für eine lokale Liste den Typ **Einkaufsliste**. **Bring!** ist für die
 | Name | Gemeinsamer Listenname. Eine Karte kann einen eigenen Anzeigetitel verwenden. |
 | Listentyp | Lokale Einkaufsliste oder Bring!, beim Anlegen festgelegt und danach unveränderlich. |
 | Symbol | Optionales Listensymbol; ohne Vorgabe gilt das passende Standardsymbol des Listentyps. |
+| Ersten Buchstaben freier Einträge großschreiben (ab b11) | Standardmäßig aus. Schreibt einen freien Namen beim Anlegen oder Bearbeiten groß. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um; verknüpfte Produktnamen bleiben unverändert. |
 | Globale Kategorien | Bietet gespeicherte globale Kategorien in dieser Liste an. |
 | Kategorien dieses Listentyps | Bietet Einkaufslisten-Kategorien an. Eigene Kategorien dieser Liste bleiben verfügbar. |
 | Globale Labels | Bietet globale Labels an. |
@@ -41,6 +42,12 @@ Wähle für eine lokale Liste den Typ **Einkaufsliste**. **Bring!** ist für die
 | Weitere nicht vorausgewählte Einheiten | Zusätzliche kommagetrennte Einheiten; Groß-/Kleinschreibung spielt keine Rolle. Eingebaute kleine Einheiten sind im Formular beschrieben. |
 
 Speichere das Formular. Beim Abschalten von Kategorie- oder Labelbereichen auf einer vorhandenen Liste zeigt die Bestätigung mögliche Auswirkungen: Bestehende Zuordnungen können ersetzt oder entfernt werden. Die gespeicherten Definitionen und Produktvorgaben selbst werden dadurch nicht gelöscht.
+
+### Freie Namen großschreiben
+
+Ab **1.0.0b11** ist **Ersten Buchstaben freier Einträge großschreiben** eine optionale Einstellung der Backend-Liste, **standardmäßig aus**. Beim Anlegen oder Bearbeiten eines freien Eintrags kann `milch` zu **Milch** werden. Die Option gilt für freie Einkaufs-, To-do- und Bring!-Namen beim Anlegen oder Bearbeiten über HA List Manager, einschließlich [Alexa-Eingängen](Alexa-DE) in lokale Einkaufslisten. Für einen Backend-Import muss kein Dashboard geöffnet sein.
+
+Das Aktivieren benennt vorhandene Einträge nicht gesammelt um und ändert keinen Namen eines verknüpften Produkts. Die Option ist von zentralen Open-Food-Facts-Produktnamenvorgaben und Anzeigeeinstellungen einer Karte getrennt. Speichere sie unter **Liste anlegen** oder **Liste bearbeiten**; alle Karten dieser Backend-Liste verwenden dieselbe Einstellung.
 
 ### Vorhandene Liste verwalten
 
@@ -246,9 +253,9 @@ Feste Mengen, Sperren, Reset und manuelle Fehlbestandsübertragung erklärt [Inv
 
 ## Optional: Alexa-Einträge empfangen
 
-Ab **1.0.0b10** kann ein Administrator unter **HA List Manager → Alexa** eine vorhandene **Alexa-Devices-Liste** dieser lokalen Einkaufsliste zuordnen. Dies ist ein zentraler Eingang in eine Richtung. Eine zusätzliche Einkaufskarte wird nicht benötigt; lokale Änderungen gehen nicht zurück an Alexa.
+Ein Administrator kann unter **HA List Manager → Alexa** eine vorhandene **Alexa-Devices-Liste** dieser lokalen Einkaufsliste zuordnen; eine zusätzliche Einkaufskarte wird nicht benötigt. Ab **1.0.0b11** übernimmt **One Way – empfohlen** und löscht danach standardmäßig den Alexa-Quelleintrag. **Listen gekoppelt – experimentell** koppelt optional Status/Löschung und kann Mengen zusammenfassen. Das betrifft nur verknüpfte Alexa-Übernahmen; rein lokale Artikel werden nicht neu an Alexa gesendet.
 
-Zahlwort-Erkennung, Maßeinheiten und genauer Produktabgleich sind optional und zunächst aus. Mit aktivem Produktabgleich kann `zwei Pepsi Lemon Zero` ein eindeutig passendes verknüpftes Produkt um 2 erhöhen, ohne dessen Packungsgröße zu ändern. Erkannte Maßmengen bleiben freie Artikel. Das Abhaken/Löschen des erfolgreich übernommenen Alexa-Quelleintrags ist optional. Wiederholte Meldungen übernehmen denselben Quelleintrag nicht nochmals.
+Zahlwort-Erkennung, Maßeinheiten und genauer Produktabgleich sind optional und zunächst aus. Mit aktivem Produktabgleich kann `zwei Pepsi Lemon Zero` ein eindeutig passendes verknüpftes Produkt um 2 erhöhen, ohne dessen Packungsgröße zu ändern. Erkannte Maßmengen bleiben freie Artikel. Zahlwörter tolerieren in b11 Leerzeichen und Bindestriche, etwa `fünf hundert drei und zwanzig Gramm Mehl`. Wiederholte Quellmeldungen übernehmen dieselbe Anzahl nicht nochmals. Lies Risikohinweis und Beispiele des gekoppelten Modus vor dem Aktivieren der Synchronisation.
 
 Der eigene Tab **Test** prüft den aktuellen Entwurf, ohne Listen zu ändern oder Amazon zu kontaktieren. [Alexa-Einkaufseingang](Alexa-DE) erklärt die Voraussetzungen, gespeicherte und ungespeicherte Einstellungen, die Prüfung vorhandener Einträge und vollständige Beispiele.
 

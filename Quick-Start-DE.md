@@ -16,9 +16,11 @@ Wenn du bereits die ursprüngliche Einkaufslistenkarte nutzt, kann ein Administr
 
 Öffne in der Verwaltung **HA List Manager → Listen → Liste anlegen**. Gib **Einkauf** ein, wähle den Typ Einkaufsliste, prüfe die angebotenen gemeinsamen Inhalte und speichere das Formular.
 
-![Vollständiges deutsches Formular zum Anlegen der Einkaufsliste Einkauf mit unteren Aktionen](images/de/create-list.png)
+![Vollständiges deutsches Formular zum Anlegen der Einkaufsliste Einkauf mit unteren Aktionen](images/de/list-capitalization-b11.jpg)
 
 Wiederhole den Ablauf für **Vorrat** als Inventarliste und **Aufgaben** als Aufgabenliste. Der Listentyp bestimmt die verfügbaren Abläufe und lässt sich nach dem Anlegen nicht ändern.
+
+Ab **1.0.0b11** bietet das Listenformular außerdem **Ersten Buchstaben freier Einträge großschreiben**, standardmäßig aus. Die Option gilt beim Anlegen oder Bearbeiten freier Namen: `milch` kann zu **Milch** werden. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um. Verknüpfte Produktnamen bleiben unverändert; die Vorgabe gilt auch für Aufgaben und Alexa-Eingänge.
 
 Du kannst zunächst ohne Kategorien oder Labels starten. Lege bei Bedarf später in der Verwaltung eine Kategorie wie **Getränke** und ein Label wie **Frühstück** an und aktiviere die passenden Geltungsbereiche in den Listen. Die [Grundlagen](Concepts-DE) erklären ihre Priorität und den Unterschied zu dynamischen Kategorien.
 
@@ -75,7 +77,7 @@ Die folgenden vertiefenden Anleitungen sind ebenfalls auf Deutsch und Englisch v
 - [Einkaufslisten](Shopping-Lists-DE), [Inventar](Inventory-DE) und [To-do-Listen](To-do-Lists-DE) beschreiben die vollständigen Abläufe und Backend-Optionen.
 - [Scanner](Scanners-DE) erklärt Gerätezuordnung und wartende Vorgänge. Die Simulation führt echte Buchungen aus; prüfe zuerst das Ziel.
 - [Skript-Anbindung](Script-Connection-DE) und [Benachrichtigungen](Notifications-DE) behandeln optionale Sprachausgaben und den Listenversand. Admins konfigurieren diese getrennt.
-- [Alexa-Einkaufseingang](Alexa-DE) übernimmt optional eine vorhandene Alexa-Devices-Liste in eine lokale Einkaufsliste. Der eigene Testtab liest nur und benötigt keine Amazon-Verbindung.
+- [Alexa-Einkaufseingang](Alexa-DE) verbindet eine vorhandene Alexa-Devices-Liste mit einer lokalen Einkaufsliste. Starte mit **One Way – empfohlen**. **Listen gekoppelt – experimentell** hat eigene Regeln für Status- und Mengenabgleich. Der Testtab liest nur und benötigt keine Amazon-Verbindung.
 - [Backend-Einstellungen](Backend-Settings-DE) bietet eine Übersicht der Verwaltung. Lies [Datensicherung](Backup-and-Restore-DE), bevor du Wiederherstellung oder größere Datenänderungen ausprobierst.
 
 ## Optional: Langzeitverlauf für Entitäten

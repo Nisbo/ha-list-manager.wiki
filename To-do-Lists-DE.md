@@ -16,7 +16,7 @@ Aufgaben der ursprünglichen Karte lassen sich mit Kategorien, konfigurierten Ch
 
 Öffne als Administrator **HA List Manager → Listen → Liste anlegen** und wähle **Aufgabenliste**. Gib einen Namen ein, prüfe die angebotenen Inhalte und speichere.
 
-![Vollständiger deutscher Aufgabenlisten-Dialog mit Kategorie-, Label- und Vorlagenfreigaben](images/de/todo-list.png)
+![Vollständiger deutscher Aufgabenlisten-Dialog mit Kategorie-, Label- und Vorlagenfreigaben](images/de/todo-list-b11.jpg)
 
 ### Optionen der Backend-Liste
 
@@ -25,11 +25,14 @@ Aufgaben der ursprünglichen Karte lassen sich mit Kategorien, konfigurierten Ch
 | Name | Gemeinsamer Listenname. Eine Dashboard-Karte kann einen abweichenden Anzeigetitel verwenden. |
 | Listentyp | Beim Anlegen Aufgabenliste auswählen. Der Typ lässt sich später nicht ändern. |
 | Symbol | Optionales Listensymbol; ohne Vorgabe gilt das passende Standardsymbol. |
+| Ersten Buchstaben freier Einträge großschreiben (ab b11) | Standardmäßig aus. Schreibt Aufgabennamen beim Anlegen oder Bearbeiten groß; das Aktivieren benennt bestehende Aufgaben nicht rückwirkend um. |
 | Globale Kategorien | Bietet für alle Listentypen gespeicherte Kategorien an. |
 | Kategorien dieses Listentyps | Bietet To-do-Kategorien an. Eigene Kategorien dieser Liste bleiben verfügbar. |
 | Globale Labels | Bietet für alle Listen gespeicherte Labels an. |
 | Labels für diesen Listentyp | Bietet To-do-Labels an. Eigene Labels dieser Liste bleiben verfügbar. |
 | Vorlagen für alle To-do-Listen | Bietet gemeinsame Aufgabenvorlagen zusätzlich zu den Vorlagen dieser Liste an. Artikel-Chips für Einkauf/Inventar gehören nicht hierher. |
+
+Ab **1.0.0b11** gehört diese Großschreibung zur Backend-Liste und gilt beim Anlegen oder Bearbeiten freier Aufgabennamen auch ohne geöffnetes Dashboard. Beispielsweise kann `kühlschrank reinigen` zu **Kühlschrank reinigen** werden. Es entsteht kein Produktdatensatz. Siehe die [Erklärung der gemeinsamen Listenoption](Shopping-Lists-DE#freie-namen-großschreiben).
 
 Öffne die gespeicherte Liste für **Übersicht** und **Einträge**. Die Übersicht enthält eigene Kategorien, Labels und Vorlagen, Inhaltsfreigaben und bekannte Dashboard-Verwendung. **Liste bearbeiten** öffnet die Konfiguration, **Eintrag anlegen** die Aufgabe und **Skript-Anbindung** das optionale Listenskript.
 

@@ -16,7 +16,7 @@ Open **HA List Manager → Lists** in the administration panel and choose **Crea
 
 Choose **Shopping list** for a local list. Use **Bring!** only when linking an existing list from Home Assistant's official Bring! integration; see the Bring! section below.
 
-![Complete Create shopping list dialog with all scope, dish and recipe options and Save and Cancel buttons](images/en/create-list.png)
+![Complete Create shopping list dialog with all scope, dish and recipe options and Save and Cancel buttons](images/en/list-capitalization-b11.jpg)
 
 *This is the complete local shopping-list form, including its bottom actions. Editing an existing list has the corresponding settings; its type is shown as fixed.*
 
@@ -27,6 +27,7 @@ Choose **Shopping list** for a local list. Use **Bring!** only when linking an e
 | Name | The backend list name. A card can separately use a custom display title. |
 | List type | Local shopping or Bring!, chosen when creating the list. The type cannot be changed afterwards. |
 | Icon | The list's icon. Without an override, the list-type icon is used. |
+| Capitalize the first letter of free items (from b11) | Off by default. Capitalizes a free name when creating or editing it; enabling the option does not retroactively rename entries. Linked product names remain unchanged. |
 | Global categories | Whether saved global categories are offered in this list. |
 | Categories of this list type | Whether shopping-type categories are offered. The list's own categories remain available. |
 | Global labels | Whether global labels are offered. |
@@ -41,6 +42,12 @@ Choose **Shopping list** for a local list. Use **Bring!** only when linking an e
 | Other units not preselected | Additional comma-separated, case-insensitive units to exclude from the initial selection. Built-in small units are already described in the interface. |
 
 Save the form when finished. When disabling category or label scopes on an existing list, review the impact confirmation: existing entry assignments may be reassigned or cleared. The saved definitions and product defaults are not deleted by those scope switches.
+
+### Capitalize free item names
+
+From **1.0.0b11**, **Capitalize the first letter of free items** is an optional backend-list setting, **off by default**. When creating or editing a free entry, `milk` can become **Milk**. It applies to free shopping, To-do and Bring! names created or edited through HA List Manager, including [Alexa intake](Alexa) into a local shopping list. No dashboard needs to be open for a backend import.
+
+Enabling the option does not bulk-rename existing entries and does not change the name of a linked product. It is separate from the central Open Food Facts product-name defaults and from a card's display settings. Save it in **Create list** or **Edit list**; all cards using that backend list share the setting.
 
 ### Manage the list afterwards
 
@@ -246,9 +253,9 @@ Fixed amounts, locks, resetting and manual shortage transfer are explained on [I
 
 ## Optional: receive Alexa entries
 
-From **1.0.0b10**, an administrator can assign an existing **Alexa Devices** list to this local shopping list under **HA List Manager → Alexa**. It is a central one-way input; no extra shopping card is needed and local changes are not sent to Alexa.
+An administrator can assign an existing **Alexa Devices** list to this local shopping list under **HA List Manager → Alexa**; no extra shopping card is needed. From **1.0.0b11**, **One Way – recommended** imports and deletes the Alexa source entry by default. **Linked lists – experimental** optionally couples status/deletion and can consolidate quantities. Only linked Alexa imports participate; a purely local item is not newly sent to Alexa.
 
-Number-word recognition, measurement units and exact product matching are optional and initially off. With product matching enabled, `two Pepsi Lemon Zero` can increase a uniquely matching linked product by 2 without changing its package size. Recognized measurement amounts remain free items. Completing/deleting the successfully imported Alexa source entry is optional; repeated source updates do not import the same entry again.
+Number-word recognition, measurement units and exact product matching are optional and initially off. With product matching enabled, `two Pepsi Lemon Zero` can increase a uniquely matching linked product by 2 without changing its package size. Recognized measurement amounts remain free items. Number words tolerate spaces and hyphens in b11, such as `five hundred twenty-three grams flour`. Repeated source updates do not import the same quantity again. Review the linked-mode risk warning and examples before enabling synchronization.
 
 The dedicated **Test** tab previews the current draft without changing lists or contacting Amazon. See [Alexa Shopping Input](Alexa) for connection requirements, saved versus unsaved settings, existing-entry review and full examples.
 
