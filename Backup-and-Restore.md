@@ -48,6 +48,8 @@ These automatic copies are created **before a restore or old-card import**, not 
 
 A snapshot contains the integration's stored data at that point in time: products, lists and entries, inventory, groups, category/label assignments, chips/templates, settings and stored histories. It includes stored script connections and notification/provider settings held in this database. Central integration options held separately by Home Assistant, such as Tandoor credentials, product-name defaults and scanner fallback, require a Home Assistant configuration backup. The [entity archive](Entity-History) is included too: tracking settings, raw measurements, corrections and hidden-value markers.
 
+From **1.0.0b10**, this also includes [Alexa input](Alexa) settings and its record of processed source entries/pending cleanup. The Alexa cloud list itself is not part of this snapshot. An older snapshot can restore an enabled Alexa connection and an older processing record: entries imported after that backup and still present in Alexa can be seen as new again. A database restore does not undo changes in the Alexa cloud list.
+
 Restoring an older snapshot also restores its **stock levels, completion states, replenishment locks and recorded transfer history**. It does not replay later purchases or bookings to bring that older snapshot up to date. Entity-history edits and hidden/visible states also return to the snapshot's state; restoration replaces the database as a whole, rather than selectively merging measurements.
 
 Keep normal Home Assistant backups too: the integration's `.db` snapshot is not a complete Home Assistant installation backup. For example, a saved script connection points to an HA script; the script itself belongs to Home Assistant configuration.
@@ -78,7 +80,7 @@ The download status and **Save download again** link appear near the file whose 
 
 Accepted extensions are **`.db`, `.sqlite` and `.sqlite3`**, with a maximum size of **512 MiB**. A matching extension alone is insufficient: the file must be a valid, supported HA List Manager database. A Home Assistant `.tar` backup or an unrelated SQLite database is not imported here.
 
-Validation checks database integrity, structure and relationships. **The current betas use the initial database schema 1** and accept matching schema-1 snapshots only. A different schema is rejected without converting or modifying the uploaded data. This concerns the schema version, not the age of a snapshot: an older snapshot with schema 1 can still be restored. Renaming a file extension does not make an incompatible database compatible.
+Validation checks database integrity, structure and relationships. **From 1.0.0b10, the active database uses schema 2.** Valid schema-1 snapshots from earlier betas are also accepted and upgraded when restored; inspecting an upload does not modify the archived file. Other unsupported schemas are rejected. The schema version differs from the release number and file extension; renaming a file does not make an incompatible database compatible.
 
 Rejected uploads do not enter the archive and do not replace active data. Once a successful upload is listed, it stays available after refresh or restart; you do not have to restore it within a time limit.
 

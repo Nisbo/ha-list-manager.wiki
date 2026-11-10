@@ -75,6 +75,7 @@ Die folgenden vertiefenden Anleitungen sind ebenfalls auf Deutsch und Englisch v
 - [Einkaufslisten](Shopping-Lists-DE), [Inventar](Inventory-DE) und [To-do-Listen](To-do-Lists-DE) beschreiben die vollständigen Abläufe und Backend-Optionen.
 - [Scanner](Scanners-DE) erklärt Gerätezuordnung und wartende Vorgänge. Die Simulation führt echte Buchungen aus; prüfe zuerst das Ziel.
 - [Skript-Anbindung](Script-Connection-DE) und [Benachrichtigungen](Notifications-DE) behandeln optionale Sprachausgaben und den Listenversand. Admins konfigurieren diese getrennt.
+- [Alexa-Einkaufseingang](Alexa-DE) übernimmt optional eine vorhandene Alexa-Devices-Liste in eine lokale Einkaufsliste. Der eigene Testtab liest nur und benötigt keine Amazon-Verbindung.
 - [Backend-Einstellungen](Backend-Settings-DE) bietet eine Übersicht der Verwaltung. Lies [Datensicherung](Backup-and-Restore-DE), bevor du Wiederherstellung oder größere Datenänderungen ausprobierst.
 
 ## Optional: Langzeitverlauf für Entitäten

@@ -24,6 +24,7 @@ Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwen
 | Eine Inventarkarte als Scannerziel aktivieren, ihren Modus wechseln und dort angebotene Scans bearbeiten oder wartende Scans nach Bestätigung verwerfen | Ja | Ja |
 | Verwaltung öffnen; Listen anlegen, konfigurieren oder löschen; gespeicherte Kategorie-/Labeldefinitionen verwalten | Nein | Ja |
 | Scanner, Listenstandard für Nachbestellungen, Skripte, Versandziele/-zuordnungen und zentrale Einstellungen konfigurieren | Nein | Ja |
+| Alexa-Eingang konfigurieren, vorhandene Alexa-Einträge prüfen, Regeln nachschlagen oder Offline-Test verwenden | Nein | Ja |
 | Datenbanksicherungen anzeigen/verwalten, Daten wiederherstellen oder aus der ursprünglichen Karte übernehmen | Nein | Ja |
 
 Ein Administrator richtet die gemeinsame Umgebung ein. Andere Benutzer können danach in den Karten arbeiten, ohne die Verwaltung zu öffnen. Änderungen erscheinen per Live-Aktualisierung in weiteren geöffneten Karten. Für das Bearbeiten des Dashboards oder seiner Kartenkonfiguration gelten weiterhin die Dashboard-Berechtigungen von Home Assistant.
@@ -45,6 +46,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE). |
 | Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
+| Alexa | Eingang aus Alexa Devices in eine feste lokale Einkaufsliste, optionale Anzahl-/Einheitenerkennung, Produktabgleich und lesender Test. [Alexa-Einkaufseingang](Alexa-DE). |
 | Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
 | Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder Inventar in neue Listen kopieren, beim Inventar optional mit EAN-Produkten. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
@@ -89,6 +91,12 @@ Gib deine Tandoor-Adresse und den API-Token ein. Ein leeres Tokenfeld behält ei
 Aktiviere Tandoor nach dem Speichern getrennt für jede gewünschte **lokale Einkaufsliste**. Deren Optionen steuern Trefferlimit, anfängliche Zutatensuche und zunächst nicht ausgewählte kleine/eigene Einheiten. Rezepte wählst du in der Karte aus. Siehe [Tandoor-Rezepte](Chips-Dishes-and-Recipes-DE).
 
 Die zentrale Tandoor-Adresse samt Token und das Scanner-Standardziel sind Integrationsoptionen in Home Assistant. Sichere diese mit einer HA-Konfigurationssicherung. Die separate [Datenbanksicherung](Backup-and-Restore-DE) erfasst die Integrationsdatenbank, nicht die gesamte HA-Konfiguration.
+
+## Einstellungen für den Alexa-Eingang
+
+Ab **1.0.0b10** besitzt **Alexa** einen eigenen Verwaltungsbereich mit **Verbindung**, **Mengen**, **Einheiten** und **Test**. Er ist von den zentralen Einstellungen und ausgehenden Benachrichtigungszielen getrennt. Konfiguriere eine Alexa-Devices-Quelle und eine aktive lokale Einkaufsliste als Ziel. Das Backend übernimmt neue Einträge auch ohne geöffnete Karte.
+
+Speichere jeden geänderten Konfigurationstab getrennt. Der Test verwendet stattdessen den aktuellen gemeinsamen Entwurf, zeigt aktive/wirksame Optionen, speichert nichts und kontaktiert Amazon nicht. Produkte lassen sich ohne Ziel erkennen; zum tatsächlichen Hinzufügen oder Erhöhen wird eine Zielliste benötigt. [Alexa-Einkaufseingang](Alexa-DE) erklärt Vorgaben, Bereinigung, Regelauswahl und Beispiele.
 
 ## Übersichts-Favoriten und Dashboard-Verwendung
 

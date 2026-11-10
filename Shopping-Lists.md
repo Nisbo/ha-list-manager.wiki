@@ -204,6 +204,8 @@ From **1.0.0b9**, the local shopping card's options bar contains **Offer filter*
 
 The browser remembers this selection for the current user and list. Search and completed-item visibility still apply. The filter only changes the card's displayed entries; PDF, list sending and **Delete completed items** retain their full-list behavior. It does not remove hidden items or check whether a shop currently has an offer. Bring! cards do not show this filter.
 
+From **1.0.0b10**, selecting a choice also applies correctly on touch devices. Tap the desired menu row to switch between All items, Without offer items and Only offer items; no separate confirmation is required.
+
 For Bring! lists, this marker is HA List Manager's local metadata; it is not a promise to synchronize Bring!'s own offer badge. The same distinction applies to HA List Manager's local categories and labels.
 
 ## 6. Keep a free-text item in the product database
@@ -241,6 +243,14 @@ For example, removing Milk from stock **2 → 1**, with minimum 2 and continuous
 For grouped inventory products, the request uses the **group name**, with member products shown as buying options. It is not a request for the full quantity of every variant, and the shopping list does not become an inventory-group editor.
 
 Fixed amounts, locks, resetting and manual shortage transfer are explained on [Inventory](Inventory). Marking a transferred request bought does not itself reset inventory stock or book the purchase in.
+
+## Optional: receive Alexa entries
+
+From **1.0.0b10**, an administrator can assign an existing **Alexa Devices** list to this local shopping list under **HA List Manager → Alexa**. It is a central one-way input; no extra shopping card is needed and local changes are not sent to Alexa.
+
+Number-word recognition, measurement units and exact product matching are optional and initially off. With product matching enabled, `two Pepsi Lemon Zero` can increase a uniquely matching linked product by 2 without changing its package size. Recognized measurement amounts remain free items. Completing/deleting the successfully imported Alexa source entry is optional; repeated source updates do not import the same entry again.
+
+The dedicated **Test** tab previews the current draft without changing lists or contacting Amazon. See [Alexa Shopping Input](Alexa) for connection requirements, saved versus unsaved settings, existing-entry review and full examples.
 
 ## 8. Chips, dishes and Tandoor recipes
 

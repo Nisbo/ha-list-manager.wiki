@@ -48,6 +48,8 @@ If one saved edit changes several fields, it produces **one primary event**, wit
 
 A recurring task's completion and a separate due-date change are different changes: the latter is `item_updated`, with `due_at` in `changed_fields`. A batch that changes several ingredients can produce one call per changed ingredient.
 
+From **1.0.0b10**, a saved [Alexa import](Alexa) also uses these ordinary shopping-list events: `item_added` for a new entry or `item_quantity_changed` when an existing count increases. Enable the relevant event on the target list's script connection. The offline Alexa Test and rule browser produce no saved item change or script call. Completing/deleting the Alexa source after import does not delete the HA List Manager shopping item.
+
 ### Inventory lists
 
 Inventory connections offer three groups:

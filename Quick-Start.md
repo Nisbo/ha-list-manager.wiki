@@ -72,6 +72,7 @@ Buying Milk and putting it away are separate actions. Complete the purchase in G
 - [Products](Products), [Categories](Categories), [Labels](Labels) and the [worked example](Categories-and-Labels-Example) explain shared records and organization.
 - [Shopping Lists](Shopping-Lists), [Inventory](Inventory) and [To-do Lists](To-do-Lists) cover the full workflows and their backend options.
 - [Scanners](Scanners) explains hardware routing and pending requests. Its simulator performs real bookings; review the target first.
+- [Alexa Shopping Input](Alexa) optionally imports an existing Alexa Devices list into one local shopping list. Its separate Test tab is read-only and needs no Amazon connection.
 - [Script Connection](Script-Connection) and [Notifications](Notifications) cover optional spoken feedback and list delivery. Administrators configure these separately.
 - [Backend Settings](Backend-Settings) maps the management pages. Read [Backup and Restore](Backup-and-Restore) before experimenting with restoration or major data changes.
 

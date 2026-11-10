@@ -20,6 +20,8 @@ HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und 
 
 Die Verwaltung enthält außerdem Scannerkonfiguration, listenbezogene Skript-Anbindungen, Benachrichtigungen und Datensicherungen. Bring! lässt sich als externe Einkaufsliste anbinden.
 
+**Alexa-Eingang (ab 1.0.0b10):** Verbinde eine vorhandene Alexa-Devices-Liste mit einer lokalen Einkaufsliste. Optionale Zahlen-/Einheitenerkennung und genauer Produktabgleich lassen sich ohne Amazon testen. Die Bereinigung übernommener Alexa-Einträge ist optional. Siehe [Alexa-Einkaufseingang](Alexa-DE).
+
 **Label-Gruppierung (ab 1.0.0b4):** Jede Listenkarte kann optional zwischen Kategorie- und Label-Abschnitten wechseln. Ein Eintrag erscheint unter mehreren Labels, während Menge, Erledigt-Status und Bearbeitungen gemeinsam bleiben. Siehe [Label-Anleitung](Labels-DE#nach-labels-gruppieren) und [durchgängiges Beispiel](Categories-and-Labels-Example-DE).
 
 **Kategorie-/Labelauswahl und Meldungen (ab 1.0.0b7):** Öffne direkt im Feld die Ausklappliste oder ein durchsuchbares Chip-Popup. Wähle eine Kategorie oder mehrere Labels und speichere anschließend das Formular. Kartenmeldungen lassen sich über ihr X schließen. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen), [Labels](Labels-DE#labels-zuweisen) und [Meldungen](Concepts-DE#eine-meldung-schließen).
@@ -42,6 +44,7 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 | [Grundlagen](Concepts-DE) | Zusammenspiel von Produkten, Listen, Kategorien, Labels und dynamischen Kategorien. |
 | [Produkte](Products-DE) | Produkte anlegen oder wiederverwenden, EAN-Abfragen und Trennung von Produktdaten und Bestand. |
 | [Einkaufslisten](Shopping-Lists-DE) | Backend-Optionen, Einkäufe, Produktübernahme, Bring!, Teilen und PDF-Export. |
+| [Alexa-Einkaufseingang](Alexa-DE) | Alexa-Devices-Liste verbinden, Anzahl/Einheiten erkennen, optional Produkte abgleichen und Einstellungen ohne Datenänderung testen. |
 | [Inventar](Inventory-DE) | Bestände buchen, Fehler rückgängig machen, Varianten gruppieren und Nachbestellungen konfigurieren. |
 | [To-do-Listen](To-do-Lists-DE) | Aufgaben, Termine, Wiederholungen, Filter, Vorlagen und Backend-Optionen. |
 | [Skript-Anbindung](Script-Connection-DE) | Ereignisse auswählen und Listendaten für Benachrichtigungen oder Sprachausgaben nutzen. |

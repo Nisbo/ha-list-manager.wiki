@@ -10,6 +10,8 @@ Normale angemeldete Benutzer können in einer eingerichteten Listenkarte über *
 
 Zentrale Listenbenachrichtigungen unterstützen aktuell **lokale Einkaufslisten, Bring! und To-do-Listen**. Inventarlisten werden in dieser Zuordnungsseite nicht angeboten. Nutze für Buchungs-, Nachbestell- oder Scanner-Rückmeldungen eine [Skript-Anbindung](Script-Connection-DE) der Inventarliste.
 
+Ab **1.0.0b10** können gespeicherte Einträge aus dem [Alexa-Eingang](Alexa-DE) wie andere Änderungen die eingerichteten Hinzufügen-/Anzahl-Benachrichtigungen der Ziel-Einkaufsliste auslösen. Alexa-Eingang und ausgehender Versand werden getrennt konfiguriert. Der Offline-Test für Alexa ändert die Liste nicht und löst keinen automatischen Versand aus.
+
 ## 1. Versandziel anlegen
 
 Wähle unter **Versandziele** den Button **Versandziel anlegen**.
@@ -22,7 +24,7 @@ Wähle unter **Versandziele** den Button **Versandziel anlegen**.
 | --- | --- |
 | Name | Lesbarer Zielname, zum Beispiel Haushaltsmeldungen. |
 | Versandart | Wähle einen der Anbieter unten. |
-| Ziel | Wähle bei Bedarf die eingerichtete Notify-/Ntfy-Entität oder einen separaten Notify-Dienst. Der persistente HA-Anbieter benötigt kein Ziel. |
+| Ziel | Wähle je nach Versandart den eingerichteten Telegram-Chat, eine Notify-/Ntfy-Entität oder einen separaten Notify-Dienst. Der persistente HA-Anbieter benötigt kein Ziel. |
 | Beim Antippen öffnen | Optionale URL bzw. Pfadangabe für ein passendes Companion-App-Ziel unter Notify-Entität. Nicht für beliebige Versandziele unterstützt. |
 | Titel | Optionaler fester Titel. Ohne ihn nutzt der manuelle Listenversand den Listennamen. |
 | Nachrichtenformat | Ein vom Anbieter angebotenes Format; Darstellung und Längenbegrenzung hängen vom Ziel ab. |
@@ -30,10 +32,15 @@ Wähle unter **Versandziele** den Button **Versandziel anlegen**.
 
 | Anbieter | Formate / Voraussetzung |
 | --- | --- |
-| Notify-Entität | Klartext; benötigt ein verfügbares Notify-Ziel. |
+| Telegram | Text, HTML oder Markdown; wähle den Chat deines eingerichteten Telegram-Bots. |
+| Notify-Entität (Geräte, Dienste) | Text; benötigt ein verfügbares Notify-Ziel außerhalb von Telegram. |
 | HA-Benachrichtigungsbereich | Text oder Markdown. Die Meldung bleibt bis zum Schließen in HA. |
-| Separater Notify-Dienst | Text, Markdown oder HTML; richte den Dienst zuvor in HA ein und prüfe dessen Formatunterstützung. Mobile App, Ntfy und persistente Ziele haben eigene Anbieterpfade. |
+| Separater Notify-Dienst | Text, Markdown oder HTML; richte den klassischen Dienst zuvor in HA ein und prüfe dessen Formatunterstützung. Telegram, Mobile App, Ntfy und persistente Ziele haben eigene Versandarten. |
 | Ntfy | Text oder Markdown; benötigt die Ntfy-Integration und ein Ziel. |
+
+Wähle für eine Bot-Nachricht **Versandart → Telegram** und anschließend **Telegram-Chat**. Eingerichtete Telegram-Chat-Entitäten werden in dieser eigenen Auswahl angeboten, statt in der allgemeinen Notify-Entitäts- oder separaten Notify-Dienst-Auswahl. Telegram verwendet nicht das Companion-App-Feld **Beim Antippen öffnen**.
+
+Neue Versandziele beginnen mit **Text**. Bei Telegram bietet **Nachrichtenformat** zusätzlich **HTML** und **Markdown** an. Das ausgewählte Format wird für dieses Versandziel ausdrücklich gesendet und **überschreibt die Formatvorgabe des Bots**. Es wird nicht aus der Bot-Konfiguration übernommen.
 
 Speichere das Ziel. **Testen** an seiner Zeile sendet eine echte Testnachricht. Das ist kein Probelauf ohne Versand und legt noch keine Listenzuordnung an.
 

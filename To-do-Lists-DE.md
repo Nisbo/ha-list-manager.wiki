@@ -51,7 +51,7 @@ Wähle in der Kartenauswahl die **HA-List-Manager-To-do-Karte** und die gewünsc
 | Suche und Filter | Eingabesuche, vorübergehendes Öffnen von Treffergruppen, anfänglicher Datumsfilter und optionaler Filterbutton. |
 | Aktionen | Standardaktion und Verhalten bei kurzem Tippen oder langem Drücken. Siehe unten. |
 | Vorlagen | Sichtbarkeit, Position, Filter, Gruppierung und Popupbutton im Eingabefeld. |
-| Terminwarnungen | Eigene Vorwarnzeiten für stündliche, tägliche, monatliche und nicht wiederholte Aufgaben, in Minuten. |
+| Vorwarnzeiten | Eigene Minutenwerte für stündliche, tägliche, monatliche und nicht wiederholte Aufgaben; ab b10 schaltet 0 die orange Vorwarnung aus, und es gibt eine Option für rote Warnungen bei Terminen ohne Uhrzeit. |
 | Optionale Ausgaben | Teilen und PDF. Ziele und Skripte werden im Backend konfiguriert. |
 
 **120 Minuten entsprechen zwei Stunden** Vorwarnzeit. Diese Optionen steuern die Anzeige in der Karte; sie planen nicht von selbst eine Handynachricht. Das Ausblenden einer Beschreibung oder eines Labels in einer Karte entfernt diese Daten nicht aus der Aufgabe.
@@ -164,6 +164,23 @@ Bei Aufgaben ohne Uhrzeit bleiben tägliche und monatliche Terminverschiebungen 
 ## 5. Fällige Aufgaben finden und erledigte Arbeit verwalten
 
 Die Karte kann **fällige**, **bald fällige** und zukünftige Aufgaben kennzeichnen. Eine Aufgabe ohne Uhrzeit ist am gewählten Tag fällig, eine mit Uhrzeit zu diesem Zeitpunkt. Erledigte Aufgaben erzeugen nicht dieselbe aktive Terminwarnung.
+
+### Rote Warnungen ohne Uhrzeit und optionale orange Vorwarnung
+
+Ab **1.0.0b10** findest du im nativen Karteneditor unter **Vorwarnzeiten** die Option **Aufgaben ohne Uhrzeit erst nach Tagesende rot markieren**. Sie ist **standardmäßig aus**.
+
+| Einstellung | Aufgabe mit Datum ohne Uhrzeit | Aufgabe mit genauer Uhrzeit |
+| --- | --- | --- |
+| Aus | Ab Beginn ihres lokalen Fälligkeitstags rot. | Zum genauen Termin rot. |
+| Ein | Ab der nächsten lokalen Mitternacht rot, wenn der Fälligkeitstag vorüber ist. | Der genaue Termin bleibt maßgeblich. |
+
+Bei einer Aufgabe für den **15. Mai** ohne Uhrzeit verschiebt die aktivierte Option die rote Markierung auf **16. Mai, 00:00**. Sie ändert die Warnberechnung der Karte, nicht das gespeicherte Datum, Wiederholungsaktionen oder die unten beschriebenen Datumsfilter.
+
+![Vollständiger Abschnitt Vorwarnzeiten im To-do-Karteneditor mit Tagesende-Option und Minutenwerten je Aufgabentyp](images/de/todo-due-options-b10.jpg)
+
+Die getrennten orangefarbenen Vorwarnwerte gelten in **Minuten**. Die Startwerte sind **10** für stündliche, **120** für tägliche, **1.440** für monatliche Wiederholungen und **120** für Aufgaben ohne Wiederholungsintervall. Mit **0** schaltest du nur die orange Vorwarnung dieses Typs aus. Die rote Überfällig-Markierung bleibt aktiv. Bei eingeschalteter Tagesende-Option beginnt eine Vorwarnung von 120 Minuten bei Aufgaben ohne Uhrzeit zwei Stunden vor der nächsten Mitternacht.
+
+Diese Einstellungen versenden keine Nachrichten und garantieren nicht, dass ein heutiger Termin weiß bleibt: Orange Vorwarnungen sind eine getrennte Wahl. Setze für diesen Aufgabentyp 0, wenn auch keine orange Vorwarnung gewünscht ist.
 
 | Filter | Auswahl nach Datum |
 | --- | --- |

@@ -6,6 +6,8 @@
 
 A product is a reusable record shared by shopping and inventory workflows. It describes **what an item is**, not how many you own or want to buy. To-do tasks do not use the product database.
 
+From **1.0.0b10**, optional [Alexa product matching](Alexa#optional-match-to-the-shared-product-database) can also reuse an exact, unique product name for shopping. It preserves the product's fixed package size. Recognized measurement orders remain free items; the offline Alexa Test can inspect product matching without a target list or an Amazon connection.
+
 ## Three separate values
 
 | Where | Example | Meaning |

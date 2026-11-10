@@ -10,6 +10,8 @@ Normal signed-in users can use **Share** in a configured list card to send to it
 
 Central list notifications currently support **local shopping, Bring! and to-do lists**. Inventory lists are not offered in this assignment page. For booking, replenishment or scanner feedback, use an inventory [Script connection](Script-Connection).
 
+From **1.0.0b10**, saved entries from [Alexa input](Alexa) can trigger the target shopping list's configured add/count-change notifications like other saved changes. Alexa input and outbound delivery are separate settings. The offline Alexa Test does not change the list or trigger automatic delivery.
+
 ## 1. Create a destination
 
 On **Destinations**, choose **Create destination**.
@@ -22,7 +24,7 @@ On **Destinations**, choose **Create destination**.
 | --- | --- |
 | Name | A readable destination name, such as Household updates. |
 | Delivery type | Choose the provider below. |
-| Target | Select the configured notify entity, Ntfy entity or separate notify service when required. The persistent HA provider needs no target. |
+| Target | Depending on the delivery type, select the configured Telegram chat, notify entity, Ntfy entity or separate notify service. The persistent HA provider needs no target. |
 | Open on tap | Optional URL/path for a matching Companion App target under Notify entity. It is not supported for arbitrary notify destinations. |
 | Title | Optional fixed title. Without one, manual list delivery uses the list name. |
 | Message format | Choose a format offered for that provider; actual rendering and length limits depend on the destination. |
@@ -30,10 +32,15 @@ On **Destinations**, choose **Create destination**.
 
 | Provider | Available format choices / prerequisite |
 | --- | --- |
-| Notify entity | Plain text; requires an available notify target. |
+| Telegram | Text, HTML or Markdown; choose the chat of your configured Telegram bot. |
+| Notify entity (devices, services) | Text; requires an available non-Telegram notify target. |
 | HA notification area | Text or Markdown. The message remains in HA until dismissed. |
-| Separate notify service | Text, Markdown or HTML; configure the service in HA first and confirm it supports the chosen format. Mobile App, Ntfy and persistent destinations have their own provider paths. |
+| Separate notify service | Text, Markdown or HTML; configure the legacy service in HA first and confirm it supports the chosen format. Telegram, Mobile App, Ntfy and persistent destinations have their own delivery types. |
 | Ntfy | Text or Markdown; requires the Ntfy integration and target. |
+
+For a bot message, choose **Delivery type → Telegram**, then select **Telegram chat**. Configured Telegram chat entities are offered in this dedicated selection rather than the general Notify entity or Separate notify service choices. Telegram does not use the Companion App's **Open on tap** field.
+
+New destinations start with **Text**. For Telegram, **Message format** also offers **HTML** and **Markdown**. The selected format is sent explicitly for this destination and **overrides the bot's default format**; it is not inherited from the bot's configuration.
 
 Save the destination. **Test** on its row sends a real test message; it is not a dry run and does not establish a list assignment.
 

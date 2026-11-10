@@ -51,7 +51,7 @@ Choose the **HA List Manager To-do card** in the dashboard card picker and selec
 | Search and filters | Input search, temporary opening of matching groups, initial date filter and optional filter button. |
 | Actions | Default action and what a short click or long press does. See the action table below. |
 | Templates | Visibility, position, filtering, grouping and the input-field popup button. |
-| Due warnings | Separate advance-warning times for hourly, daily, monthly and non-repeating tasks, entered in minutes. |
+| Advance warning times | Separate minute values for hourly, daily, monthly and non-repeating tasks; from b10, 0 disables orange advance warning and a date-only red-warning option is available. |
 | Optional outputs | Share and PDF buttons. Notification destinations and scripts are configured in the backend. |
 
 For example, **120 minutes means two hours** of advance warning. These settings control the card's visual indication; they do not by themselves schedule a phone notification. Hiding a description or label in one card does not remove it from the task.
@@ -164,6 +164,23 @@ For a date-only task, daily and monthly rescheduling remain date-only. Months ar
 ## 5. Find due tasks and manage completed work
 
 The card can indicate **due**, **due soon** and future tasks. A date-only task is due on its chosen day; a task with a time becomes due at that time. Completed tasks do not produce the same active due warning.
+
+### Date-only red warnings and optional orange advance warning
+
+From **1.0.0b10**, open **Advance warning times** in the native card editor. **Mark date-only tasks red after the day ends** is **off by default**.
+
+| Setting | Task with a date but no time | Task with an explicit time |
+| --- | --- | --- |
+| Off | Turns red from the start of its local due day. | Turns red at its exact deadline. |
+| On | Turns red at the next local midnight, after its due day has ended. | Keeps its exact deadline. |
+
+For a task dated **15 May** without a time, enabling this option postpones the red marking until **16 May, 00:00**. It changes the card's warning calculation, not the saved due date, recurrence actions or the date filters below.
+
+![Complete Advance warning times section in the To-do card editor, with the date-only day-end option and per-task-type minute values](images/en/todo-due-options-b10.jpg)
+
+The separate orange warning values are in **minutes**. Initial values are **10** for hourly repeats, **120** for daily repeats, **1,440** for monthly repeats and **120** for tasks without a repeat interval. Set the relevant value to **0** to disable only that type's orange advance warning. Red overdue marking remains active. With the day-end option enabled, a 120-minute warning for a date-only task starts two hours before the next midnight.
+
+These settings do not send notifications or guarantee that today's date stays white: orange warnings are a separate choice. Use 0 for that task type if you want no orange advance warning either.
 
 | Filter | Tasks selected by date |
 | --- | --- |

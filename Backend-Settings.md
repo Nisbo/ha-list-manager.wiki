@@ -24,6 +24,7 @@ Normal signed-in Home Assistant users can use the three list cards. **Every sect
 | Activate an inventory card as scanner target, switch its mode, resolve offered scans or discard pending scans after confirmation | Yes | Yes |
 | Open the administration panel; create, configure or delete lists; manage saved category/label definitions | No | Yes |
 | Configure scanners, replenishment list defaults, scripts, notification destinations/assignments or central settings | No | Yes |
+| Configure Alexa input, review existing Alexa entries, browse recognition rules or use the offline test | No | Yes |
 | View/manage database backups, restore data or import from the original card | No | Yes |
 
 An administrator prepares the shared setup; other users can then work in the cards without opening the administration panel. Changes appear in other open cards through live updates. Editing the dashboard itself or its card configuration remains subject to Home Assistant's dashboard permissions.
@@ -45,6 +46,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Entity inventory | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card). |
 | Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
+| Alexa | One-way input from Alexa Devices into a fixed local shopping list, optional counts/units and product matching, plus read-only testing. [Alexa Shopping Input](Alexa). |
 | Settings | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
 | Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or inventory into new lists, optionally including inventory EAN products. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |
@@ -89,6 +91,12 @@ Enter your Tandoor address and API token. Leaving the token field blank retains 
 After saving, enable Tandoor separately on each desired **local shopping list**. Its list options control result limit, initial ingredient search and initially excluded small/custom units. Recipe selection happens in the card. See [Tandoor recipes](Chips-Dishes-and-Recipes#tandoor-recipes).
 
 The central Tandoor address/token and scanner fallback are integration options stored by Home Assistant. Keep a Home Assistant configuration backup for these options; the standalone [database snapshot](Backup-and-Restore) covers the integration database, not all HA configuration.
+
+## Alexa input settings
+
+From **1.0.0b10**, **Alexa** has its own administration section with **Connection**, **Quantities**, **Units** and **Test** tabs. It is separate from central Settings and from outbound notification destinations. Configure one Alexa Devices source and one enabled local shopping target; the backend imports new entries even with no card open.
+
+Save each changed configuration tab separately. The Test tab instead uses the current combined draft, reports active/effective options and does not save or contact Amazon. Product recognition can be tested without a target; adding or increasing an actual item requires one. See [Alexa Shopping Input](Alexa) for defaults, cleanup, rule selection and examples.
 
 ## Overview favorites and dashboard usage
 

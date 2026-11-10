@@ -204,6 +204,8 @@ Ab **1.0.0b9** enthält die Optionsleiste der lokalen Einkaufskarte den **Angebo
 
 Der Browser merkt sich die Auswahl für den aktuellen Benutzer und die Liste. Suche und Anzeige erledigter Artikel gelten zusätzlich. Der Filter verändert nur die sichtbaren Einträge der Karte; PDF, Listenversand und **Erledigte Einträge löschen** behalten ihr Verhalten für die gesamte Liste. Er entfernt keine ausgeblendeten Artikel und prüft keine aktuellen Ladenangebote. Bring!-Karten zeigen diesen Filter nicht.
 
+Ab **1.0.0b10** wird die Auswahl auch auf Touchgeräten zuverlässig übernommen. Tippe die gewünschte Menüzeile an, um zwischen allen Artikeln, Artikeln ohne Angebotsbedingung und nur Angebotsartikeln zu wechseln. Eine weitere Bestätigung ist nicht nötig.
+
 Bei Bring!-Listen speichert HA List Manager diese Kennzeichnung als lokale Metadaten. Das bedeutet nicht, dass Bring!s eigene Angebotsmarkierung synchronisiert wird. Dasselbe gilt für lokale Kategorien und Labels von HA List Manager.
 
 ## 6. Freien Artikel in der Produktdatenbank behalten
@@ -241,6 +243,14 @@ Beispiel: Milch **2 → 1** entnehmen, Minimum 2 und fortlaufende Nachbestellung
 Bei gruppierten Inventarprodukten wird der **Gruppenname** übertragen; Mitglieder erscheinen als Kaufoptionen. Es ist keine Bestellung der ganzen Menge jeder Variante, und die Einkaufsliste wird nicht zum Gruppenmanager.
 
 Feste Mengen, Sperren, Reset und manuelle Fehlbestandsübertragung erklärt [Inventar](Inventory-DE). Eine übertragene Bestellung als gekauft zu markieren ändert den Inventarbestand nicht und bucht keinen Wareneingang.
+
+## Optional: Alexa-Einträge empfangen
+
+Ab **1.0.0b10** kann ein Administrator unter **HA List Manager → Alexa** eine vorhandene **Alexa-Devices-Liste** dieser lokalen Einkaufsliste zuordnen. Dies ist ein zentraler Eingang in eine Richtung. Eine zusätzliche Einkaufskarte wird nicht benötigt; lokale Änderungen gehen nicht zurück an Alexa.
+
+Zahlwort-Erkennung, Maßeinheiten und genauer Produktabgleich sind optional und zunächst aus. Mit aktivem Produktabgleich kann `zwei Pepsi Lemon Zero` ein eindeutig passendes verknüpftes Produkt um 2 erhöhen, ohne dessen Packungsgröße zu ändern. Erkannte Maßmengen bleiben freie Artikel. Das Abhaken/Löschen des erfolgreich übernommenen Alexa-Quelleintrags ist optional. Wiederholte Meldungen übernehmen denselben Quelleintrag nicht nochmals.
+
+Der eigene Tab **Test** prüft den aktuellen Entwurf, ohne Listen zu ändern oder Amazon zu kontaktieren. [Alexa-Einkaufseingang](Alexa-DE) erklärt die Voraussetzungen, gespeicherte und ungespeicherte Einstellungen, die Prüfung vorhandener Einträge und vollständige Beispiele.
 
 ## 8. Chips, Gerichte und Tandoor-Rezepte
 
