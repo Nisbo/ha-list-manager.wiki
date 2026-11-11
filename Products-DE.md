@@ -6,7 +6,7 @@
 
 Ein Produkt ist ein wiederverwendbarer Datensatz für Einkauf und Inventar. Er beschreibt, **was ein Artikel ist**, nicht wie viel du besitzt oder kaufen möchtest. To-do-Aufgaben verwenden die Produktdatenbank nicht.
 
-Ab **1.0.0b10** kann der optionale [Alexa-Produktabgleich](Alexa-DE#optionaler-abgleich-mit-der-gemeinsamen-produktdatenbank) einen genauen, eindeutigen Produktnamen für den Einkauf verwenden. Die feste Packungsgröße bleibt erhalten. Erkannte Maßmengen bleiben freie Artikel. Der Offline-Test für Alexa prüft den Produktabgleich auch ohne Zielliste oder Amazon-Verbindung.
+Ab **1.0.0b10** kann der optionale [Alexa-Produktabgleich](Alexa-DE#optionaler-abgleich-mit-der-gemeinsamen-produktdatenbank) einen genauen, eindeutigen Produktnamen für den Einkauf verwenden. Die feste Packungsgröße bleibt erhalten. Erkannte Maßmengen bleiben freie Artikel. Der Offline-Test für Alexa prüft den Produktabgleich auch ohne Zielliste oder Amazon-Verbindung. Ab **1.0.0b12** können [Aliasse](Alexa-DE#5-aliasse-für-produkte-und-namen) mehrere gesprochene Namen ausdrücklich einem Produkt zuordnen, auch ohne automatischen Namensabgleich. Erkannte Einheiten bleiben trotzdem freie Artikel. Ein Namensersatz-Alias folgt dagegen dem optionalen normalen Produktabgleich.
 
 ## Drei getrennte Angaben
 

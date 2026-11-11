@@ -20,7 +20,7 @@ HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und 
 
 Die Verwaltung enthält außerdem Scannerkonfiguration, listenbezogene Skript-Anbindungen, Benachrichtigungen und Datensicherungen. Bring! lässt sich als externe Einkaufsliste anbinden.
 
-**Alexa-Listen (erweitert in 1.0.0b11):** Verbinde eine vorhandene Alexa-Devices-Liste mit einer lokalen Einkaufsliste. **One Way – empfohlen** übernimmt Einträge und löscht die Alexa-Quelle standardmäßig nach Erfolg. **Listen gekoppelt – experimentell** gleicht verknüpfte Artikel mit ausdrücklichen Regeln für Erledigen/Löschen und optionalem Mengenabgleich ab. Zahlen-/Einheitenerkennung und genauer Produktabgleich lassen sich ohne Amazon testen. Siehe [Alexa-Einkaufseingang](Alexa-DE).
+**Alexa-Listen (erweitert in 1.0.0b12):** **Alexa als Eingang – empfohlen** übernimmt neue Quellen und löscht sie nach Erfolg. **Verknüpfte Artikel abgleichen** synchronisiert Status/Löschung und optional Mengen; **Abgleich mit neuen lokalen Artikeln** sendet zusätzlich künftige neue lokale Artikel an Alexa. Aliasse ordnen mehrere vollständige Ausdrücke einem Produkt oder Ersatznamen zu. Status, Erkennungsregeln und lesender Test haben eigene Tabs. Siehe [Alexa](Alexa-DE) und die [Flowdiagramme](Alexa-Flow-DE).
 
 **Freie Artikelnamen (ab 1.0.0b11):** Eine optionale Backend-Listeneinstellung schreibt den ersten Buchstaben beim Anlegen oder Bearbeiten freier Einkaufs-/Aufgabennamen groß. Sie ist standardmäßig aus. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um und ändert keine verknüpften Produktnamen. Siehe [Listenoptionen](Shopping-Lists-DE#freie-namen-großschreiben).
 
@@ -46,7 +46,7 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 | [Grundlagen](Concepts-DE) | Zusammenspiel von Produkten, Listen, Kategorien, Labels und dynamischen Kategorien. |
 | [Produkte](Products-DE) | Produkte anlegen oder wiederverwenden, EAN-Abfragen und Trennung von Produktdaten und Bestand. |
 | [Einkaufslisten](Shopping-Lists-DE) | Backend-Optionen, Einkäufe, Produktübernahme, Bring!, Teilen und PDF-Export. |
-| [Alexa-Einkaufseingang](Alexa-DE) | Empfohlenes One Way oder experimentelle Kopplung wählen, Anzahl/Einheiten erkennen, optional Produkte abgleichen und ohne Datenänderung testen. |
+| [Alexa-Einkaufseingang](Alexa-DE) | Drei Modi, Aliasse, Anzahl/Einheiten, optionale Produkte, Status/Prüfung und lesender Test; [Flowdiagramme](Alexa-Flow-DE). |
 | [Inventar](Inventory-DE) | Bestände buchen, Fehler rückgängig machen, Varianten gruppieren und Nachbestellungen konfigurieren. |
 | [To-do-Listen](To-do-Lists-DE) | Aufgaben, Termine, Wiederholungen, Filter, Vorlagen und Backend-Optionen. |
 | [Skript-Anbindung](Script-Connection-DE) | Ereignisse auswählen und Listendaten für Benachrichtigungen oder Sprachausgaben nutzen. |

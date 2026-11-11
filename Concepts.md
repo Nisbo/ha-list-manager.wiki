@@ -117,7 +117,7 @@ When creating or editing a product from a shopping item, the saved category keep
 
 From **1.0.0b11**, a shopping/To-do/Bring! backend list can optionally **capitalize the first letter of free items**. The default is off. It formats names when creating or editing free entries, including Alexa imports without a card open. Enabling it does not rename all existing entries, and names from linked product records remain unchanged. This list setting is separate from card display options and central product-name defaults. See [list options](Shopping-Lists#capitalize-free-item-names).
 
-[Alexa](Alexa) can feed one local shopping list. Recommended One Way imports only; experimental linked mode also synchronizes existing links. Creating an unrelated local item never creates an Alexa entry. Category, label and product rules still belong to the target list.
+[Alexa](Alexa) connects to one local shopping list. **Alexa input – recommended** imports only. **Sync linked items** also synchronizes existing links; **Sync including new local items** additionally exports future newly created open local entries. Switching modes does not upload existing items. Aliases can choose a product or replace a full name after quantity/unit recognition. Category, label and product rules still belong to the target list. See the [flow diagrams](Alexa-Flow).
 
 ## A small example
 

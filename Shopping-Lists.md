@@ -253,11 +253,11 @@ Fixed amounts, locks, resetting and manual shortage transfer are explained on [I
 
 ## Optional: receive Alexa entries
 
-An administrator can assign an existing **Alexa Devices** list to this local shopping list under **HA List Manager → Alexa**; no extra shopping card is needed. From **1.0.0b11**, **One Way – recommended** imports and deletes the Alexa source entry by default. **Linked lists – experimental** optionally couples status/deletion and can consolidate quantities. Only linked Alexa imports participate; a purely local item is not newly sent to Alexa.
+An administrator can assign an existing **Alexa Devices** list to this local shopping list under **HA List Manager → Alexa**; no extra card is needed. In **1.0.0b12**, **Alexa input – recommended** imports and deletes the source by default. **Sync linked items** synchronizes linked status/deletion and optional quantities. **Sync including new local items** additionally sends future newly created open local entries to Alexa; switching modes does not send existing items.
 
-Number-word recognition, measurement units and exact product matching are optional and initially off. With product matching enabled, `two Pepsi Lemon Zero` can increase a uniquely matching linked product by 2 without changing its package size. Recognized measurement amounts remain free items. Number words tolerate spaces and hyphens in b11, such as `five hundred twenty-three grams flour`. Repeated source updates do not import the same quantity again. Review the linked-mode risk warning and examples before enabling synchronization.
+Number-word recognition, measurement units and exact product matching are optional and initially off. With product matching enabled, `two Pepsi Lemon Zero` can increase a uniquely matching linked product by 2 without changing its package size. Recognized measurement amounts remain free items. Number words tolerate spaces and hyphens in b11, such as `five hundred twenty-three grams flour`. Repeated source updates do not import the same quantity again. Aliases can explicitly select a product or replace a complete name, with several spoken expressions per target. Review the sync-mode warning and examples before enabling synchronization.
 
-The dedicated **Test** tab previews the current draft without changing lists or contacting Amazon. See [Alexa Shopping Input](Alexa) for connection requirements, saved versus unsaved settings, existing-entry review and full examples.
+The dedicated **Test** tab previews recognition and the possible local action without changing lists or contacting Amazon, even with a target selected. **Status** contains existing-entry review, outgoing requests and the last 20 imports. See [Alexa](Alexa) and the [flow diagrams](Alexa-Flow) for setup, aliases and examples.
 
 ## 8. Chips, dishes and Tandoor recipes
 

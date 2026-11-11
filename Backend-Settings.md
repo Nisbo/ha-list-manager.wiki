@@ -46,7 +46,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Entity inventory | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card). |
 | Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
-| Alexa | Recommended One Way input or experimental linked lists for one fixed local shopping target, optional counts/units and product matching, plus read-only testing. [Alexa Shopping Input](Alexa). |
+| Alexa | Three modes for one fixed local shopping target, aliases, optional quantities/units and products, status/review and read-only testing. [Alexa](Alexa). |
 | Settings | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
 | Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or inventory into new lists, optionally including inventory EAN products. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |
@@ -98,11 +98,11 @@ From **1.0.0b11**, **Lists → Create list / Edit list** offers **Capitalize the
 
 ## Alexa input settings
 
-From **1.0.0b10**, **Alexa** has its own administration section with **Connection**, **Quantities**, **Units** and **Test** tabs. It is separate from central Settings and from outbound notification destinations. Configure one Alexa Devices source and one enabled local shopping target; the backend imports new entries even with no card open.
+In **1.0.0b12**, **Alexa** has six tabs: **Status**, **Connection**, **Quantities**, **Units**, **Aliases** and **Test**. Status opens first: availability and outgoing requests appear above **Import and Alexa list**, which contains existing-entry review, retry and the last maximum 20 imports. The connection uses one Alexa Devices source and a fixed local shopping target. No card needs to stay open.
 
-From **1.0.0b11**, use **One Way – recommended** with **Delete – default, recommended** for simple intake. Keeping or checking off source entries is available for separate additional use of Alexa. **Linked lists – experimental** has explicit Alexa check-off rules, two source-specific flow tables and an independently switchable quantity sync, on by default in a new linked setup. It affects linked items only and can be error-prone with concurrent/cloud changes.
+**Alexa input – recommended** imports and deletes successful sources. **Sync linked items** synchronizes existing links. **Sync including new local items** additionally sends future newly created open local items, never existing items merely on a mode switch. **Advanced settings** contains source cleanup or the Alexa check-off rule and quantity sync. Quantity sync is on by default and can be disabled in either sync mode; the recommended Alexa check-off effect is permanent deletion on both sides.
 
-Save each changed configuration tab separately. Flow examples and the Test tab use the current combined draft and identify unsaved changes; neither saves settings. The Test tab reports active/effective options and does not contact Amazon. Product recognition can be tested without a target; adding or increasing an actual item requires one. See [Alexa Shopping Input](Alexa) for defaults, cleanup, rule selection and examples.
+Save Connection, Quantities and Units separately. Aliases are saved directly in their own editor. Flow examples and **Test** include unsaved configuration drafts; neither saves anything. Test recognizes names, quantities, aliases and products without Amazon or a target. Selecting a target adds only a possible list-action preview; **it still changes no items**. See [Alexa](Alexa) and its [flow diagrams](Alexa-Flow).
 
 ## Overview favorites and dashboard usage
 

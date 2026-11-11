@@ -46,7 +46,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE). |
 | Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
-| Alexa | Empfohlenes One Way oder experimentelle Kopplung mit einer festen lokalen Einkaufsliste, optionale Anzahl-/Einheitenerkennung, Produktabgleich und lesender Test. [Alexa-Einkaufseingang](Alexa-DE). |
+| Alexa | Drei Modi für eine feste lokale Einkaufsliste, Aliasse, optionale Mengen/Einheiten und Produkte, Status/Prüfung sowie lesender Test. [Alexa](Alexa-DE). |
 | Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
 | Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder Inventar in neue Listen kopieren, beim Inventar optional mit EAN-Produkten. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
@@ -98,11 +98,11 @@ Ab **1.0.0b11** bietet **Listen → Liste anlegen / Liste bearbeiten** für Eink
 
 ## Einstellungen für den Alexa-Eingang
 
-Ab **1.0.0b10** besitzt **Alexa** einen eigenen Verwaltungsbereich mit **Verbindung**, **Mengen**, **Einheiten** und **Test**. Er ist von den zentralen Einstellungen und ausgehenden Benachrichtigungszielen getrennt. Konfiguriere eine Alexa-Devices-Quelle und eine aktive lokale Einkaufsliste als Ziel. Das Backend übernimmt neue Einträge auch ohne geöffnete Karte.
+**Alexa** hat in **1.0.0b12** sechs Tabs: **Status**, **Verbindung**, **Mengen**, **Einheiten**, **Aliasse** und **Test**. Status öffnet zuerst; oben stehen Verfügbarkeit und offene Aufträge, darunter **Übernahme und Alexa-Liste** mit Prüfung vorhandener Einträge, Wiederholung und letzten maximal 20 Übernahmen. Die Verbindung nutzt eine Alexa-Devices-Quelle und ein festes lokales Einkaufsziel. Keine Karte muss offen sein.
 
-Ab **1.0.0b11** ist **One Way – empfohlen** mit **Löschen – Standard, empfohlen** der einfache Eingang. Behalten oder Abhaken ist für eine zusätzliche anderweitige Nutzung von Alexa verfügbar. **Listen gekoppelt – experimentell** bietet ausdrückliche Regeln für das Abhaken bei Alexa, zwei nach Ausgangspunkt getrennte Ablauftabellen und einen separat abschaltbaren Mengenabgleich, bei einer neuen Kopplung standardmäßig ein. Der Modus betrifft nur verknüpfte Artikel und kann bei gleichzeitigen Änderungen oder Cloudproblemen fehleranfällig sein.
+**Alexa als Eingang – empfohlen** übernimmt und löscht Quellen nach Erfolg. **Verknüpfte Artikel abgleichen** synchronisiert bestehende Verknüpfungen. **Abgleich mit neuen lokalen Artikeln** sendet zusätzlich künftig neu angelegte offene lokale Artikel, keine vorhandenen. In **Erweiterten Einstellungen** liegen Quellbereinigung beziehungsweise Alexa-Abhakregel und Mengenabgleich. Der Mengenabgleich ist für beide Abgleichmodi standardmäßig an und abschaltbar; der empfohlene Alexa-Abhakeffekt ist endgültiges Löschen beider Seiten.
 
-Speichere jeden geänderten Konfigurationstab getrennt. Ablaufbeispiele und Test verwenden den aktuellen gemeinsamen Entwurf und zeigen ungespeicherte Änderungen; sie speichern keine Einstellung. Der Test zeigt aktive/wirksame Optionen und kontaktiert Amazon nicht. Produkte lassen sich ohne Ziel erkennen; zum tatsächlichen Hinzufügen oder Erhöhen wird eine Zielliste benötigt. [Alexa-Einkaufseingang](Alexa-DE) erklärt Vorgaben, Bereinigung, Regelauswahl und Beispiele.
+Speichere Verbindung, Mengen und Einheiten je Tab. Aliasse werden direkt im eigenen Editor gespeichert. Ablaufbeispiele und **Test** berücksichtigen ungespeicherte Einstellungsentwürfe; sie speichern nichts. Der Test erkennt Namen, Mengen, Aliasse und Produkte ohne Amazon und ohne Ziel. Mit Ziel zeigt er zusätzlich nur die mögliche Listenaktion; **auch dann ändert er keine Artikel**. Siehe [Alexa-Anleitung](Alexa-DE) und [Flowdiagramme](Alexa-Flow-DE).
 
 ## Übersichts-Favoriten und Dashboard-Verwendung
 

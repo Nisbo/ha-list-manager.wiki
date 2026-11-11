@@ -117,7 +117,7 @@ Beim Anlegen oder Bearbeiten eines Produkts aus einem Einkaufsartikel behält di
 
 Ab **1.0.0b11** kann eine Einkaufs-/To-do-/Bring!-Liste optional den **ersten Buchstaben freier Einträge großschreiben**. Die Vorgabe ist aus. Sie formatiert Namen beim Anlegen oder Bearbeiten freier Einträge, auch beim Alexa-Import ohne geöffnete Karte. Das Aktivieren benennt nicht alle vorhandenen Einträge um; Namen verknüpfter Produkte bleiben unverändert. Die Listeneinstellung ist von Kartenanzeige und zentralen Produktnamenvorgaben getrennt. Siehe [Listenoptionen](Shopping-Lists-DE#freie-namen-großschreiben).
 
-[Alexa](Alexa-DE) kann eine lokale Einkaufsliste befüllen. Das empfohlene One Way übernimmt nur; der experimentelle gekoppelte Modus gleicht zusätzlich bestehende Verknüpfungen ab. Ein unabhängiger neuer lokaler Artikel erzeugt keinen Alexa-Eintrag. Kategorie-, Label- und Produktregeln gehören weiterhin zur Zielliste.
+[Alexa](Alexa-DE) verbindet eine lokale Einkaufsliste. **Alexa als Eingang – empfohlen** übernimmt nur. **Verknüpfte Artikel abgleichen** synchronisiert zusätzlich bestehende Verknüpfungen; **Abgleich mit neuen lokalen Artikeln** überträgt außerdem künftige neu angelegte offene lokale Einträge. Ein Moduswechsel lädt keine vorhandenen Artikel hoch. Aliasse wählen nach Mengen-/Einheitenerkennung ein Produkt oder ersetzen einen ganzen Namen. Kategorie-, Label- und Produktregeln gehören weiterhin zur Zielliste. Siehe die [Flowdiagramme](Alexa-Flow-DE).
 
 ## Ein kleines Beispiel
 
