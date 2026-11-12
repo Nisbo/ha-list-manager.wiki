@@ -86,7 +86,7 @@ In the inventory card, open **Actions → QR codes for booking modes**.
 
 ![Complete inventory QR-code dialog showing Add stock, Remove stock, Record and Correct](images/en/scanner-qr.png)
 
-*These are screenshots of codes for a development inventory. Generate the codes from **your own inventory card**; the encoded list reference belongs to that installation. Do not use this wiki screenshot as your own control sheet.*
+*These are screenshots of codes for an example inventory. Generate the codes from **your own inventory card**; the encoded list reference belongs to that installation. Do not use this wiki screenshot as your own control sheet.*
 
 Scan the appropriate code with an enabled, dynamically routed scanner. It selects **that inventory and that action** as the shared active target. It does **not** book an item by itself. The next product scan uses the resulting target and action.
 

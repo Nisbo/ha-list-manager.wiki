@@ -4,7 +4,7 @@
 
 [Home](Home) · [Alexa setup and options](Alexa) · [Shopping Lists](Shopping-Lists)
 
-These diagrams describe **1.0.0b12**. They show what HA List Manager does after Alexa Devices supplies an entry. Actual timing depends on the integration and Amazon. The **Test** tab previews recognition and the possible local action; it does not run these transfers or change either list.
+These diagrams describe **1.0.0**. They show what HA List Manager does after Alexa Devices supplies an entry. Actual timing depends on the integration and Amazon. The **Test** tab previews recognition and the possible local action; it does not run these transfers or change either list.
 
 ## 1. From an Alexa expression to a shopping item
 

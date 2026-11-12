@@ -53,7 +53,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 
 ## Category and label fields
 
-From **1.0.0b7**, the applicable category and label search fields contain two buttons: the **tap/hand symbol** opens the regular drop-down, and the **grid symbol** opens a searchable chip popup. They are available on the corresponding product, list-entry, inventory-entry, group and task-template forms.
+The applicable category and label search fields contain two buttons: the **tap/hand symbol** opens the regular drop-down, and the **grid symbol** opens a searchable chip popup. They are available on the corresponding product, list-entry, inventory-entry, group and task-template forms.
 
 A category is a single choice. Label chips support multiple selection followed by **Apply selection**. **Cancel** leaves the form's previous selection intact; the parent form still needs **Save**. The fields continue to use their own scopes and choices: a product's Global category field offers global categories, while an inventory-entry category field can offer **Use product default**. These UI shortcuts do not change permissions or create category/label definitions.
 
@@ -94,11 +94,11 @@ The central Tandoor address/token and scanner fallback are integration options s
 
 ## Free-name formatting by list
 
-From **1.0.0b11**, **Lists → Create list / Edit list** offers **Capitalize the first letter of free items** for shopping, To-do and Bring! lists, off by default. It applies when creating or editing free names, including backend/Alexa processing without an open card. Enabling it does not retroactively rename existing entries; linked product names stay unchanged. This is separate from the Open Food Facts defaults above. See [Shopping list options](Shopping-Lists#capitalize-free-item-names) and [To-do lists](To-do-Lists).
+**Lists → Create list / Edit list** offers **Capitalize the first letter of free items** for shopping, To-do and Bring! lists, off by default. It applies when creating or editing free names, including backend/Alexa processing without an open card. Enabling it does not retroactively rename existing entries; linked product names stay unchanged. This is separate from the Open Food Facts defaults above. See [Shopping list options](Shopping-Lists#capitalize-free-item-names) and [To-do lists](To-do-Lists).
 
 ## Alexa input settings
 
-In **1.0.0b12**, **Alexa** has six tabs: **Status**, **Connection**, **Quantities**, **Units**, **Aliases** and **Test**. Status opens first: availability and outgoing requests appear above **Import and Alexa list**, which contains existing-entry review, retry and the last maximum 20 imports. The connection uses one Alexa Devices source and a fixed local shopping target. No card needs to stay open.
+**Alexa** has six tabs: **Status**, **Connection**, **Quantities**, **Units**, **Aliases** and **Test**. Status opens first: availability and outgoing requests appear above **Import and Alexa list**, which contains existing-entry review, retry and the last maximum 20 imports. The connection uses one Alexa Devices source and a fixed local shopping target. No card needs to stay open.
 
 **Alexa input – recommended** imports and deletes successful sources. **Sync linked items** synchronizes existing links. **Sync including new local items** additionally sends future newly created open local items, never existing items merely on a mode switch. **Advanced settings** contains source cleanup or the Alexa check-off rule and quantity sync. Quantity sync is on by default and can be disabled in either sync mode; the recommended Alexa check-off effect is permanent deletion on both sides.
 
@@ -128,8 +128,8 @@ Statistics shows current database totals: lists by type, open/completed entries,
 
 These are current summaries, not a time series or the separate [entity history archive](Entity-History). A combined stock total counts product units; it does not convert mixed packages into a common weight or volume.
 
-## Development boundaries
+## Scope and limitations
 
-**HA List Manager is currently in beta**, before the stable 1.0.0 release. The [README includes HACS installation](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Use the HACS download dialog to choose a specific available beta and keep a backup of important data. [Import from the original card](Data-Import) supports shopping, To-do and inventory; from **1.0.0b5**, inventory import can optionally include the old EAN product database. Native HA automation actions and interactive offline export remain deferred; do not infer their availability from the existing WebSocket backend or script connection.
+The [README explains installation through Marketplace](https://github.com/Nisbo/ha-list-manager#installation). [Import from the original card](Data-Import) supports shopping, To-do and inventory; inventory import can optionally include the old EAN product database. Native HA automation actions and interactive offline export are not available in 1.0.0. The existing WebSocket backend and script connection do not provide these features.
 
 The interface is available in English and German through native HA translations. Backend-generated script messages follow HA’s system language, independently of an individual user’s profile language. See [Home](Home) for the maintained feature overview.

@@ -4,13 +4,13 @@
 
 [Startseite](Home-DE) · [Grundlagen](Concepts-DE)
 
-Diese Anleitung beginnt nach der Installation von **HA List Manager**. Nutze die [HACS-Installationsanleitung](https://github.com/Nisbo/ha-list-manager#install-with-hacs), wähle im HACS-Downloaddialog die gewünschte verfügbare Beta und starte Home Assistant nach der Installation neu. Füge danach **HA List Manager** unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** hinzu. Sichere wichtige Daten vor dem Test einer Beta.
+Diese Anleitung beginnt nach der Installation von **HA List Manager**. Folge der [Marketplace-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation) und starte Home Assistant nach der Installation neu. Füge danach **HA List Manager** unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** hinzu.
 
 Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach der Einrichtung können normale angemeldete HA-Benutzer alle drei Listenkarten bedienen. Für das Bearbeiten des Dashboards gelten weiterhin die Dashboard-Berechtigungen von Home Assistant. Siehe [Berechtigungen](Backend-Settings-DE).
 
 Die Screenshots zeigen die **deutsche Oberfläche** mit neutralen Beispieldaten: **Einkauf**, **Vorrat** und **Aufgaben**.
 
-Wenn du bereits die ursprüngliche Einkaufslistenkarte nutzt, kann ein Administrator [Einkauf, To-do oder Inventar übernehmen](Data-Import-DE), statt mit leeren Listen zu beginnen. Ab **1.0.0b5** lässt sich beim Inventar optional die alte EAN-To-do-Datenbank in die zentrale Produktdatenbank kopieren. Ohne Listeneinträge werden Kategorien und konfigurierte Chips kopiert, während die neue Liste leer bleibt. Der optionale EAN-Katalog kann trotzdem übernommen werden.
+Wenn du bereits die ursprüngliche Einkaufslistenkarte nutzt, kann ein Administrator [Einkauf, To-do oder Inventar übernehmen](Data-Import-DE), statt mit leeren Listen zu beginnen. Beim Inventar lässt sich optional die alte EAN-To-do-Datenbank in die zentrale Produktdatenbank kopieren. Ohne Listeneinträge werden Kategorien und konfigurierte Chips kopiert, während die neue Liste leer bleibt. Der optionale EAN-Katalog kann trotzdem übernommen werden.
 
 ## 1. Listen anlegen
 
@@ -20,7 +20,7 @@ Wenn du bereits die ursprüngliche Einkaufslistenkarte nutzt, kann ein Administr
 
 Wiederhole den Ablauf für **Vorrat** als Inventarliste und **Aufgaben** als Aufgabenliste. Der Listentyp bestimmt die verfügbaren Abläufe und lässt sich nach dem Anlegen nicht ändern.
 
-Ab **1.0.0b11** bietet das Listenformular außerdem **Ersten Buchstaben freier Einträge großschreiben**, standardmäßig aus. Die Option gilt beim Anlegen oder Bearbeiten freier Namen: `milch` kann zu **Milch** werden. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um. Verknüpfte Produktnamen bleiben unverändert; die Vorgabe gilt auch für Aufgaben und Alexa-Eingänge.
+Das Listenformular bietet außerdem **Ersten Buchstaben freier Einträge großschreiben**, standardmäßig aus. Die Option gilt beim Anlegen oder Bearbeiten freier Namen: `milch` kann zu **Milch** werden. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um. Verknüpfte Produktnamen bleiben unverändert; die Vorgabe gilt auch für Aufgaben und Alexa-Eingänge.
 
 Du kannst zunächst ohne Kategorien oder Labels starten. Lege bei Bedarf später in der Verwaltung eine Kategorie wie **Getränke** und ein Label wie **Frühstück** an und aktiviere die passenden Geltungsbereiche in den Listen. Die [Grundlagen](Concepts-DE) erklären ihre Priorität und den Unterschied zu dynamischen Kategorien.
 
@@ -45,9 +45,9 @@ Bearbeite ein Home-Assistant-Dashboard und öffne die Kartenauswahl. Suche nach 
 
 | Karte | Backend-Liste |
 | --- | --- |
-| Inventar | Vorrat |
-| Einkaufsliste | Einkauf |
-| To-do-Liste | Aufgaben |
+| HA List Manager – Inventar | Vorrat |
+| HA List Manager – Einkaufsliste | Einkauf |
+| HA List Manager – To-do-Liste | Aufgaben |
 
 Wähle in jedem Karteneditor die vorhandene Liste anhand ihres lesbaren Namens im Entitätsfeld aus und speichere. Home Assistant legt diese Listenentität automatisch an; du musst keine interne ID eingeben. Das folgende Beispiel zeigt die Listenauswahl und Einstellungen der Inventarkarte; bei den anderen beiden Karten funktioniert die Zuordnung entsprechend.
 

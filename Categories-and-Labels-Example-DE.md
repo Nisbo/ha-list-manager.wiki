@@ -35,7 +35,7 @@ Die Pfeile beschreiben mögliche Abläufe. Nachbestellungen müssen getrennt kon
 
 ## 3. Denselben Eintrag unter zwei Labels anzeigen
 
-Diese Ansicht ist ab **1.0.0b4** verfügbar. Öffne im Karteneditor von Einkauf **Allgemein → Umschaltbare Label-Gruppierung** und wähle **Aktiviert – zunächst Kategorien**. Der Standard **Deaktiviert** behält die bisherige Kartendarstellung bei.
+Öffne im Karteneditor von Einkauf **Allgemein → Umschaltbare Label-Gruppierung** und wähle **Aktiviert – zunächst Kategorien**. Der Standard **Deaktiviert** behält die bisherige Kartendarstellung bei.
 
 In der Kategorieansicht erscheint **2 × Milch** einmal unter **Getränke**, mit den Markierungen **Frühstück** und **Bio**.
 

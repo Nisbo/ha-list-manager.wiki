@@ -6,7 +6,7 @@ Einkaufslisten, Haushaltsinventar und Aufgabenlisten direkt in Home Assistant.
 
 HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und Dashboard-Karten. Halte fest, was du einkaufen möchtest, was noch vorrätig ist und welche Aufgaben anstehen. Für jeden Bereich gibt es einen eigenen Ablauf.
 
-> **Beta:** HA List Manager steht vor der stabilen Version 1.0.0 zum Testen bereit. Folge der [HACS-Installationsanleitung](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Eine bestimmte Beta wählst du über die Versionsauswahl in HACS. Sichere Home Assistant und wichtige Daten vor dem Test. Mit einer Versionsnummer gekennzeichnete Funktionen gelten ab dieser Version; Screenshots und Anleitungen können sich während der Beta ändern.
+Dieses Wiki beschreibt **HA List Manager 1.0.0**, die erste stabile Version. Folge der [Marketplace-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation) und danach dem [Schnellstart](Quick-Start-DE).
 
 ## Eine Verwaltung, drei Abläufe
 
@@ -20,13 +20,13 @@ HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und 
 
 Die Verwaltung enthält außerdem Scannerkonfiguration, listenbezogene Skript-Anbindungen, Benachrichtigungen und Datensicherungen. Bring! lässt sich als externe Einkaufsliste anbinden.
 
-**Alexa-Listen (erweitert in 1.0.0b12):** **Alexa als Eingang – empfohlen** übernimmt neue Quellen und löscht sie nach Erfolg. **Verknüpfte Artikel abgleichen** synchronisiert Status/Löschung und optional Mengen; **Abgleich mit neuen lokalen Artikeln** sendet zusätzlich künftige neue lokale Artikel an Alexa. Aliasse ordnen mehrere vollständige Ausdrücke einem Produkt oder Ersatznamen zu. Status, Erkennungsregeln und lesender Test haben eigene Tabs. Siehe [Alexa](Alexa-DE) und die [Flowdiagramme](Alexa-Flow-DE).
+**Alexa-Listen:** **Alexa als Eingang – empfohlen** übernimmt neue Quellen und löscht sie nach Erfolg. **Verknüpfte Artikel abgleichen** synchronisiert Status/Löschung und optional Mengen; **Abgleich mit neuen lokalen Artikeln** sendet zusätzlich künftige neue lokale Artikel an Alexa. Aliasse ordnen mehrere vollständige Ausdrücke einem Produkt oder Ersatznamen zu. Status, Erkennungsregeln und lesender Test haben eigene Tabs. Siehe [Alexa](Alexa-DE) und die [Flowdiagramme](Alexa-Flow-DE).
 
-**Freie Artikelnamen (ab 1.0.0b11):** Eine optionale Backend-Listeneinstellung schreibt den ersten Buchstaben beim Anlegen oder Bearbeiten freier Einkaufs-/Aufgabennamen groß. Sie ist standardmäßig aus. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um und ändert keine verknüpften Produktnamen. Siehe [Listenoptionen](Shopping-Lists-DE#freie-namen-großschreiben).
+**Freie Artikelnamen:** Eine optionale Backend-Listeneinstellung schreibt den ersten Buchstaben beim Anlegen oder Bearbeiten freier Einkaufs-/Aufgabennamen groß. Sie ist standardmäßig aus. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um und ändert keine verknüpften Produktnamen. Siehe [Listenoptionen](Shopping-Lists-DE#freie-namen-großschreiben).
 
-**Label-Gruppierung (ab 1.0.0b4):** Jede Listenkarte kann optional zwischen Kategorie- und Label-Abschnitten wechseln. Ein Eintrag erscheint unter mehreren Labels, während Menge, Erledigt-Status und Bearbeitungen gemeinsam bleiben. Siehe [Label-Anleitung](Labels-DE#nach-labels-gruppieren) und [durchgängiges Beispiel](Categories-and-Labels-Example-DE).
+**Label-Gruppierung:** Jede Listenkarte kann optional zwischen Kategorie- und Label-Abschnitten wechseln. Ein Eintrag erscheint unter mehreren Labels, während Menge, Erledigt-Status und Bearbeitungen gemeinsam bleiben. Siehe [Label-Anleitung](Labels-DE#nach-labels-gruppieren) und [durchgängiges Beispiel](Categories-and-Labels-Example-DE).
 
-**Kategorie-/Labelauswahl und Meldungen (ab 1.0.0b7):** Öffne direkt im Feld die Ausklappliste oder ein durchsuchbares Chip-Popup. Wähle eine Kategorie oder mehrere Labels und speichere anschließend das Formular. Kartenmeldungen lassen sich über ihr X schließen. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen), [Labels](Labels-DE#labels-zuweisen) und [Meldungen](Concepts-DE#eine-meldung-schließen).
+**Kategorie-/Labelauswahl und Meldungen:** Öffne direkt im Feld die Ausklappliste oder ein durchsuchbares Chip-Popup. Wähle eine Kategorie oder mehrere Labels und speichere anschließend das Formular. Kartenmeldungen lassen sich über ihr X schließen. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen), [Labels](Labels-DE#labels-zuweisen) und [Meldungen](Concepts-DE#eine-meldung-schließen).
 
 **Entity-Verlauf:** Ein Langzeitarchiv für HA-Entitäten mit eigener Verlaufskarte, unabhängig von den drei Listenbereichen. Die Anleitungen zu [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE) beschreiben die Funktionen und ihre Grenzen.
 

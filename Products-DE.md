@@ -6,7 +6,7 @@
 
 Ein Produkt ist ein wiederverwendbarer Datensatz für Einkauf und Inventar. Er beschreibt, **was ein Artikel ist**, nicht wie viel du besitzt oder kaufen möchtest. To-do-Aufgaben verwenden die Produktdatenbank nicht.
 
-Ab **1.0.0b10** kann der optionale [Alexa-Produktabgleich](Alexa-DE#optionaler-abgleich-mit-der-gemeinsamen-produktdatenbank) einen genauen, eindeutigen Produktnamen für den Einkauf verwenden. Die feste Packungsgröße bleibt erhalten. Erkannte Maßmengen bleiben freie Artikel. Der Offline-Test für Alexa prüft den Produktabgleich auch ohne Zielliste oder Amazon-Verbindung. Ab **1.0.0b12** können [Aliasse](Alexa-DE#5-aliasse-für-produkte-und-namen) mehrere gesprochene Namen ausdrücklich einem Produkt zuordnen, auch ohne automatischen Namensabgleich. Erkannte Einheiten bleiben trotzdem freie Artikel. Ein Namensersatz-Alias folgt dagegen dem optionalen normalen Produktabgleich.
+Der optionale [Alexa-Produktabgleich](Alexa-DE#optionaler-abgleich-mit-der-gemeinsamen-produktdatenbank) kann einen genauen, eindeutigen Produktnamen für den Einkauf verwenden. Die feste Packungsgröße bleibt erhalten. Erkannte Maßmengen bleiben freie Artikel. Der Offline-Test für Alexa prüft den Produktabgleich auch ohne Zielliste oder Amazon-Verbindung. [Aliasse](Alexa-DE#5-aliasse-für-produkte-und-namen) können mehrere gesprochene Namen ausdrücklich einem Produkt zuordnen, auch ohne automatischen Namensabgleich. Erkannte Einheiten bleiben trotzdem freie Artikel. Ein Namensersatz-Alias folgt dagegen dem optionalen normalen Produktabgleich.
 
 ## Drei getrennte Angaben
 
@@ -45,7 +45,7 @@ Suche vor dem Anlegen eines weiteren Produkts nach Name, Marke oder EAN. Gleichn
 
 ## Eine alte EAN-Datenbank übernehmen
 
-Ab **1.0.0b5** kann ein Administrator beim [Import einer alten Karte als Inventar](Data-Import-DE#optionale-ean-datenbank) **EAN-Datenbank übernehmen** aktivieren. Wähle die bisherige eigene EAN-To-do-Entität. Ein konfiguriertes `ean_database_entity` schlägt die Quelle vor, schaltet die Übernahme aber nicht automatisch ein.
+Ein Administrator kann beim [Import einer alten Karte als Inventar](Data-Import-DE#optionale-ean-datenbank) **EAN-Datenbank übernehmen** aktivieren. Wähle die bisherige eigene EAN-To-do-Entität. Ein konfiguriertes `ean_database_entity` schlägt die Quelle vor, schaltet die Übernahme aber nicht automatisch ein.
 
 Der gesamte ausgewählte Katalog landet zentral unter Produkte, auch Produkte ohne Inventarbestand. Dieselben Produkte lassen sich anschließend über Name oder EAN in Einkaufslisten auswählen. Eine identische EAN verwendet das vorhandene Produkt unverändert weiter. Ein gleicher Name allein führt keine Produktdatensätze zusammen. Übernommene Kategorievorgaben gehören zur neuen Inventarliste und nicht zum globalen Bereich.
 
@@ -109,7 +109,7 @@ Die Verwaltung **Kategorie → Produktzuordnungen** behält bewusst ihr anderes 
 
 **Dynamische Kategorien können nicht als gespeicherte Produktvorgabe dienen.** Im Übernahmedialog der Einkaufskarte führt ein nicht dauerhaft angelegter Kategoriename zu einer Warnung und verhindert das Speichern. Wähle eine gespeicherte Kategorie, lasse die Kategorie leer oder lass sie vorher durch einen Administrator dauerhaft anlegen. Siehe [Kategorien und dynamische Kategorien](Categories-DE#dynamische-kategorien).
 
-Ab **1.0.0b7** bieten die Kategorie-/Labelsuchfelder eines Produkts den Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Die Produktverwaltung behält getrennte Kategoriezuordnungen für Global, Listentyp und einzelne Listen; das Popup eines Felds bietet nur dessen Kategorien an. Produktlabels können aus mehreren Bereichen mit Bereichs-/Listenhinweisen angezeigt werden, weil sie zum gemeinsamen Produkt gehören. **Auswahl übernehmen** im Popup ändert den Formularentwurf; **Speichern** speichert das Produkt.
+Die Kategorie-/Labelsuchfelder eines Produkts bieten den Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Die Produktverwaltung behält getrennte Kategoriezuordnungen für Global, Listentyp und einzelne Listen; das Popup eines Felds bietet nur dessen Kategorien an. Produktlabels können aus mehreren Bereichen mit Bereichs-/Listenhinweisen angezeigt werden, weil sie zum gemeinsamen Produkt gehören. **Auswahl übernehmen** im Popup ändert den Formularentwurf; **Speichern** speichert das Produkt.
 
 ![Vollständiger Backend-Produkteditor mit Kategoriezuordnungen und beiden Aktionen im Labelsuchfeld](images/de/backend-product-editor-b8.jpg)
 
@@ -117,7 +117,7 @@ Die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-ei
 
 ### Produktvorgaben direkt aus dem Einkaufsartikel speichern
 
-Ab **1.0.0b9** bietet das **Artikelformular** einer lokalen Einkaufsliste zwei zunächst ausgeschaltete Abkürzungen, wenn es mit einem gespeicherten Produkt verknüpft ist:
+Das **Artikelformular** einer lokalen Einkaufsliste bietet zwei zunächst ausgeschaltete Abkürzungen, wenn es mit einem gespeicherten Produkt verknüpft ist:
 
 - **Für dieses Produkt in dieser Liste als Vorgabe speichern** merkt sich die gewählte dauerhaft angelegte Kategorie nur für diese Liste. Globale/typbezogene Produktvorgaben und andere vorhandene Einkaufsartikel bleiben erhalten. Das unterscheidet sich von der Bereichsauswahl im oben beschriebenen getrennten Produkteditor.
 - **Labels auch am Produkt speichern** übernimmt die in dieser Liste angebotenen Labels am gemeinsamen Produkt. Die Vorschau nennt Ergänzungen und Entfernungen samt Geltungsbereich. Eine globale oder typbezogene Produktzuordnung zu ändern kann Vorgaben anderer Listen betreffen; andere vorhandene Einkaufsartikel werden nicht umgeschrieben. Nicht verfügbare oder überlagerte Produktzuordnungen bleiben erhalten.

@@ -48,7 +48,7 @@ If one saved edit changes several fields, it produces **one primary event**, wit
 
 A recurring task's completion and a separate due-date change are different changes: the latter is `item_updated`, with `due_at` in `changed_fields`. A batch that changes several ingredients can produce one call per changed ingredient.
 
-From **1.0.0b10**, a saved [Alexa import](Alexa) also uses these ordinary shopping-list events: `item_added` for a new entry or `item_quantity_changed` when an existing count increases. Enable the relevant event on the target list's script connection. The offline Alexa Test and rule browser produce no saved item change or script call. Source cleanup in **Alexa input** leaves the local shopping item intact. The two sync modes have completion/deletion rules that can affect the whole linked position; the third mode can also send future new local items to Alexa. These synchronization echoes do not create another shopping-item addition. See the [Alexa guide](Alexa#2-choose-one-of-three-modes).
+A saved [Alexa import](Alexa) also uses these ordinary shopping-list events: `item_added` for a new entry or `item_quantity_changed` when an existing count increases. Enable the relevant event on the target list's script connection. The offline Alexa Test and rule browser produce no saved item change or script call. Source cleanup in **Alexa input** leaves the local shopping item intact. The two sync modes have completion/deletion rules that can affect the whole linked position; the third mode can also send future new local items to Alexa. These synchronization echoes do not create another shopping-item addition. See the [Alexa guide](Alexa#2-choose-one-of-three-modes).
 
 ### Inventory lists
 

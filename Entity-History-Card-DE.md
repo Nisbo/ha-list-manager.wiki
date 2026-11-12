@@ -11,7 +11,7 @@ Die Screenshots zeigen den nativen deutschen HA-Editor und neutrale Temperaturbe
 ## Karte hinzufügen
 
 1. Starte als Administrator unter **Entity-Inventar** im Backend die Aufzeichnung der gewünschten Entität.
-2. Bearbeite dein Dashboard und wähle in der Kartenauswahl die HA-List-Manager-Karte für den **Entity-Verlauf**.
+2. Bearbeite dein Dashboard, suche in der Kartenauswahl nach **HA List Manager** und wähle **HA List Manager – Entity-Inventar**.
 3. Wähle die aufgezeichnete Entität, richte die Bereiche unten ein und speichere die Karte.
 
 Die Entitätsauswahl hier aktiviert weder eine Aufzeichnung noch den Import ihrer Recorder-Historie. Ein leeres Archiv muss aufgefüllt werden oder neue Meldungen erhalten, bevor Werte angezeigt werden können.
@@ -66,11 +66,13 @@ Nutze die getrennten numerischen **Filter**-Felder, wenn du Werte ausschließen 
 
 Ein bewusst gewählter Zeitraum, eine Anzahl oder ein Filter erzeugt **keinen** Unvollständigkeitshinweis, nur weil es weitere Archivwerte gibt. Ein kompakter Hinweis ist technischen Abfragegrenzen vorbehalten, die eine vollständige gewünschte Auswahl verhindern könnten. Grenze die Auswahl ein, wenn er erscheint. Kartenfilter löschen keine Archivdaten.
 
-Ab **1.0.0b7** haben Fehler- und technische Begrenzungshinweise rechts ein **X**. Es blendet die Meldung aus, ohne archivierte Messwerte zu löschen, den Filter zu ändern oder die Abfragegrenze aufzuheben. Neue Fehler beziehungsweise Statusänderungen können wieder eine Meldung anzeigen. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
+Fehler- und technische Begrenzungshinweise haben rechts ein **X**. Es blendet die Meldung aus, ohne archivierte Messwerte zu löschen, den Filter zu ändern oder die Abfragegrenze aufzuheben. Neue Fehler beziehungsweise Statusänderungen können wieder eine Meldung anzeigen. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
 
 ## Diagramm und chronologische Liste
 
 **Diagramm** ist standardmäßig die erste Ansicht. **Liste** zeigt Werte neueste zuerst, nach Tag gruppiert, mit Reihenname, Zeitpunkt und Angaben zu Quelle/Korrektur. Bei aktiviertem Ansichtswechsel kannst du direkt in der Karte umschalten.
+
+![Vollständige chronologische Listenansicht mit neutralen Temperaturreihen, Messzeitpunkten und Quellenangaben](images/de/history-list.jpg)
 
 Numerische Reihen verwenden eine gemeinsame Achse. Verwende vergleichbare Einheiten: Die Karte rechnet weder °C in °F noch Temperatur und Luftfeuchtigkeit in eine gemeinsame Skala um. Für ein numerisches Attribut wird keine Einheit automatisch abgeleitet.
 

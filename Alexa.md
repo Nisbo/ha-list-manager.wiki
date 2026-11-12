@@ -4,7 +4,7 @@
 
 [Home](Home) · [Shopping Lists](Shopping-Lists) · [Products](Products) · [Flow diagrams](Alexa-Flow)
 
-Add items to your shopping list with Alexa and keep lists in sync. An administrator chooses one existing **Alexa Devices** list and one **local HA List Manager shopping list**. Processing runs in the backend, even when no dashboard is open. This page describes **1.0.0b12**.
+Add items to your shopping list with Alexa and keep lists in sync. An administrator chooses one existing **Alexa Devices** list and one **local HA List Manager shopping list**. Processing runs in the backend, even when no dashboard is open. This page describes **1.0.0**.
 
 The simplest setup is **Alexa input – recommended**: import new Alexa entries, then delete their sources after successful storage. Two optional sync modes keep linked items connected; the third mode also sends new local items to Alexa. See the [step-by-step flow diagrams](Alexa-Flow) for recognition, aliases and the three modes.
 
@@ -166,7 +166,7 @@ Use names consistently: **cucumber** and **cucumbers** are different names. Ther
 
 ### Delivered rules and your own expressions
 
-The delivered German and English rule sets currently cover **1–1,000**. From b11, built-in number matching tolerates spaces and hyphens: **five hundred twenty-three**, **five-hundred-twenty-three** and **fivehundredtwentythree** all identify 523. German also accepts **fünfhundertdreiundzwanzig** and **fünf hundert drei und zwanzig**. The remaining item name is kept at its original word boundary.
+The delivered German and English rule sets currently cover **1–1,000**. Built-in number matching tolerates spaces and hyphens: **five hundred twenty-three**, **five-hundred-twenty-three** and **fivehundredtwentythree** all identify 523. German also accepts **fünfhundertdreiundzwanzig** and **fünf hundert drei und zwanzig**. The remaining item name is kept at its original word boundary.
 
 The popup lists canonical expressions rather than a separate row for every spacing/hyphen variant. You do not need to enter those variants as custom mappings. Repeated spelling rows are deduplicated; distinct words such as English **and** retain their supported alternatives. This separator tolerance applies to built-in number words; custom mappings and full-name exceptions keep their configured wording.
 

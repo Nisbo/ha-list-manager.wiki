@@ -39,7 +39,7 @@ Each list controls whether global and list-type labels are available. A specific
 
 ## Assign labels
 
-From **1.0.0b7**, the label search field has two buttons: the **tap/hand symbol** opens the existing drop-down list, while the **grid symbol** opens a searchable chip popup. This applies to the three list cards and the corresponding administration forms. You can continue typing to search.
+The label search field has two buttons: the **tap/hand symbol** opens the existing drop-down list, while the **grid symbol** opens a searchable chip popup. This applies to the three list cards and the corresponding administration forms. You can continue typing to search.
 
 ![Label-chip popup with Breakfast and Organic selected and separate Apply, Clear and Cancel buttons](images/en/label-picker-b7.jpg)
 
@@ -59,7 +59,7 @@ Shopping and to-do entries have their own label assignments. Product labels can 
 
 ### Save shopping labels on the product
 
-From **1.0.0b9**, enable **Also save labels on the product** in the linked local shopping item's Labels section to save the offered selection on its product too. It is **off by default**. The preview names labels being added or removed and their scopes. **Save** applies both the entry edits and these product changes; Cancel discards them.
+Enable **Also save labels on the product** in the linked local shopping item's Labels section to save the offered selection on its product too. It is **off by default**. The preview names labels being added or removed and their scopes. **Save** applies both the entry edits and these product changes; Cancel discards them.
 
 For example, Cola has the global product labels **Drinks** and **Alcohol-free**, and **Sugar-free** exists for this shopping list. Remove Drinks, add Sugar-free and check the product option. Saving retains Alcohol-free, removes the global Drinks assignment from Cola and adds this list's Sugar-free assignment. Future additions in other lists can lose the Drinks default too; Sugar-free is offered only in its own list. Existing shopping entries elsewhere keep their own assignments.
 
@@ -70,8 +70,6 @@ Only labels offered by this list are changed. Product assignments hidden by disa
 A free-text item shows the disabled checkbox and a hint to save it in the product database first. Bring! and To-do entries do not offer this shortcut. **Labels** can be collapsed independently of Category, with its state remembered in the browser. Quick label selection still works while closed. Important scope warnings and pending product changes remain visible; the free-item save-first hint collapses with its section.
 
 ## Group by labels
-
-> Available from **1.0.0b4**; older betas do not have this option. Select **1.0.0b4** or a newer beta in the HACS version picker.
 
 The shopping, inventory and to-do cards can switch between category sections and label sections. The saved category remains unchanged: only the card's view changes.
 
@@ -92,7 +90,7 @@ Label sections use their label's name, icon and color. **Without label** appears
 
 ### Readable group colors
 
-From **1.0.0b5**, all three list cards automatically choose black or white text and icons for colored category and label headers. Light backgrounds such as white or yellow use a dark foreground; dark backgrounds use a light foreground. Dates, counters, warnings and chevrons remain readable too. The chosen background color, header sizes and spacing are preserved; no extra color setting is required.
+All three list cards automatically choose black or white text and icons for colored category and label headers. Light backgrounds such as white or yellow use a dark foreground; dark backgrounds use a light foreground. Dates, counters, warnings and chevrons remain readable too. The chosen background color, header sizes and spacing are preserved; no extra color setting is required.
 
 ### One entry, several views
 

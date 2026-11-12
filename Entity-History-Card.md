@@ -11,7 +11,7 @@ Screenshots show the native English HA editor and neutral temperature examples. 
 ## Add the card
 
 1. As an administrator, start recording the desired entity under **Entity inventory** in the backend.
-2. Edit your dashboard, open the card picker and choose the HA List Manager **Entity History** card.
+2. Edit your dashboard, open the card picker, search for **HA List Manager** and choose **HA List Manager – Entity inventory**.
 3. Select the tracked entity. Configure the sections below, then save the card.
 
 Selecting an entity here does not activate recording or import its Recorder history. An empty archive must be filled or receive new reports before values can be shown.
@@ -66,11 +66,13 @@ For example, `min_value: 1` and `values_to_show: 30` select the latest 30 matchi
 
 Deliberately choosing a time window, count or filter does **not** produce an incomplete-data warning merely because other archived values exist. A compact warning is reserved for technical query limits that may prevent the requested selection from being complete. Narrow the selection if it appears. Card filters never delete archive data.
 
-From **1.0.0b7**, error and technical-limit banners have an **X on the right**. It hides that message without deleting archived measurements, changing the filter or lifting the query limit. New failures/status changes can show a message again. See [Dismiss a message](Concepts#dismiss-a-message).
+Error and technical-limit banners have an **X on the right**. It hides that message without deleting archived measurements, changing the filter or lifting the query limit. New failures/status changes can show a message again. See [Dismiss a message](Concepts#dismiss-a-message).
 
 ## Chart and chronological list
 
 **Chart** is the initial view by default. **List** displays values newest first, grouped by day, with the series name, timestamp and source/correction information. With the view switch enabled, you can change between them on the card.
+
+![Complete chronological list view with neutral temperature series, measurement times and source information](images/en/history-list.jpg)
 
 Numeric series share one axis. Use comparable units: the card does not convert °C into °F or temperature and humidity into a common scale. A numeric attribute has no automatically inferred unit.
 

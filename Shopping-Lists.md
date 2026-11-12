@@ -27,7 +27,7 @@ Choose **Shopping list** for a local list. Use **Bring!** only when linking an e
 | Name | The backend list name. A card can separately use a custom display title. |
 | List type | Local shopping or Bring!, chosen when creating the list. The type cannot be changed afterwards. |
 | Icon | The list's icon. Without an override, the list-type icon is used. |
-| Capitalize the first letter of free items (from b11) | Off by default. Capitalizes a free name when creating or editing it; enabling the option does not retroactively rename entries. Linked product names remain unchanged. |
+| Capitalize the first letter of free items | Off by default. Capitalizes a free name when creating or editing it; enabling the option does not retroactively rename entries. Linked product names remain unchanged. |
 | Global categories | Whether saved global categories are offered in this list. |
 | Categories of this list type | Whether shopping-type categories are offered. The list's own categories remain available. |
 | Global labels | Whether global labels are offered. |
@@ -45,7 +45,7 @@ Save the form when finished. When disabling category or label scopes on an exist
 
 ### Capitalize free item names
 
-From **1.0.0b11**, **Capitalize the first letter of free items** is an optional backend-list setting, **off by default**. When creating or editing a free entry, `milk` can become **Milk**. It applies to free shopping, To-do and Bring! names created or edited through HA List Manager, including [Alexa intake](Alexa) into a local shopping list. No dashboard needs to be open for a backend import.
+**Capitalize the first letter of free items** is an optional backend-list setting, **off by default**. When creating or editing a free entry, `milk` can become **Milk**. It applies to free shopping, To-do and Bring! names created or edited through HA List Manager, including [Alexa intake](Alexa) into a local shopping list. No dashboard needs to be open for a backend import.
 
 Enabling the option does not bulk-rename existing entries and does not change the name of a linked product. It is separate from the central Open Food Facts product-name defaults and from a card's display settings. Save it in **Create list** or **Edit list**; all cards using that backend list share the setting.
 
@@ -86,7 +86,7 @@ Open an existing item to edit it:
 
 *The icon bar below the title gives direct access to category, labels and item actions. Category and Labels are separate collapsible sections; the three-dot Item actions menu remains available beside Close.*
 
-From **1.0.0b9**, click either section heading to open or close it. The browser remembers each section separately for this card and user. Closed headings still show the selected category or label count. The quick icons can change a category or labels while their sections are closed; draft values and the unsaved-change check remain active. Important product-assignment warnings and pending additions/removals stay visible outside the collapsed fields. Guidance about first saving a free-text item as a product collapses with its section. This compact editing view is also available for Bring! items.
+Click either section heading to open or close it. The browser remembers each section separately for this card and user. Closed headings still show the selected category or label count. The quick icons can change a category or labels while their sections are closed; draft values and the unsaved-change check remain active. Important product-assignment warnings and pending additions/removals stay visible outside the collapsed fields. Guidance about first saving a free-text item as a product collapses with its section. This compact editing view is also available for Bring! items.
 
 **Show edit shortcuts** in the native card editor is on by default. On a local shopping list, its icons open the category picker, label picker, send-to-list dialog and chip creation; admins also see category-rule creation. The existing permission and confirmation rules still apply. Turning off the bar retains the fields and the three-dot menu. Bring! lists provide the **category** and **label** quick icons; their product editing remains available in the form.
 
@@ -98,7 +98,7 @@ On a wide screen, count, plus/minus buttons and package quantity sit in one row.
 
 Editing an existing item shows **Not saved yet** when its saved fields change. **Cancel** or Close then asks whether to discard those edits. Canceling that question keeps the form and its current position; **Save** stores the changes. These safeguards and the responsive fields also apply to Bring! item editing.
 
-From **1.0.0b7**, the **tap/hand button** in a category or label field opens the drop-down, and the **grid button** opens its chip popup. Choose a category directly; for labels, select several chips and use **Apply selection**. Save the item form afterwards. **Cancel** in the popup or parent form has its corresponding draft-only effect. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
+The **tap/hand button** in a category or label field opens the drop-down, and the **grid button** opens its chip popup. Choose a category directly; for labels, select several chips and use **Apply selection**. Save the item form afterwards. **Cancel** in the popup or parent form has its corresponding draft-only effect. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
 
 ### Item actions
 
@@ -114,7 +114,7 @@ For example, add **1 × Milk** from a weekly shopping list to a separate party s
 
 ![Complete Add to another list dialog with destination, count and confirmation controls](images/en/item-send-b6.jpg)
 
-From **1.0.0b9**, the browser remembers the last successfully used destination for this user and source list and preselects it next time, provided it is still available. Review the destination before sending. A successful send appears near the top of the item editor, below its quick icons, and can be dismissed with **X**.
+The browser remembers the last successfully used destination for this user and source list and preselects it next time, provided it is still available. Review the destination before sending. A successful send appears near the top of the item editor, below its quick icons, and can be dismissed with **X**.
 
 Only **local shopping lists** are destinations, not Bring!, inventories or To-do lists. If the destination already has the same linked product with compatible description and offer condition, its count can increase. A matching name alone does not merge different products or free-text entries. The destination uses its own category defaults/rules and available labels.
 
@@ -122,7 +122,7 @@ Creating a chip or name rule does not create a product or book stock. See [Creat
 
 ### Keep category and labels as product defaults
 
-From **1.0.0b9**, the local shopping-item form offers two separate, initially unchecked options for an item linked to a saved product:
+The local shopping-item form offers two separate, initially unchecked options for an item linked to a saved product:
 
 | Option | What Save changes |
 | --- | --- |
@@ -160,11 +160,11 @@ The local shopping form contains **name**, **Only buy on offer**, optional **des
 
 Use the saved-category search, the drop-down button or the grid button for the chip popup. A dynamic category is a one-off name in this list; **Save permanently** is a separate action if it should become reusable. An entry can have one effective category and several labels.
 
-From **1.0.0b5**, colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
+Colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
 
 ### Search inside collapsed groups
 
-From **1.0.0b5**, **General → Automatically open groups while searching** is enabled by default in the native card editor. It applies when **Filter items while typing** filters the list entries; product suggestions or chip filtering alone do not activate it.
+**General → Automatically open groups while searching** is enabled by default in the native card editor. It applies when **Filter items while typing** filters the list entries; product suggestions or chip filtering alone do not activate it.
 
 For example, searching for **Milk** opens a previously collapsed **Drinks** section when it contains a match. Category and label views both support this. Clearing the input, with the clear button or keyboard, restores the previous state: sections that were closed close again, while previously open sections stay open. The saved browser state is not changed by the search. During temporary opening, matching groups stay open and the collapse-all control is unavailable.
 
@@ -187,7 +187,7 @@ Put an entry in a category such as **Fruit & vegetables**. Add labels such as **
 
 ### Switch between category and label groups
 
-From **1.0.0b4**, the card editor offers **General → Switchable label grouping**. The default is **Disabled**. Choose **Enabled – initially categories** or **Enabled – initially labels** to add a grouping button to the options bar. The initial view applies until a choice is saved for this card in the current browser.
+The card editor offers **General → Switchable label grouping**. The default is **Disabled**. Choose **Enabled – initially categories** or **Enabled – initially labels** to add a grouping button to the options bar. The initial view applies until a choice is saved for this card in the current browser.
 
 The button switches the displayed sections between categories and labels. A shopping item with **Breakfast** and **Organic** appears under both labels, with its label icons and colors. Both rows refer to the same entry: plus/minus, edits, completion and deletion update every representation. The overall item count remains unique; each group has its own counter. Entries without labels appear under **Without label**. The expand/collapse-all button operates on the current grouping, with separate saved states for category and label sections.
 
@@ -199,7 +199,7 @@ Typing a new category name can create a **dynamic category in this list**. It do
 
 ### Filter offer items
 
-From **1.0.0b9**, the local shopping card's options bar contains **Offer filter** with three choices:
+The local shopping card's options bar contains **Offer filter** with three choices:
 
 | Selection | Shown in the card |
 | --- | --- |
@@ -211,7 +211,7 @@ From **1.0.0b9**, the local shopping card's options bar contains **Offer filter*
 
 The browser remembers this selection for the current user and list. Search and completed-item visibility still apply. The filter only changes the card's displayed entries; PDF, list sending and **Delete completed items** retain their full-list behavior. It does not remove hidden items or check whether a shop currently has an offer. Bring! cards do not show this filter.
 
-From **1.0.0b10**, selecting a choice also applies correctly on touch devices. Tap the desired menu row to switch between All items, Without offer items and Only offer items; no separate confirmation is required.
+Selecting a choice also applies correctly on touch devices. Tap the desired menu row to switch between All items, Without offer items and Only offer items; no separate confirmation is required.
 
 For Bring! lists, this marker is HA List Manager's local metadata; it is not a promise to synchronize Bring!'s own offer badge. The same distinction applies to HA List Manager's local categories and labels.
 
@@ -253,9 +253,9 @@ Fixed amounts, locks, resetting and manual shortage transfer are explained on [I
 
 ## Optional: receive Alexa entries
 
-An administrator can assign an existing **Alexa Devices** list to this local shopping list under **HA List Manager → Alexa**; no extra card is needed. In **1.0.0b12**, **Alexa input – recommended** imports and deletes the source by default. **Sync linked items** synchronizes linked status/deletion and optional quantities. **Sync including new local items** additionally sends future newly created open local entries to Alexa; switching modes does not send existing items.
+An administrator can assign an existing **Alexa Devices** list to this local shopping list under **HA List Manager → Alexa**; no extra card is needed. **Alexa input – recommended** imports and deletes the source by default. **Sync linked items** synchronizes linked status/deletion and optional quantities. **Sync including new local items** additionally sends future newly created open local entries to Alexa; switching modes does not send existing items.
 
-Number-word recognition, measurement units and exact product matching are optional and initially off. With product matching enabled, `two Pepsi Lemon Zero` can increase a uniquely matching linked product by 2 without changing its package size. Recognized measurement amounts remain free items. Number words tolerate spaces and hyphens in b11, such as `five hundred twenty-three grams flour`. Repeated source updates do not import the same quantity again. Aliases can explicitly select a product or replace a complete name, with several spoken expressions per target. Review the sync-mode warning and examples before enabling synchronization.
+Number-word recognition, measurement units and exact product matching are optional and initially off. With product matching enabled, `two Pepsi Lemon Zero` can increase a uniquely matching linked product by 2 without changing its package size. Recognized measurement amounts remain free items. Number words tolerate spaces and hyphens, such as `five hundred twenty-three grams flour`. Repeated source updates do not import the same quantity again. Aliases can explicitly select a product or replace a complete name, with several spoken expressions per target. Review the sync-mode warning and examples before enabling synchronization.
 
 The dedicated **Test** tab previews recognition and the possible local action without changing lists or contacting Amazon, even with a target selected. **Status** contains existing-entry review, outgoing requests and the last 20 imports. See [Alexa](Alexa) and the [flow diagrams](Alexa-Flow) for setup, aliases and examples.
 
@@ -308,7 +308,7 @@ No Share button appears if there is no enabled destination assigned for manual s
 
 **Notification output differs from PDF:** a full-list notification contains open entries only. The destination, format, automatic delay and event selection are explained in [Notifications](Notifications).
 
-Status and error banners have a right-hand **X** from **1.0.0b7**. Closing a send confirmation does not send again or undo the send. See [Dismiss a message](Concepts#dismiss-a-message).
+Status and error banners have a right-hand **X**. Closing a send confirmation does not send again or undo the send. See [Dismiss a message](Concepts#dismiss-a-message).
 
 ## Example: from an occasional purchase to a reusable product
 

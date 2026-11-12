@@ -35,7 +35,7 @@ The arrows describe available workflows. Replenishment must be configured separa
 
 ## 3. Show the same entry under two labels
 
-This view is available from **1.0.0b4**. In Groceries' card editor, open **General → Switchable label grouping** and choose **Enabled – initially categories**. The default **Disabled** keeps the previous card behavior.
+In Groceries' card editor, open **General → Switchable label grouping** and choose **Enabled – initially categories**. The default **Disabled** keeps the previous card behavior.
 
 In the category view, **2 × Milk** appears once under **Drinks**, carrying the **Breakfast** and **Organic** badges.
 

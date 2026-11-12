@@ -10,8 +10,6 @@ Die alte Karten-YAML liefert Kategorien, konfigurierte Chips und unterstützte D
 
 Eine Übernahme **ohne Listeneinträge** ist ebenfalls möglich. Sie erstellt leere Listen mit den Kategorien und konfigurierten Chips aus der YAML. Die Bestands-/Aufgabenquelle wird dafür weder benötigt noch gelesen. Eine zusätzlich ausgewählte EAN-Datenbank lässt sich trotzdem getrennt in die zentrale Produktdatenbank übernehmen.
 
-> Die optionale EAN-Datenbankübernahme ist ab **1.0.0b5** verfügbar. Frühere Betas bieten nur den einfachen Inventarimport ohne EAN-Daten.
-
 Die Screenshots zeigen vollständige Importbereiche auf Deutsch mit neutralen Beispielen, ohne HA-Seitenleiste oder Accountnamen.
 
 ## 1. Den Umfang der Übernahme wählen

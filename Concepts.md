@@ -91,15 +91,15 @@ In a list's selection, equal names are combined, with the most specific availabl
 
 Use a **category** for the main section and **labels** for additional properties. For example, milk can belong to **Drinks** and carry both **Breakfast** and **Organic** labels.
 
-From **1.0.0b4**, each of the three list cards can optionally switch its visible sections from categories to labels. Milk then appears under both Breakfast and Organic while retaining its one category and one entry identity. Changes to either representation update the same record; viewing it twice does not double the shopping quantity or inventory stock. See [Group by labels](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
+Each of the three list cards can optionally switch its visible sections from categories to labels. Milk then appears under both Breakfast and Organic while retaining its one category and one entry identity. Changes to either representation update the same record; viewing it twice does not double the shopping quantity or inventory stock. See [Group by labels](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example).
 
 ## Selection popups and unsaved forms
 
-From **1.0.0b7**, category and label search fields offer both the original drop-down button and a grid button for a chip popup. Choose one category directly; select several labels and use **Apply selection**. These choices change the open form's draft. Its **Save** button still stores the changes. See the illustrated [category](Categories#select-a-category-on-an-entry) and [label](Labels#assign-labels) instructions.
+Category and label search fields offer both the original drop-down button and a grid button for a chip popup. Choose one category directly; select several labels and use **Apply selection**. These choices change the open form's draft. Its **Save** button still stores the changes. See the illustrated [category](Categories#select-a-category-on-an-entry) and [label](Labels#assign-labels) instructions.
 
 ## Dismiss a message
 
-From **1.0.0b7**, status and error banners in the Shopping, Inventory, To-do and Entity History cards have an **X on the right**. It hides the current message without undoing the action, fixing an error's cause or deleting data. A new action result or error can display a message again; this is not a permanent notification-disable setting.
+Status and error banners in the Shopping, Inventory, To-do and Entity History cards have an **X on the right**. It hides the current message without undoing the action, fixing an error's cause or deleting data. A new action result or error can display a message again; this is not a permanent notification-disable setting.
 
 ![Complete shopping card showing a successful list-send message and its close button](images/en/dismissible-notice-b7.jpg)
 
@@ -115,7 +115,7 @@ When creating or editing a product from a shopping item, the saved category keep
 
 ## Formatting free names
 
-From **1.0.0b11**, a shopping/To-do/Bring! backend list can optionally **capitalize the first letter of free items**. The default is off. It formats names when creating or editing free entries, including Alexa imports without a card open. Enabling it does not rename all existing entries, and names from linked product records remain unchanged. This list setting is separate from card display options and central product-name defaults. See [list options](Shopping-Lists#capitalize-free-item-names).
+A shopping/To-do/Bring! backend list can optionally **capitalize the first letter of free items**. The default is off. It formats names when creating or editing free entries, including Alexa imports without a card open. Enabling it does not rename all existing entries, and names from linked product records remain unchanged. This list setting is separate from card display options and central product-name defaults. See [list options](Shopping-Lists#capitalize-free-item-names).
 
 [Alexa](Alexa) connects to one local shopping list. **Alexa input – recommended** imports only. **Sync linked items** also synchronizes existing links; **Sync including new local items** additionally exports future newly created open local entries. Switching modes does not upload existing items. Aliases can choose a product or replace a full name after quantity/unit recognition. Category, label and product rules still belong to the target list. See the [flow diagrams](Alexa-Flow).
 

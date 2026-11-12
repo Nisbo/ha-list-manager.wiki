@@ -4,13 +4,13 @@
 
 [Home](Home) · [Concepts](Concepts)
 
-This guide starts after installation of **HA List Manager**. Use the [HACS installation guide](https://github.com/Nisbo/ha-list-manager#install-with-hacs), choose the desired available beta in the HACS download dialog and restart Home Assistant after installation. Then add **HA List Manager** under **Settings → Devices & services → Add integration**. Back up important data before testing a beta.
+This guide starts after installation of **HA List Manager**. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation) and restart Home Assistant after installation. Then add **HA List Manager** under **Settings → Devices & services → Add integration**.
 
 The administration steps below require an **administrator**. Once the lists and cards are set up, normal signed-in HA users can use all three list cards. Editing the dashboard itself follows Home Assistant's dashboard permissions. See [Permissions](Backend-Settings#permissions).
 
 The screenshots use the **English interface** and neutral example data: **Groceries**, **Pantry** and **Household tasks**.
 
-If you already use the original shopping-list card, an administrator can [import its shopping, To-do or inventory data](Data-Import) instead of starting with empty lists. From **1.0.0b5**, inventory import can optionally copy the old EAN To-do database into the shared product database. Without list entries, categories and configured chips can be copied while the new list stays empty; the optional EAN catalog can still be imported.
+If you already use the original shopping-list card, an administrator can [import its shopping, To-do or inventory data](Data-Import) instead of starting with empty lists. Inventory import can optionally copy the old EAN To-do database into the shared product database. Without list entries, categories and configured chips can be copied while the new list stays empty; the optional EAN catalog can still be imported.
 
 ## 1. Create your lists
 
@@ -20,7 +20,7 @@ Open **HA List Manager → Lists → Create list** in the administration panel. 
 
 Repeat for **Pantry** as an inventory list and **Household tasks** as a task list. The list type determines the available workflows and cannot be changed after creation.
 
-From **1.0.0b11**, the list form also offers **Capitalize the first letter of free items**, off by default. It applies when creating or editing free names, for example `milk` becoming **Milk**. Enabling it does not retroactively rename existing entries; linked product names remain unchanged. It also applies to tasks and local shopping items received from Alexa.
+The list form also offers **Capitalize the first letter of free items**, off by default. It applies when creating or editing free names, for example `milk` becoming **Milk**. Enabling it does not retroactively rename existing entries; linked product names remain unchanged. It also applies to tasks and local shopping items received from Alexa.
 
 You can start without categories or labels. To add them later, create a category such as **Drinks** and a label such as **Breakfast** in the administration panel, then make the relevant scopes available to the lists. [Concepts](Concepts) explains their priority and how dynamic categories differ.
 
@@ -45,9 +45,9 @@ Edit a Home Assistant dashboard and open the card picker. Search for **HA List M
 
 | Card | Backend list |
 | --- | --- |
-| Inventory | Pantry |
-| Shopping list | Groceries |
-| To-do list | Household tasks |
+| HA List Manager – Inventory | Pantry |
+| HA List Manager – Shopping list | Groceries |
+| HA List Manager – To-do list | Household tasks |
 
 In each card editor, select the existing list by its readable name in the entity field and save. Home Assistant creates that list entity automatically; you do not need to type an internal ID. The example below shows the inventory card's list selection and settings; the other two cards follow the same principle.
 

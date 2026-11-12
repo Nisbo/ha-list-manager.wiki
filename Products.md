@@ -6,7 +6,7 @@
 
 A product is a reusable record shared by shopping and inventory workflows. It describes **what an item is**, not how many you own or want to buy. To-do tasks do not use the product database.
 
-From **1.0.0b10**, optional [Alexa product matching](Alexa#optional-match-to-the-shared-product-database) can also reuse an exact, unique product name for shopping. It preserves the product's fixed package size. Recognized measurement orders remain free items; the offline Alexa Test can inspect product matching without a target list or an Amazon connection. From **1.0.0b12**, [aliases](Alexa#5-aliases-for-products-and-names) can explicitly assign several spoken names to a product even with automatic name matching off. Recognized units still stay free items. A name-replacement alias instead follows the optional normal product match.
+Optional [Alexa product matching](Alexa#optional-match-to-the-shared-product-database) can also reuse an exact, unique product name for shopping. It preserves the product's fixed package size. Recognized measurement orders remain free items; the offline Alexa Test can inspect product matching without a target list or an Amazon connection. [Aliases](Alexa#5-aliases-for-products-and-names) can explicitly assign several spoken names to a product even with automatic name matching off. Recognized units still stay free items. A name-replacement alias instead follows the optional normal product match.
 
 ## Three separate values
 
@@ -45,7 +45,7 @@ Search by name, brand or EAN before creating another product. Products with the 
 
 ## Import an old EAN database
 
-From **1.0.0b5**, an administrator can enable **Import EAN database** while [importing an old card as inventory](Data-Import#optional-ean-database). Select the old dedicated EAN To-do entity; a configured `ean_database_entity` prefills the selector but does not enable the option automatically.
+An administrator can enable **Import EAN database** while [importing an old card as inventory](Data-Import#optional-ean-database). Select the old dedicated EAN To-do entity; a configured `ean_database_entity` prefills the selector but does not enable the option automatically.
 
 The whole selected catalog is copied into this shared Products area, including products without inventory stock. The same products can then be selected by name or EAN in shopping lists. An identical EAN reuses the existing product without overwriting its current details; a matching name alone does not merge product records. Imported category defaults belong to the new inventory list, not the global scope.
 
@@ -109,7 +109,7 @@ The backend's **Category → Product assignments** manager deliberately keeps it
 
 **Dynamic categories cannot be used as saved product defaults.** In the shopping-card transfer dialog, an unsaved category name produces a warning and prevents saving until you choose a saved category, clear the category, or save the category permanently first. See [Categories and dynamic categories](Categories#dynamic-categories).
 
-From **1.0.0b7**, product category/label search fields offer both a drop-down button and a grid button for a chip popup. Product administration retains separate Global, list-type and per-list category assignments; the popup in each field only offers that field's categories. Product labels may be shown from several scopes, with scope/list hints, because they belong to the shared product. Popup **Apply selection** updates the form's draft; **Save** stores the product.
+Product category/label search fields offer both a drop-down button and a grid button for a chip popup. Product administration retains separate Global, list-type and per-list category assignments; the popup in each field only offers that field's categories. Product labels may be shown from several scopes, with scope/list hints, because they belong to the shared product. Popup **Apply selection** updates the form's draft; **Save** stores the product.
 
 ![Complete backend product editor with category assignments and the two label-field actions](images/en/backend-product-editor-b8.jpg)
 
@@ -117,7 +117,7 @@ See the illustrated [category](Categories#select-a-category-on-an-entry) and [la
 
 ### Save product defaults from a shopping item
 
-From **1.0.0b9**, the **item form** of a local shopping list offers two initially unchecked shortcuts when it is linked to a saved product:
+The **item form** of a local shopping list offers two initially unchecked shortcuts when it is linked to a saved product:
 
 - **Use as the product category for this list** saves the selected permanent category as a preference for this list only. Global/type product defaults and other existing shopping entries are retained. This differs from selecting a scoped category in the separate product editor above.
 - **Also save labels on the product** saves the labels offered in this list on the shared product. The preview names additions and removals with their scopes. Changing a global or list-type product assignment can affect defaults in other lists; other existing shopping entries are not rewritten. Unavailable or shadowed product assignments are retained.

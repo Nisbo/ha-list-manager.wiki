@@ -10,7 +10,7 @@ Normal signed-in users can use **Share** in a configured list card to send to it
 
 Central list notifications currently support **local shopping, Bring! and to-do lists**. Inventory lists are not offered in this assignment page. For booking, replenishment or scanner feedback, use an inventory [Script connection](Script-Connection).
 
-From **1.0.0b10**, saved entries from [Alexa input](Alexa) can trigger the target shopping list's configured add/count-change notifications like other saved changes. Alexa input and outbound delivery are separate settings. The offline Alexa Test does not change the list or trigger automatic delivery.
+Saved entries from [Alexa input](Alexa) can trigger the target shopping list's configured add/count-change notifications like other saved changes. Alexa input and outbound delivery are separate settings. The offline Alexa Test does not change the list or trigger automatic delivery.
 
 ## 1. Create a destination
 

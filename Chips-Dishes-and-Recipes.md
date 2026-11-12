@@ -71,7 +71,7 @@ Garlic
 
 This describes two Tomatoes units and one each of Onions and Garlic. It does not infer package sizes. Save the dish, enable it for Groceries, then deliberately use it to add the selected ingredients.
 
-From **1.0.0b7**, an editable ingredient-category field offers both the existing drop-down button and a grid button for the [category-chip popup](Categories#select-a-category-on-an-entry). The category choice changes the current ingredient review only; it does not add the ingredients or alter their counts. Locked categories remain locked. The same field controls are available in the Tandoor ingredient review.
+An editable ingredient-category field offers both the existing drop-down button and a grid button for the [category-chip popup](Categories#select-a-category-on-an-entry). The category choice changes the current ingredient review only; it does not add the ingredients or alter their counts. Locked categories remain locked. The same field controls are available in the Tandoor ingredient review.
 
 ## Tandoor recipes
 

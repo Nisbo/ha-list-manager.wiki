@@ -10,7 +10,7 @@ Normale angemeldete Benutzer können in einer eingerichteten Listenkarte über *
 
 Zentrale Listenbenachrichtigungen unterstützen aktuell **lokale Einkaufslisten, Bring! und To-do-Listen**. Inventarlisten werden in dieser Zuordnungsseite nicht angeboten. Nutze für Buchungs-, Nachbestell- oder Scanner-Rückmeldungen eine [Skript-Anbindung](Script-Connection-DE) der Inventarliste.
 
-Ab **1.0.0b10** können gespeicherte Einträge aus dem [Alexa-Eingang](Alexa-DE) wie andere Änderungen die eingerichteten Hinzufügen-/Anzahl-Benachrichtigungen der Ziel-Einkaufsliste auslösen. Alexa-Eingang und ausgehender Versand werden getrennt konfiguriert. Der Offline-Test für Alexa ändert die Liste nicht und löst keinen automatischen Versand aus.
+Gespeicherte Einträge aus dem [Alexa-Eingang](Alexa-DE) können wie andere Änderungen die eingerichteten Hinzufügen-/Anzahl-Benachrichtigungen der Ziel-Einkaufsliste auslösen. Alexa-Eingang und ausgehender Versand werden getrennt konfiguriert. Der Offline-Test für Alexa ändert die Liste nicht und löst keinen automatischen Versand aus.
 
 ## 1. Versandziel anlegen
 

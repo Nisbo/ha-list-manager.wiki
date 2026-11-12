@@ -12,7 +12,7 @@ Lege als **Administrator** unter **Listen → Liste anlegen → Inventarliste** 
 
 Normale angemeldete Benutzer können die Inventarkarte einschließlich Produkten, Bestandskorrekturen, Gruppen, Rückgängig, manueller Fehlbestandsübertragung und Sperrreset bedienen. Die Backend-Verwaltung und die listenweite Nachbestellkonfiguration bleiben Admins vorbehalten. Siehe [Berechtigungen](Backend-Settings-DE).
 
-Ein vorhandenes Inventar der ursprünglichen Karte kannst du per [Datenübernahme](Data-Import-DE) übernehmen. Ab **1.0.0b5** lässt sich dabei optional die alte EAN-To-do-Datenbank in die zentrale Produktdatenbank kopieren und mit passenden Inventarbeständen verknüpfen. Ohne diese Option werden einfache Produkte ohne EAN angelegt. Gruppen, Mindestbestände und Nachbestellung richtest du weiterhin anschließend ein.
+Ein vorhandenes Inventar der ursprünglichen Karte kannst du per [Datenübernahme](Data-Import-DE) übernehmen. Dabei lässt sich optional die alte EAN-To-do-Datenbank in die zentrale Produktdatenbank kopieren und mit passenden Inventarbeständen verknüpfen. Ohne diese Option werden einfache Produkte ohne EAN angelegt. Gruppen, Mindestbestände und Nachbestellung richtest du weiterhin anschließend ein.
 
 ## Wo finde ich was?
 
@@ -24,12 +24,12 @@ Ein vorhandenes Inventar der ursprünglichen Karte kannst du per [Datenübernahm
 | Alltägliche Bestandsänderungen buchen | Inventarkarte einschließlich Plus-/Minus-Buttons. |
 | Fehlbestand prüfen und manuell übertragen | Inventarkarte → Drei-Punkte-Menü Aktionen → Fehlbestand übertragen. |
 | Einen gespeicherten Inventarartikel zu einer Einkaufsliste hinzufügen oder als Chip speichern | Artikel in der Karte öffnen → Drei-Punkte-Menü Artikelaktionen. |
-| Zwischen Kategorie- und Label-Abschnitten wechseln (ab 1.0.0b4) | Karteneditor → Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung. |
-| Suchtreffer vorübergehend aufklappen (ab 1.0.0b5) | Karteneditor → Eingabe und Buchung → Gruppen bei Suche automatisch öffnen. Benötigt Artikel beim Tippen filtern. |
+| Zwischen Kategorie- und Label-Abschnitten wechseln | Karteneditor → Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung. |
+| Suchtreffer vorübergehend aufklappen | Karteneditor → Eingabe und Buchung → Gruppen bei Suche automatisch öffnen. Benötigt Artikel beim Tippen filtern. |
 
 ### Optionale Labelansicht
 
-Ab **1.0.0b4** kannst du im Karteneditor **Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung** auf **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels** stellen. Standard **Deaktiviert** erhält die bisherige Darstellung. Bei aktivierter Funktion erscheint ein Gruppierungsbutton in der Buttonleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
+Im Karteneditor kannst du **Buttonleiste und Aktionen → Umschaltbare Label-Gruppierung** auf **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels** stellen. Standard **Deaktiviert** erhält die bisherige Darstellung. Bei aktivierter Funktion erscheint ein Gruppierungsbutton in der Buttonleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
 
 Das Inventar verwendet die in dieser Liste verfügbaren Produktlabels. Milch mit **Frühstück** und **Bio** kann unter beiden Label-Überschriften erscheinen, jeweils mit Symbol und Farbe des Labels. Beide Zeilen teilen denselben Bestandsdatensatz: Eine Buchung, Korrektur, Bearbeitung oder Entfernung aktualisiert alle Darstellungen. Gesamtzahl und Bestand werden nicht vervielfacht. Produkte ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton wirkt auf die aktive Gruppierung; Kategorie- und Label-Abschnitte haben getrennte gespeicherte Zustände.
 
@@ -37,11 +37,11 @@ Eine **Inventargruppe bleibt eine Einheit**. In der Labelansicht erscheint sie u
 
 Auch die normale Kategorieansicht zeigt die Labels der Gruppenmitglieder, jedes Label nur einmal. Labelkennzeichnungen bleiben sichtbar, wenn Produktdetails ausgeblendet sind. Artikel und Gruppen werden innerhalb jedes Abschnitts gemeinsam alphabetisch nach ihrem angezeigten Namen sortiert. Die konfigurierte Reihenfolge der Kategorien bleibt erhalten.
 
-Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
+Farbige Kategorie- und Labelköpfe erhalten automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
 
 ### In zugeklappten Gruppen suchen
 
-Ab **1.0.0b5** ist **Eingabe und Buchung → Gruppen bei Suche automatisch öffnen** im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Artikel beim Tippen filtern** die Listeneinträge filtert. Produktvorschläge oder das Filtern von Chips allein aktivieren sie nicht.
+**Eingabe und Buchung → Gruppen bei Suche automatisch öffnen** ist im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Artikel beim Tippen filtern** die Listeneinträge filtert. Produktvorschläge oder das Filtern von Chips allein aktivieren sie nicht.
 
 Suchst du zum Beispiel nach **Milch**, öffnet sich der zuvor zugeklappte Abschnitt **Getränke**, wenn er einen Treffer enthält. Das funktioniert in der Kategorie- und Labelansicht. Beim Leeren des Eingabefelds per X-Button oder Tastatur gilt wieder der vorherige Zustand: Zuvor geschlossene Abschnitte schließen sich wieder, zuvor offene bleiben offen. Die Suche verändert den gespeicherten Browserzustand nicht. Während der vorübergehenden Öffnung bleiben Treffergruppen offen; der gemeinsame Zuklappbutton ist nicht verfügbar.
 
@@ -83,7 +83,7 @@ Ordne hier beispielsweise Milch das Label **Frühstück** zu, ändert sich die L
 
 ![Vollständiger Bestandskorrekturdialog mit Schnellaktionen, getrennt einklappbarer Kategorie und Labels sowie Gruppenauswahl](images/de/inventory-editor-b9.jpg)
 
-Ab **1.0.0b9** lassen sich **Kategorie** und **Labels** unabhängig auf- und zuklappen. Der Browser merkt sich ihre Zustände für Karte und Benutzer. Geschlossene Überschriften zeigen Kategorie und Labelanzahl. Die Schnellbuttons ändern beide Auswahlen auch ohne Aufklappen. Einklappen verwirft keine Änderungen und umgeht nicht die Änderungsüberwachung.
+**Kategorie** und **Labels** lassen sich unabhängig auf- und zuklappen. Der Browser merkt sich ihre Zustände für Karte und Benutzer. Geschlossene Überschriften zeigen Kategorie und Labelanzahl. Die Schnellbuttons ändern beide Auswahlen auch ohne Aufklappen. Einklappen verwirft keine Änderungen und umgeht nicht die Änderungsüberwachung.
 
 ![Vollständiger aus dem Inventar geöffneter Produkteditor mit Rückweg](images/de/product-editor-b8.jpg)
 
@@ -128,11 +128,11 @@ Die Karte bietet **Rückgängig** für **60 Sekunden** mit Countdown an. Beim Ne
 
 Hat die Buchung zusätzlich eine Einkaufsanforderung erzeugt, kann der Dialog **nur Bestand** oder **Bestand und Bestellung** anbieten. Zum Zurücknehmen der Bestellung muss der betroffene Einkaufsartikel unverändert sein. Prüfe die angebotene Aktion vor der Bestätigung. Das ist eine schnelle Korrektur der letzten Buchung, kein dauerhaftes mehrstufiges Änderungsarchiv.
 
-Status- und Fehlermeldungen lassen sich ab **1.0.0b7** über ihr **X rechts** schließen. Das macht die Buchung nicht rückgängig. Beim Schließen des Buchungstexts bleibt **Rückgängig** bis zum Ablauf der verbleibenden 60-Sekunden-Frist verfügbar. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
+Status- und Fehlermeldungen lassen sich über ihr **X rechts** schließen. Das macht die Buchung nicht rückgängig. Beim Schließen des Buchungstexts bleibt **Rückgängig** bis zum Ablauf der verbleibenden 60-Sekunden-Frist verfügbar. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
 
 ### Artikelaktionen
 
-Öffne im Bestands- oder Produktbearbeitungsdialog eines vorhandenen Artikels das Drei-Punkte-Menü **Artikelaktionen**. **Zu anderer Liste hinzufügen …** ergänzt eine gewählte Anzahl auf einer anderen aktivierten lokalen Einkaufsliste, ohne Bestand zu entnehmen. Zum Beispiel kannst du eine Packung Milch zu Einkauf hinzufügen, während der Bestand in Vorrat unverändert bleibt. Übernommen wird der gespeicherte Artikel; speichere offene Änderungen vorher. Ab **1.0.0b9** wählt der Browser das zuletzt erfolgreich verwendete Ziel für diesen Benutzer und diese Quellliste vor, sofern es noch verfügbar ist. Die Erfolgsmeldung steht oben im Korrekturdialog unter den Schnellbuttons und hat ein **X** zum Ausblenden.
+Öffne im Bestands- oder Produktbearbeitungsdialog eines vorhandenen Artikels das Drei-Punkte-Menü **Artikelaktionen**. **Zu anderer Liste hinzufügen …** ergänzt eine gewählte Anzahl auf einer anderen aktivierten lokalen Einkaufsliste, ohne Bestand zu entnehmen. Zum Beispiel kannst du eine Packung Milch zu Einkauf hinzufügen, während der Bestand in Vorrat unverändert bleibt. Übernommen wird der gespeicherte Artikel; speichere offene Änderungen vorher. Der Browser wählt das zuletzt erfolgreich verwendete Ziel für diesen Benutzer und diese Quellliste vor, sofern es noch verfügbar ist. Die Erfolgsmeldung steht oben im Korrekturdialog unter den Schnellbuttons und hat ein **X** zum Ausblenden.
 
 Dasselbe Menü bietet **Chip für diese Liste erstellen**. Administratoren können zusätzlich eine genaue Namensregel für diese Liste anlegen, wenn eine dauerhaft gespeicherte Kategorie ausgewählt ist. Siehe [Aktionsübersicht und Zielbeispiel](Shopping-Lists-DE#artikelaktionen), [Chips](Chips-Dishes-and-Recipes-DE#einen-chip-aus-einem-artikel-erstellen) und [Kategorieregeln](Categories-DE#eine-regel-aus-einem-artikel-erstellen). Diese Aktionen gibt es bei gespeicherten einzelnen Artikeln, nicht bei Gruppen, ungespeicherten neuen Produkten oder wartenden Scannerdialogen.
 

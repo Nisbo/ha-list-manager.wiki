@@ -10,8 +10,6 @@ The old card YAML supplies categories, configured chips and supported display se
 
 You can also import **without list entries**. That creates empty lists with the categories and configured chips from the YAML; the stock/task source is not required or read. An optionally selected EAN database can still be imported separately into the central product database.
 
-> The optional EAN-database import is available from **1.0.0b5**. Earlier betas support only the basic inventory import without EAN data.
-
 The screenshots show complete import sections in English, with neutral examples and without the Home Assistant sidebar or account name.
 
 ## 1. Choose what to bring across

@@ -4,7 +4,7 @@
 
 [Startseite](Home-DE) · [Alexa-Einrichtung und Optionen](Alexa-DE) · [Einkaufslisten](Shopping-Lists-DE)
 
-Diese Diagramme beschreiben **1.0.0b12**. Sie zeigen den Ablauf, nachdem Alexa Devices einen Eintrag liefert. Die tatsächliche Ankunft hängt von Integration und Amazon ab. **Test** zeigt Erkennung und mögliche lokale Aktion nur als Vorschau; weder Übertragungen noch Listenänderungen werden ausgeführt.
+Diese Diagramme beschreiben **1.0.0**. Sie zeigen den Ablauf, nachdem Alexa Devices einen Eintrag liefert. Die tatsächliche Ankunft hängt von Integration und Amazon ab. **Test** zeigt Erkennung und mögliche lokale Aktion nur als Vorschau; weder Übertragungen noch Listenänderungen werden ausgeführt.
 
 ## 1. Vom Alexa-Ausdruck zum Einkaufsartikel
 

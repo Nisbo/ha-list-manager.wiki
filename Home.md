@@ -6,7 +6,7 @@ Shopping lists, household inventory and to-do lists inside Home Assistant.
 
 HA List Manager combines a shared product database, an administration panel and dashboard cards. Keep track of what you need to buy, what you have in stock and what needs doing, with a separate workflow for each.
 
-> **Beta:** HA List Manager is available for testing before the stable 1.0.0 release. Follow the [HACS installation guide](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Use the HACS version picker when choosing a specific beta. Back up Home Assistant and important data before testing. Features marked with a version number apply from that version; screenshots and instructions may evolve during the beta.
+This wiki describes **HA List Manager 1.0.0**, the first stable release. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
 
 ## One manager, three workflows
 
@@ -20,13 +20,13 @@ HA List Manager combines a shared product database, an administration panel and 
 
 The administration panel also provides scanner configuration, list-specific script connections, notifications and database backups. Bring! can be connected as an external shopping-list provider.
 
-**Alexa lists (extended in 1.0.0b12):** Start with **Alexa input – recommended** to import and delete successful source entries. **Sync linked items** synchronizes linked status/deletion and optional quantities; **Sync including new local items** also sends future new local items to Alexa. Aliases map several full expressions to a product or replacement name. Status, recognition rules and a read-only Test have their own tabs. See [Alexa](Alexa) and its [flow diagrams](Alexa-Flow).
+**Alexa lists:** Start with **Alexa input – recommended** to import and delete successful source entries. **Sync linked items** synchronizes linked status/deletion and optional quantities; **Sync including new local items** also sends future new local items to Alexa. Aliases map several full expressions to a product or replacement name. Status, recognition rules and a read-only Test have their own tabs. See [Alexa](Alexa) and its [flow diagrams](Alexa-Flow).
 
-**Free item names (from 1.0.0b11):** An optional backend-list setting capitalizes the first letter when creating or editing free shopping/task names. It is off by default; enabling it does not retroactively rename entries or alter linked product names. See [list options](Shopping-Lists#capitalize-free-item-names).
+**Free item names:** An optional backend-list setting capitalizes the first letter when creating or editing free shopping/task names. It is off by default; enabling it does not retroactively rename entries or alter linked product names. See [list options](Shopping-Lists#capitalize-free-item-names).
 
-**Label grouping (from 1.0.0b4):** Optionally switch any list card between category and label sections. An entry can appear under several labels while its quantity, completion and edits stay shared. See the [label guide](Labels#group-by-labels) and [worked example](Categories-and-Labels-Example).
+**Label grouping:** Optionally switch any list card between category and label sections. An entry can appear under several labels while its quantity, completion and edits stay shared. See the [label guide](Labels#group-by-labels) and [worked example](Categories-and-Labels-Example).
 
-**Category/label pickers and messages (from 1.0.0b7):** Open a drop-down or a searchable chip popup directly from the field. Select one category or several labels, then save the form. Card feedback can be closed with its X. See [Categories](Categories#select-a-category-on-an-entry), [Labels](Labels#assign-labels) and [Messages](Concepts#dismiss-a-message).
+**Category/label pickers and messages:** Open a drop-down or a searchable chip popup directly from the field. Select one category or several labels, then save the form. Card feedback can be closed with its X. See [Categories](Categories#select-a-category-on-an-entry), [Labels](Labels#assign-labels) and [Messages](Concepts#dismiss-a-message).
 
 **Entity history:** Long-term entity history with its own dashboard card, separate from the three list workflows. See the [backend archive guide](Entity-History) and [History Card guide](Entity-History-Card) for its controls and limitations.
 

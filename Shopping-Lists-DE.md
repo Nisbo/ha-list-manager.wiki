@@ -27,7 +27,7 @@ Wähle für eine lokale Liste den Typ **Einkaufsliste**. **Bring!** ist für die
 | Name | Gemeinsamer Listenname. Eine Karte kann einen eigenen Anzeigetitel verwenden. |
 | Listentyp | Lokale Einkaufsliste oder Bring!, beim Anlegen festgelegt und danach unveränderlich. |
 | Symbol | Optionales Listensymbol; ohne Vorgabe gilt das passende Standardsymbol des Listentyps. |
-| Ersten Buchstaben freier Einträge großschreiben (ab b11) | Standardmäßig aus. Schreibt einen freien Namen beim Anlegen oder Bearbeiten groß. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um; verknüpfte Produktnamen bleiben unverändert. |
+| Ersten Buchstaben freier Einträge großschreiben | Standardmäßig aus. Schreibt einen freien Namen beim Anlegen oder Bearbeiten groß. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um; verknüpfte Produktnamen bleiben unverändert. |
 | Globale Kategorien | Bietet gespeicherte globale Kategorien in dieser Liste an. |
 | Kategorien dieses Listentyps | Bietet Einkaufslisten-Kategorien an. Eigene Kategorien dieser Liste bleiben verfügbar. |
 | Globale Labels | Bietet globale Labels an. |
@@ -45,7 +45,7 @@ Speichere das Formular. Beim Abschalten von Kategorie- oder Labelbereichen auf e
 
 ### Freie Namen großschreiben
 
-Ab **1.0.0b11** ist **Ersten Buchstaben freier Einträge großschreiben** eine optionale Einstellung der Backend-Liste, **standardmäßig aus**. Beim Anlegen oder Bearbeiten eines freien Eintrags kann `milch` zu **Milch** werden. Die Option gilt für freie Einkaufs-, To-do- und Bring!-Namen beim Anlegen oder Bearbeiten über HA List Manager, einschließlich [Alexa-Eingängen](Alexa-DE) in lokale Einkaufslisten. Für einen Backend-Import muss kein Dashboard geöffnet sein.
+**Ersten Buchstaben freier Einträge großschreiben** ist eine optionale Einstellung der Backend-Liste, **standardmäßig aus**. Beim Anlegen oder Bearbeiten eines freien Eintrags kann `milch` zu **Milch** werden. Die Option gilt für freie Einkaufs-, To-do- und Bring!-Namen beim Anlegen oder Bearbeiten über HA List Manager, einschließlich [Alexa-Eingängen](Alexa-DE) in lokale Einkaufslisten. Für einen Backend-Import muss kein Dashboard geöffnet sein.
 
 Das Aktivieren benennt vorhandene Einträge nicht gesammelt um und ändert keinen Namen eines verknüpften Produkts. Die Option ist von zentralen Open-Food-Facts-Produktnamenvorgaben und Anzeigeeinstellungen einer Karte getrennt. Speichere sie unter **Liste anlegen** oder **Liste bearbeiten**; alle Karten dieser Backend-Liste verwenden dieselbe Einstellung.
 
@@ -86,7 +86,7 @@ Prüfe bei gleichnamigen Produkten Marke, Packungsmenge und EAN. Ein gleicher Na
 
 *Die Symbolleiste unter dem Titel führt direkt zu Kategorie, Labels und Artikelaktionen. Kategorie und Labels sind getrennt einklappbare Bereiche; das Drei-Punkte-Menü Artikelaktionen bleibt neben Schließen erreichbar.*
 
-Ab **1.0.0b9** öffnest oder schließt du jeden Bereich über seine Überschrift. Der Browser merkt sich beide Zustände getrennt für diese Karte und diesen Benutzer. Geschlossene Überschriften zeigen weiterhin die gewählte Kategorie beziehungsweise die Anzahl der Labels. Die Schnellbuttons ändern Kategorie oder Labels auch bei geschlossenem Bereich; Entwurfswerte und Änderungsüberwachung bleiben aktiv. Wichtige Hinweise zu Produktzuordnungen und vorgemerkte Ergänzungen/Entfernungen bleiben außerhalb der eingeklappten Felder sichtbar. Der Hinweis, einen freien Artikel zuerst als Produkt zu speichern, klappt mit seinem Bereich ein. Diese kompakte Bearbeitung gibt es auch für Bring!-Artikel.
+Du öffnest oder schließt jeden Bereich über seine Überschrift. Der Browser merkt sich beide Zustände getrennt für diese Karte und diesen Benutzer. Geschlossene Überschriften zeigen weiterhin die gewählte Kategorie beziehungsweise die Anzahl der Labels. Die Schnellbuttons ändern Kategorie oder Labels auch bei geschlossenem Bereich; Entwurfswerte und Änderungsüberwachung bleiben aktiv. Wichtige Hinweise zu Produktzuordnungen und vorgemerkte Ergänzungen/Entfernungen bleiben außerhalb der eingeklappten Felder sichtbar. Der Hinweis, einen freien Artikel zuerst als Produkt zu speichern, klappt mit seinem Bereich ein. Diese kompakte Bearbeitung gibt es auch für Bring!-Artikel.
 
 **Schnellleiste beim Bearbeiten anzeigen** im nativen Karteneditor ist standardmäßig eingeschaltet. In einer lokalen Einkaufsliste öffnen die Symbole Kategorieauswahl, Labelauswahl, das Hinzufügen zu einer anderen Liste und die Chip-Erstellung; Admins sehen zusätzlich die Kategoriezuordnung. Die bisherigen Berechtigungen und Bestätigungen gelten weiterhin. Ohne Schnellleiste bleiben die Felder und das Drei-Punkte-Menü erreichbar. Bring!-Listen bieten die Schnellaktionssymbole für **Kategorie** und **Labels**; die Produktbearbeitung bleibt im Formular erreichbar.
 
@@ -98,7 +98,7 @@ Am großen Bildschirm stehen Anzahl, Plus-/Minusbuttons und Packungsmenge in ein
 
 Beim Bearbeiten eines vorhandenen Artikels erscheint **Noch nicht gespeichert**, sobald gespeicherte Angaben verändert wurden. **Abbrechen** oder Schließen fragt dann nach dem Verwerfen. Brichst du diese Rückfrage ab, bleiben Formular und aktuelle Position erhalten; **Speichern** übernimmt die Änderungen. Dieser Schutz und die angepassten Felder gelten auch beim Bearbeiten von Bring!-Artikeln.
 
-Ab **1.0.0b7** öffnet der **Tipp-/Handbutton** im Kategorie- oder Labelfeld die Ausklappliste, der **Rasterbutton** das zugehörige Chip-Popup. Eine Kategorie wählst du direkt; bei Labels kannst du mehrere Chips auswählen und **Auswahl übernehmen** verwenden. Speichere anschließend das Artikelformular. **Abbrechen** im Popup beziehungsweise im übergeordneten Formular verwirft den jeweiligen Entwurf. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
+Der **Tipp-/Handbutton** im Kategorie- oder Labelfeld öffnet die Ausklappliste, der **Rasterbutton** das zugehörige Chip-Popup. Eine Kategorie wählst du direkt; bei Labels kannst du mehrere Chips auswählen und **Auswahl übernehmen** verwenden. Speichere anschließend das Artikelformular. **Abbrechen** im Popup beziehungsweise im übergeordneten Formular verwirft den jeweiligen Entwurf. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
 
 ### Artikelaktionen
 
@@ -114,7 +114,7 @@ Beispielsweise kannst du **1 × Milch** vom Wocheneinkauf zu einer getrennten Ei
 
 ![Vollständiger deutscher Dialog zum Hinzufügen zu einer anderen Liste mit Ziel, Anzahl und Bestätigung](images/de/item-send-b6.jpg)
 
-Ab **1.0.0b9** merkt sich der Browser das zuletzt erfolgreich verwendete Ziel für diesen Benutzer und diese Quellliste und wählt es beim nächsten Mal vor, sofern es noch verfügbar ist. Prüfe das Ziel vor dem Senden. Eine erfolgreiche Übertragung erscheint oben im Artikeldialog unter den Schnellbuttons und lässt sich mit **X** ausblenden.
+Der Browser merkt sich das zuletzt erfolgreich verwendete Ziel für diesen Benutzer und diese Quellliste und wählt es beim nächsten Mal vor, sofern es noch verfügbar ist. Prüfe das Ziel vor dem Senden. Eine erfolgreiche Übertragung erscheint oben im Artikeldialog unter den Schnellbuttons und lässt sich mit **X** ausblenden.
 
 Ziele sind ausschließlich **lokale Einkaufslisten**, keine Bring!-, Inventar- oder To-do-Listen. Gibt es dort bereits dasselbe verknüpfte Produkt mit passender Beschreibung und Angebotsbedingung, kann dessen Anzahl erhöht werden. Ein gleicher Name allein führt unterschiedliche Produkte oder freie Einträge nicht zusammen. Das Ziel verwendet seine eigenen Kategorievorgaben/-regeln und verfügbaren Labels.
 
@@ -122,7 +122,7 @@ Ein Chip oder eine Namensregel legt kein Produkt an und bucht keinen Bestand. [C
 
 ### Kategorie und Labels als Produktvorgabe merken
 
-Ab **1.0.0b9** bietet das lokale Einkaufsartikelformular zwei getrennte, zunächst ausgeschaltete Optionen für einen mit einem gespeicherten Produkt verknüpften Artikel:
+Das lokale Einkaufsartikelformular bietet zwei getrennte, zunächst ausgeschaltete Optionen für einen mit einem gespeicherten Produkt verknüpften Artikel:
 
 | Option | Was Speichern ändert |
 | --- | --- |
@@ -160,11 +160,11 @@ Das lokale Einkaufsformular enthält **Name**, **Nur kaufen, wenn im Angebot**, 
 
 Verwende die Suche nach gespeicherten Kategorien, den Ausklappbutton oder den Rasterbutton für das Chip-Popup. Eine dynamische Kategorie ist ein Name nur für diese Liste. **Dauerhaft speichern** ist eine getrennte Admin-Aktion, wenn sie wiederverwendbar werden soll. Ein Eintrag hat eine wirksame Kategorie und kann mehrere Labels tragen.
 
-Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
+Farbige Kategorie- und Labelköpfe erhalten automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
 
 ### In zugeklappten Gruppen suchen
 
-Ab **1.0.0b5** ist **Allgemein → Gruppen bei Suche automatisch öffnen** im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Artikel beim Tippen filtern** die Listeneinträge filtert. Produktvorschläge oder das Filtern von Chips allein aktivieren sie nicht.
+**Allgemein → Gruppen bei Suche automatisch öffnen** ist im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Artikel beim Tippen filtern** die Listeneinträge filtert. Produktvorschläge oder das Filtern von Chips allein aktivieren sie nicht.
 
 Suchst du zum Beispiel nach **Milch**, öffnet sich der zuvor zugeklappte Abschnitt **Getränke**, wenn er einen Treffer enthält. Das funktioniert in der Kategorie- und Labelansicht. Beim Leeren des Eingabefelds per X-Button oder Tastatur gilt wieder der vorherige Zustand: Zuvor geschlossene Abschnitte schließen sich wieder, zuvor offene bleiben offen. Die Suche verändert den gespeicherten Browserzustand nicht. Während der vorübergehenden Öffnung bleiben Treffergruppen offen; der gemeinsame Zuklappbutton ist nicht verfügbar.
 
@@ -187,7 +187,7 @@ Ordne einen Artikel einer Kategorie wie **Obst & Gemüse** zu. Labels wie **Frü
 
 ### Zwischen Kategorien und Label-Gruppen wechseln
 
-Ab **1.0.0b4** gibt es im Karteneditor **Allgemein → Umschaltbare Label-Gruppierung**. Standard ist **Deaktiviert**. Mit **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels** erscheint ein Gruppierungsbutton in der Optionsleiste. Die Startansicht gilt, bis für diese Karte im aktuellen Browser eine Auswahl gespeichert wurde.
+Im Karteneditor gibt es **Allgemein → Umschaltbare Label-Gruppierung**. Standard ist **Deaktiviert**. Mit **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels** erscheint ein Gruppierungsbutton in der Optionsleiste. Die Startansicht gilt, bis für diese Karte im aktuellen Browser eine Auswahl gespeichert wurde.
 
 Der Button wechselt die angezeigten Abschnitte zwischen Kategorien und Labels. Ein Einkaufsartikel mit **Frühstück** und **Bio** erscheint unter beiden Labels, jeweils mit deren Symbol und Farbe. Beide Zeilen gehören zum selben Eintrag: Plus/Minus, Bearbeiten, Erledigen und Löschen aktualisieren alle Darstellungen. Die Gesamtzahl zählt jeden Artikel einmal; jede Gruppe hat einen eigenen Zähler. Artikel ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton wirkt auf die aktuelle Gruppierung; Kategorie- und Label-Abschnitte haben getrennte gespeicherte Zustände.
 
@@ -199,7 +199,7 @@ Ein neu eingegebener Kategoriename kann eine **dynamische Kategorie dieser Liste
 
 ### Angebotsartikel filtern
 
-Ab **1.0.0b9** enthält die Optionsleiste der lokalen Einkaufskarte den **Angebotsfilter** mit drei Auswahlmöglichkeiten:
+Die Optionsleiste der lokalen Einkaufskarte enthält den **Angebotsfilter** mit drei Auswahlmöglichkeiten:
 
 | Auswahl | Anzeige in der Karte |
 | --- | --- |
@@ -211,7 +211,7 @@ Ab **1.0.0b9** enthält die Optionsleiste der lokalen Einkaufskarte den **Angebo
 
 Der Browser merkt sich die Auswahl für den aktuellen Benutzer und die Liste. Suche und Anzeige erledigter Artikel gelten zusätzlich. Der Filter verändert nur die sichtbaren Einträge der Karte; PDF, Listenversand und **Erledigte Einträge löschen** behalten ihr Verhalten für die gesamte Liste. Er entfernt keine ausgeblendeten Artikel und prüft keine aktuellen Ladenangebote. Bring!-Karten zeigen diesen Filter nicht.
 
-Ab **1.0.0b10** wird die Auswahl auch auf Touchgeräten zuverlässig übernommen. Tippe die gewünschte Menüzeile an, um zwischen allen Artikeln, Artikeln ohne Angebotsbedingung und nur Angebotsartikeln zu wechseln. Eine weitere Bestätigung ist nicht nötig.
+Die Auswahl wird auch auf Touchgeräten übernommen. Tippe die gewünschte Menüzeile an, um zwischen allen Artikeln, Artikeln ohne Angebotsbedingung und nur Angebotsartikeln zu wechseln. Eine weitere Bestätigung ist nicht nötig.
 
 Bei Bring!-Listen speichert HA List Manager diese Kennzeichnung als lokale Metadaten. Das bedeutet nicht, dass Bring!s eigene Angebotsmarkierung synchronisiert wird. Dasselbe gilt für lokale Kategorien und Labels von HA List Manager.
 
@@ -253,9 +253,9 @@ Feste Mengen, Sperren, Reset und manuelle Fehlbestandsübertragung erklärt [Inv
 
 ## Optional: Alexa-Einträge empfangen
 
-Ein Administrator kann unter **HA List Manager → Alexa** eine vorhandene **Alexa-Devices-Liste** dieser lokalen Einkaufsliste zuordnen; keine zusätzliche Karte ist nötig. In **1.0.0b12** übernimmt **Alexa als Eingang – empfohlen** und löscht die Quelle standardmäßig. **Verknüpfte Artikel abgleichen** synchronisiert verknüpfte Status/Löschungen und optional Mengen. **Abgleich mit neuen lokalen Artikeln** sendet zusätzlich künftige neu angelegte offene lokale Einträge an Alexa; ein Moduswechsel sendet keine vorhandenen Artikel.
+Ein Administrator kann unter **HA List Manager → Alexa** eine vorhandene **Alexa-Devices-Liste** dieser lokalen Einkaufsliste zuordnen; keine zusätzliche Karte ist nötig. **Alexa als Eingang – empfohlen** übernimmt neue Einträge und löscht die Quelle standardmäßig. **Verknüpfte Artikel abgleichen** synchronisiert verknüpfte Status/Löschungen und optional Mengen. **Abgleich mit neuen lokalen Artikeln** sendet zusätzlich künftige neu angelegte offene lokale Einträge an Alexa; ein Moduswechsel sendet keine vorhandenen Artikel.
 
-Zahlwort-Erkennung, Maßeinheiten und genauer Produktabgleich sind optional und zunächst aus. Mit aktivem Produktabgleich kann `zwei Pepsi Lemon Zero` ein eindeutig passendes verknüpftes Produkt um 2 erhöhen, ohne dessen Packungsgröße zu ändern. Erkannte Maßmengen bleiben freie Artikel. Zahlwörter tolerieren in b11 Leerzeichen und Bindestriche, etwa `fünf hundert drei und zwanzig Gramm Mehl`. Wiederholte Quellmeldungen übernehmen dieselbe Anzahl nicht nochmals. Aliasse können ausdrücklich ein Produkt wählen oder einen ganzen Namen ersetzen, mit mehreren gesprochenen Ausdrücken pro Ziel. Lies Risikohinweis und Beispiele der Abgleichmodi vor dem Aktivieren.
+Zahlwort-Erkennung, Maßeinheiten und genauer Produktabgleich sind optional und zunächst aus. Mit aktivem Produktabgleich kann `zwei Pepsi Lemon Zero` ein eindeutig passendes verknüpftes Produkt um 2 erhöhen, ohne dessen Packungsgröße zu ändern. Erkannte Maßmengen bleiben freie Artikel. Zahlwörter tolerieren Leerzeichen und Bindestriche, etwa `fünf hundert drei und zwanzig Gramm Mehl`. Wiederholte Quellmeldungen übernehmen dieselbe Anzahl nicht nochmals. Aliasse können ausdrücklich ein Produkt wählen oder einen ganzen Namen ersetzen, mit mehreren gesprochenen Ausdrücken pro Ziel. Lies Risikohinweis und Beispiele der Abgleichmodi vor dem Aktivieren.
 
 Der eigene Tab **Test** zeigt Erkennung und mögliche lokale Aktion als Vorschau, ohne Listen zu ändern oder Amazon zu kontaktieren—auch mit ausgewähltem Ziel. **Status** enthält Prüfung vorhandener Einträge, ausgehende Aufträge und letzte 20 Übernahmen. [Alexa](Alexa-DE) und die [Flowdiagramme](Alexa-Flow-DE) erklären Einrichtung, Aliasse und Beispiele.
 
@@ -308,7 +308,7 @@ Ohne aktiviertes, für manuelles Senden zugeordnetes Ziel erscheint kein Teilen-
 
 **Benachrichtigungen unterscheiden sich vom PDF:** Eine vollständige Listenbenachrichtigung enthält nur offene Einträge. Ziele, Formate, automatische Wartezeit und Ereignisse erklärt [Benachrichtigungen](Notifications-DE).
 
-Status- und Fehlermeldungen haben ab **1.0.0b7** rechts ein **X**. Das Schließen einer Versandbestätigung sendet weder erneut noch macht es den Versand rückgängig. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
+Status- und Fehlermeldungen haben rechts ein **X**. Das Schließen einer Versandbestätigung sendet weder erneut noch macht es den Versand rückgängig. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
 
 ## Beispiel: vom gelegentlichen Einkauf zum wiederverwendbaren Produkt
 

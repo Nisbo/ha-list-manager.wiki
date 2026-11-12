@@ -53,7 +53,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 
 ## Kategorie- und Labelfelder
 
-Ab **1.0.0b7** enthalten die entsprechenden Kategorie- und Labelsuchfelder zwei Buttons: Das **Tipp-/Handsymbol** öffnet die normale Ausklappliste, das **Rastersymbol** ein durchsuchbares Chip-Popup. Sie stehen in den jeweiligen Formularen für Produkte, Listeneinträge, Inventareinträge, Gruppen und Aufgabenvorlagen zur Verfügung.
+Die entsprechenden Kategorie- und Labelsuchfelder enthalten zwei Buttons: Das **Tipp-/Handsymbol** öffnet die normale Ausklappliste, das **Rastersymbol** ein durchsuchbares Chip-Popup. Sie stehen in den jeweiligen Formularen für Produkte, Listeneinträge, Inventareinträge, Gruppen und Aufgabenvorlagen zur Verfügung.
 
 Eine Kategorie ist eine Einzelauswahl. Label-Chips unterstützen Mehrfachauswahl mit anschließendem **Auswahl übernehmen**. **Abbrechen** behält die vorherige Auswahl im Formular; das übergeordnete Formular muss weiterhin **gespeichert** werden. Die Felder behalten ihre jeweiligen Bereiche und Auswahlmöglichkeiten: Das globale Kategoriefeld eines Produkts bietet globale Kategorien an; beim Inventareintrag kann **Produktvorgabe verwenden** angeboten werden. Diese Bedienhilfen ändern weder Berechtigungen noch legen sie Kategorie-/Labeldefinitionen an.
 
@@ -94,11 +94,11 @@ Die zentrale Tandoor-Adresse samt Token und das Scanner-Standardziel sind Integr
 
 ## Freie Namen pro Liste formatieren
 
-Ab **1.0.0b11** bietet **Listen → Liste anlegen / Liste bearbeiten** für Einkaufs-, To-do- und Bring!-Listen **Ersten Buchstaben freier Einträge großschreiben**, standardmäßig aus. Das gilt beim Anlegen oder Bearbeiten freier Namen, auch im Backend/Alexa-Ablauf ohne geöffnete Karte. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um; verknüpfte Produktnamen bleiben unverändert. Die Einstellung ist von den Open-Food-Facts-Vorgaben oben getrennt. Siehe [Einkaufslistenoptionen](Shopping-Lists-DE#freie-namen-großschreiben) und [To-do-Listen](To-do-Lists-DE).
+Unter **Listen → Liste anlegen / Liste bearbeiten** findest du für Einkaufs-, To-do- und Bring!-Listen **Ersten Buchstaben freier Einträge großschreiben**, standardmäßig aus. Das gilt beim Anlegen oder Bearbeiten freier Namen, auch im Backend/Alexa-Ablauf ohne geöffnete Karte. Das Aktivieren benennt vorhandene Einträge nicht rückwirkend um; verknüpfte Produktnamen bleiben unverändert. Die Einstellung ist von den Open-Food-Facts-Vorgaben oben getrennt. Siehe [Einkaufslistenoptionen](Shopping-Lists-DE#freie-namen-großschreiben) und [To-do-Listen](To-do-Lists-DE).
 
 ## Einstellungen für den Alexa-Eingang
 
-**Alexa** hat in **1.0.0b12** sechs Tabs: **Status**, **Verbindung**, **Mengen**, **Einheiten**, **Aliasse** und **Test**. Status öffnet zuerst; oben stehen Verfügbarkeit und offene Aufträge, darunter **Übernahme und Alexa-Liste** mit Prüfung vorhandener Einträge, Wiederholung und letzten maximal 20 Übernahmen. Die Verbindung nutzt eine Alexa-Devices-Quelle und ein festes lokales Einkaufsziel. Keine Karte muss offen sein.
+**Alexa** hat sechs Tabs: **Status**, **Verbindung**, **Mengen**, **Einheiten**, **Aliasse** und **Test**. Status öffnet zuerst; oben stehen Verfügbarkeit und offene Aufträge, darunter **Übernahme und Alexa-Liste** mit Prüfung vorhandener Einträge, Wiederholung und letzten maximal 20 Übernahmen. Die Verbindung nutzt eine Alexa-Devices-Quelle und ein festes lokales Einkaufsziel. Keine Karte muss offen sein.
 
 **Alexa als Eingang – empfohlen** übernimmt und löscht Quellen nach Erfolg. **Verknüpfte Artikel abgleichen** synchronisiert bestehende Verknüpfungen. **Abgleich mit neuen lokalen Artikeln** sendet zusätzlich künftig neu angelegte offene lokale Artikel, keine vorhandenen. In **Erweiterten Einstellungen** liegen Quellbereinigung beziehungsweise Alexa-Abhakregel und Mengenabgleich. Der Mengenabgleich ist für beide Abgleichmodi standardmäßig an und abschaltbar; der empfohlene Alexa-Abhakeffekt ist endgültiges Löschen beider Seiten.
 
@@ -128,8 +128,8 @@ Statistiken zeigt aktuelle Datenbank-Summen: Listen je Typ, offene/erledigte Ein
 
 Das sind aktuelle Zusammenfassungen und keine Zeitreihe oder das separate [Entity-Archiv](Entity-History-DE). Ein addierter Bestand zählt Produkteinheiten; er rechnet verschiedene Packungen nicht in ein gemeinsames Gewicht oder Volumen um.
 
-## Grenzen des Entwicklungsstands
+## Funktionsumfang und Grenzen
 
-**HA List Manager befindet sich aktuell in der Beta-Phase**, vor der stabilen Version 1.0.0. Die [README beschreibt die HACS-Installation](https://github.com/Nisbo/ha-list-manager#install-with-hacs). Eine bestimmte verfügbare Beta wählst du im HACS-Downloaddialog. Bewahre eine Sicherung wichtiger Daten auf. Die [Datenübernahme aus der ursprünglichen Karte](Data-Import-DE) unterstützt Einkauf, To-do und Inventar. Ab **1.0.0b5** kann beim Inventar optional die alte EAN-Produktdatenbank übernommen werden. Native HA-Aktionen für Automationen und interaktiver Offline-Export bleiben zurückgestellt; ihre Verfügbarkeit lässt sich nicht aus der vorhandenen WebSocket-Schnittstelle oder Skript-Anbindung ableiten.
+Die [README erklärt die Installation über Marketplace](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation). Die [Datenübernahme aus der ursprünglichen Karte](Data-Import-DE) unterstützt Einkauf, To-do und Inventar. Beim Inventar lässt sich optional die alte EAN-Produktdatenbank übernehmen. Native HA-Aktionen für Automationen und interaktiver Offline-Export sind in 1.0.0 nicht verfügbar. Die vorhandene WebSocket-Schnittstelle und Skript-Anbindung stellen diese Funktionen nicht bereit.
 
 Die Oberfläche nutzt native HA-Übersetzungen für Deutsch und Englisch. Vom Backend erzeugte Skriptmeldungen folgen der HA-Systemsprache, unabhängig von der Profilsprache eines einzelnen Benutzers. Die [Startseite](Home-DE) enthält die aktuelle Funktionsübersicht.

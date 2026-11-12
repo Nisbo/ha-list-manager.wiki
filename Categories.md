@@ -41,7 +41,7 @@ This priority also matters for product defaults: a more specific product assignm
 
 ## Select a category on an entry
 
-From **1.0.0b7**, category search fields in the three list cards and the administration panel contain **two buttons**:
+Category search fields in the three list cards and the administration panel contain **two buttons**:
 
 | Button | What it opens |
 | --- | --- |
@@ -58,13 +58,13 @@ In the popup, select **one category** to return to the open form. **Cancel** lea
 
 Where offered, **General** clears the entry's category and **Use product default** restores inheritance for an inventory entry. Existing dynamic categories can appear in the list-card popup. To create a new dynamic name, type it in the original category field; a popup chip does not create a permanent definition.
 
-From **1.0.0b9**, **Category** and **Labels** are separate collapsible sections in the shopping, inventory and To-do card editors. Each heading shows the current category or label count; clicking the heading only opens/closes the section. The browser remembers both states for the card and user. Their quick icons still open the pickers while the sections are closed, and the draft is retained.
+**Category** and **Labels** are separate collapsible sections in the shopping, inventory and To-do card editors. Each heading shows the current category or label count; clicking the heading only opens/closes the section. The browser remembers both states for the card and user. Their quick icons still open the pickers while the sections are closed, and the draft is retained.
 
 Product-default selectors only accept saved categories, as explained below.
 
 ## Header colors and search results
 
-From **1.0.0b5**, the shopping, inventory and To-do cards choose a readable black or white foreground for colored category and label headers. A white category stays white, with dark text and icons. This includes dates, counters, warnings and chevrons and does not change the saved color or layout.
+The shopping, inventory and To-do cards choose a readable black or white foreground for colored category and label headers. A white category stays white, with dark text and icons. This includes dates, counters, warnings and chevrons and does not change the saved color or layout.
 
 The card option **Automatically open groups while searching** is enabled by default. If typing filters list entries, matching sections open temporarily; clearing the search restores their previous open/closed state. See the search instructions for [Shopping](Shopping-Lists#search-inside-collapsed-groups), [Inventory](Inventory#search-inside-collapsed-groups) or [To-do](To-do-Lists#search-inside-collapsed-groups).
 
@@ -105,13 +105,13 @@ This checkbox controls only the current shopping item, including when editing an
 
 ### Remember a category from the shopping-item form
 
-From **1.0.0b9**, a linked local shopping item offers **Use as the product category for this list**, initially unchecked. Unlike the separate product editor described above, this shortcut always stores a preference for **this list**, even when the chosen saved category comes from Global or List type. A matching list-specific definition is reused or created; the broader definition and its defaults are retained. Save the item to apply the preference.
+A linked local shopping item offers **Use as the product category for this list**, initially unchecked. Unlike the separate product editor described above, this shortcut always stores a preference for **this list**, even when the chosen saved category comes from Global or List type. A matching list-specific definition is reused or created; the broader definition and its defaults are retained. Save the item to apply the preference.
 
 It changes the current item and its future product default without moving other existing entries. General and dynamic categories cannot be stored as this preference. A free-text item without a saved product shows the disabled option and a hint to save it in the product database first. See [Keep category and labels as product defaults](Shopping-Lists#keep-category-and-labels-as-product-defaults).
 
 ## Automatic name rules
 
-Click a category's **name or icon** to open its detail page. The pencil opens the definition editor instead. Under **Automatic assignments**, add, edit or remove rules. **Edit multiple rules** accepts one rule per line; rules can also be supplied when first creating a category. From **1.0.0b4**, deleting an individual rule asks for confirmation. The rule is removed only after confirmation; existing entries and products are retained.
+Click a category's **name or icon** to open its detail page. The pencil opens the definition editor instead. Under **Automatic assignments**, add, edit or remove rules. **Edit multiple rules** accepts one rule per line; rules can also be supplied when first creating a category. Deleting an individual rule asks for confirmation. The rule is removed only after confirmation; existing entries and products are retained.
 
 | Rule | Matches |
 | --- | --- |

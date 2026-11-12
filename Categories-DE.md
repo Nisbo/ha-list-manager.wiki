@@ -41,7 +41,7 @@ Diese Priorität gilt auch bei Produktvorgaben: Eine spezifischere Produktzuordn
 
 ## Eine Kategorie beim Eintrag auswählen
 
-Ab **1.0.0b7** enthalten die Kategoriesuchfelder der drei Listenkarten und der Verwaltung **zwei Buttons**:
+Die Kategoriesuchfelder der drei Listenkarten und der Verwaltung enthalten **zwei Buttons**:
 
 | Button | Geöffnete Auswahl |
 | --- | --- |
@@ -58,13 +58,13 @@ Wähle im Popup **eine Kategorie**, um zum offenen Formular zurückzukehren. **A
 
 Wo angeboten, entfernt **Allgemein** die Kategorie des Eintrags und **Produktvorgabe verwenden** stellt beim Inventareintrag die Vererbung wieder her. Vorhandene dynamische Kategorien können im Popup der Listenkarten erscheinen. Einen neuen dynamischen Namen gibst du im ursprünglichen Kategoriefeld ein; ein Popup-Chip legt keine dauerhafte Definition an.
 
-Ab **1.0.0b9** sind **Kategorie** und **Labels** in den Bearbeitungsdialogen von Einkaufslisten-, Inventar- und To-do-Karte getrennt einklappbar. Die Überschrift zeigt die aktuelle Kategorie beziehungsweise Labelanzahl. Ein Klick darauf öffnet oder schließt nur den Bereich. Der Browser merkt sich beide Zustände für Karte und Benutzer. Die Schnellbuttons öffnen die Auswahl auch bei geschlossenem Bereich; der Entwurf bleibt erhalten.
+In den Bearbeitungsdialogen von Einkaufslisten-, Inventar- und To-do-Karte sind **Kategorie** und **Labels** getrennt einklappbar. Die Überschrift zeigt die aktuelle Kategorie beziehungsweise Labelanzahl. Ein Klick darauf öffnet oder schließt nur den Bereich. Der Browser merkt sich beide Zustände für Karte und Benutzer. Die Schnellbuttons öffnen die Auswahl auch bei geschlossenem Bereich; der Entwurf bleibt erhalten.
 
 Die Auswahl für Produktvorgaben akzeptiert nur gespeicherte Kategorien; die Einzelheiten stehen weiter unten.
 
 ## Kopffarben und Suchtreffer
 
-Ab **1.0.0b5** wählen Einkaufslisten-, Inventar- und To-do-Karte einen lesbaren schwarzen oder weißen Vordergrund für farbige Kategorie- und Labelköpfe. Eine weiße Kategorie bleibt weiß und erhält dunkle Schrift und Symbole. Das schließt Datum, Zähler, Warnung und Aufklapppfeil ein und verändert weder gespeicherte Farbe noch Layout.
+Einkaufslisten-, Inventar- und To-do-Karte wählen einen lesbaren schwarzen oder weißen Vordergrund für farbige Kategorie- und Labelköpfe. Eine weiße Kategorie bleibt weiß und erhält dunkle Schrift und Symbole. Das schließt Datum, Zähler, Warnung und Aufklapppfeil ein und verändert weder gespeicherte Farbe noch Layout.
 
 Die Kartenoption **Gruppen bei Suche automatisch öffnen** ist standardmäßig eingeschaltet. Wenn die Eingabe Listeneinträge filtert, öffnen sich Trefferabschnitte vorübergehend. Nach dem Leeren der Suche gilt wieder ihr vorheriger Auf-/Zuklappzustand. Siehe die Suchanleitungen für [Einkauf](Shopping-Lists-DE#in-zugeklappten-gruppen-suchen), [Inventar](Inventory-DE#in-zugeklappten-gruppen-suchen) oder [To-do](To-do-Lists-DE#in-zugeklappten-gruppen-suchen).
 
@@ -105,13 +105,13 @@ Sie gilt nur für den aktuellen Einkaufsartikel, auch beim Bearbeiten eines bere
 
 ### Eine Kategorie direkt aus dem Einkaufsartikel merken
 
-Ab **1.0.0b9** bietet ein verknüpfter lokaler Einkaufsartikel **Für dieses Produkt in dieser Liste als Vorgabe speichern**, zunächst ohne Häkchen. Anders als der oben beschriebene getrennte Produkteditor speichert diese Abkürzung immer eine Vorgabe für **diese Liste**, auch wenn die gewählte gespeicherte Kategorie aus Global oder Listentyp stammt. Eine passende listenspezifische Definition wird weiterverwendet oder angelegt; die allgemeinere Definition und ihre Vorgaben bleiben erhalten. Speichere den Artikel, um die Vorgabe zu übernehmen.
+Ein verknüpfter lokaler Einkaufsartikel bietet **Für dieses Produkt in dieser Liste als Vorgabe speichern**, zunächst ohne Häkchen. Anders als der oben beschriebene getrennte Produkteditor speichert diese Abkürzung immer eine Vorgabe für **diese Liste**, auch wenn die gewählte gespeicherte Kategorie aus Global oder Listentyp stammt. Eine passende listenspezifische Definition wird weiterverwendet oder angelegt; die allgemeinere Definition und ihre Vorgaben bleiben erhalten. Speichere den Artikel, um die Vorgabe zu übernehmen.
 
 Damit ändern sich der aktuelle Artikel und die künftige Produktvorgabe, ohne andere vorhandene Einträge zu verschieben. Allgemein und dynamische Kategorien sind dafür nicht geeignet. Ein freier Artikel ohne gespeichertes Produkt zeigt die deaktivierte Option mit dem Hinweis auf die vorherige Übernahme in die Produktdatenbank. Siehe [Kategorie und Labels als Produktvorgabe merken](Shopping-Lists-DE#kategorie-und-labels-als-produktvorgabe-merken).
 
 ## Automatische Namensregeln
 
-Klicke auf den **Namen oder das Symbol** einer Kategorie, um ihre Detailseite zu öffnen. Der Stift öffnet stattdessen die Definition zur Bearbeitung. Unter **Automatische Zuordnungen** kannst du Regeln anlegen, bearbeiten oder löschen. **Mehrere Regeln bearbeiten** nimmt eine Regel pro Zeile entgegen; Regeln können auch beim Anlegen einer Kategorie angegeben werden. Ab **1.0.0b4** verlangt das Löschen einer einzelnen Regel eine Bestätigung. Erst danach wird die Regel entfernt; vorhandene Einträge und Produkte bleiben erhalten.
+Klicke auf den **Namen oder das Symbol** einer Kategorie, um ihre Detailseite zu öffnen. Der Stift öffnet stattdessen die Definition zur Bearbeitung. Unter **Automatische Zuordnungen** kannst du Regeln anlegen, bearbeiten oder löschen. **Mehrere Regeln bearbeiten** nimmt eine Regel pro Zeile entgegen; Regeln können auch beim Anlegen einer Kategorie angegeben werden. Das Löschen einer einzelnen Regel verlangt eine Bestätigung. Erst danach wird die Regel entfernt; vorhandene Einträge und Produkte bleiben erhalten.
 
 | Regel | Treffer |
 | --- | --- |

@@ -25,14 +25,14 @@ As an administrator, open **HA List Manager → Lists**, choose **Create list** 
 | Name | The shared backend list name. A dashboard card can use a separate display title. |
 | List type | Choose Task list when creating it. The type cannot be changed afterwards. |
 | Icon | An optional list icon; otherwise the list-type icon is used. |
-| Capitalize the first letter of free items (from b11) | Off by default. Capitalizes task names when creating or editing them; enabling it does not retroactively rename tasks. |
+| Capitalize the first letter of free items | Off by default. Capitalizes task names when creating or editing them; enabling it does not retroactively rename tasks. |
 | Global categories | Offers saved categories available to all list types. |
 | Categories of this list type | Offers categories defined for to-do lists. The list's own categories remain available. |
 | Global labels | Offers labels defined for all lists. |
 | Labels for this list type | Offers to-do-type labels. The list's own labels remain available. |
 | Templates for all to-do lists | Offers shared task templates in addition to this list's own templates. Shopping/inventory item chips are separate and are not offered as task templates. |
 
-From **1.0.0b11**, this capitalization setting belongs to the backend list, so it applies when creating or editing free task names even without a dashboard open. For example, `clean the fridge` can become **Clean the fridge**. It creates no product record. See the [shared list-setting explanation](Shopping-Lists#capitalize-free-item-names).
+This capitalization setting belongs to the backend list, so it applies when creating or editing free task names even without a dashboard open. For example, `clean the fridge` can become **Clean the fridge**. It creates no product record. See the [shared list-setting explanation](Shopping-Lists#capitalize-free-item-names).
 
 Open the saved list to reach its **Overview** and **Entries**. The overview contains its own categories, labels and templates, available-content switches and dashboard usage. Use **Edit list** for configuration, **Create entry** for a task and **Script connection** for its optional script.
 
@@ -49,27 +49,27 @@ Choose the **HA List Manager To-do card** in the dashboard card picker and selec
 | Header and layout | Custom title, icon and icon color; normal/large view; collapsible display. |
 | Task display | Description and label visibility, font size, divider visibility and spacing. |
 | Categories | Order, counters, due-date hints and warning symbols. |
-| Label grouping (from 1.0.0b4) | Optional toolbar switch between category and label sections, with a browser-saved view. |
+| Label grouping | Optional toolbar switch between category and label sections, with a browser-saved view. |
 | Task order and completion | Due date, alphabetical or manual order; show, hide or move completed tasks to the end. |
 | Search and filters | Input search, temporary opening of matching groups, initial date filter and optional filter button. |
 | Actions | Default action and what a short click or long press does. See the action table below. |
 | Templates | Visibility, position, filtering, grouping and the input-field popup button. |
-| Advance warning times | Separate minute values for hourly, daily, monthly and non-repeating tasks; from b10, 0 disables orange advance warning and a date-only red-warning option is available. |
+| Advance warning times | Separate minute values for hourly, daily, monthly and non-repeating tasks; 0 disables orange advance warning and a date-only red-warning option is available. |
 | Optional outputs | Share and PDF buttons. Notification destinations and scripts are configured in the backend. |
 
 For example, **120 minutes means two hours** of advance warning. These settings control the card's visual indication; they do not by themselves schedule a phone notification. Hiding a description or label in one card does not remove it from the task.
 
 ### Optional label view
 
-From **1.0.0b4**, open **General → Switchable label grouping** in the card editor. Choose **Disabled** (the default), **Enabled – initially categories** or **Enabled – initially labels**. An enabled setting adds a button to the options bar. Its last selection is saved for this card in the current browser and takes precedence over the initial view.
+Open **General → Switchable label grouping** in the card editor. Choose **Disabled** (the default), **Enabled – initially categories** or **Enabled – initially labels**. An enabled setting adds a button to the options bar. Its last selection is saved for this card in the current browser and takes precedence over the initial view.
 
 For example, **Check smoke alarms** can appear under both **Monthly** and **Safety** while keeping its original category. Completing, editing, rescheduling or deleting it updates every representation of that same task. The overall task count does not double. Label sections use the labels' icons and colors, and tasks without labels appear under **Without label**. The expand/collapse-all button follows the active grouping; category and label sections keep separate saved states. See [Label grouping](Labels#group-by-labels) and the [worked example](Categories-and-Labels-Example). PDF and list notifications keep their existing category-based output.
 
-From **1.0.0b5**, colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
+Colored category and label headings automatically use a readable light or dark foreground. This also keeps white labels readable; see [Header colors](Categories#header-colors-and-search-results).
 
 ### Search inside collapsed groups
 
-From **1.0.0b5**, **General → Automatically open groups while searching** is enabled by default in the native card editor. It applies when **Filter tasks while typing** filters the list entries; template filtering alone does not activate it.
+**General → Automatically open groups while searching** is enabled by default in the native card editor. It applies when **Filter tasks while typing** filters the list entries; template filtering alone does not activate it.
 
 For example, searching for **smoke alarms** opens a previously collapsed **Home maintenance** section when it contains a match. Category and label views both support this. Clearing the input, with the clear button or keyboard, restores the previous state: sections that were closed close again, while previously open sections stay open. The saved browser state is not changed by the search. During temporary opening, matching groups stay open and the collapse-all control is unavailable.
 
@@ -83,7 +83,7 @@ Type a name in the card and choose **Add** or press Enter. This opens the task f
 
 ![Complete dashboard task editor with quick icons, due date, recurrence and separate collapsible category and label sections](images/en/todo-editor-b9.jpg)
 
-From **1.0.0b9**, **Category** and **Labels** are separate collapsible sections. Click a heading to open or close only that section; the category heading does not open its drop-down. The browser remembers each state for this card and user. A closed heading shows the category or label count. Quick icons still change the selection while closed, without losing the draft or disabling the unsaved-change check.
+**Category** and **Labels** are separate collapsible sections. Click a heading to open or close only that section; the category heading does not open its drop-down. The browser remembers each state for this card and user. A closed heading shows the category or label count. Quick icons still change the selection while closed, without losing the draft or disabling the unsaved-change check.
 
 The **Check smoke alarms** example includes a description, an optional due date/time and a repeat interval. It is a task, not an inventory product. On narrow screens, date and time use separate full-width rows; the recurrence value and unit stay aligned.
 
@@ -122,7 +122,7 @@ Available definitions follow **Global → To-do lists → This list**, with high
 
 A dynamic category belongs to this list; it is not automatically a saved global or type-wide definition. In the backend, **Save permanently** makes it reusable. Labels provide additional properties across categories and are selected from saved definitions. See [Categories](Categories) and [Labels](Labels).
 
-From **1.0.0b7**, both search fields have a **tap/hand button** for the drop-down and a **grid button** for a searchable chip popup. Select one category directly; toggle several labels and use **Apply selection**. These choices update only the task draft until you save its parent form. Canceling the popup leaves the previous selection unchanged. The same controls are available in the backend task/template editors. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
+Both search fields have a **tap/hand button** for the drop-down and a **grid button** for a searchable chip popup. Select one category directly; toggle several labels and use **Apply selection**. These choices update only the task draft until you save its parent form. Canceling the popup leaves the previous selection unchanged. The same controls are available in the backend task/template editors. See [Categories](Categories#select-a-category-on-an-entry) and [Labels](Labels#assign-labels).
 
 Status and error banners have a right-hand **X**. Closing a message does not complete, reopen or delete a task. See [Dismiss a message](Concepts#dismiss-a-message).
 
@@ -170,7 +170,7 @@ The card can indicate **due**, **due soon** and future tasks. A date-only task i
 
 ### Date-only red warnings and optional orange advance warning
 
-From **1.0.0b10**, open **Advance warning times** in the native card editor. **Mark date-only tasks red after the day ends** is **off by default**.
+Open **Advance warning times** in the native card editor. **Mark date-only tasks red after the day ends** is **off by default**.
 
 | Setting | Task with a date but no time | Task with an explicit time |
 | --- | --- | --- |

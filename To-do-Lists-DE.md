@@ -25,14 +25,14 @@ Aufgaben der ursprünglichen Karte lassen sich mit Kategorien, konfigurierten Ch
 | Name | Gemeinsamer Listenname. Eine Dashboard-Karte kann einen abweichenden Anzeigetitel verwenden. |
 | Listentyp | Beim Anlegen Aufgabenliste auswählen. Der Typ lässt sich später nicht ändern. |
 | Symbol | Optionales Listensymbol; ohne Vorgabe gilt das passende Standardsymbol. |
-| Ersten Buchstaben freier Einträge großschreiben (ab b11) | Standardmäßig aus. Schreibt Aufgabennamen beim Anlegen oder Bearbeiten groß; das Aktivieren benennt bestehende Aufgaben nicht rückwirkend um. |
+| Ersten Buchstaben freier Einträge großschreiben | Standardmäßig aus. Schreibt Aufgabennamen beim Anlegen oder Bearbeiten groß; das Aktivieren benennt bestehende Aufgaben nicht rückwirkend um. |
 | Globale Kategorien | Bietet für alle Listentypen gespeicherte Kategorien an. |
 | Kategorien dieses Listentyps | Bietet To-do-Kategorien an. Eigene Kategorien dieser Liste bleiben verfügbar. |
 | Globale Labels | Bietet für alle Listen gespeicherte Labels an. |
 | Labels für diesen Listentyp | Bietet To-do-Labels an. Eigene Labels dieser Liste bleiben verfügbar. |
 | Vorlagen für alle To-do-Listen | Bietet gemeinsame Aufgabenvorlagen zusätzlich zu den Vorlagen dieser Liste an. Artikel-Chips für Einkauf/Inventar gehören nicht hierher. |
 
-Ab **1.0.0b11** gehört diese Großschreibung zur Backend-Liste und gilt beim Anlegen oder Bearbeiten freier Aufgabennamen auch ohne geöffnetes Dashboard. Beispielsweise kann `kühlschrank reinigen` zu **Kühlschrank reinigen** werden. Es entsteht kein Produktdatensatz. Siehe die [Erklärung der gemeinsamen Listenoption](Shopping-Lists-DE#freie-namen-großschreiben).
+Diese Großschreibung gehört zur Backend-Liste und gilt beim Anlegen oder Bearbeiten freier Aufgabennamen auch ohne geöffnetes Dashboard. Beispielsweise kann `kühlschrank reinigen` zu **Kühlschrank reinigen** werden. Es entsteht kein Produktdatensatz. Siehe die [Erklärung der gemeinsamen Listenoption](Shopping-Lists-DE#freie-namen-großschreiben).
 
 Öffne die gespeicherte Liste für **Übersicht** und **Einträge**. Die Übersicht enthält eigene Kategorien, Labels und Vorlagen, Inhaltsfreigaben und bekannte Dashboard-Verwendung. **Liste bearbeiten** öffnet die Konfiguration, **Eintrag anlegen** die Aufgabe und **Skript-Anbindung** das optionale Listenskript.
 
@@ -49,27 +49,27 @@ Wähle in der Kartenauswahl die **HA-List-Manager-To-do-Karte** und die gewünsc
 | Kopf und Layout | Eigener Titel, Symbol und Symbolfarbe; normale/große Ansicht; einklappbare Darstellung. |
 | Aufgabenanzeige | Beschreibung und Labels, Schriftgröße, Trennlinien und Abstände. |
 | Kategorien | Reihenfolge, Zähler, Terminangaben und Warnsymbole. |
-| Label-Gruppierung (ab 1.0.0b4) | Optionaler Button zum Wechseln zwischen Kategorie- und Label-Abschnitten, mit im Browser gespeicherter Ansicht. |
+| Label-Gruppierung | Optionaler Button zum Wechseln zwischen Kategorie- und Label-Abschnitten, mit im Browser gespeicherter Ansicht. |
 | Aufgabenreihenfolge und Erledigung | Termin, alphabetisch oder manuell; erledigte Aufgaben anzeigen, ausblenden oder ans Ende stellen. |
 | Suche und Filter | Eingabesuche, vorübergehendes Öffnen von Treffergruppen, anfänglicher Datumsfilter und optionaler Filterbutton. |
 | Aktionen | Standardaktion und Verhalten bei kurzem Tippen oder langem Drücken. Siehe unten. |
 | Vorlagen | Sichtbarkeit, Position, Filter, Gruppierung und Popupbutton im Eingabefeld. |
-| Vorwarnzeiten | Eigene Minutenwerte für stündliche, tägliche, monatliche und nicht wiederholte Aufgaben; ab b10 schaltet 0 die orange Vorwarnung aus, und es gibt eine Option für rote Warnungen bei Terminen ohne Uhrzeit. |
+| Vorwarnzeiten | Eigene Minutenwerte für stündliche, tägliche, monatliche und nicht wiederholte Aufgaben; 0 schaltet die orange Vorwarnung aus, und es gibt eine Option für rote Warnungen bei Terminen ohne Uhrzeit. |
 | Optionale Ausgaben | Teilen und PDF. Ziele und Skripte werden im Backend konfiguriert. |
 
 **120 Minuten entsprechen zwei Stunden** Vorwarnzeit. Diese Optionen steuern die Anzeige in der Karte; sie planen nicht von selbst eine Handynachricht. Das Ausblenden einer Beschreibung oder eines Labels in einer Karte entfernt diese Daten nicht aus der Aufgabe.
 
 ### Optionale Labelansicht
 
-Ab **1.0.0b4** findest du im Karteneditor **Allgemein → Umschaltbare Label-Gruppierung**. Wähle **Deaktiviert** (Standard), **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels**. Bei aktivierter Funktion erscheint ein Button in der Optionsleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
+Im Karteneditor findest du **Allgemein → Umschaltbare Label-Gruppierung**. Wähle **Deaktiviert** (Standard), **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels**. Bei aktivierter Funktion erscheint ein Button in der Optionsleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
 
 Zum Beispiel kann **Rauchmelder prüfen** unter **Monatlich** und **Sicherheit** erscheinen und seine ursprüngliche Kategorie behalten. Erledigen, Bearbeiten, Terminänderungen und Löschen aktualisieren jede Darstellung derselben Aufgabe. Die Gesamtzahl verdoppelt sich nicht. Label-Abschnitte verwenden die Symbole und Farben der Labels; Aufgaben ohne Labels erscheinen unter **Ohne Label**. Der gemeinsame Auf-/Zuklappbutton folgt der aktiven Gruppierung. Kategorie- und Label-Abschnitte behalten getrennte gespeicherte Zustände. Siehe [Label-Gruppierung](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE). PDF und Listenbenachrichtigungen behalten ihre bisherige Ausgabe nach Kategorien.
 
-Ab **1.0.0b5** erhalten farbige Kategorie- und Labelköpfe automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
+Farbige Kategorie- und Labelköpfe erhalten automatisch einen lesbaren hellen oder dunklen Vordergrund. Auch weiße Labels bleiben dadurch lesbar. Siehe [Kopffarben](Categories-DE#kopffarben-und-suchtreffer).
 
 ### In zugeklappten Gruppen suchen
 
-Ab **1.0.0b5** ist **Allgemein → Gruppen bei Suche automatisch öffnen** im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Aufgaben beim Tippen filtern** die Listeneinträge filtert. Das Filtern von Vorlagen allein aktiviert sie nicht.
+**Allgemein → Gruppen bei Suche automatisch öffnen** ist im nativen Karteneditor standardmäßig eingeschaltet. Die Option greift, wenn **Aufgaben beim Tippen filtern** die Listeneinträge filtert. Das Filtern von Vorlagen allein aktiviert sie nicht.
 
 Suchst du zum Beispiel nach **Rauchmelder**, öffnet sich der zuvor zugeklappte Abschnitt **Haushaltspflege**, wenn er einen Treffer enthält. Das funktioniert in der Kategorie- und Labelansicht. Beim Leeren des Eingabefelds per X-Button oder Tastatur gilt wieder der vorherige Zustand: Zuvor geschlossene Abschnitte schließen sich wieder, zuvor offene bleiben offen. Die Suche verändert den gespeicherten Browserzustand nicht. Während der vorübergehenden Öffnung bleiben Treffergruppen offen; der gemeinsame Zuklappbutton ist nicht verfügbar.
 
@@ -83,7 +83,7 @@ Gib in der Karte einen Namen ein und nutze **Hinzufügen** oder Enter. Prüfe da
 
 ![Vollständiger deutscher Aufgabeneditor mit Schnellaktionen, Fälligkeit, Intervall und getrennt einklappbarer Kategorie und Labels](images/de/todo-editor-b9.jpg)
 
-Ab **1.0.0b9** sind **Kategorie** und **Labels** getrennt einklappbar. Ein Klick auf eine Überschrift öffnet oder schließt nur diesen Bereich; die Kategorieüberschrift öffnet keine Ausklappliste. Der Browser merkt sich jeden Zustand für diese Karte und diesen Benutzer. Geschlossene Überschriften zeigen die Kategorie beziehungsweise Labelanzahl. Die Schnellbuttons ändern die Auswahl auch geschlossen, ohne den Entwurf zu verlieren oder die Änderungsüberwachung abzuschalten.
+**Kategorie** und **Labels** sind getrennt einklappbar. Ein Klick auf eine Überschrift öffnet oder schließt nur diesen Bereich; die Kategorieüberschrift öffnet keine Ausklappliste. Der Browser merkt sich jeden Zustand für diese Karte und diesen Benutzer. Geschlossene Überschriften zeigen die Kategorie beziehungsweise Labelanzahl. Die Schnellbuttons ändern die Auswahl auch geschlossen, ohne den Entwurf zu verlieren oder die Änderungsüberwachung abzuschalten.
 
 Das Beispiel **Rauchmelder prüfen** enthält eine Beschreibung, eine optionale Fälligkeit mit Uhrzeit und ein Wiederholungsintervall. Es ist eine Aufgabe, kein Inventarprodukt. Auf schmalen Bildschirmen stehen Datum und Uhrzeit in getrennten Zeilen über die volle Breite; Intervall und Einheit bleiben ausgerichtet.
 
@@ -122,7 +122,7 @@ Für verfügbare Definitionen gilt **Global → To-do-Listen → Diese Liste**, 
 
 Eine dynamische Kategorie gehört zu dieser Liste und wird nicht automatisch eine gespeicherte globale oder typweite Definition. Ein Admin kann sie im Backend mit **Dauerhaft speichern** wiederverwendbar machen. Labels ergänzen Eigenschaften über Kategoriegrenzen hinweg und stammen aus gespeicherten Definitionen. Siehe [Kategorien](Categories-DE) und [Labels](Labels-DE).
 
-Ab **1.0.0b7** haben beide Suchfelder einen **Tipp-/Handbutton** für die Ausklappliste und einen **Rasterbutton** für ein durchsuchbares Chip-Popup. Eine Kategorie wählst du direkt; mehrere Labels schaltest du an oder aus und bestätigst **Auswahl übernehmen**. Bis zum Speichern des übergeordneten Formulars ändert das nur den Aufgabenentwurf. **Abbrechen** im Popup behält die vorherige Auswahl. Dieselben Bedienelemente gibt es in den Aufgaben-/Vorlageneditoren der Verwaltung. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
+Beide Suchfelder haben einen **Tipp-/Handbutton** für die Ausklappliste und einen **Rasterbutton** für ein durchsuchbares Chip-Popup. Eine Kategorie wählst du direkt; mehrere Labels schaltest du an oder aus und bestätigst **Auswahl übernehmen**. Bis zum Speichern des übergeordneten Formulars ändert das nur den Aufgabenentwurf. **Abbrechen** im Popup behält die vorherige Auswahl. Dieselben Bedienelemente gibt es in den Aufgaben-/Vorlageneditoren der Verwaltung. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
 
 Status- und Fehlermeldungen haben rechts ein **X**. Das Schließen einer Meldung erledigt, öffnet oder löscht keine Aufgabe. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
 
@@ -170,7 +170,7 @@ Die Karte kann **fällige**, **bald fällige** und zukünftige Aufgaben kennzeic
 
 ### Rote Warnungen ohne Uhrzeit und optionale orange Vorwarnung
 
-Ab **1.0.0b10** findest du im nativen Karteneditor unter **Vorwarnzeiten** die Option **Aufgaben ohne Uhrzeit erst nach Tagesende rot markieren**. Sie ist **standardmäßig aus**.
+Im nativen Karteneditor findest du unter **Vorwarnzeiten** die Option **Aufgaben ohne Uhrzeit erst nach Tagesende rot markieren**. Sie ist **standardmäßig aus**.
 
 | Einstellung | Aufgabe mit Datum ohne Uhrzeit | Aufgabe mit genauer Uhrzeit |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 [Startseite](Home-DE) · [Einkaufslisten](Shopping-Lists-DE) · [Produkte](Products-DE) · [Flowdiagramme](Alexa-Flow-DE)
 
-Artikel per Alexa zur Einkaufsliste hinzufügen und Listen abgleichen. Ein Administrator wählt eine vorhandene **Alexa-Devices-Liste** und eine **lokale Einkaufsliste in HA List Manager**. Die Verarbeitung läuft im Backend, auch ohne geöffnetes Dashboard. Diese Seite beschreibt **1.0.0b12**.
+Artikel per Alexa zur Einkaufsliste hinzufügen und Listen abgleichen. Ein Administrator wählt eine vorhandene **Alexa-Devices-Liste** und eine **lokale Einkaufsliste in HA List Manager**. Die Verarbeitung läuft im Backend, auch ohne geöffnetes Dashboard. Diese Seite beschreibt **1.0.0**.
 
 Am einfachsten ist **Alexa als Eingang – empfohlen**: Neue Alexa-Einträge übernehmen und ihre Quelle nach erfolgreichem Speichern löschen. Zwei optionale Abgleichmodi halten verknüpfte Artikel synchron; der dritte Modus sendet zusätzlich neue lokale Artikel an Alexa. Die [Flowdiagramme](Alexa-Flow-DE) zeigen Erkennung, Aliasse und die drei Modi Schritt für Schritt.
 
@@ -166,7 +166,7 @@ Verwende Namen einheitlich: **Gurke** und **Gurken** sind unterschiedliche Bezei
 
 ### Mitgelieferte Regeln und eigene Ausdrücke
 
-Die mitgelieferten deutschen und englischen Regelsätze decken derzeit **1–1.000** ab. Ab b11 toleriert der Abgleich mitgelieferter Zahlwörter Leerzeichen und Bindestriche: **fünfhundertdreiundzwanzig**, **fünf hundert drei und zwanzig** und **fünf-hundert-drei-und-zwanzig** ergeben jeweils 523. Englisch unterstützt beispielsweise **five hundred twenty-three**. Der verbleibende Artikelname wird an seiner ursprünglichen Wortgrenze erhalten.
+Die mitgelieferten deutschen und englischen Regelsätze decken derzeit **1–1.000** ab. Der Abgleich mitgelieferter Zahlwörter toleriert Leerzeichen und Bindestriche: **fünfhundertdreiundzwanzig**, **fünf hundert drei und zwanzig** und **fünf-hundert-drei-und-zwanzig** ergeben jeweils 523. Englisch unterstützt beispielsweise **five hundred twenty-three**. Der verbleibende Artikelname wird an seiner ursprünglichen Wortgrenze erhalten.
 
 Das Popup zeigt Grundausdrücke, statt jede Leerzeichen-/Bindestrichvariante einzeln aufzulisten. Du musst diese Varianten nicht als eigene Zuordnungen eintragen. Doppelte Schreibvarianten sind bereinigt; eigenständige Wörter wie englisch **and** behalten ihre unterstützten Alternativen. Die flexible Trennzeichenerkennung gilt für mitgelieferte Zahlwörter. Eigene Zuordnungen und vollständige Namensausnahmen behalten ihre hinterlegte Schreibweise.
 

@@ -39,7 +39,7 @@ Jede Liste bestimmt, ob globale und typbezogene Labels verfügbar sind. Die eige
 
 ## Labels zuweisen
 
-Ab **1.0.0b7** hat das Labelsuchfeld zwei Buttons: Das **Tipp-/Handsymbol** öffnet die bisherige Ausklappliste, das **Rastersymbol** ein durchsuchbares Chip-Popup. Das gilt für die drei Listenkarten und die entsprechenden Verwaltungsformulare. Du kannst weiterhin zum Suchen in das Feld tippen.
+Das Labelsuchfeld hat zwei Buttons: Das **Tipp-/Handsymbol** öffnet die bisherige Ausklappliste, das **Rastersymbol** ein durchsuchbares Chip-Popup. Das gilt für die drei Listenkarten und die entsprechenden Verwaltungsformulare. Du kannst weiterhin zum Suchen in das Feld tippen.
 
 ![Label-Chip-Popup mit ausgewähltem Frühstück und Bio sowie getrennten Buttons für Übernehmen, Leeren und Abbrechen](images/de/label-picker-b7.jpg)
 
@@ -59,7 +59,7 @@ Einkaufs- und To-do-Einträge haben eigene Label-Zuordnungen. Produktlabels kön
 
 ### Einkaufslabels am Produkt speichern
 
-Ab **1.0.0b9** aktivierst du **Labels auch am Produkt speichern** im Labelbereich eines verknüpften lokalen Einkaufsartikels, um die angebotene Auswahl zusätzlich am Produkt zu speichern. Die Option ist **standardmäßig aus**. Die Vorschau nennt ergänzte und entfernte Labels samt Geltungsbereich. **Speichern** übernimmt Eintragsänderungen und Produktänderungen gemeinsam; Abbrechen verwirft sie.
+Aktiviere **Labels auch am Produkt speichern** im Labelbereich eines verknüpften lokalen Einkaufsartikels, um die angebotene Auswahl zusätzlich am Produkt zu speichern. Die Option ist **standardmäßig aus**. Die Vorschau nennt ergänzte und entfernte Labels samt Geltungsbereich. **Speichern** übernimmt Eintragsänderungen und Produktänderungen gemeinsam; Abbrechen verwirft sie.
 
 Beispiel: Cola hat am Produkt die globalen Labels **Getränke** und **Alkoholfrei**; **Zuckerfrei** ist für diese Einkaufsliste angelegt. Wähle Getränke ab, Zuckerfrei dazu und aktiviere die Produktoption. Speichern erhält Alkoholfrei, entfernt die globale Getränkezuordnung bei Cola und ergänzt die listenspezifische Zuckerfreizuordnung. Auch späteren Ergänzungen in anderen Listen kann dadurch Getränke als Vorgabe fehlen; Zuckerfrei wird nur in seiner eigenen Liste angeboten. Andere vorhandene Einkaufsartikel behalten ihre eigenen Zuordnungen.
 
@@ -70,8 +70,6 @@ Geändert werden nur Labels, die diese Liste anbietet. Produktzuordnungen außer
 Ein freier Artikel zeigt die deaktivierte Checkbox mit dem Hinweis auf die vorherige Übernahme in die Produktdatenbank. Bring!- und To-do-Einträge bieten diese Abkürzung nicht. **Labels** lassen sich getrennt von Kategorie einklappen; der Browser merkt sich den Zustand. Die schnelle Labelauswahl funktioniert auch geschlossen. Wichtige Bereichshinweise und vorgemerkte Produktänderungen bleiben sichtbar; der Hinweis zur vorherigen Produktübernahme klappt mit seinem Bereich ein.
 
 ## Nach Labels gruppieren
-
-> Ab **1.0.0b4** verfügbar; ältere Betas enthalten diese Option nicht. Wähle **1.0.0b4** oder eine neuere Beta in der HACS-Versionsauswahl.
 
 Einkaufslisten-, Inventar- und To-do-Karte können zwischen Kategorieabschnitten und Label-Abschnitten wechseln. Die gespeicherte Kategorie bleibt dabei unverändert: Nur die Ansicht der Karte wechselt.
 
@@ -92,7 +90,7 @@ Die Label-Abschnitte verwenden Namen, Symbol und Farbe des jeweiligen Labels. **
 
 ### Lesbare Gruppenfarben
 
-Ab **1.0.0b5** wählen alle drei Listenkarten für farbige Kategorie- und Labelköpfe automatisch schwarze oder weiße Schrift und Symbole. Helle Hintergründe wie Weiß oder Gelb erhalten einen dunklen Vordergrund, dunkle Hintergründe einen hellen. Auch Datum, Zähler, Warnung und Aufklapppfeil bleiben lesbar. Gewählte Hintergrundfarbe, Größen und Abstände bleiben erhalten; eine zusätzliche Farbeinstellung ist nicht nötig.
+Alle drei Listenkarten wählen für farbige Kategorie- und Labelköpfe automatisch schwarze oder weiße Schrift und Symbole. Helle Hintergründe wie Weiß oder Gelb erhalten einen dunklen Vordergrund, dunkle Hintergründe einen hellen. Auch Datum, Zähler, Warnung und Aufklapppfeil bleiben lesbar. Gewählte Hintergrundfarbe, Größen und Abstände bleiben erhalten; eine zusätzliche Farbeinstellung ist nicht nötig.
 
 ### Ein Eintrag, mehrere Ansichten
 

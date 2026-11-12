@@ -91,15 +91,15 @@ In der Auswahl einer Liste werden gleichnamige Definitionen zusammengefasst; die
 
 Nutze eine **Kategorie** für den Hauptabschnitt und **Labels** für weitere Eigenschaften. Milch kann zum Beispiel zur Kategorie **Getränke** gehören und zusätzlich die Labels **Frühstück** und **Bio** tragen.
 
-Ab **1.0.0b4** können alle drei Listenkarten ihre sichtbaren Abschnitte optional von Kategorien auf Labels umschalten. Milch erscheint dann unter Frühstück und Bio, behält aber ihre eine Kategorie und bleibt derselbe Eintrag. Änderungen an einer Darstellung aktualisieren denselben Datensatz. Die doppelte Anzeige verdoppelt weder Einkaufsmenge noch Inventarbestand. Siehe [Nach Labels gruppieren](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
+Alle drei Listenkarten können ihre sichtbaren Abschnitte optional von Kategorien auf Labels umschalten. Milch erscheint dann unter Frühstück und Bio, behält aber ihre eine Kategorie und bleibt derselbe Eintrag. Änderungen an einer Darstellung aktualisieren denselben Datensatz. Die doppelte Anzeige verdoppelt weder Einkaufsmenge noch Inventarbestand. Siehe [Nach Labels gruppieren](Labels-DE#nach-labels-gruppieren) und das [durchgängige Beispiel](Categories-and-Labels-Example-DE).
 
 ## Auswahlpopups und ungespeicherte Formulare
 
-Ab **1.0.0b7** bieten Kategorie- und Labelsuchfelder den bisherigen Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Eine Kategorie wählst du direkt; mehrere Labels stellst du zusammen und bestätigst **Auswahl übernehmen**. Das ändert den Entwurf des offenen Formulars. Erst dessen **Speichern** übernimmt die Änderungen dauerhaft. Siehe die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
+Kategorie- und Labelsuchfelder bieten den bisherigen Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Eine Kategorie wählst du direkt; mehrere Labels stellst du zusammen und bestätigst **Auswahl übernehmen**. Das ändert den Entwurf des offenen Formulars. Erst dessen **Speichern** übernimmt die Änderungen dauerhaft. Siehe die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
 
 ## Eine Meldung schließen
 
-Ab **1.0.0b7** haben Status- und Fehlermeldungen in Einkaufslisten-, Inventar-, To-do- und Entity-Verlaufskarte ein **X rechts**. Es blendet die aktuelle Meldung aus, ohne die Aktion rückgängig zu machen, die Fehlerursache zu beheben oder Daten zu löschen. Ein neues Aktionsergebnis oder ein neuer Fehler kann wieder eine Meldung anzeigen. Das ist keine dauerhafte Einstellung zum Abschalten von Benachrichtigungen.
+Status- und Fehlermeldungen in Einkaufslisten-, Inventar-, To-do- und Entity-Verlaufskarte haben ein **X rechts**. Es blendet die aktuelle Meldung aus, ohne die Aktion rückgängig zu machen, die Fehlerursache zu beheben oder Daten zu löschen. Ein neues Aktionsergebnis oder ein neuer Fehler kann wieder eine Meldung anzeigen. Das ist keine dauerhafte Einstellung zum Abschalten von Benachrichtigungen.
 
 ![Vollständige Einkaufskarte mit erfolgreicher Versandmeldung und ihrem Schließenbutton](images/de/dismissible-notice-b7.jpg)
 
@@ -115,7 +115,7 @@ Beim Anlegen oder Bearbeiten eines Produkts aus einem Einkaufsartikel behält di
 
 ## Freie Namen formatieren
 
-Ab **1.0.0b11** kann eine Einkaufs-/To-do-/Bring!-Liste optional den **ersten Buchstaben freier Einträge großschreiben**. Die Vorgabe ist aus. Sie formatiert Namen beim Anlegen oder Bearbeiten freier Einträge, auch beim Alexa-Import ohne geöffnete Karte. Das Aktivieren benennt nicht alle vorhandenen Einträge um; Namen verknüpfter Produkte bleiben unverändert. Die Listeneinstellung ist von Kartenanzeige und zentralen Produktnamenvorgaben getrennt. Siehe [Listenoptionen](Shopping-Lists-DE#freie-namen-großschreiben).
+Eine Einkaufs-/To-do-/Bring!-Liste kann optional den **ersten Buchstaben freier Einträge großschreiben**. Die Vorgabe ist aus. Sie formatiert Namen beim Anlegen oder Bearbeiten freier Einträge, auch beim Alexa-Import ohne geöffnete Karte. Das Aktivieren benennt nicht alle vorhandenen Einträge um; Namen verknüpfter Produkte bleiben unverändert. Die Listeneinstellung ist von Kartenanzeige und zentralen Produktnamenvorgaben getrennt. Siehe [Listenoptionen](Shopping-Lists-DE#freie-namen-großschreiben).
 
 [Alexa](Alexa-DE) verbindet eine lokale Einkaufsliste. **Alexa als Eingang – empfohlen** übernimmt nur. **Verknüpfte Artikel abgleichen** synchronisiert zusätzlich bestehende Verknüpfungen; **Abgleich mit neuen lokalen Artikeln** überträgt außerdem künftige neu angelegte offene lokale Einträge. Ein Moduswechsel lädt keine vorhandenen Artikel hoch. Aliasse wählen nach Mengen-/Einheitenerkennung ein Produkt oder ersetzen einen ganzen Namen. Kategorie-, Label- und Produktregeln gehören weiterhin zur Zielliste. Siehe die [Flowdiagramme](Alexa-Flow-DE).
 
