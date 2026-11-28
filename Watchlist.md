@@ -45,4 +45,10 @@ Under **HA List Manager → Watchlist → Updates**, an administrator can set th
 
 A **Fixed TV destination** in the card editor preselects that destination each time. You can change it in the dialog. With the field empty, the card suggests the last available destination used in that browser. The script receives the title, TMDB ID and destination, plus the season, episode, IMDb ID and source details when available. Your script can open an app, start playback or perform actions such as making an announcement and dimming the lights.
 
-The [demo script](examples/watchlist-tv-notification.yaml) shows the received values in a persistent Home Assistant notification. Add the entry to `scripts.yaml`, reload HA scripts and select it in the Watchlist settings.
+### Add the demo script in the Home Assistant editor
+
+1. Go to **Settings → Automations & scenes → Scripts → Create script → Create new script**.
+2. Open the three-dot menu in the top right and select **Edit in YAML**. Replace the editor contents with the [demo script](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/examples/watchlist-tv-notification.yaml). The block starts with `alias:`.
+3. Save the script and select **HA List Manager · Watchlist TV Demo** in the Watchlist settings.
+
+The demo displays the received values in a persistent Home Assistant notification. Home Assistant loads the script when you save it.

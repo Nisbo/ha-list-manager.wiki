@@ -45,4 +45,10 @@ In **HA List Manager → Watchlist → Aktualisierungen** stellt der Admin Start
 
 Ein **Festes TV-Ziel** im Karteneditor wird bei jedem Öffnen vorausgewählt und kann im Dialog geändert werden. Ohne festes Ziel schlägt die Karte das zuletzt verwendete verfügbare Ziel dieses Browsers vor. Das Skript erhält unter anderem den Titel, die TMDB-ID, das Ziel und, sofern vorhanden, Staffel, Folge, IMDb-ID und Angaben zur Quelle. Das Skript entscheidet, ob es eine App öffnet, eine Wiedergabe startet oder zum Beispiel eine Ansage macht und das Licht dimmt.
 
-Das [Demo-Skript](examples/watchlist-tv-notification.yaml) zeigt die übergebenen Werte in einer persistenten Home-Assistant-Benachrichtigung. Füge den Eintrag in `scripts.yaml` ein, lade die HA-Skripte neu und wähle das Demo-Skript in den Watchlist-Einstellungen aus.
+### Demo-Skript im Home-Assistant-Editor anlegen
+
+1. Öffne **Einstellungen → Automatisierungen & Szenen → Skripte → Skript erstellen → Neues Skript erstellen**.
+2. Öffne oben rechts das Drei-Punkte-Menü und wähle **In YAML bearbeiten**. Ersetze den Inhalt durch das [kopierfertige Demo-Skript](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/examples/watchlist-tv-notification.yaml). Der Block beginnt mit `alias:`.
+3. Speichere das Skript und wähle **HA List Manager · Watchlist TV Demo** in den Watchlist-Einstellungen aus.
+
+Die Demo zeigt die empfangenen Werte in einer persistenten Home-Assistant-Benachrichtigung. Home Assistant übernimmt das Skript beim Speichern.
