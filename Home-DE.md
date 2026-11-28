@@ -56,6 +56,7 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 | [Backend-Einstellungen](Backend-Settings-DE) | Verwaltungsbereiche, Berechtigungen, zentrale Einstellungen, Favoriten und Statistiken. |
 | [Entity-Verlauf](Entity-History-DE) | HA-Entitäten aufzeichnen, Altdaten importieren und Messungen bearbeiten, ausblenden oder löschen. |
 | [Verlaufskarte](Entity-History-Card-DE) | Bis zu fünf Entitäten, Punktverbindungen, Referenzlinien, Filter und Legende konfigurieren. |
+| [Watchlist](Watchlist-DE) | Beta-Anleitung für Filme und Serien, Streaming-Angebote, Aktualisierungen und TV-Skripte. |
 | [Datensicherung](Backup-and-Restore-DE) | Sicherungen erstellen, hochladen und herunterladen; Wiederherstellung und HA-Backups verstehen. |
 | [Datenübernahme aus der alten Karte](Data-Import-DE) | Einkauf, To-do oder Inventar in neue Listen kopieren, optional EAN-Produkte beim Inventar übernehmen und Kategorien, Chips und Importhinweise prüfen. |
 | [Kategorien](Categories-DE) | Geltungsbereiche, Priorität und dauerhaftes Speichern dynamischer Kategorien. |
