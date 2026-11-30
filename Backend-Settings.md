@@ -44,10 +44,12 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Dishes | Central ingredient sets for local shopping lists. [Chips, Dishes and Recipes](Chips-Dishes-and-Recipes#dishes). |
 | Inventory | Product assignments, stock, groups with separate member overview/search, and replenishment. [Inventory](Inventory). |
 | Entity inventory | Add/manage tracked entities, fill older history, correct/hide/delete measurements. [Entity History backend](Entity-History) and separate [History Card](Entity-History-Card). |
-| Scanners | Devices, pending requests, history and simulation. [Scanners](Scanners). |
+| Scanners | Devices, pending scans, history, simulation and script QR codes. [Scanners](Scanners). |
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
 | Alexa | Three modes for one fixed local shopping target, aliases, optional quantities/units and products, status/review and read-only testing. [Alexa](Alexa). |
-| Settings | New-product name defaults, scanner fallback and central Tandoor connection. See below. |
+| Watchlist | TMDB, streaming region, progress settings, updates and TV scripts. [Watchlist](Watchlist). |
+| TV Guide | XMLTV feeds, station selection and the Open live script. [TV Guide](TV-Guide). |
+| Settings | Product names and source, scanner fallback, Tandoor connection and interface reload. See below. |
 | Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or inventory into new lists, optionally including inventory EAN products. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |
 
@@ -91,6 +93,16 @@ Enter your Tandoor address and API token. Leaving the token field blank retains 
 After saving, enable Tandoor separately on each desired **local shopping list**. Its list options control result limit, initial ingredient search and initially excluded small/custom units. Recipe selection happens in the card. See [Tandoor recipes](Chips-Dishes-and-Recipes#tandoor-recipes).
 
 The central Tandoor address/token and scanner fallback are integration options stored by Home Assistant. Keep a Home Assistant configuration backup for these options; the standalone [database snapshot](Backup-and-Restore) covers the integration database, not all HA configuration.
+
+### Product data source
+
+Since **1.1.0 Beta 6**, **Settings → Product data source** can point to a server compatible with the Open Food Facts v3 product lookup API. Enter the server's base URL and an API key if the server requires one. The list manager adds the request path. Test the connection, then save the settings.
+
+The integration checks local products first. Unknown barcodes and explicit product refreshes use the selected source. You can enable fallback to Open Food Facts for missing products and for server errors separately. Both fallbacks are off by default. The key belongs to the configured server, so changing the server URL removes the stored key.
+
+### Reload the interface
+
+Since **1.1.0 Beta 3**, open dashboards show a reload notice when updated frontend files are available. An administrator can also select **Settings → Interface → Reload interface** to renew the resource URLs. Saved filters and browser preferences are retained. Save any open forms before reloading.
 
 ## Free-name formatting by list
 

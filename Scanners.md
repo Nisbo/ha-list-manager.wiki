@@ -12,11 +12,23 @@ HA List Manager processes supported scanner events centrally in the **backend**.
 
 ## 1. Connect a supported scanner to Home Assistant
 
-The current hardware connection uses the **Eyoyo EY-015P in Bluetooth LE mode** with the separate **Eyoyo EY-015P Barcode Scanner (BLE)** integration. A Home Assistant Bluetooth adapter or a compatible ESPHome Bluetooth proxy must be in range. Follow the hardware integration's [installation and pairing instructions](https://github.com/lyntoo/eyoyo-ey015p-ble-ha).
+For an **Eyoyo EY-015P in Bluetooth LE mode**, use the separate **Eyoyo EY-015P Barcode Scanner (BLE)** integration. A Home Assistant Bluetooth adapter or a compatible ESPHome Bluetooth proxy must be in range. Follow the hardware integration's [installation and pairing instructions](https://github.com/lyntoo/eyoyo-ey015p-ble-ha).
 
 HA List Manager listens for that integration's **`eyoyo_barcode_scanned`** event. Its `code` contains the scanned value and `address` identifies the device. A generic Bluetooth keyboard/HID connection is not the same event connection.
 
 To find the device address, inspect the scanner integration or listen for `eyoyo_barcode_scanned` in Home Assistant's developer event tools, then scan a barcode. Use the address reported by **your scanner**, not the placeholder shown in the example form.
+
+### MQTT and entity sources
+
+Select the applicable **Scanner source** when you register the device:
+
+| Source | Setup |
+| --- | --- |
+| **MQTT (generic)**, since **1.1.0 Beta 2** | Enable MQTT in Home Assistant and enter the topic. Select plain text for a barcode alone or JSON and enter the barcode field path. If several scanners publish to one JSON topic, configure a distinguishing scanner value for each. An optional scan ID helps suppress repeats. Retained MQTT messages are ignored. |
+| **Home Assistant entity**, since **1.1.0 Beta 4** | Select a scanner entity. Leave the barcode attribute blank to read its state, or enter the attribute containing the barcode. An optional scan-ID attribute lets the same barcode be scanned again with a new ID. Existing values at startup are ignored. |
+| **USB 2 MQTT Scanner**, since **1.1.0 Beta 4** | Enable MQTT Discovery in the scanner and select its detected **Last scan** sensor. The integration reads the barcode and scan ID from its attributes. |
+
+Register each physical scanner through one source to avoid duplicate bookings. The routing options below apply after HA List Manager recognizes the device.
 
 ## 2. Register the device in HA List Manager
 
@@ -25,7 +37,7 @@ Open **Scanner → Devices** in the administration panel, then choose **Create s
 | Option | What to enter or choose |
 | --- | --- |
 | Name | A readable name, such as Kitchen scanner. |
-| Address | The device address from the scanner event. |
+| Scanner source | Choose the connection type and fill in its address, topic or entity. |
 | Scanner enabled | Enable bookings for this physical device. Unknown or disabled devices are recorded as ignored rather than changing stock. |
 | Routing | Active target/default target, or a fixed inventory and action. |
 
@@ -94,9 +106,15 @@ For example, scan Pantry's **Remove stock** code, then scan Milk. You do not nee
 
 The Eyoyo pairing/setup QR codes and HA List Manager's inventory QR codes serve different purposes: pair the hardware using its own integration/manual, then use HA List Manager's codes for inventory routing.
 
+### QR codes that run an HA script
+
+Since **1.1.0 Beta 6**, open **Scanners → Script QR codes**, choose a Home Assistant script and optionally enter an identifier such as `Kitchen`. Create the code and download it as a PNG. An enabled registered scanner starts the script independently of its assigned list. Deleting the saved code also disables printed copies.
+
+The script receives `scanner_id`, `scanner_name`, and `scanned_at` (ISO 8601 in UTC). If you entered an identifier, it also receives `identifier`. For example, use `{{ identifier | default('') }}` in a template. See [task QR actions](To-do-Lists#qr-actions-for-existing-tasks) for codes linked to a specific task.
+
 ## 5. Understand product lookup and review
 
-For a numeric product barcode, the backend first checks the **local product database**. If it is unknown, it tries **Open Food Facts**. Known local products do not need another external lookup for each scan.
+For a numeric product barcode, the backend checks the **local product database** first. For unknown codes, it queries the configured [product data source](Backend-Settings#product-data-source). The default source is Open Food Facts.
 
 Product codes must contain **4–32 digits**; leading zeroes are part of the code. HA List Manager's own inventory control codes are handled separately. An arbitrary text QR code is not automatically a product.
 
@@ -105,7 +123,7 @@ flowchart TD
     A[Receive a supported scanner event] --> B{Known enabled device?}
     B -->|No| I[Record as ignored / no stock change]
     B -->|Yes| C[Resolve fixed route or active/default target]
-    C --> D[Find product locally / otherwise Open Food Facts]
+    C --> D[Find product locally or use the configured source]
     D --> E{Product and action ready?}
     E -->|Yes: action can proceed| F[Apply inventory action in backend]
     E -->|No: unknown product or review needed| G[Offer to target card / keep pending]
@@ -122,7 +140,7 @@ This diagram describes **product scans**. A valid inventory QR control code chan
 
 Finding a product is not the same as finding its assignment in the selected inventory. If Milk is already in Products but not yet in Pantry, its first inventory scan requires review. Confirm initial stock, minimum and category rather than assuming it already belongs there.
 
-An Open Food Facts result can already create a reusable **product record** before its inventory assignment is reviewed. Dismissing the pending scan does not necessarily remove that independent product record. No stock is booked merely because a product was found.
+A result from the product data source can already create a reusable **product record** before its inventory assignment is reviewed. Dismissing the pending scan does not necessarily remove that independent product record. No stock is booked merely because a product was found.
 
 External data can be incomplete or wrong. Review the name, brand and package quantity when first assigning a product. Product category defaults and available saved categories can be used in the inventory workflow; an external lookup does not guarantee a correct category. See [Products](Products) and [Categories](Categories).
 
@@ -133,7 +151,7 @@ Open **Scanner → Pending** in the administration panel. A matching inventory c
 | Reason for waiting | What to do |
 | --- | --- |
 | Product not found locally or externally | Open the request and enter the missing product details, then review its inventory values. |
-| Open Food Facts unavailable | Leave the request pending and retry later, or enter the product manually. Existing local products can still be used. |
+| Product data source unavailable | Leave the request pending and retry later, or enter the product manually. Existing local products can still be used. |
 | Product not yet assigned to this inventory | Review the new inventory assignment, initial stock, minimum, replenishment rule and category. |
 | Requested removal exceeds available stock | Check the actual stock and requested action before saving the reviewed result. |
 | Correction without a new stock value | Enter the counted stock value. |

@@ -69,6 +69,10 @@ Only labels offered by this list are changed. Product assignments hidden by disa
 
 A free-text item shows the disabled checkbox and a hint to save it in the product database first. Bring! and To-do entries do not offer this shortcut. **Labels** can be collapsed independently of Category, with its state remembered in the browser. Quick label selection still works while closed. Important scope warnings and pending product changes remain visible; the free-item save-first hint collapses with its section.
 
+### Filter labels
+
+Since **1.1.0 Beta 3**, enable **Hide on list entries** in the label editor to use a label for filters and groups without showing its badge on every card row. For example, assign shop labels to products and filter the list before shopping. The label remains selectable in editors. Pickers list these **Filter labels** separately from **Other labels**.
+
 ## Group by labels
 
 The shopping, inventory and to-do cards can switch between category sections and label sections. The saved category remains unchanged: only the card's view changes.

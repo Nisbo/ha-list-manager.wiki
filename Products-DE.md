@@ -43,6 +43,12 @@ Die Inventarkarte bietet außerdem über **Erfassen** ein Neuproduktformular:
 
 Suche vor dem Anlegen eines weiteren Produkts nach Name, Marke oder EAN. Gleichnamige Produkte können unterschiedliche Marken oder Packungsgrößen darstellen. Prüfe diese Angaben vor der Auswahl. Der Ablauf in der Einkaufskarte bietet passende vorhandene Produkte an, damit du einen Datensatz verknüpfen kannst, anstatt eine Dublette anzulegen.
 
+### Direkt in die Produktdatenbank scannen
+
+Seit **1.1.0 Beta 2** kannst du unter **HA List Manager → Produkte** die Kamera öffnen oder die Produktdatenbank als Ziel eines aktiven Scanners wählen. Ein Scan öffnet den Produkteditor. Prüfe Name und Angaben und speichere. Offene Scans lassen sich nach dem Schließen des Editors wieder öffnen. Pro wartendem Scan kann jeweils ein Editor die Daten bearbeiten.
+
+Für lokal unbekannte Barcodes greift die Integration auf die [konfigurierte Produktdatenquelle](Backend-Settings-DE#produktdatenquelle) zu. Seit **1.1.0 Beta 6** können Admins dafür einen kompatiblen eigenen Server wählen.
+
 ## Eine alte EAN-Datenbank übernehmen
 
 Ein Administrator kann beim [Import einer alten Karte als Inventar](Data-Import-DE#optionale-ean-datenbank) **EAN-Datenbank übernehmen** aktivieren. Wähle die bisherige eigene EAN-To-do-Entität. Ein konfiguriertes `ean_database_entity` schlägt die Quelle vor, schaltet die Übernahme aber nicht automatisch ein.
@@ -64,7 +70,7 @@ Inventare verknüpfen ihren Bestand über eine ausdrückliche EAN oder einen ein
 | Kategoriezuordnung | Gespeicherte Kategorie-Vorgaben für die jeweiligen Geltungsbereiche und Listen. |
 | Labels | Weitere Eigenschaften, etwa Frühstück oder Bio. |
 
-Im Produktdialog der Verwaltung prüft **Aktualisieren**, ob die EAN bereits einem Produkt zugeordnet ist, und ruft Produktangaben von Open Food Facts ab. Prüfe das Ergebnis; der Abruf speichert das Formular noch nicht. Fehlende externe Daten verhindern die manuelle Eingabe des Produkts nicht.
+Im Produktdialog der Verwaltung prüft **Aktualisieren**, ob die EAN bereits einem Produkt zugeordnet ist, und ruft Produktangaben von der [konfigurierten Quelle](Backend-Settings-DE#produktdatenquelle) ab. Prüfe das Ergebnis; der Abruf speichert das Formular noch nicht. Fehlende externe Daten verhindern die manuelle Eingabe des Produkts nicht.
 
 Der Produkteditor bietet in Einkauf, Inventar und Verwaltung dieselben Produktfelder und denselben Abrufablauf. Die umgebende Kategorieauswahl und die Speicheraktionen richten sich danach, wo du ihn geöffnet hast.
 

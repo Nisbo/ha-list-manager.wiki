@@ -181,6 +181,14 @@ Die Karte kann erledigte Einträge ausblenden oder ans Ende verschieben. Wie die
 
 **Einkaufen und Einlagern sind getrennte Vorgänge.** Kaufe zwei Milchpackungen, markiere den Einkauf als erledigt und buche sie beim Einräumen anschließend über das Inventar.
 
+### Erledigte Artikel automatisch löschen
+
+Seit **1.1.0 Beta 1** können Admins beim Bearbeiten einer lokalen Einkaufsliste **Erledigte Artikel automatisch löschen** einschalten. Bei Verzögerung null wird ein neu abgehakter Eintrag sofort gelöscht. Mit einer Verzögerung kannst du den Eintrag vorher wieder öffnen und die Löschung aufheben. Die Löschzeitpunkte überstehen HA-Neustarts. Optional fragt die Karte vor dem manuellen Abhaken nach. Bereits erledigte Einträge bleiben beim Einschalten erhalten.
+
+### Artikel manuell sortieren
+
+Seit **1.1.0 Beta 5** kannst du im Karteneditor **Manuell per Drag & Drop** wählen. Die Reihenfolge wird in der lokalen Liste gemeinsam genutzt. Verschiebe den Artikel am Ziehgriff oder mit den Pfeiltasten. Die Einfügelinie zeigt den Zielplatz. Neue Artikel landen am Ende ihrer Kategorie. Verschieben ist innerhalb einer Kategorie möglich. Bei Labelgruppen und Bring!-Listen entfallen die Ziehgriffe.
+
 ## 5. Kategorien, Labels und Angebotsbedingung nutzen
 
 Ordne einen Artikel einer Kategorie wie **Obst & Gemüse** zu. Labels wie **Frühstück** oder **Für Gäste** ergänzen Eigenschaften über Kategoriegrenzen hinweg.
@@ -230,6 +238,8 @@ Du kaufst gelegentlich Bananen und möchtest sie unabhängig vom aktuellen Einka
 *Das Beispiel wählt eine gespeicherte listenbezogene Kategorie Obst & Gemüse. Der gelbe Bereich vergleicht Allgemein mit der neuen Produktkategorie. Seine Checkbox ist nicht ausgewählt: Die Produktvorgabe wird gespeichert, ohne diesen Einkaufsartikel zu verschieben. Dasselbe gilt beim Bearbeiten eines bereits verknüpften Produkts.*
 
 Späteres Löschen des Einkaufsartikels entfernt nicht sein Produkt. Der wiederverwendbare Datensatz liegt in der gemeinsamen Produktdatenbank, nicht nur in einem Listeneintrag oder in der Schnelleingabehistorie eines Browsers. Browserlokale Schnelleingaben sind Komfortfunktionen, keine Produktdatensätze.
+
+Seit **1.1.0 Beta 7** kannst du unter **Produktaktionen** im Artikeldialog ein Produkt anlegen oder verknüpfen und optional einen Schnelleingabe-Chip für diese Liste erstellen. Der Bereich merkt sich, ob er aufgeklappt war. Beim Zurückgehen zum Artikeldialog bleiben Fokus und Scrollposition erhalten.
 
 ### EAN-Abfrage und dynamische Kategorien
 

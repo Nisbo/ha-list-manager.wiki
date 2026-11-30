@@ -154,6 +154,20 @@ In menu mode, select an action and choose **Run**. Opening the menu alone does n
 
 Unavailable due-date actions are disabled. The next-due actions **update the same task**; they do not create an occurrence history or a new task for each missed interval.
 
+### Record checks and pause monitoring
+
+Since **1.1.0 Beta 3**, completing a task or setting its next due date records **Last checked**. The action menu can also set that time directly. The card editor controls whether it appears and whether it shares a line with the due date. Use **Pause monitoring** on an individual task to keep its due date while excluding it from due warnings and the next-due calculation.
+
+### QR actions for existing tasks
+
+Since **1.1.0 Beta 5**, choose **Create QR code…** in a task's action menu. Select completion, the next due date from today or from the previous date, or **Set only Last checked to now**. You can copy, download or print the QR code. It continues to refer to the task if you rename it.
+
+Use the camera button in the To-do toolbar to scan the code. Camera scans ask for confirmation by default. The card editor lets you enable direct execution. Registered scanners run the action centrally from their assigned workflow, including when the To-do card is closed. A paused task remains paused.
+
+### Manual task order
+
+Since **1.1.0 Beta 5**, the card editor offers **Manually with drag & drop** for local tasks. Move entries within a category with the grip or arrow keys. Filtering preserves hidden entries' positions. The drag grips are available in category view. The default sort is still by due date.
+
 ### Example: keep a schedule or restart the interval
 
 Suppose **Check smoke alarms** was due **1 November at 10:00**, repeating every **7 days**, and you perform the action on **3 November at 15:00**:

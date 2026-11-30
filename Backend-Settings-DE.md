@@ -44,10 +44,12 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Gerichte | Zentrale Zutatenlisten für lokale Einkaufslisten. [Chips, Gerichte und Rezepte](Chips-Dishes-and-Recipes-DE). |
 | Inventar | Produktzuordnungen, Bestand, Gruppen mit getrennter Mitgliederübersicht/-suche und Nachbestellung. [Inventar](Inventory-DE). |
 | Entity-Inventar | HA-Entitäten hinzufügen/verwalten, Altdaten auffüllen und Messwerte bearbeiten, ausblenden oder löschen. [Entity-Verlauf](Entity-History-DE) und eigene [Verlaufskarte](Entity-History-Card-DE). |
-| Scanner | Geräte, wartende Vorgänge, Verlauf und Simulation. [Scanner](Scanners-DE). |
+| Scanner | Geräte, wartende Vorgänge, Verlauf, Simulation und Skript-QR-Codes. [Scanner](Scanners-DE). |
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
 | Alexa | Drei Modi für eine feste lokale Einkaufsliste, Aliasse, optionale Mengen/Einheiten und Produkte, Status/Prüfung sowie lesender Test. [Alexa](Alexa-DE). |
-| Einstellungen | Vorgaben für neue Produktnamen, Scanner-Standardziel und zentrale Tandoor-Verbindung; siehe unten. |
+| Watchlist | TMDB, Streaming-Land, Fortschritt, Aktualisierungen und TV-Skripte. [Watchlist](Watchlist-DE). |
+| TV-Programm | XMLTV-Quellen, Senderauswahl und Skript für „Live öffnen“. [TV-Programm](TV-Guide-DE). |
+| Einstellungen | Produktnamen und Datenquelle, Scanner-Standardziel, Tandoor-Verbindung und Neuladen der Oberfläche; siehe unten. |
 | Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder Inventar in neue Listen kopieren, beim Inventar optional mit EAN-Produkten. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |
 
@@ -91,6 +93,16 @@ Gib deine Tandoor-Adresse und den API-Token ein. Ein leeres Tokenfeld behält ei
 Aktiviere Tandoor nach dem Speichern getrennt für jede gewünschte **lokale Einkaufsliste**. Deren Optionen steuern Trefferlimit, anfängliche Zutatensuche und zunächst nicht ausgewählte kleine/eigene Einheiten. Rezepte wählst du in der Karte aus. Siehe [Tandoor-Rezepte](Chips-Dishes-and-Recipes-DE).
 
 Die zentrale Tandoor-Adresse samt Token und das Scanner-Standardziel sind Integrationsoptionen in Home Assistant. Sichere diese mit einer HA-Konfigurationssicherung. Die separate [Datenbanksicherung](Backup-and-Restore-DE) erfasst die Integrationsdatenbank, nicht die gesamte HA-Konfiguration.
+
+### Produktdatenquelle
+
+Seit **1.1.0 Beta 6** kannst du unter **Einstellungen → Produktdatenquelle** einen mit der Open Food Facts API v3 für Produktabfragen kompatiblen Server wählen. Trage die Basisadresse ein und ergänze bei Bedarf einen API-Schlüssel. Den Abfragepfad setzt der List Manager selbst. Teste die Verbindung und speichere die Einstellungen.
+
+Die Integration prüft zuerst den lokalen Produktbestand. Für unbekannte Barcodes und beim ausdrücklichen Aktualisieren nutzt sie die gewählte Quelle. Du kannst den Rückfall auf Open Food Facts für fehlende Produkte und Serverfehler getrennt aktivieren. Beide Optionen sind zunächst aus. Beim Wechsel der Serveradresse wird der gespeicherte Schlüssel entfernt.
+
+### Oberfläche neu laden
+
+Seit **1.1.0 Beta 3** erscheint in geöffneten Dashboards ein Hinweis, wenn neue Oberflächendateien verfügbar sind. Admins können außerdem über **Einstellungen → Oberfläche → Oberfläche neu laden** die Dateiadressen erneuern. Gespeicherte Filter und Browser-Einstellungen bleiben erhalten. Speichere offene Formulare vor dem Neuladen.
 
 ## Freie Namen pro Liste formatieren
 

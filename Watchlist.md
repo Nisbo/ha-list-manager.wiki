@@ -51,4 +51,4 @@ A **Fixed TV destination** in the card editor preselects that destination each t
 2. Open the three-dot menu in the top right and select **Edit in YAML**. Replace the editor contents with the [demo script](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/examples/watchlist-tv-notification.yaml). The block starts with `alias:`.
 3. Save the script and select **HA List Manager · Watchlist TV Demo** in the Watchlist settings.
 
-The demo displays the received values in a persistent Home Assistant notification. Home Assistant loads the script when you save it.
+The demo displays the received values in a persistent Home Assistant notification. Home Assistant loads the script when you save it. The [TV Guide demo](TV-Guide#run-a-script-with-open-live) uses station and broadcast details.

@@ -56,6 +56,8 @@ Keep normal Home Assistant backups too: the integration's `.db` snapshot is not 
 
 **Backup files can contain stored credentials.** Keep downloaded copies protected and do not attach a real database to a public issue or wiki page. Validation checks the database's structure and integrity; it does not anonymize its contents.
 
+The [TV Guide](TV-Guide#backups) stores its feed settings, cached listings and favorites in Home Assistant's configuration storage. To include them, choose a Home Assistant backup that includes the configuration.
+
 ## 3. Create and download a snapshot
 
 1. Open Data backup and choose **Create backup**.

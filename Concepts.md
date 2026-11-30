@@ -97,6 +97,12 @@ Each of the three list cards can optionally switch its visible sections from cat
 
 Category and label search fields offer both the original drop-down button and a grid button for a chip popup. Choose one category directly; select several labels and use **Apply selection**. These choices change the open form's draft. Its **Save** button still stores the changes. See the illustrated [category](Categories#select-a-category-on-an-entry) and [label](Labels#assign-labels) instructions.
 
+## List filters and keyboard options
+
+Since **1.1.0 Beta 1**, the filter menu on each list card includes labels and saved quick filters. Shopping also offers offer filters, Inventory has stock filters, and To-do has task filters and a saved default. Saved quick filters belong to your user and list and are available across devices. The active selection is local to the browser.
+
+Since **1.1.0 Beta 5**, the shopping, inventory and To-do card editors offer **Run dialog actions with Enter** and **Focus input when opening the dialog**. You can enable either independently. Enter looks up the product first in an EAN field. Multiline fields keep their usual behavior and deletion still requires its own confirmation. Since **Beta 6**, **Focus input after adding** can return the cursor to the card input. All three options start off. Focusing a field can open the on-screen keyboard.
+
 ## Dismiss a message
 
 Status and error banners in the Shopping, Inventory, To-do and Entity History cards have an **X on the right**. It hides the current message without undoing the action, fixing an error's cause or deleting data. A new action result or error can display a message again; this is not a permanent notification-disable setting.

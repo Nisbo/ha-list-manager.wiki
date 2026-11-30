@@ -69,6 +69,10 @@ Geändert werden nur Labels, die diese Liste anbietet. Produktzuordnungen außer
 
 Ein freier Artikel zeigt die deaktivierte Checkbox mit dem Hinweis auf die vorherige Übernahme in die Produktdatenbank. Bring!- und To-do-Einträge bieten diese Abkürzung nicht. **Labels** lassen sich getrennt von Kategorie einklappen; der Browser merkt sich den Zustand. Die schnelle Labelauswahl funktioniert auch geschlossen. Wichtige Bereichshinweise und vorgemerkte Produktänderungen bleiben sichtbar; der Hinweis zur vorherigen Produktübernahme klappt mit seinem Bereich ein.
 
+### Filterlabels
+
+Seit **1.1.0 Beta 3** kannst du im Labeleditor **In Listeneinträgen ausblenden** aktivieren. Damit bleibt das Label beim Filtern, Gruppieren und Bearbeiten verfügbar und nimmt in den Artikelzeilen keinen Platz ein. Weise so beispielsweise Shops zu und filtere die Liste vor dem Einkauf. Die Labelauswahl führt **Filterlabels** und **Weitere Labels** getrennt auf.
+
 ## Nach Labels gruppieren
 
 Einkaufslisten-, Inventar- und To-do-Karte können zwischen Kategorieabschnitten und Label-Abschnitten wechseln. Die gespeicherte Kategorie bleibt dabei unverändert: Nur die Ansicht der Karte wechselt.

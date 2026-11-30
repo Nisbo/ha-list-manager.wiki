@@ -43,6 +43,12 @@ The Inventory card also offers a new-product form through **Record**:
 
 Search by name, brand or EAN before creating another product. Products with the same name can represent different brands or package sizes; review those details before selecting one. The shopping-card workflow offers matching existing products so you can link one instead of creating a duplicate.
 
+### Scan into the product database
+
+Since **1.1.0 Beta 2**, open **HA List Manager → Products** and use the camera button or select the product database as the target for an enabled scanner. A scan opens the product editor. Confirm the name and other details, then save. Pending scans can be reopened if you close the editor. HA List Manager reserves each pending scan for one editor at a time.
+
+You can use the [configured product data source](Backend-Settings#product-data-source) for lookups when a barcode is unknown locally. An administrator can select a compatible private server in **1.1.0 Beta 6**.
+
 ## Import an old EAN database
 
 An administrator can enable **Import EAN database** while [importing an old card as inventory](Data-Import#optional-ean-database). Select the old dedicated EAN To-do entity; a configured `ean_database_entity` prefills the selector but does not enable the option automatically.
@@ -64,7 +70,7 @@ Inventories link their stock to an explicit EAN or an unambiguous name match. Fo
 | Category assignments | Saved category defaults for the relevant scopes and lists. |
 | Labels | Additional properties such as Breakfast or Organic. |
 
-In the administration product dialog, **Refresh** checks the EAN for an existing product and retrieves product data from Open Food Facts. Review the result; fetching does not save the form. Missing external data does not prevent you from entering the product manually.
+In the administration product dialog, **Refresh** checks the EAN for an existing product and retrieves product data from the [configured source](Backend-Settings#product-data-source). Review the result; fetching does not save the form. Missing external data does not prevent you from entering the product manually.
 
 The product editor provides the same product fields and lookup behavior in shopping, inventory and administration. The surrounding category choices and save actions depend on where you opened it.
 

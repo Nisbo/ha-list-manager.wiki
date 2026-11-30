@@ -51,4 +51,4 @@ Ein **Festes TV-Ziel** im Karteneditor wird bei jedem Öffnen vorausgewählt und
 2. Öffne oben rechts das Drei-Punkte-Menü und wähle **In YAML bearbeiten**. Ersetze den Inhalt durch das [kopierfertige Demo-Skript](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/examples/watchlist-tv-notification.yaml). Der Block beginnt mit `alias:`.
 3. Speichere das Skript und wähle **HA List Manager · Watchlist TV Demo** in den Watchlist-Einstellungen aus.
 
-Die Demo zeigt die empfangenen Werte in einer persistenten Home-Assistant-Benachrichtigung. Home Assistant übernimmt das Skript beim Speichern.
+Die Demo zeigt die empfangenen Werte in einer persistenten Home-Assistant-Benachrichtigung. Home Assistant übernimmt das Skript beim Speichern. Das [Demo-Skript fürs TV-Programm](TV-Guide-DE#mit-live-öffnen-ein-skript-starten) verwendet Sender- und Sendungsdaten.

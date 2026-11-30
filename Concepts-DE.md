@@ -97,6 +97,12 @@ Alle drei Listenkarten können ihre sichtbaren Abschnitte optional von Kategorie
 
 Kategorie- und Labelsuchfelder bieten den bisherigen Ausklappbutton und einen Rasterbutton für ein Chip-Popup. Eine Kategorie wählst du direkt; mehrere Labels stellst du zusammen und bestätigst **Auswahl übernehmen**. Das ändert den Entwurf des offenen Formulars. Erst dessen **Speichern** übernimmt die Änderungen dauerhaft. Siehe die bebilderten Anleitungen zu [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen) und [Labels](Labels-DE#labels-zuweisen).
 
+## Listenfilter und Tastaturbedienung
+
+Seit **1.1.0 Beta 1** enthält das Filtermenü jeder Listenkarte Labels und gespeicherte Schnellfilter. Einkauf bietet zusätzlich Angebotsfilter, Inventar bietet Bestandsfilter und To-do bietet Aufgabenfilter mit speicherbarem Standard. Schnellfilter gehören zu deinem Benutzer und deiner Liste und stehen geräteübergreifend bereit. Die aktive Auswahl bleibt im Browser.
+
+Seit **1.1.0 Beta 5** bieten die Karteneditoren für Einkauf, Inventar und To-do **Dialogaktionen mit Enter ausführen** und **Eingabefeld beim Öffnen fokussieren**. Du kannst beides getrennt einschalten. Im EAN-Feld fragt Enter zuerst die Produktdaten ab. Mehrzeilige Felder behalten ihre Bedienung und Löschaktionen haben ihre eigene Bestätigung. Seit **Beta 6** kann **Eingabefeld nach dem Hinzufügen fokussieren** den Cursor zurück in die Karte setzen. Alle drei Optionen sind zunächst aus. Beim Fokussieren kann sich die Bildschirmtastatur öffnen.
+
 ## Eine Meldung schließen
 
 Status- und Fehlermeldungen in Einkaufslisten-, Inventar-, To-do- und Entity-Verlaufskarte haben ein **X rechts**. Es blendet die aktuelle Meldung aus, ohne die Aktion rückgängig zu machen, die Fehlerursache zu beheben oder Daten zu löschen. Ein neues Aktionsergebnis oder ein neuer Fehler kann wieder eine Meldung anzeigen. Das ist keine dauerhafte Einstellung zum Abschalten von Benachrichtigungen.

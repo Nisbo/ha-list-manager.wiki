@@ -154,6 +154,20 @@ Wähle im Menü eine Aktion und **Ausführen**. Das Öffnen des Menüs allein f�
 
 Nicht verfügbare Terminaktionen sind deaktiviert. Die nächsten Fälligkeiten **ändern dieselbe Aufgabe**. Sie erzeugen weder eine Ausführungshistorie noch eine neue Aufgabe für jedes verpasste Intervall.
 
+### Prüfzeitpunkt erfassen und Überwachung pausieren
+
+Seit **1.1.0 Beta 3** speichert die Karte beim Erledigen und beim Setzen einer neuen Fälligkeit den Zeitpunkt **Zuletzt geprüft**. Im Aktionsmenü kannst du ihn auch direkt setzen. Im Karteneditor legst du fest, ob der Zeitpunkt angezeigt wird und ob er neben der Fälligkeit steht. Mit **Überwachung pausieren** bleibt die Fälligkeit erhalten. Fälligkeitswarnungen und die Berechnung der nächsten anstehenden Aufgabe lassen diesen Eintrag dann aus.
+
+### QR-Aktionen für bestehende Aufgaben
+
+Seit **1.1.0 Beta 5** findest du im Aufgabenmenü **QR-Code erstellen …**. Wähle Erledigen, neue Fälligkeit ab jetzt, neue Fälligkeit auf Basis des bisherigen Datums oder ausschließlich **Zuletzt geprüft** setzen. Du kannst den QR-Code kopieren, herunterladen oder drucken. Er bleibt gültig, wenn du die Aufgabe umbenennst.
+
+Lies den Code mit der Kamera über die To-do-Buttonleiste. Kamerascans fragen standardmäßig nach einer Bestätigung. Im Karteneditor kannst du die direkte Ausführung aktivieren. Registrierte Scanner verarbeiten die Aktion zentral, unabhängig von ihrer zugeordneten Liste und auch bei geschlossener To-do-Karte. Eine pausierte Aufgabe bleibt dabei pausiert.
+
+### Aufgaben manuell sortieren
+
+Seit **1.1.0 Beta 5** bietet der Karteneditor für lokale Aufgaben die Sortierung **Manuell per Drag & Drop**. Verschiebe Aufgaben innerhalb ihrer Kategorie am Ziehgriff oder mit den Pfeiltasten. Die Positionen ausgeblendeter Einträge bleiben beim Filtern erhalten. Ziehgriffe gibt es in der Kategorieansicht. Die Fälligkeit bleibt die Standardsortierung.
+
 ### Beispiel: Zeitplan beibehalten oder Intervall neu starten
 
 **Rauchmelder prüfen** war am **1. November um 10:00** fällig und wiederholt sich alle **7 Tage**. Du führst die Aktion am **3. November um 15:00** aus:

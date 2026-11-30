@@ -12,11 +12,23 @@ HA List Manager verarbeitet unterstützte Scannerereignisse zentral im **Backend
 
 ## 1. Unterstützten Scanner mit Home Assistant verbinden
 
-Die aktuelle Hardwareanbindung verwendet den **Eyoyo EY-015P im Bluetooth-LE-Modus** mit der separaten Integration **Eyoyo EY-015P Barcode Scanner (BLE)**. Ein HA-Bluetooth-Adapter oder geeigneter ESPHome-Bluetooth-Proxy muss in Reichweite sein. Beachte die [Installations- und Kopplungsanleitung der Hardwareintegration](https://github.com/lyntoo/eyoyo-ey015p-ble-ha).
+Für den **Eyoyo EY-015P im Bluetooth-LE-Modus** nutzt du die separate Integration **Eyoyo EY-015P Barcode Scanner (BLE)**. Ein HA-Bluetooth-Adapter oder geeigneter ESPHome-Bluetooth-Proxy muss in Reichweite sein. Beachte die [Installations- und Kopplungsanleitung der Hardwareintegration](https://github.com/lyntoo/eyoyo-ey015p-ble-ha).
 
 HA List Manager lauscht auf das Ereignis **<code>eyoyo_barcode_scanned</code>**. Sein Feld <code>code</code> enthält den gelesenen Wert, <code>address</code> identifiziert das Gerät. Eine gewöhnliche Bluetooth-Tastatur-/HID-Verbindung ist nicht dieselbe Ereignisanbindung.
 
 Die Geräteadresse findest du in der Scannerintegration oder indem du in den HA-Entwicklerwerkzeugen auf <code>eyoyo_barcode_scanned</code> lauschst und einen Barcode liest. Verwende die Adresse **deines Scanners**, nicht einen Platzhalter oder eine Beispieladresse aus dem Formular.
+
+### MQTT- und Entitätsquellen
+
+Wähle beim Anlegen des Geräts die passende **Scannerquelle**:
+
+| Quelle | Einrichtung |
+| --- | --- |
+| **MQTT (generisch)**, seit **1.1.0 Beta 2** | Aktiviere MQTT in Home Assistant und trage das Topic ein. Wähle einfachen Text für einen Barcode allein oder JSON und gib den Pfad zum Barcode-Feld an. Wenn mehrere Scanner auf dasselbe JSON-Topic schreiben, hinterlege für jeden ein Unterscheidungsmerkmal. Eine optionale Scan-ID hilft, Wiederholungen zu erkennen. Gespeicherte Retain-Nachrichten werden ignoriert. |
+| **Home-Assistant-Entität**, seit **1.1.0 Beta 4** | Wähle die Scanner-Entität. Lass das Barcode-Attribut leer, um den Zustand zu lesen, oder gib das passende Attribut ein. Ein optionales Scan-ID-Attribut erlaubt einen erneuten Scan desselben Barcodes mit neuer ID. Vorhandene Startwerte werden ignoriert. |
+| **USB 2 MQTT Scanner**, seit **1.1.0 Beta 4** | Aktiviere MQTT Discovery am Scanner und wähle seinen erkannten **Last-scan-Sensor**. Die Integration liest Barcode und Scan-ID aus dessen Attributen. |
+
+Melde jeden physischen Scanner über eine Quelle an, um doppelte Buchungen zu vermeiden. Die folgenden Zieleinstellungen greifen, sobald HA List Manager das Gerät erkannt hat.
 
 ## 2. Gerät in HA List Manager anmelden
 
@@ -25,7 +37,7 @@ Die Geräteadresse findest du in der Scannerintegration oder indem du in den HA-
 | Option | Eingabe oder Auswahl |
 | --- | --- |
 | Name | Lesbarer Name, etwa Küchenscanner. |
-| Adresse | Die vom Scannerereignis gemeldete Geräteadresse. |
+| Scannerquelle | Verbindungsart wählen und die dazugehörige Adresse, das Topic oder die Entität eintragen. |
 | Scanner aktiviert | Erlaubt Buchungen dieses physischen Geräts. Unbekannte oder deaktivierte Geräte werden als ignoriert protokolliert und ändern keinen Bestand. |
 | Zuordnung | Aktives Ziel/Standardziel oder festes Inventar mit fester Aktion. |
 
@@ -94,9 +106,15 @@ Beispiel: Lies den **Entnehmen**-Code von Vorrat und danach den Milchbarcode. Du
 
 Die Kopplungs-/Einrichtungscodes von Eyoyo und die Inventarcodes von HA List Manager dienen unterschiedlichen Zwecken: Kopple die Hardware nach ihrer eigenen Anleitung und nutze anschließend HA-List-Manager-Codes für Inventarziel und Modus.
 
+### QR-Codes für HA-Skripte
+
+Öffne seit **1.1.0 Beta 6** unter **Scanner → Skript-QR-Codes** die Code-Verwaltung. Wähle ein Home-Assistant-Skript und gib bei Bedarf eine Kennung wie `Küche` ein. Erstelle den Code und lade ihn als PNG herunter. Ein aktiver registrierter Scanner startet das Skript unabhängig von der ihm zugeordneten Liste. Löschst du den gespeicherten Code, werden auch gedruckte Kopien unwirksam.
+
+Das Skript erhält `scanner_id`, `scanner_name` und `scanned_at` (ISO 8601 in UTC). Ist eine Kennung eingetragen, erhält es außerdem `identifier`. Im Template kannst du beispielsweise `{{ identifier | default('') }}` verwenden. Codes für einzelne Aufgaben findest du unter [QR-Aktionen für bestehende Aufgaben](To-do-Lists-DE#qr-aktionen-für-bestehende-aufgaben).
+
 ## 5. Produktsuche und Prüfung verstehen
 
-Für einen numerischen Produktbarcode prüft das Backend zuerst die **lokale Produktdatenbank**. Ist er unbekannt, folgt **Open Food Facts**. Ein bekanntes lokales Produkt braucht nicht bei jedem Scan erneut eine externe Abfrage.
+Bei einem numerischen Produktbarcode prüft das Backend zuerst die **lokale Produktdatenbank**. Für unbekannte Codes nutzt es die konfigurierte [Produktdatenquelle](Backend-Settings-DE#produktdatenquelle). Standard ist Open Food Facts.
 
 Produktcodes müssen **4–32 Ziffern** enthalten; führende Nullen gehören zum Code. Eigene Inventar-Steuercodes behandelt HA List Manager separat. Ein beliebiger Text-QR-Code ist nicht automatisch ein Produkt.
 
@@ -105,7 +123,7 @@ flowchart TD
     A[Unterstütztes Scannerereignis empfangen] --> B{Bekanntes aktiviertes Gerät?}
     B -->|Nein| I[Als ignoriert speichern / kein Bestand geändert]
     B -->|Ja| C[Feste Zuordnung oder aktives/Standardziel bestimmen]
-    C --> D[Produkt lokal suchen / sonst Open Food Facts]
+    C --> D[Produkt lokal suchen oder konfigurierte Quelle abfragen]
     D --> E{Produkt und Aktion bereit?}
     E -->|Ja: Aktion ausführbar| F[Inventaraktion im Backend ausführen]
     E -->|Nein: Produkt unbekannt oder Prüfung nötig| G[Der Zielkarte anbieten / wartend behalten]
@@ -122,7 +140,7 @@ Das Diagramm beschreibt **Produktscans**. Ein gültiger Inventar-Steuercode wech
 
 Ein Produkt zu finden ist nicht dasselbe wie seine Zuordnung zum gewählten Inventar zu finden. Existiert Milch unter Produkte, aber noch nicht in Vorrat, braucht der erste Inventarscan eine Prüfung. Bestätige Anfangsbestand, Minimum und Kategorie, statt eine vorhandene Zuordnung anzunehmen.
 
-Ein Ergebnis von Open Food Facts kann bereits einen wiederverwendbaren **Produktdatensatz** speichern, bevor die Inventarzuordnung geprüft wurde. Das Verwerfen des wartenden Vorgangs entfernt diesen unabhängigen Produktdatensatz nicht zwangsläufig. Ein gefundenes Produkt allein bucht keinen Bestand.
+Ein Ergebnis der Produktdatenquelle kann bereits einen wiederverwendbaren **Produktdatensatz** speichern, bevor die Inventarzuordnung geprüft wurde. Das Verwerfen des wartenden Vorgangs entfernt diesen unabhängigen Produktdatensatz nicht zwangsläufig. Ein gefundenes Produkt allein bucht keinen Bestand.
 
 Externe Angaben können fehlen oder falsch sein. Prüfe bei der ersten Zuordnung Name, Marke und Packungsmenge. Produktvorgaben und verfügbare gespeicherte Kategorien können verwendet werden; ein externer Treffer garantiert keine passende Kategorie. Siehe [Produkte](Products-DE) und [Kategorien](Categories-DE).
 
@@ -133,7 +151,7 @@ Externe Angaben können fehlen oder falsch sein. Prüfe bei der ersten Zuordnung
 | Wartegrund | Vorgehen |
 | --- | --- |
 | Produkt weder lokal noch extern gefunden | Anfrage öffnen, fehlende Produktdaten ergänzen und Inventarwerte prüfen. |
-| Open Food Facts nicht verfügbar | Anfrage stehen lassen und später erneut versuchen oder das Produkt manuell eingeben. Bekannte lokale Produkte bleiben nutzbar. |
+| Produktdatenquelle nicht verfügbar | Anfrage stehen lassen und später erneut versuchen oder das Produkt manuell eingeben. Bekannte lokale Produkte bleiben nutzbar. |
 | Produkt noch nicht diesem Inventar zugeordnet | Neue Zuordnung mit Anfangsbestand, Minimum, Nachbestellregel und Kategorie prüfen. |
 | Angeforderte Entnahme größer als vorhandener Bestand | Tatsächlichen Bestand und ursprüngliche Aktion vor dem Speichern kontrollieren. |
 | Korrektur ohne neuen Bestandswert | Gezählten Bestand eintragen. |

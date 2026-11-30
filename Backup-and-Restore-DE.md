@@ -56,6 +56,8 @@ Bewahre zusätzlich normale HA-Sicherungen auf: Die `.db`-Datei dieser Integrati
 
 **Sicherungsdateien können gespeicherte Zugangsdaten enthalten.** Schütze heruntergeladene Kopien und hänge keine echte Datenbank an ein öffentliches Issue oder eine Wiki-Seite an. Die Prüfung kontrolliert Struktur und Integrität, anonymisiert aber keine Inhalte.
 
+Das [TV-Programm](TV-Guide-DE#datensicherung) speichert Quellen, Programmdaten und Favoriten im Konfigurationsspeicher von Home Assistant. Wähle eine Home-Assistant-Sicherung mit Konfiguration, wenn du diese Daten sichern möchtest.
+
 ## 3. Sicherung erstellen und herunterladen
 
 1. Öffne Datensicherung und klicke auf **Sicherung erstellen**.

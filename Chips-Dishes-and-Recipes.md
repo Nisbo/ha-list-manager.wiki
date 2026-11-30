@@ -27,6 +27,12 @@ Card settings control chip visibility, position, filtering, popup access, catego
 
 **Browser quick entries are different.** Some cards remember locally entered names as browser chips, while backend definitions are shared data. A browser chip is not a permanent product record or a backend definition. Shopping card options can also create browser chips for database products; they do not replace the product database.
 
+### Chip display and collapsed sections
+
+Since **1.1.0 Beta 1**, **Chip text size** also applies to the picker. Cards can show, dim or hide chips that are already on the list. Dimmed chips remain selectable. An open shopping item or task counts as listed. For inventory, an existing entry also counts at zero stock. Product chips match by product link. Free-text chips and task templates match by full name.
+
+Since **1.1.0 Beta 3**, click a quick section's heading to collapse or expand it. The browser remembers the sections separately. Searching temporarily opens sections with matches and can find saved quick filters by name.
+
 ### Create a chip from an item
 
 In the Shopping or Inventory card, open an existing item and choose **Item actions → Create chip for this list** from the three-dot menu. Confirm the name and list. The chip is stored for **this list**, shared by its users, and retains the product link when the source has one. A chip with the same name already in that list is kept instead of creating a duplicate.
@@ -42,6 +48,8 @@ Normal users saving an existing task as a template can choose only the current l
 The admin-only backend editor supports task name, description, category, labels, relative first-due rule, interval, icon/color and direct versus review-first adding. See the complete [To-do template guide](To-do-Lists#6-create-reusable-to-do-templates) and its full dialog screenshot.
 
 ![Complete Smoke alarms template with due-on-click rule, six-month recurrence and review before adding](images/en/backend-todo-template-b7.jpg)
+
+Changing a product name can also rename linked chips that still carry its old name, since **1.1.0 Beta 2**. The save dialog lets you rename the matching chips, save the product only, or return to editing. Custom chip names stay as entered.
 
 ## Dishes
 
@@ -92,5 +100,13 @@ A free ingredient with an amount can be added as one entry with measurement deta
 Only selected ingredients are sent. This changes the shopping list, not pantry stock, and can invoke notifications/scripts for those changes. Recipe content is not a promise that every ingredient exists in the product database.
 
 Dishes/Tandoor are not currently offered on Bring! links or to-do lists. Inventory item chips are supported independently of these recipe shortcuts.
+
+### Tandoor cookbook card
+
+Since **1.1.0 Beta 4**, add the **Tandoor** dashboard card to browse your connected cookbooks. Use the chef hat for a larger view inside the dashboard, the title to collapse the card, or the fullscreen button to fill the screen. A Home Assistant **Panel** view gives the card the full page width.
+
+Search recipe names and optionally include ingredients or preparation text. Open a recipe to adjust servings, check off ingredients and preparation steps, or send selected ingredients to a local shopping list where Tandoor is enabled. You can also use the recipe card for browsing and cooking without a shopping list.
+
+**Remember my place in this browser** keeps your cookbook, search, open recipe, servings, checkmarks and scroll position. Use separate **Card IDs** when multiple Tandoor cards need independent positions.
 
 **Next:** [Shopping Lists](Shopping-Lists) · [Backend Settings](Backend-Settings) · [Categories](Categories).
