@@ -48,7 +48,7 @@ This overview concerns the **three list cards**. The separate entity-history fea
 | Notifications | Destinations and list-specific manual/automatic delivery. [Notifications](Notifications). |
 | Alexa | Three modes for one fixed local shopping target, aliases, optional quantities/units and products, status/review and read-only testing. [Alexa](Alexa). |
 | Watchlist | TMDB, streaming region, progress settings, updates and TV scripts. [Watchlist](Watchlist). |
-| TV Guide | XMLTV feeds, station selection and the Open live script. [TV Guide](TV-Guide). |
+| TV Guide | XMLTV feeds, daily refresh, station order, TV destinations, station mappings, and scripts. [TV Guide](TV-Guide) · [TV Remote](TV-Remote). |
 | Settings | Product names and source, scanner fallback, Tandoor connection and interface reload. See below. |
 | Backup | Backups tab: snapshot archive, downloads and confirmed restoration. Import old card tab: copy shopping, To-do or inventory into new lists, optionally including inventory EAN products. [Backup and Restore](Backup-and-Restore) · [Data import](Data-Import). |
 | Statistics | Current database counts; see below. |

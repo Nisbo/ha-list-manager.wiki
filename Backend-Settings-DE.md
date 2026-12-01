@@ -48,7 +48,7 @@ Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity
 | Benachrichtigungen | Versandziele und listenbezogener manueller/automatischer Versand. [Benachrichtigungen](Notifications-DE). |
 | Alexa | Drei Modi für eine feste lokale Einkaufsliste, Aliasse, optionale Mengen/Einheiten und Produkte, Status/Prüfung sowie lesender Test. [Alexa](Alexa-DE). |
 | Watchlist | TMDB, Streaming-Land, Fortschritt, Aktualisierungen und TV-Skripte. [Watchlist](Watchlist-DE). |
-| TV-Programm | XMLTV-Quellen, Senderauswahl und Skript für „Live öffnen“. [TV-Programm](TV-Guide-DE). |
+| TV-Programm | XMLTV-Quellen, täglicher Abruf, Senderreihenfolge, TV-Ziele, Senderzuordnungen und Skripte. [TV-Programm](TV-Guide-DE) · [TV-Fernbedienung](TV-Remote-DE). |
 | Einstellungen | Produktnamen und Datenquelle, Scanner-Standardziel, Tandoor-Verbindung und Neuladen der Oberfläche; siehe unten. |
 | Datensicherung | Tab Sicherungen: Archiv, Downloads und bestätigte Wiederherstellung. Tab Alte Karte importieren: Einkauf, To-do oder Inventar in neue Listen kopieren, beim Inventar optional mit EAN-Produkten. [Datensicherung](Backup-and-Restore-DE) · [Datenübernahme](Data-Import-DE). |
 | Statistiken | Aktuelle Datenbankanzahlen; siehe unten. |

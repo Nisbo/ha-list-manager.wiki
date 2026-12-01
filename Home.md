@@ -6,7 +6,7 @@ Shopping lists, household inventory and to-do lists inside Home Assistant.
 
 HA List Manager combines a shared product database, an administration panel and dashboard cards. Keep track of what you need to buy, what you have in stock and what needs doing, with a separate workflow for each.
 
-This wiki covers the **HA List Manager 1.0** stable series and the **1.1.0 beta** features marked in the guides. The TV Guide page is a preview of Beta 8. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
+This wiki covers the **HA List Manager 1.0** stable series and the **1.1.0 beta** features marked in the guides. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
 
 ## One manager, three workflows
 
@@ -57,7 +57,8 @@ Cards and administration use the same backend data. Adding a second card for Gro
 | [Entity History](Entity-History) | Track HA entities, import history and correct, hide or delete measurements. |
 | [Entity History Card](Entity-History-Card) | Configure up to five entities, point connections, reference lines, filters and the legend. |
 | [Watchlist](Watchlist) | Beta guide for movies and TV shows, streaming offers, updates and TV scripts. |
-| [TV Guide](TV-Guide) | Beta 8 preview covering XMLTV feeds, programme search, favorites, and scripts to open stations. |
+| [TV Guide](TV-Guide) | XMLTV feeds, station order, search, favorites, TV destinations, and station mappings. |
+| [TV Remote](TV-Remote) | Switch stations from the dashboard, control power, and use extra buttons. |
 | [Backup and Restore](Backup-and-Restore) | Create, upload and download snapshots; understand restoration, safety copies and HA backups. |
 | [Import from the Original Card](Data-Import) | Copy shopping, To-do or inventory data into new lists, optionally import inventory EAN products, and review categories, chips and import notes. |
 | [Categories](Categories) | Choose scopes, resolve equal names and save dynamic categories permanently. |
