@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](TV-Guide-DE)
 
-**For HA List Manager 1.1.0 beta. TV destinations, station mappings, and TV Remote require 1.1.0b9 or later.**
+**For HA List Manager 1.1.0 beta. TV destinations, station mappings, and TV Remote require 1.1.0b9 or later. The new destination picker, close options, and power-on settings are available from 1.1.0b10.**
 
 The TV Guide card shows listings for your selected stations on a timeline. You can search the loaded listings, save personal TV favorites, and tune to a station with **Open live** on a configured [TV destination](#set-up-tv-destinations). Use the [TV Remote](TV-Remote) to switch stations directly from the dashboard.
 
@@ -46,7 +46,26 @@ Open **TV Guide → TV destinations → New TV destination**. Give each destinat
 - **Script** runs the selected script entity and passes the variables listed below. The mapped value is available as `station_value`.
 - For a media player, **App or source without mapping (optional)** can be set to a source such as `MagentaTV`. When a station has no mapping, **Open live** can open the app. TV Remote shows only stations with mapped values for that destination.
 
-Each destination can also have its own [power controls and extra buttons](TV-Remote#power-and-extra-buttons).
+Each destination can have its own [power controls and extra buttons](TV-Remote#power-and-extra-buttons) and [power-on behaviour](TV-Remote#power-on-when-switching). The power-on settings apply to both TV Guide and TV Remote.
+
+## Destination selection and programme details
+
+In the card editor, **Destination selection** controls what happens when you choose **Open live**.
+
+- **Preselected destination** (default) opens the destination dialog. You can change the selected **TV destination** there. With no destination configured on the card, the dialog preselects the most recently used destination or the only available destination.
+- **Fixed destination** sends the command directly to the configured **TV destination**. If it is unavailable, the card shows an error for that destination.
+
+The picker includes devices and scripts set up under **TV destinations**, along with existing destinations from the **Script** tab. If two destinations share a name, the one set up under **TV destinations** takes precedence, even when it is unavailable.
+
+Under **Close programme details**, choose when **Open live** closes the programme window.
+
+| Setting | Behaviour |
+| --- | --- |
+| **Never** (default) | Keep the programme details open. |
+| **Only after a channel command** | Close after Home Assistant successfully sends a direct channel command. |
+| **After a successful command** | Also close after an app launch or script call. |
+
+A script call counts as its own command for this setting, even if the script switches channels internally. The programme details stay open after an error. A red message shows the destination and the reason when available. Check the Home Assistant log for details of failed actions. A channel or app confirmation reports that Home Assistant completed the request. Actual playback depends on the player.
 
 ## Create and test station mappings
 
@@ -71,7 +90,7 @@ MTV=mtv-hd
 1. Open **Settings → Automations & scenes → Scripts → Create script → Create new script**.
 2. Open the three-dot menu and choose **Edit in YAML**. Replace the editor contents with the [copy-ready TV Guide demo script](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/examples/tv-guide-live-notification.yaml). Paste the full block starting with `alias:` and save it.
 3. Under **TV Guide → TV destinations**, create a destination with **Script** as its playback method and select **HA List Manager · TV Guide Live Demo**. If you already use a shared script with one destination name per line, you can still manage it under the **Script** tab.
-4. Open a broadcast, choose **Open live**, select a destination, and select **Open channel**. You can set a default destination in the card editor.
+4. Open a broadcast, choose **Open live**, select a destination, and select **Open channel**. A **fixed destination** skips the picker. See [Destination selection and programme details](#destination-selection-and-programme-details).
 
 The demo shows the received values in a persistent Home Assistant notification. Your script can use the station and destination to switch channels, open an app, or run other actions. Link a mapping list to the destination to pass channel numbers or app-specific values to the script.
 

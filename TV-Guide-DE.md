@@ -2,7 +2,7 @@
 
 [English](TV-Guide) · **Deutsch**
 
-**Für HA List Manager 1.1.0 Beta. TV-Ziele, Senderzuordnungen und die TV-Fernbedienung sind ab 1.1.0b9 verfügbar.**
+**Für HA List Manager 1.1.0 Beta. TV-Ziele, Senderzuordnungen und die TV-Fernbedienung sind ab 1.1.0b9 verfügbar. Die neue Zielauswahl, die Optionen zum Schließen und die Startlogik sind ab 1.1.0b10 verfügbar.**
 
 Die TV-Programm-Karte zeigt die Sendungen deiner ausgewählten Sender als Zeitraster. Du kannst das geladene Programm durchsuchen, Sendungen als persönliche Favoriten speichern und mit **Live öffnen** auf einem eingerichteten [TV-Ziel](#tv-ziele-einrichten) umschalten. Für die direkte Senderwahl im Dashboard gibt es die [TV-Fernbedienung](TV-Remote-DE).
 
@@ -46,7 +46,26 @@ Favoriten haben einen gelben Stern hinter dem Titel im Zeitraster und in der Suc
 - **Skript** ruft die gewählte Skript-Entität auf und übergibt die unten beschriebenen Variablen. Ein konfigurierter Zuordnungswert kommt als `station_value` mit.
 - Unter **App oder Quelle ohne Zuordnung (optional)** kannst du für einen Media Player beispielsweise `MagentaTV` angeben. **Live öffnen** kann so bei fehlendem Zuordnungswert die App öffnen. Die TV-Fernbedienung zeigt für das Ziel nur Sender mit Zuordnungswert.
 
-Für die Fernbedienung lassen sich pro Ziel auch [Ein/Aus und Zusatzbuttons einrichten](TV-Remote-DE#einaus-und-zusatzbuttons).
+Pro Ziel kannst du [Ein/Aus und Zusatzbuttons](TV-Remote-DE#einaus-und-zusatzbuttons) sowie das [Einschalten beim Umschalten](TV-Remote-DE#einschalten-beim-umschalten) einrichten. Die Startlogik gilt für TV-Programm und TV-Fernbedienung.
+
+## Zielauswahl und Sendungsdetails
+
+Im Karteneditor legst du unter **Zielauswahl** fest, was bei **Live öffnen** passiert.
+
+- **Vorausgewähltes Ziel** (Standard) öffnet den Auswahldialog. Das eingestellte **TV-Ziel** ist vorausgewählt und kann gewechselt werden. Ohne eingestelltes Ziel ist das zuletzt verwendete Ziel oder das einzige verfügbare Ziel vorausgewählt.
+- **Festes Ziel** sendet den Befehl direkt an das eingestellte **TV-Ziel**. Ist das Ziel nicht verfügbar, zeigt die Karte einen Fehler für dieses Ziel an.
+
+Der Zielpicker enthält die unter **TV-Ziele** eingerichteten Geräte und Skripte sowie die bisherigen Ziele aus dem Reiter **Skript**. Bei gleichem Namen hat das unter **TV-Ziele** eingerichtete Ziel Vorrang, auch wenn es gerade nicht verfügbar ist.
+
+Unter **Sendungsdetails schließen** wählst du, wann das Fenster nach **Live öffnen** geschlossen wird.
+
+| Einstellung | Verhalten |
+| --- | --- |
+| **Nie** (Standard) | Die Sendungsdetails bleiben offen. |
+| **Nur nach Senderbefehl** | Das Fenster schließt, wenn Home Assistant den direkten Umschaltbefehl erfolgreich gesendet hat. |
+| **Nach erfolgreichem Befehl** | Das Fenster schließt auch nach einem App-Start oder einem Skriptaufruf. |
+
+Ein Skriptaufruf zählt für diese Einstellung als eigener Befehl, auch wenn das Skript intern den Sender wechselt. Bei einem Fehler bleiben die Sendungsdetails offen. Die rote Fehlermeldung nennt das Ziel und den verfügbaren Grund. Details zu fehlgeschlagenen Home-Assistant-Aktionen findest du im Protokoll. Die Bestätigung für einen Senderbefehl oder App-Start zeigt an, dass Home Assistant den Auftrag ausgeführt hat. Ob die Wiedergabe am Fernseher gestartet ist, hängt vom Player ab.
 
 ## Senderzuordnungen erstellen und testen
 
@@ -71,7 +90,7 @@ MTV=mtv-hd
 1. Öffne **Einstellungen → Automatisierungen & Szenen → Skripte → Skript erstellen → Neues Skript erstellen**.
 2. Öffne oben rechts das Drei-Punkte-Menü und wähle **In YAML bearbeiten**. Ersetze den Inhalt durch das [kopierfertige EPG-Demo-Skript](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/examples/tv-guide-live-notification-de.yaml). Füge den ganzen Block ab `alias:` ein und speichere ihn.
 3. Lege unter **TV-Programm → TV-Ziele** ein Ziel mit Wiedergabeart **Skript** an und wähle **HA List Manager · TV Guide Live Demo**. Wenn du bereits ein gemeinsames Skript mit Zielnamen pro Zeile nutzt, findest du diese Einrichtung weiterhin im Tab **Skript**.
-4. Öffne eine Sendung und wähle **Live öffnen**. Wähle das Ziel und klicke auf **Sender öffnen**. Im Karteneditor kannst du ein festes Ziel vorauswählen.
+4. Öffne eine Sendung und wähle **Live öffnen**. Wähle das Ziel und klicke auf **Sender öffnen**. Mit einem **festen Ziel** entfällt die Zielauswahl. Siehe [Zielauswahl und Sendungsdetails](#zielauswahl-und-sendungsdetails).
 
 Das Demo-Skript zeigt die empfangenen Werte in einer persistenten Home-Assistant-Benachrichtigung. Dein eigenes Skript kann anhand des Senders und Ziels eine App öffnen, umschalten oder andere Aktionen auslösen. Für Sendernummern oder App-spezifische Werte kannst du dem Ziel eine Zuordnungsliste zuweisen.
 

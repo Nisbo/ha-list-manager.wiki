@@ -23,9 +23,21 @@ Open the destination in the admin panel under **TV destinations**.
 - With **Extra buttons**, you can toggle a light, switch, or fan, run a script, or open, close, or stop a cover such as a projector screen. The editor has an icon picker. Choose an icon to leave the name blank. Extra button changes save immediately. Removing a button asks for confirmation.
 - In the card editor, place the power buttons in the header or at the top left of the card body. Put the extra buttons on the left or right, above or below the station tiles. At the top, they share a row with any power buttons in the card body.
 
+## Power on when switching
+
+From **1.1.0b10**, open **TV Guide → TV destinations**, edit a destination, and go to its power settings. **Power on when switching** controls what both TV Remote and TV Guide do when you request playback on a destination that is off.
+
+- **No status check** (default) sends the command immediately.
+- **Ask before turning on** shows that the destination is off. Choose **Turn on and continue** to start the device and continue with the requested action.
+- **Turn on automatically** starts the device when needed and runs the requested action after the delay.
+
+The check needs an entity that reliably reports the device’s power state. When an entity controls power, Home Assistant reads that entity unless you select a separate status entity. When two scripts control power, select a separate status entity for the check. The power-on rules apply when the state is `off` or `standby`. If the state is unknown, the card attempts the command as usual when the destination is available.
+
+**Startup delay in seconds** defaults to 5 and can be set from 0 to 300 for each destination. Set a longer delay if your TV or receiver takes more time to be ready. **Cancel** stops the pending action during the countdown. A device that has already turned on stays on.
+
 ## Appearance and last channel command
 
 - The card editor controls the title, icon, icon color, destination name, and station text size. Station tiles show both logo and name by default. You can show either one on its own or add a light background to make dark logos easier to see.
 - When collapsing is enabled, select the title to expand or collapse the card. The browser remembers its state.
-- **Highlight last sent channel command** shows which station button was last used for this destination across dashboards and devices. Home Assistant saves the last command sent from TV Remote even when the highlight is off. The card does not read the station currently playing on the device.
+- **Highlight last sent channel command** shows the last channel command sent to this destination across dashboards and devices. From 1.1.0b10, this also includes channel commands sent using **Open live** in TV Guide for the same configured destination. Home Assistant saves these commands even when the highlight is off. An app-only launch leaves the highlight as it was. The highlight tracks the command independently of what is playing.
 - **Use media artwork as card background** is off by default. When the media player provides an image, the card can use it as a subtle background.

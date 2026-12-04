@@ -23,9 +23,21 @@ Die Fernbedienung zeigt die ausgewählten Sender, für die das aktuelle Ziel ein
 - Über **Zusatzbuttons** kannst du Licht, Schalter oder Lüfter umschalten, ein Skript starten oder eine Abdeckung wie eine Leinwand öffnen, schließen oder stoppen. Der Dialog bietet einen Symbolpicker. Mit einem Symbol kannst du den Namen weglassen. Änderungen an Zusatzbuttons speichern sofort. Beim Entfernen fragt Home Assistant nach.
 - Im Karteneditor kannst du die Ein/Aus-Tasten in der Titelzeile oder oben links im Karteninhalt anzeigen. Zusatzbuttons stehen wahlweise links oder rechts und über oder unter den Sendern. Oberhalb der Sender teilen sie sich bei Bedarf eine Zeile mit den Ein/Aus-Tasten.
 
+## Einschalten beim Umschalten
+
+Ab **1.1.0b10** kannst du unter **TV-Programm → TV-Ziele → Ziel bearbeiten → Ein/Aus** für jedes Ziel festlegen, wie TV-Fernbedienung und TV-Programm reagieren, wenn du einen Sender öffnen möchtest und das Ziel ausgeschaltet ist.
+
+- **Ohne Vorprüfung** (Standard) sendet den Befehl direkt.
+- **Vor dem Einschalten fragen** zeigt den ausgeschalteten Zustand an. Mit **Einschalten und fortfahren** startest du das Gerät und anschließend die gewünschte Aktion.
+- **Automatisch einschalten** startet das Gerät bei Bedarf und führt die gewünschte Aktion nach der Wartezeit aus.
+
+Die Vorprüfung braucht eine zuverlässige Entität, die den Zustand des Geräts meldet. Bei **Entität** wird die gesteuerte Entität verwendet, sofern du keine separate **Status-Entität** auswählst. Bei **Zwei Skripte** musst du für die Vorprüfung eine separate **Status-Entität** wählen. Die Einschaltlogik greift bei `off` oder `standby`. Ist der Status unbekannt, wird der Befehl wie gewohnt versucht, sofern das Ziel erreichbar ist.
+
+Die **Startwartezeit in Sekunden** beträgt standardmäßig 5 Sekunden und lässt sich pro Ziel auf 0 bis 300 Sekunden einstellen. Wähle eine längere Zeit, wenn dein Fernseher oder Receiver erst später bereit ist. Während des Countdowns stoppt **Abbrechen** die ausstehende Aktion. Ein bereits eingeschaltetes Gerät bleibt an.
+
 ## Darstellung und letzter Umschaltbefehl
 
 - Titel, Symbol, Symbolfarbe, Anzeige des Zielnamens und Schriftgröße der Sendernamen sind im Karteneditor einstellbar. Standardmäßig erscheinen Logo und Name. Du kannst auch nur das Logo oder nur den Namen zeigen. Ein heller Logohintergrund hilft bei dunklen Logos.
 - Wenn die Karte einklappbar ist, schaltest du die Ansicht mit einem Klick auf den Titel um. Der Browser merkt sich den Zustand.
-- **Zuletzt gesendeten Senderbefehl markieren** zeigt auf allen Geräten, welche Sendertaste zuletzt für dieses TV-Ziel betätigt wurde. Home Assistant speichert den letzten aus der Fernbedienung gesendeten Befehl auch bei ausgeschalteter Markierung. Die Karte liest den tatsächlich laufenden Sender am Gerät nicht aus.
+- **Zuletzt gesendeten Senderbefehl markieren** zeigt den zuletzt an dieses TV-Ziel gesendeten Senderbefehl auf allen Geräten. Ab 1.1.0b10 zählen auch Senderbefehle über **Live öffnen** im TV-Programm für dasselbe konfigurierte Ziel. Home Assistant speichert sie auch bei ausgeblendeter Markierung. Ein reiner App-Start lässt die Markierung unverändert. Sie zeigt den gesendeten Befehl unabhängig davon, welcher Sender am Gerät läuft.
 - **Wiedergabebild als Kartenhintergrund** ist standardmäßig aus. Falls der Media Player ein Bild bereitstellt, kann die Karte es als dezenten Hintergrund anzeigen.
