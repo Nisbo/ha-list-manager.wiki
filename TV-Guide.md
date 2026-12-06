@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](TV-Guide-DE)
 
-**For HA List Manager 1.1.0 beta. TV destinations, station mappings, and TV Remote require 1.1.0b9 or later. The new destination picker, close options, and power-on settings are available from 1.1.0b10.**
+**For HA List Manager 1.1.0 beta. TV destinations, station mappings, and TV Remote require 1.1.0b9 or later. Destination selection, close options, and power-on settings are available from 1.1.0b10. Station detection, background loading for newly selected stations, and the station row highlight are available from 1.1.0b11.**
 
 The TV Guide card shows listings for your selected stations on a timeline. You can search the loaded listings, save personal TV favorites, and tune to a station with **Open live** on a configured [TV destination](#set-up-tv-destinations). Use the [TV Remote](TV-Remote) to switch stations directly from the dashboard.
 
@@ -15,6 +15,18 @@ The TV Guide card shows listings for your selected stations on a timeline. You c
 
 Use **Daily refresh time** to schedule downloads for all visible feeds. The default is 20:30 in the time zone configured in Home Assistant’s system settings. You can view, copy, or change a saved custom feed URL under **Edit custom source**. Select **Refresh now** to download the listings immediately. The available dates depend on the source. An update replaces that source's stored listings. Past broadcasts are searchable while they are still present in the loaded listings.
 
+From **1.1.0b11**, saving your station selection confirms the settings as soon as they are saved. Home Assistant loads listings for newly selected stations in the background and keeps the existing listings for stations that stay selected. Deselecting stations takes effect without a new download. You can leave the page while loading continues. If you stay on the page, the message changes once the update finishes.
+
+## Detect stations while switching channels
+
+From **1.1.0b11**, expand the feed under **TV Guide → Sources**, select **Detect stations**, and choose the media player you are watching.
+
+1. Switch channels using your usual remote. While the dialog is open, it refreshes the matches whenever the player reports a change.
+2. Check or uncheck the stations you want. The list includes stations you have yet to select and can show several matches, such as simulcasts or SD and HD versions.
+3. Close the dialog to stop detection. Your changes remain in the station selection. Select **Save settings** to apply them.
+
+Detection compares the reported programme title with listings airing now in the selected feed. The media player needs to report a title. Each match shows the broadcast times from that feed. Simulcasts and time-shifted playback can make the exact station ambiguous.
+
 ## Set the station order
 
 **TV Guide → Station order** shows your selected stations from all visible feeds in one list. Drag a station by its handle on desktop or mobile, use the up and down buttons, or enter its new position. To reorder with the keyboard, focus the handle and press ↑ or ↓. Each change saves automatically and applies to TV Guide and TV Remote.
@@ -26,6 +38,12 @@ Use **Daily refresh time** to schedule downloads for all visible feeds. The defa
 - Open a broadcast for its description and timing. The card also shows a preview image, production year, genres, and production countries when the feed provides them.
 - Use the search icon in the toolbar to search all loaded listings or the icon next to a broadcast title to find other airings of that title. Select **Also search descriptions** to include descriptions. Results open at the current or next matching broadcast when available. **Earlier results** takes you to earlier airings. Use **Show in TV guide** to jump to a broadcast.
 - With a [Watchlist TMDB token and streaming region](Watchlist#set-up-the-card) configured, open a broadcast and choose **Search TMDB**. You can search all titles, films or series. Select the matching result to see **Where to watch?** or add it to your Watchlist. The EPG production year can help rank results with the same title.
+
+## Highlight the last selected channel
+
+From **1.1.0b11**, set **Destination selection** to **Fixed destination**, choose a destination configured under **TV destinations**, and turn on **Highlight last selected channel** in the card editor. The outline follows the last channel command sent from TV Guide or TV Remote to that destination. Home Assistant remembers it across dashboard reloads. Changing channels with a physical remote is outside this highlight.
+
+The option is off by default. **Outline color for the last selected channel** defaults to a muted green. Both controls are visible in the card editor. The outline applies only to a configured fixed TV destination.
 
 ## TV favorites
 
@@ -66,6 +84,8 @@ Under **Close programme details**, choose when **Open live** closes the programm
 | **After a successful command** | Also close after an app launch or script call. |
 
 A script call counts as its own command for this setting, even if the script switches channels internally. The programme details stay open after an error. A red message shows the destination and the reason when available. Check the Home Assistant log for details of failed actions. A channel or app confirmation reports that Home Assistant completed the request. Actual playback depends on the player.
+
+From **1.1.0b11**, Home Assistant handles the startup countdown after you confirm or automatic startup begins. The request continues if you lock your phone or close the programme details. An open details window shows any playback error. Once the window is closed, you can find failed playback actions in the Home Assistant log. [Set the startup delay and learn how to cancel](TV-Remote#power-on-when-switching).
 
 ## Create and test station mappings
 

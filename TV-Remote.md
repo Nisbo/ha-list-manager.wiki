@@ -33,11 +33,13 @@ From **1.1.0b10**, open **TV Guide → TV destinations**, edit a destination, an
 
 The check needs an entity that reliably reports the device’s power state. When an entity controls power, Home Assistant reads that entity unless you select a separate status entity. When two scripts control power, select a separate status entity for the check. The power-on rules apply when the state is `off` or `standby`. If the state is unknown, the card attempts the command as usual when the destination is available.
 
-**Startup delay in seconds** defaults to 5 and can be set from 0 to 300 for each destination. Set a longer delay if your TV or receiver takes more time to be ready. **Cancel** stops the pending action during the countdown. A device that has already turned on stays on.
+**Startup delay in seconds** defaults to 5 and can be set from 0 to 300 for each destination. Set a longer delay if your TV or receiver takes more time to be ready.
+
+From **1.1.0b11**, Home Assistant runs the countdown. After you confirm power-on or automatic startup begins, the pending action continues if you lock your phone or leave the card. **Cancel** stops the pending action and leaves a device that has already turned on powered on. Choosing another station for the same destination replaces the pending request without restarting the countdown. **Off** in TV Remote also cancels a waiting request for that destination.
 
 ## Appearance and last channel command
 
 - The card editor controls the title, icon, icon color, destination name, and station text size. Station tiles show both logo and name by default. You can show either one on its own or add a light background to make dark logos easier to see.
 - When collapsing is enabled, select the title to expand or collapse the card. The browser remembers its state.
-- **Highlight last sent channel command** shows the last channel command sent to this destination across dashboards and devices. From 1.1.0b10, this also includes channel commands sent using **Open live** in TV Guide for the same configured destination. Home Assistant saves these commands even when the highlight is off. An app-only launch leaves the highlight as it was. The highlight tracks the command independently of what is playing.
+- **Highlight last sent channel command** shows the last channel command sent to this destination across dashboards and devices. From 1.1.0b10, this also includes channel commands sent using **Open live** in TV Guide for the same configured destination. Home Assistant saves these commands even when the highlight is off. An app-only launch leaves the highlight as it was. The highlight tracks the command independently of what is playing. From 1.1.0b11, you can also outline the station row for the same fixed destination in TV Guide. [Highlight the last selected channel in TV Guide](TV-Guide#highlight-the-last-selected-channel)
 - **Use media artwork as card background** is off by default. When the media player provides an image, the card can use it as a subtle background.
