@@ -2,7 +2,7 @@
 
 [English](Watchlist) · **Deutsch**
 
-Die Watchlist kommt mit **HA List Manager 1.1.0 Beta 7**. Die Dashboard-Karte verwaltet Filme, Filmreihen und Serien. TMDB liefert Titel, Besetzung und Sendetermine. Die Streaming-Angebote stammen von JustWatch über TMDB.
+Die Watchlist kommt mit **HA List Manager 1.1.0**. Die Dashboard-Karte verwaltet Filme, Filmreihen und Serien. TMDB liefert Titel, Besetzung und Sendetermine. Die Streaming-Angebote stammen von JustWatch über TMDB.
 
 ## Einrichtung
 
@@ -18,6 +18,7 @@ Die Watchlist kommt mit **HA List Manager 1.1.0 Beta 7**. Die Dashboard-Karte ve
 - Im Suchfeld findest du bereits gespeicherte Titel. **Online suchen** sucht bei TMDB. Öffne eine Vorschau und wähle **Zur Watchlist hinzufügen**.
 - Mit dem Stern auf dem Poster setzt du einen persönlichen Favoriten. Im Filtermenü kannst du nach Genre, Label und Verfügbarkeit filtern oder nach **Zuletzt hinzugefügt** sortieren. Labels für die Watchlist verwaltet der Admin unter **Labels → Watchlist**.
 - Markiere Filme, Folgen, Staffeln oder ganze Serien als gesehen. Bei Staffel- und Serienaktionen fragt die Karte zur Sicherheit nach. Der Admin legt fest, ob der Fortschritt gemeinsam oder persönlich geführt wird und ob pro Titel eine Abweichung möglich ist.
+- **Weiterschauen** öffnet die Episodenliste bei der nächsten Folge anhand deiner Gesehen-Markierungen.
 - Im Drei-Punkte-Menü einer Serie, Staffel oder Folge kannst du **Zu Weiterschauen hinzufügen** wählen. Beim Wechsel von einer anderen Stelle fragt die Karte nach. Das **X** auf der Weiterschauen-Karte entfernt den Eintrag nach Bestätigung und lässt deine Gesehen-Markierungen bestehen.
 - Bietet TMDB eine andere **Folgenreihenfolge** an, findest du sie im Serienmenü. Die vorhandenen Gesehen-Markierungen bleiben beim Wechsel erhalten.
 

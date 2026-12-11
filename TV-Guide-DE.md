@@ -2,7 +2,7 @@
 
 [English](TV-Guide) · **Deutsch**
 
-**Für HA List Manager 1.1.0 Beta. TV-Ziele, Senderzuordnungen und die TV-Fernbedienung sind ab 1.1.0b9 verfügbar. Zielauswahl, Optionen zum Schließen und Startlogik sind ab 1.1.0b10 verfügbar. Sendererkennung, das Nachladen für neu ausgewählte Sender und der Rahmen für die zuletzt gewählte Senderzeile sind ab 1.1.0b11 verfügbar.**
+**Ab HA List Manager 1.1.0.**
 
 Die TV-Programm-Karte zeigt die Sendungen deiner ausgewählten Sender als Zeitraster. Du kannst das geladene Programm durchsuchen, Sendungen als persönliche Favoriten speichern und mit **Live öffnen** auf einem eingerichteten [TV-Ziel](#tv-ziele-einrichten) umschalten. Für die direkte Senderwahl im Dashboard gibt es die [TV-Fernbedienung](TV-Remote-DE).
 
@@ -15,11 +15,11 @@ Die TV-Programm-Karte zeigt die Sendungen deiner ausgewählten Sender als Zeitra
 
 Unter **Uhrzeit für die tägliche Aktualisierung** stellst du den Abruf für alle eingeblendeten Quellen ein. Standard ist 20:30 Uhr in der Zeitzone aus den Systemeinstellungen von Home Assistant. Die gespeicherte URL einer eigenen Quelle kannst du unter **Eigene Quelle bearbeiten** ansehen, kopieren und ändern. Mit **Jetzt aktualisieren** kannst du den Abruf manuell starten. Der angezeigte Zeitraum hängt von der Quelle ab. Beim Aktualisieren ersetzt die Integration den gespeicherten Programmstand der Quelle. Sendungen aus der Vergangenheit stehen zur Suche, solange sie im geladenen Programm enthalten sind.
 
-Ab **1.1.0b11** erscheint die Bestätigung, sobald die Senderauswahl gespeichert ist. Home Assistant lädt die Programmdaten neu ausgewählter Sender im Hintergrund und behält die vorhandenen Daten der weiterhin ausgewählten Sender. Beim Abwählen ist kein neuer Abruf nötig. Du kannst die Seite während des Ladens verlassen. Wenn du auf der Seite bleibst, wechselt die Meldung, sobald die Aktualisierung abgeschlossen ist.
+Die Verwaltung bestätigt die Senderauswahl, sobald sie gespeichert ist. Home Assistant lädt die Programmdaten neu ausgewählter Sender im Hintergrund und behält die vorhandenen Daten der weiterhin ausgewählten Sender. Beim Abwählen ist kein neuer Abruf nötig. Du kannst die Seite während des Ladens verlassen. Wenn du auf der Seite bleibst, wechselt die Meldung, sobald die Aktualisierung abgeschlossen ist.
 
 ## Sender beim Umschalten erkennen
 
-Ab **1.1.0b11** öffnest du unter **TV-Programm → Quellen** die gewünschte Quelle, wählst **Sender erkennen** und stellst den Media Player ein, auf dem du gerade fernsiehst.
+Öffne unter **TV-Programm → Quellen** die gewünschte Quelle, wähle **Sender erkennen** und stelle den Media Player ein, auf dem du gerade fernsiehst.
 
 1. Schalte mit deiner Fernbedienung um. Solange das Fenster geöffnet ist, aktualisiert sich die Trefferliste, wenn der Media Player eine Änderung meldet.
 2. Wähle die gewünschten Sender an oder ab. In der Liste stehen auch noch nicht ausgewählte Sender. Bei parallelen Ausstrahlungen oder SD- und HD-Varianten können mehrere Treffer erscheinen.
@@ -33,6 +33,8 @@ Unter **TV-Programm → Senderreihenfolge** stehen die ausgewählten Sender alle
 
 ## Karte bedienen
 
+![TV-Programm mit laufenden Sendungen und markierten Favoriten](images/en/tv-guide-overview.png)
+
 - Beim Öffnen springt die Zeitachse zu **Jetzt**. Mit dem Datum wechselst du den Tag. Die Lupen mit Plus und Minus ändern den Maßstab der Zeitachse. Die Karte speichert Schriftgröße und Einklappzustand im Browser. In einer Home-Assistant-**Panelansicht** füllt sie die Seitenbreite. Der Vollbildbutton nutzt den ganzen Bildschirm. Die Titelzeile lässt sich im Karteneditor für Panel und Vollbild ausblenden.
 - **Heute Abend** springt eine Stunde vor den eingestellten Primetime-Beginn. Ohne eingetragenen Beginn springt die Karte auf 19:00 Uhr. Ein Beginn allein ergibt eine gestrichelte senkrechte Markierung. Mit einer Endzeit erscheint ein Balken über dem Zeitraum. Die Farbe lässt sich im Karteneditor einstellen.
 - Öffne eine Sendung für Beschreibung und Laufzeitinformationen. Vorschau, Produktionsjahr, Genres und Produktionsländer erscheinen, wenn der Feed sie liefert.
@@ -41,7 +43,7 @@ Unter **TV-Programm → Senderreihenfolge** stehen die ausgewählten Sender alle
 
 ## Zuletzt gewählten Sender markieren
 
-Ab **1.1.0b11** wählst du im Karteneditor unter **Zielauswahl** die Option **Festes Ziel** und stellst ein unter **TV-Ziele** eingerichtetes Ziel ein. Aktiviere **Zuletzt gewählten Sender markieren**. Der Rahmen folgt dem letzten Senderbefehl aus TV-Programm oder TV-Fernbedienung für dieses Ziel. Home Assistant merkt sich die Auswahl auch nach dem Neuladen des Dashboards. Umschalten mit einer Hardware-Fernbedienung wird von dieser Markierung nicht erfasst.
+Wähle im Karteneditor unter **Zielauswahl** die Option **Festes Ziel** und stelle ein unter **TV-Ziele** eingerichtetes Ziel ein. Aktiviere **Zuletzt gewählten Sender markieren**. Der Rahmen folgt dem letzten Senderbefehl aus TV-Programm oder TV-Fernbedienung für dieses Ziel. Home Assistant merkt sich die Auswahl auch nach dem Neuladen des Dashboards. Umschalten mit einer Hardware-Fernbedienung wird von dieser Markierung nicht erfasst.
 
 Die Option ist standardmäßig aus. Als **Rahmenfarbe für den zuletzt gewählten Sender** ist ein dezentes Grün voreingestellt. Beide Optionen sind im Karteneditor sichtbar. Der Rahmen wirkt nur bei einem fest zugeordneten TV-Ziel.
 
@@ -85,7 +87,7 @@ Unter **Sendungsdetails schließen** wählst du, wann das Fenster nach **Live ö
 
 Ein Skriptaufruf zählt für diese Einstellung als eigener Befehl, auch wenn das Skript intern den Sender wechselt. Bei einem Fehler bleiben die Sendungsdetails offen. Die rote Fehlermeldung nennt das Ziel und den verfügbaren Grund. Details zu fehlgeschlagenen Home-Assistant-Aktionen findest du im Protokoll. Die Bestätigung für einen Senderbefehl oder App-Start zeigt an, dass Home Assistant den Auftrag ausgeführt hat. Ob die Wiedergabe am Fernseher gestartet ist, hängt vom Player ab.
 
-Ab **1.1.0b11** läuft die Startwartezeit in Home Assistant weiter, sobald du das Einschalten bestätigt hast oder der automatische Start begonnen hat. Du kannst das Handy sperren oder die Sendungsdetails schließen. Bei geöffneten Sendungsdetails erscheint ein Fehler weiterhin im Fenster. Ist es bereits geschlossen, findest du fehlgeschlagene Wiedergabeaktionen im Home-Assistant-Protokoll. [Startwartezeit und Abbrechen](TV-Remote-DE#einschalten-beim-umschalten)
+Die Startwartezeit läuft in Home Assistant weiter, sobald du das Einschalten bestätigt hast oder der automatische Start begonnen hat. Du kannst das Handy sperren oder die Sendungsdetails schließen. Bei geöffneten Sendungsdetails erscheint ein Fehler weiterhin im Fenster. Ist es bereits geschlossen, findest du fehlgeschlagene Wiedergabeaktionen im Home-Assistant-Protokoll. [Startwartezeit und Abbrechen](TV-Remote-DE#einschalten-beim-umschalten)
 
 ## Senderzuordnungen erstellen und testen
 

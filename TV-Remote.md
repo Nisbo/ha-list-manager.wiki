@@ -2,9 +2,11 @@
 
 **English** · [Deutsch](TV-Remote-DE)
 
-**Requires HA List Manager 1.1.0b9 or later.**
+**Requires HA List Manager 1.1.0 or later.**
 
 Use TV Remote to switch stations directly from your Home Assistant dashboard. It shares TV destinations, stations, and station mappings with the [TV Guide](TV-Guide).
+
+![TV Remote with station logos, power control, and extra buttons](images/en/tv-remote-overview.png)
 
 ## Set up the card
 
@@ -25,7 +27,7 @@ Open the destination in the admin panel under **TV destinations**.
 
 ## Power on when switching
 
-From **1.1.0b10**, open **TV Guide → TV destinations**, edit a destination, and go to its power settings. **Power on when switching** controls what both TV Remote and TV Guide do when you request playback on a destination that is off.
+Open **TV Guide → TV destinations**, edit a destination, and go to its power settings. **Power on when switching** controls what both TV Remote and TV Guide do when you request playback on a destination that is off.
 
 - **No status check** (default) sends the command immediately.
 - **Ask before turning on** shows that the destination is off. Choose **Turn on and continue** to start the device and continue with the requested action.
@@ -35,11 +37,11 @@ The check needs an entity that reliably reports the device’s power state. When
 
 **Startup delay in seconds** defaults to 5 and can be set from 0 to 300 for each destination. Set a longer delay if your TV or receiver takes more time to be ready.
 
-From **1.1.0b11**, Home Assistant runs the countdown. After you confirm power-on or automatic startup begins, the pending action continues if you lock your phone or leave the card. **Cancel** stops the pending action and leaves a device that has already turned on powered on. Choosing another station for the same destination replaces the pending request without restarting the countdown. **Off** in TV Remote also cancels a waiting request for that destination.
+Home Assistant runs the countdown. After you confirm power-on or automatic startup begins, the pending action continues if you lock your phone or leave the card. **Cancel** stops the pending action and leaves a device that has already turned on powered on. Choosing another station for the same destination replaces the pending request without restarting the countdown. **Off** in TV Remote also cancels a waiting request for that destination.
 
 ## Appearance and last channel command
 
 - The card editor controls the title, icon, icon color, destination name, and station text size. Station tiles show both logo and name by default. You can show either one on its own or add a light background to make dark logos easier to see.
 - When collapsing is enabled, select the title to expand or collapse the card. The browser remembers its state.
-- **Highlight last sent channel command** shows the last channel command sent to this destination across dashboards and devices. From 1.1.0b10, this also includes channel commands sent using **Open live** in TV Guide for the same configured destination. Home Assistant saves these commands even when the highlight is off. An app-only launch leaves the highlight as it was. The highlight tracks the command independently of what is playing. From 1.1.0b11, you can also outline the station row for the same fixed destination in TV Guide. [Highlight the last selected channel in TV Guide](TV-Guide#highlight-the-last-selected-channel)
+- **Highlight last sent channel command** shows the last channel command sent to this destination across dashboards and devices. This includes channel commands sent using **Open live** in TV Guide for the same configured destination. Home Assistant saves these commands even when the highlight is off. An app-only launch leaves the highlight as it was. The highlight tracks the command independently of what is playing. You can also outline the station row for the same fixed destination in TV Guide. [Highlight the last selected channel in TV Guide](TV-Guide#highlight-the-last-selected-channel)
 - **Use media artwork as card background** is off by default. When the media player provides an image, the card can use it as a subtle background.

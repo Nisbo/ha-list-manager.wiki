@@ -96,13 +96,13 @@ Die zentrale Tandoor-Adresse samt Token und das Scanner-Standardziel sind Integr
 
 ### Produktdatenquelle
 
-Seit **1.1.0 Beta 6** kannst du unter **Einstellungen → Produktdatenquelle** einen mit der Open Food Facts API v3 für Produktabfragen kompatiblen Server wählen. Trage die Basisadresse ein und ergänze bei Bedarf einen API-Schlüssel. Den Abfragepfad setzt der List Manager selbst. Teste die Verbindung und speichere die Einstellungen.
+Seit **1.1.0** kannst du unter **Einstellungen → Produktdatenquelle** einen mit der Open Food Facts API v3 für Produktabfragen kompatiblen Server wählen. Trage die Basisadresse ein und ergänze bei Bedarf einen API-Schlüssel. Den Abfragepfad setzt der List Manager selbst. Teste die Verbindung und speichere die Einstellungen.
 
 Die Integration prüft zuerst den lokalen Produktbestand. Für unbekannte Barcodes und beim ausdrücklichen Aktualisieren nutzt sie die gewählte Quelle. Du kannst den Rückfall auf Open Food Facts für fehlende Produkte und Serverfehler getrennt aktivieren. Beide Optionen sind zunächst aus. Beim Wechsel der Serveradresse wird der gespeicherte Schlüssel entfernt.
 
 ### Oberfläche neu laden
 
-Seit **1.1.0 Beta 3** erscheint in geöffneten Dashboards ein Hinweis, wenn neue Oberflächendateien verfügbar sind. Admins können außerdem über **Einstellungen → Oberfläche → Oberfläche neu laden** die Dateiadressen erneuern. Gespeicherte Filter und Browser-Einstellungen bleiben erhalten. Speichere offene Formulare vor dem Neuladen.
+Seit **1.1.0** erscheint in geöffneten Dashboards ein Hinweis, wenn neue Oberflächendateien verfügbar sind. Admins können außerdem über **Einstellungen → Oberfläche → Oberfläche neu laden** die Dateiadressen erneuern. Gespeicherte Filter und Browser-Einstellungen bleiben erhalten. Speichere offene Formulare vor dem Neuladen.
 
 ## Freie Namen pro Liste formatieren
 

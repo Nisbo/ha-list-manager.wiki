@@ -183,11 +183,11 @@ The card can hide completed items or move them to the end. Its search behavior f
 
 ### Automatically remove completed items
 
-Since **1.1.0 Beta 1**, admins can enable **Automatically delete completed items** when editing a local shopping list. A delay of zero deletes a newly completed entry immediately. With a delay, reopening the entry before the deadline cancels deletion. Deadlines survive Home Assistant restarts. Choose whether the card asks before manual completion. Existing completed entries are kept when the option is enabled.
+Since **1.1.0**, admins can enable **Automatically delete completed items** when editing a local shopping list. A delay of zero deletes a newly completed entry immediately. With a delay, reopening the entry before the deadline cancels deletion. Deadlines survive Home Assistant restarts. Choose whether the card asks before manual completion. Existing completed entries are kept when the option is enabled.
 
 ### Sort items manually
 
-Since **1.1.0 Beta 5**, choose **Manually with drag & drop** in the card editor to share an item order with other users of the local list. Move an item using its grip or arrow keys. The insertion line shows where it will land. New items appear at the end of their category. Manual moves stay within a category. Label grouping and Bring! lists have no drag grips.
+Since **1.1.0**, choose **Manually with drag & drop** in the card editor to share an item order with other users of the local list. Move an item using its grip or arrow keys. The insertion line shows where it will land. New items appear at the end of their category. Manual moves stay within a category. Label grouping and Bring! lists have no drag grips.
 
 ## 5. Use categories, labels and the offer condition
 
@@ -239,7 +239,7 @@ Suppose you add Bananas occasionally and want it available as a reusable product
 
 Removing the shopping entry later does not remove its linked product. The shared product database, rather than one particular list entry or browser's quick-entry history, provides that reusable record. Some quick entries are browser-local conveniences; they are not themselves product records.
 
-Since **1.1.0 Beta 7**, the **Product actions** section in the item editor can create or link a product and optionally create a quick-add chip for this list. The section remembers whether it was open. Returning to the item editor restores the focus and scroll position.
+Since **1.1.0**, the **Product actions** section in the item editor can create or link a product and optionally create a quick-add chip for this list. The section remembers whether it was open. Returning to the item editor restores the focus and scroll position.
 
 ### EAN lookup and dynamic category checks
 

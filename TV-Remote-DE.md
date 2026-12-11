@@ -2,9 +2,11 @@
 
 [English](TV-Remote) · **Deutsch**
 
-**Ab HA List Manager 1.1.0b9.**
+**Ab HA List Manager 1.1.0.**
 
 Mit der TV-Fernbedienung schaltest du direkt im Home-Assistant-Dashboard um. Sie nutzt dieselben TV-Ziele, Sender und Zuordnungen wie das [TV-Programm](TV-Guide-DE).
+
+![TV-Fernbedienung mit Senderlogos, Ein-Taste und Zusatztasten](images/en/tv-remote-overview.png)
 
 ## Karte einrichten
 
@@ -25,7 +27,7 @@ Die Fernbedienung zeigt die ausgewählten Sender, für die das aktuelle Ziel ein
 
 ## Einschalten beim Umschalten
 
-Ab **1.1.0b10** kannst du unter **TV-Programm → TV-Ziele → Ziel bearbeiten → Ein/Aus** für jedes Ziel festlegen, wie TV-Fernbedienung und TV-Programm reagieren, wenn du einen Sender öffnen möchtest und das Ziel ausgeschaltet ist.
+Du kannst unter **TV-Programm → TV-Ziele → Ziel bearbeiten → Ein/Aus** für jedes Ziel festlegen, wie TV-Fernbedienung und TV-Programm reagieren, wenn du einen Sender öffnen möchtest und das Ziel ausgeschaltet ist.
 
 - **Ohne Vorprüfung** (Standard) sendet den Befehl direkt.
 - **Vor dem Einschalten fragen** zeigt den ausgeschalteten Zustand an. Mit **Einschalten und fortfahren** startest du das Gerät und anschließend die gewünschte Aktion.
@@ -35,11 +37,11 @@ Die Vorprüfung braucht eine zuverlässige Entität, die den Zustand des Geräts
 
 Die **Startwartezeit in Sekunden** beträgt standardmäßig 5 Sekunden und lässt sich pro Ziel auf 0 bis 300 Sekunden einstellen. Wähle eine längere Zeit, wenn dein Fernseher oder Receiver erst später bereit ist.
 
-Ab **1.1.0b11** läuft der Countdown in Home Assistant. Sobald du das Einschalten bestätigt hast oder der automatische Start begonnen hat, läuft der Auftrag weiter, wenn du dein Handy sperrst oder die Karte verlässt. **Abbrechen** stoppt die ausstehende Aktion. Ein bereits eingeschaltetes Gerät bleibt an. Wenn du für dasselbe Ziel einen anderen Sender wählst, ersetzt er den ausstehenden Auftrag. Die Wartezeit läuft dabei weiter. **Aus** auf der TV-Fernbedienung bricht einen wartenden Auftrag für dasselbe Ziel ebenfalls ab.
+Der Countdown läuft in Home Assistant. Sobald du das Einschalten bestätigt hast oder der automatische Start begonnen hat, läuft der Auftrag weiter, wenn du dein Handy sperrst oder die Karte verlässt. **Abbrechen** stoppt die ausstehende Aktion. Ein bereits eingeschaltetes Gerät bleibt an. Wenn du für dasselbe Ziel einen anderen Sender wählst, ersetzt er den ausstehenden Auftrag. Die Wartezeit läuft dabei weiter. **Aus** auf der TV-Fernbedienung bricht einen wartenden Auftrag für dasselbe Ziel ebenfalls ab.
 
 ## Darstellung und letzter Umschaltbefehl
 
 - Titel, Symbol, Symbolfarbe, Anzeige des Zielnamens und Schriftgröße der Sendernamen sind im Karteneditor einstellbar. Standardmäßig erscheinen Logo und Name. Du kannst auch nur das Logo oder nur den Namen zeigen. Ein heller Logohintergrund hilft bei dunklen Logos.
 - Wenn die Karte einklappbar ist, schaltest du die Ansicht mit einem Klick auf den Titel um. Der Browser merkt sich den Zustand.
-- **Zuletzt gesendeten Senderbefehl markieren** zeigt den zuletzt an dieses TV-Ziel gesendeten Senderbefehl auf allen Geräten. Ab 1.1.0b10 zählen auch Senderbefehle über **Live öffnen** im TV-Programm für dasselbe konfigurierte Ziel. Home Assistant speichert sie auch bei ausgeblendeter Markierung. Ein reiner App-Start lässt die Markierung unverändert. Sie zeigt den gesendeten Befehl unabhängig davon, welcher Sender am Gerät läuft. Ab 1.1.0b11 kannst du die Zeile für denselben zuletzt gewählten Sender auch im TV-Programm einrahmen, wenn die Karte fest mit diesem TV-Ziel verbunden ist. [Zuletzt gewählten Sender im TV-Programm markieren](TV-Guide-DE#zuletzt-gewählten-sender-markieren)
+- **Zuletzt gesendeten Senderbefehl markieren** zeigt den zuletzt an dieses TV-Ziel gesendeten Senderbefehl auf allen Geräten. Dazu zählen auch Senderbefehle über **Live öffnen** im TV-Programm für dasselbe konfigurierte Ziel. Home Assistant speichert sie auch bei ausgeblendeter Markierung. Ein reiner App-Start lässt die Markierung unverändert. Sie zeigt den gesendeten Befehl unabhängig davon, welcher Sender am Gerät läuft. Du kannst die Zeile für denselben zuletzt gewählten Sender auch im TV-Programm einrahmen, wenn die Karte fest mit diesem TV-Ziel verbunden ist. [Zuletzt gewählten Sender im TV-Programm markieren](TV-Guide-DE#zuletzt-gewählten-sender-markieren)
 - **Wiedergabebild als Kartenhintergrund** ist standardmäßig aus. Falls der Media Player ein Bild bereitstellt, kann die Karte es als dezenten Hintergrund anzeigen.

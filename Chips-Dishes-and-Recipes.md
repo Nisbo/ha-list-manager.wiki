@@ -29,9 +29,9 @@ Card settings control chip visibility, position, filtering, popup access, catego
 
 ### Chip display and collapsed sections
 
-Since **1.1.0 Beta 1**, **Chip text size** also applies to the picker. Cards can show, dim or hide chips that are already on the list. Dimmed chips remain selectable. An open shopping item or task counts as listed. For inventory, an existing entry also counts at zero stock. Product chips match by product link. Free-text chips and task templates match by full name.
+Since **1.1.0**, **Chip text size** also applies to the picker. Cards can show, dim or hide chips that are already on the list. Dimmed chips remain selectable. An open shopping item or task counts as listed. For inventory, an existing entry also counts at zero stock. Product chips match by product link. Free-text chips and task templates match by full name.
 
-Since **1.1.0 Beta 3**, click a quick section's heading to collapse or expand it. The browser remembers the sections separately. Searching temporarily opens sections with matches and can find saved quick filters by name.
+Since **1.1.0**, click a quick section's heading to collapse or expand it. The browser remembers the sections separately. Searching temporarily opens sections with matches and can find saved quick filters by name.
 
 ### Create a chip from an item
 
@@ -49,7 +49,7 @@ The admin-only backend editor supports task name, description, category, labels,
 
 ![Complete Smoke alarms template with due-on-click rule, six-month recurrence and review before adding](images/en/backend-todo-template-b7.jpg)
 
-Changing a product name can also rename linked chips that still carry its old name, since **1.1.0 Beta 2**. The save dialog lets you rename the matching chips, save the product only, or return to editing. Custom chip names stay as entered.
+Changing a product name can also rename linked chips that still carry its old name, since **1.1.0**. The save dialog lets you rename the matching chips, save the product only, or return to editing. Custom chip names stay as entered.
 
 ## Dishes
 
@@ -103,10 +103,12 @@ Dishes/Tandoor are not currently offered on Bring! links or to-do lists. Invento
 
 ### Tandoor cookbook card
 
-Since **1.1.0 Beta 4**, add the **Tandoor** dashboard card to browse your connected cookbooks. Use the chef hat for a larger view inside the dashboard, the title to collapse the card, or the fullscreen button to fill the screen. A Home Assistant **Panel** view gives the card the full page width.
+![Tandoor overview with cookbooks and recipes](images/en/tandoor-overview.png)
+
+Since **1.1.0**, add the **Tandoor** dashboard card to browse your connected cookbooks. Use the chef hat for a larger view inside the dashboard, the title to collapse the card, or the fullscreen button to fill the screen. A Home Assistant **Panel** view gives the card the full page width.
 
 Search recipe names and optionally include ingredients or preparation text. Open a recipe to adjust servings, check off ingredients and preparation steps, or send selected ingredients to a local shopping list where Tandoor is enabled. You can also use the recipe card for browsing and cooking without a shopping list.
 
-**Remember my place in this browser** keeps your cookbook, search, open recipe, servings, checkmarks and scroll position. Use separate **Card IDs** when multiple Tandoor cards need independent positions.
+**Remember my place in this browser** keeps your cookbook, search, open recipe, servings, checkmarks, and your scroll position in both the library and the open recipe. Use separate **Card IDs** when multiple Tandoor cards need independent positions.
 
 **Next:** [Shopping Lists](Shopping-Lists) · [Backend Settings](Backend-Settings) · [Categories](Categories).

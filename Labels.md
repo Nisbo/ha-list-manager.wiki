@@ -71,7 +71,7 @@ A free-text item shows the disabled checkbox and a hint to save it in the produc
 
 ### Filter labels
 
-Since **1.1.0 Beta 3**, enable **Hide on list entries** in the label editor to use a label for filters and groups without showing its badge on every card row. For example, assign shop labels to products and filter the list before shopping. The label remains selectable in editors. Pickers list these **Filter labels** separately from **Other labels**.
+Since **1.1.0**, enable **Hide on list entries** in the label editor to use a label for filters and groups without showing its badge on every card row. For example, assign shop labels to products and filter the list before shopping. The label remains selectable in editors. Pickers list these **Filter labels** separately from **Other labels**.
 
 ## Group by labels
 

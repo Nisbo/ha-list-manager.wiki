@@ -24,9 +24,9 @@ Select the applicable **Scanner source** when you register the device:
 
 | Source | Setup |
 | --- | --- |
-| **MQTT (generic)**, since **1.1.0 Beta 2** | Enable MQTT in Home Assistant and enter the topic. Select plain text for a barcode alone or JSON and enter the barcode field path. If several scanners publish to one JSON topic, configure a distinguishing scanner value for each. An optional scan ID helps suppress repeats. Retained MQTT messages are ignored. |
-| **Home Assistant entity**, since **1.1.0 Beta 4** | Select a scanner entity. Leave the barcode attribute blank to read its state, or enter the attribute containing the barcode. An optional scan-ID attribute lets the same barcode be scanned again with a new ID. Existing values at startup are ignored. |
-| **USB 2 MQTT Scanner**, since **1.1.0 Beta 4** | Enable MQTT Discovery in the scanner and select its detected **Last scan** sensor. The integration reads the barcode and scan ID from its attributes. |
+| **MQTT (generic)**, since **1.1.0** | Enable MQTT in Home Assistant and enter the topic. Select plain text for a barcode alone or JSON and enter the barcode field path. If several scanners publish to one JSON topic, configure a distinguishing scanner value for each. An optional scan ID helps suppress repeats. Retained MQTT messages are ignored. |
+| **Home Assistant entity**, since **1.1.0** | Select a scanner entity. Leave the barcode attribute blank to read its state, or enter the attribute containing the barcode. An optional scan-ID attribute lets the same barcode be scanned again with a new ID. Existing values at startup are ignored. |
+| **USB 2 MQTT Scanner**, since **1.1.0** | Enable MQTT Discovery in the scanner and select its detected **Last scan** sensor. The integration reads the barcode and scan ID from its attributes. |
 
 Register each physical scanner through one source to avoid duplicate bookings. The routing options below apply after HA List Manager recognizes the device.
 
@@ -108,7 +108,7 @@ The Eyoyo pairing/setup QR codes and HA List Manager's inventory QR codes serve 
 
 ### QR codes that run an HA script
 
-Since **1.1.0 Beta 6**, open **Scanners → Script QR codes**, choose a Home Assistant script and optionally enter an identifier such as `Kitchen`. Create the code and download it as a PNG. An enabled registered scanner starts the script independently of its assigned list. Deleting the saved code also disables printed copies.
+Since **1.1.0**, open **Scanners → Script QR codes**, choose a Home Assistant script and optionally enter an identifier such as `Kitchen`. Create the code and download it as a PNG. An enabled registered scanner starts the script independently of its assigned list. Deleting the saved code also disables printed copies.
 
 The script receives `scanner_id`, `scanner_name`, and `scanned_at` (ISO 8601 in UTC). If you entered an identifier, it also receives `identifier`. For example, use `{{ identifier | default('') }}` in a template. See [task QR actions](To-do-Lists#qr-actions-for-existing-tasks) for codes linked to a specific task.
 

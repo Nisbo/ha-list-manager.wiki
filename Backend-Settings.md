@@ -96,13 +96,13 @@ The central Tandoor address/token and scanner fallback are integration options s
 
 ### Product data source
 
-Since **1.1.0 Beta 6**, **Settings → Product data source** can point to a server compatible with the Open Food Facts v3 product lookup API. Enter the server's base URL and an API key if the server requires one. The list manager adds the request path. Test the connection, then save the settings.
+Since **1.1.0**, **Settings → Product data source** can point to a server compatible with the Open Food Facts v3 product lookup API. Enter the server's base URL and an API key if the server requires one. The list manager adds the request path. Test the connection, then save the settings.
 
 The integration checks local products first. Unknown barcodes and explicit product refreshes use the selected source. You can enable fallback to Open Food Facts for missing products and for server errors separately. Both fallbacks are off by default. The key belongs to the configured server, so changing the server URL removes the stored key.
 
 ### Reload the interface
 
-Since **1.1.0 Beta 3**, open dashboards show a reload notice when updated frontend files are available. An administrator can also select **Settings → Interface → Reload interface** to renew the resource URLs. Saved filters and browser preferences are retained. Save any open forms before reloading.
+Since **1.1.0**, open dashboards show a reload notice when updated frontend files are available. An administrator can also select **Settings → Interface → Reload interface** to renew the resource URLs. Saved filters and browser preferences are retained. Save any open forms before reloading.
 
 ## Free-name formatting by list
 

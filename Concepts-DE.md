@@ -99,9 +99,9 @@ Kategorie- und Labelsuchfelder bieten den bisherigen Ausklappbutton und einen Ra
 
 ## Listenfilter und Tastaturbedienung
 
-Seit **1.1.0 Beta 1** enthält das Filtermenü jeder Listenkarte Labels und gespeicherte Schnellfilter. Einkauf bietet zusätzlich Angebotsfilter, Inventar bietet Bestandsfilter und To-do bietet Aufgabenfilter mit speicherbarem Standard. Schnellfilter gehören zu deinem Benutzer und deiner Liste und stehen geräteübergreifend bereit. Die aktive Auswahl bleibt im Browser.
+Seit **1.1.0** enthält das Filtermenü jeder Listenkarte Labels und gespeicherte Schnellfilter. Einkauf bietet zusätzlich Angebotsfilter, Inventar bietet Bestandsfilter und To-do bietet Aufgabenfilter mit speicherbarem Standard. Schnellfilter gehören zu deinem Benutzer und deiner Liste und stehen geräteübergreifend bereit. Die aktive Auswahl bleibt im Browser.
 
-Seit **1.1.0 Beta 5** bieten die Karteneditoren für Einkauf, Inventar und To-do **Dialogaktionen mit Enter ausführen** und **Eingabefeld beim Öffnen fokussieren**. Du kannst beides getrennt einschalten. Im EAN-Feld fragt Enter zuerst die Produktdaten ab. Mehrzeilige Felder behalten ihre Bedienung und Löschaktionen haben ihre eigene Bestätigung. Seit **Beta 6** kann **Eingabefeld nach dem Hinzufügen fokussieren** den Cursor zurück in die Karte setzen. Alle drei Optionen sind zunächst aus. Beim Fokussieren kann sich die Bildschirmtastatur öffnen.
+Seit **1.1.0** bieten die Karteneditoren für Einkauf, Inventar und To-do **Dialogaktionen mit Enter ausführen** und **Eingabefeld beim Öffnen fokussieren**. Du kannst beides getrennt einschalten. Im EAN-Feld fragt Enter zuerst die Produktdaten ab. Mehrzeilige Felder behalten ihre Bedienung und Löschaktionen haben ihre eigene Bestätigung. Seit **Beta 6** kann **Eingabefeld nach dem Hinzufügen fokussieren** den Cursor zurück in die Karte setzen. Alle drei Optionen sind zunächst aus. Beim Fokussieren kann sich die Bildschirmtastatur öffnen.
 
 ## Eine Meldung schließen
 

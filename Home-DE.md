@@ -6,7 +6,7 @@ Einkaufslisten, Haushaltsinventar und Aufgabenlisten direkt in Home Assistant.
 
 HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und Dashboard-Karten. Halte fest, was du einkaufen möchtest, was noch vorrätig ist und welche Aufgaben anstehen. Für jeden Bereich gibt es einen eigenen Ablauf.
 
-Dieses Wiki beschreibt die stabile **HA List Manager 1.0**-Reihe und die in den Anleitungen gekennzeichneten Funktionen der **1.1.0-Beta**. Folge der [Marketplace-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation) und danach dem [Schnellstart](Quick-Start-DE).
+Dieses Wiki beschreibt **HA List Manager 1.1.0**. Die Anleitungen nennen die Versionsanforderung dort, wo sie für eine Funktion wichtig ist. Folge der [Marketplace-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation) und danach dem [Schnellstart](Quick-Start-DE).
 
 ## Eine Verwaltung, drei Abläufe
 
@@ -56,7 +56,7 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 | [Backend-Einstellungen](Backend-Settings-DE) | Verwaltungsbereiche, Berechtigungen, zentrale Einstellungen, Favoriten und Statistiken. |
 | [Entity-Verlauf](Entity-History-DE) | HA-Entitäten aufzeichnen, Altdaten importieren und Messungen bearbeiten, ausblenden oder löschen. |
 | [Verlaufskarte](Entity-History-Card-DE) | Bis zu fünf Entitäten, Punktverbindungen, Referenzlinien, Filter und Legende konfigurieren. |
-| [Watchlist](Watchlist-DE) | Beta-Anleitung für Filme und Serien, Streaming-Angebote, Aktualisierungen und TV-Skripte. |
+| [Watchlist](Watchlist-DE) | Filme und Serien verwalten, Streaming-Angebote finden und TV-Skripte ausführen. |
 | [TV-Programm](TV-Guide-DE) | XMLTV-Quellen, Senderreihenfolge, Suche, Favoriten, TV-Ziele und Senderzuordnungen. |
 | [TV-Fernbedienung](TV-Remote-DE) | Sender im Dashboard umschalten, Geräte ein- und ausschalten und Zusatzbuttons nutzen. |
 | [Datensicherung](Backup-and-Restore-DE) | Sicherungen erstellen, hochladen und herunterladen; Wiederherstellung und HA-Backups verstehen. |
@@ -67,6 +67,6 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 
 ## Sprachen im Wiki
 
-Alle Anleitungen gibt es auf **Deutsch und Englisch**. Die Sprachlinks oben führen zum gleichen Thema in der anderen Sprache. Screenshots verwenden die passende Oberflächensprache und neutrale Listen- und Produktnamen.
+Alle Anleitungen gibt es auf **Deutsch und Englisch**. Die Sprachlinks oben führen zum gleichen Thema in der anderen Sprache. Screenshots sind lokalisiert, wenn beide Sprachversionen verfügbar sind.
 
 **Weiter:** [Zum Schnellstart](Quick-Start-DE) oder zu den [Grundlagen](Concepts-DE).

@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](Watchlist-DE)
 
-The Watchlist is available in **HA List Manager 1.1.0 Beta 7**. The dashboard card manages movies, collections and TV shows. TMDB supplies title information, cast and air dates. Streaming offers come from JustWatch via TMDB.
+The Watchlist is available in **HA List Manager 1.1.0**. The dashboard card manages movies, collections and TV shows. TMDB supplies title information, cast and air dates. Streaming offers come from JustWatch via TMDB.
 
 ## Set up the card
 
@@ -13,11 +13,12 @@ The Watchlist is available in **HA List Manager 1.1.0 Beta 7**. The dashboard ca
 
 ## Find titles and continue watching
 
-![Watchlist overview with TV shows, movies, favorites, search and progress on the posters](images/en/watchlist-overview.png)
+![Watchlist with Continue watching, New episodes, and the series library](images/en/watchlist-dashboard.png)
 
 - The search field finds saved titles. **Search online** searches TMDB. Open a preview and choose **Add to Watchlist**.
 - Select the star on a poster to add a personal favorite. Open the filter menu to filter by genre, label or availability, or sort by **Recently added**. Administrators manage Watchlist labels under **Labels → Watchlist**.
 - Mark movies, episodes, seasons or entire shows as watched. The card asks for confirmation before changing the watched status of a season or show. The administrator sets the default shared or personal progress mode and can allow a different mode for individual titles.
+- **Continue watching** opens the episode list at your next episode based on which episodes you marked as watched.
 - Choose **Add to Continue watching** from the three-dot menu for a show, season or episode. The card asks for confirmation before replacing a different position. The **X** on a Continue watching tile removes it after confirmation and keeps your watched history.
 - If TMDB offers another **Episode order**, it appears in the show's menu. Changing the order preserves your watched episodes.
 

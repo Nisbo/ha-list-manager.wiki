@@ -6,7 +6,7 @@ Shopping lists, household inventory and to-do lists inside Home Assistant.
 
 HA List Manager combines a shared product database, an administration panel and dashboard cards. Keep track of what you need to buy, what you have in stock and what needs doing, with a separate workflow for each.
 
-This wiki covers the **HA List Manager 1.0** stable series and the **1.1.0 beta** features marked in the guides. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
+This wiki covers **HA List Manager 1.1.0**. Features introduced in 1.1.0 are marked where the version matters. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
 
 ## One manager, three workflows
 
@@ -56,7 +56,7 @@ Cards and administration use the same backend data. Adding a second card for Gro
 | [Backend Settings](Backend-Settings) | Find administration sections, permissions, central settings, favorites and statistics. |
 | [Entity History](Entity-History) | Track HA entities, import history and correct, hide or delete measurements. |
 | [Entity History Card](Entity-History-Card) | Configure up to five entities, point connections, reference lines, filters and the legend. |
-| [Watchlist](Watchlist) | Beta guide for movies and TV shows, streaming offers, updates and TV scripts. |
+| [Watchlist](Watchlist) | Manage movies and TV shows, find streaming offers, and run TV scripts. |
 | [TV Guide](TV-Guide) | XMLTV feeds, station order, search, favorites, TV destinations, and station mappings. |
 | [TV Remote](TV-Remote) | Switch stations from the dashboard, control power, and use extra buttons. |
 | [Backup and Restore](Backup-and-Restore) | Create, upload and download snapshots; understand restoration, safety copies and HA backups. |
@@ -67,6 +67,6 @@ Cards and administration use the same backend data. Adding a second card for Gro
 
 ## Documentation languages
 
-All guides are available in **English and German**. Use the language links at the top to switch to the same topic. Screenshots use the matching interface language and neutral list and product names.
+All guides are available in **English and German**. Use the language links at the top to switch to the same topic. Screenshots are localized where both versions are available.
 
 **Next:** [Follow the Quick Start](Quick-Start) or [understand the concepts](Concepts).

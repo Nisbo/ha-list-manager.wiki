@@ -71,7 +71,7 @@ Ein freier Artikel zeigt die deaktivierte Checkbox mit dem Hinweis auf die vorhe
 
 ### Filterlabels
 
-Seit **1.1.0 Beta 3** kannst du im Labeleditor **In Listeneinträgen ausblenden** aktivieren. Damit bleibt das Label beim Filtern, Gruppieren und Bearbeiten verfügbar und nimmt in den Artikelzeilen keinen Platz ein. Weise so beispielsweise Shops zu und filtere die Liste vor dem Einkauf. Die Labelauswahl führt **Filterlabels** und **Weitere Labels** getrennt auf.
+Seit **1.1.0** kannst du im Labeleditor **In Listeneinträgen ausblenden** aktivieren. Damit bleibt das Label beim Filtern, Gruppieren und Bearbeiten verfügbar und nimmt in den Artikelzeilen keinen Platz ein. Weise so beispielsweise Shops zu und filtere die Liste vor dem Einkauf. Die Labelauswahl führt **Filterlabels** und **Weitere Labels** getrennt auf.
 
 ## Nach Labels gruppieren
 

@@ -24,9 +24,9 @@ Wähle beim Anlegen des Geräts die passende **Scannerquelle**:
 
 | Quelle | Einrichtung |
 | --- | --- |
-| **MQTT (generisch)**, seit **1.1.0 Beta 2** | Aktiviere MQTT in Home Assistant und trage das Topic ein. Wähle einfachen Text für einen Barcode allein oder JSON und gib den Pfad zum Barcode-Feld an. Wenn mehrere Scanner auf dasselbe JSON-Topic schreiben, hinterlege für jeden ein Unterscheidungsmerkmal. Eine optionale Scan-ID hilft, Wiederholungen zu erkennen. Gespeicherte Retain-Nachrichten werden ignoriert. |
-| **Home-Assistant-Entität**, seit **1.1.0 Beta 4** | Wähle die Scanner-Entität. Lass das Barcode-Attribut leer, um den Zustand zu lesen, oder gib das passende Attribut ein. Ein optionales Scan-ID-Attribut erlaubt einen erneuten Scan desselben Barcodes mit neuer ID. Vorhandene Startwerte werden ignoriert. |
-| **USB 2 MQTT Scanner**, seit **1.1.0 Beta 4** | Aktiviere MQTT Discovery am Scanner und wähle seinen erkannten **Last-scan-Sensor**. Die Integration liest Barcode und Scan-ID aus dessen Attributen. |
+| **MQTT (generisch)**, seit **1.1.0** | Aktiviere MQTT in Home Assistant und trage das Topic ein. Wähle einfachen Text für einen Barcode allein oder JSON und gib den Pfad zum Barcode-Feld an. Wenn mehrere Scanner auf dasselbe JSON-Topic schreiben, hinterlege für jeden ein Unterscheidungsmerkmal. Eine optionale Scan-ID hilft, Wiederholungen zu erkennen. Gespeicherte Retain-Nachrichten werden ignoriert. |
+| **Home-Assistant-Entität**, seit **1.1.0** | Wähle die Scanner-Entität. Lass das Barcode-Attribut leer, um den Zustand zu lesen, oder gib das passende Attribut ein. Ein optionales Scan-ID-Attribut erlaubt einen erneuten Scan desselben Barcodes mit neuer ID. Vorhandene Startwerte werden ignoriert. |
+| **USB 2 MQTT Scanner**, seit **1.1.0** | Aktiviere MQTT Discovery am Scanner und wähle seinen erkannten **Last-scan-Sensor**. Die Integration liest Barcode und Scan-ID aus dessen Attributen. |
 
 Melde jeden physischen Scanner über eine Quelle an, um doppelte Buchungen zu vermeiden. Die folgenden Zieleinstellungen greifen, sobald HA List Manager das Gerät erkannt hat.
 
@@ -108,7 +108,7 @@ Die Kopplungs-/Einrichtungscodes von Eyoyo und die Inventarcodes von HA List Man
 
 ### QR-Codes für HA-Skripte
 
-Öffne seit **1.1.0 Beta 6** unter **Scanner → Skript-QR-Codes** die Code-Verwaltung. Wähle ein Home-Assistant-Skript und gib bei Bedarf eine Kennung wie `Küche` ein. Erstelle den Code und lade ihn als PNG herunter. Ein aktiver registrierter Scanner startet das Skript unabhängig von der ihm zugeordneten Liste. Löschst du den gespeicherten Code, werden auch gedruckte Kopien unwirksam.
+Öffne seit **1.1.0** unter **Scanner → Skript-QR-Codes** die Code-Verwaltung. Wähle ein Home-Assistant-Skript und gib bei Bedarf eine Kennung wie `Küche` ein. Erstelle den Code und lade ihn als PNG herunter. Ein aktiver registrierter Scanner startet das Skript unabhängig von der ihm zugeordneten Liste. Löschst du den gespeicherten Code, werden auch gedruckte Kopien unwirksam.
 
 Das Skript erhält `scanner_id`, `scanner_name` und `scanned_at` (ISO 8601 in UTC). Ist eine Kennung eingetragen, erhält es außerdem `identifier`. Im Template kannst du beispielsweise `{{ identifier | default('') }}` verwenden. Codes für einzelne Aufgaben findest du unter [QR-Aktionen für bestehende Aufgaben](To-do-Lists-DE#qr-aktionen-für-bestehende-aufgaben).
 

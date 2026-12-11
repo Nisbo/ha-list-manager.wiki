@@ -29,9 +29,9 @@ Die Kartenoptionen steuern Sichtbarkeit, Position, Filter, Auswahlfenster, Kateg
 
 ### Chip-Darstellung und eingeklappte Bereiche
 
-Seit **1.1.0 Beta 1** gilt die **Chip-Schriftgröße** auch im Auswahlpopup. Bereits gelistete Chips oder Vorlagen lassen sich anzeigen, abblenden oder ausblenden. Abgeblendete Chips bleiben bedienbar. In der Einkaufsliste und bei Aufgaben zählen offene Einträge. Im Inventar zählt auch ein Eintrag mit Bestand null. Produktchips werden an ihrer Produktverknüpfung erkannt, Freitextchips und Vorlagen am vollständigen Namen.
+Seit **1.1.0** gilt die **Chip-Schriftgröße** auch im Auswahlpopup. Bereits gelistete Chips oder Vorlagen lassen sich anzeigen, abblenden oder ausblenden. Abgeblendete Chips bleiben bedienbar. In der Einkaufsliste und bei Aufgaben zählen offene Einträge. Im Inventar zählt auch ein Eintrag mit Bestand null. Produktchips werden an ihrer Produktverknüpfung erkannt, Freitextchips und Vorlagen am vollständigen Namen.
 
-Seit **1.1.0 Beta 3** klappst du Schnellbereiche getrennt über ihre Überschrift ein und aus. Der Browser merkt sich den Zustand. Die Suche öffnet Bereiche mit Treffern vorübergehend und findet gespeicherte Schnellfilter auch nach Namen.
+Seit **1.1.0** klappst du Schnellbereiche getrennt über ihre Überschrift ein und aus. Der Browser merkt sich den Zustand. Die Suche öffnet Bereiche mit Treffern vorübergehend und findet gespeicherte Schnellfilter auch nach Namen.
 
 ### Einen Chip aus einem Artikel erstellen
 
@@ -49,7 +49,7 @@ Der nur für Admins zugängliche Backend-Editor unterstützt Aufgabenname, Besch
 
 ![Vollständige Rauchmelder-Vorlage mit Fälligkeit am Tag des Anklickens, Sechs-Monats-Intervall und vorherigem Bearbeiten](images/de/backend-todo-template-b7.jpg)
 
-Seit **1.1.0 Beta 2** kannst du beim Umbenennen eines Produkts auch verknüpfte Chips umbenennen, die noch den alten Produktnamen tragen. Die Rückfrage beim Speichern bietet das Umbenennen, das Speichern nur des Produkts und die Rückkehr zur Bearbeitung. Eigene Chipnamen bleiben erhalten.
+Seit **1.1.0** kannst du beim Umbenennen eines Produkts auch verknüpfte Chips umbenennen, die noch den alten Produktnamen tragen. Die Rückfrage beim Speichern bietet das Umbenennen, das Speichern nur des Produkts und die Rückkehr zur Bearbeitung. Eigene Chipnamen bleiben erhalten.
 
 ## Gerichte
 
@@ -103,10 +103,12 @@ Gerichte und Tandoor werden derzeit nicht bei Bring!-Verknüpfungen oder To-do-L
 
 ### Tandoor-Kochbuchkarte
 
-Seit **1.1.0 Beta 4** kannst du deine verknüpften Kochbücher in der Dashboard-Karte **Tandoor** öffnen. Die Kochmütze vergrößert die Karte im Dashboard, der Titel klappt sie ein und der Vollbildbutton nutzt den ganzen Bildschirm. Eine Home-Assistant-**Panelansicht** gibt der Karte die volle Seitenbreite.
+![Tandoor-Übersicht mit Kochbüchern und Rezepten](images/en/tandoor-overview.png)
+
+Seit **1.1.0** kannst du deine verknüpften Kochbücher in der Dashboard-Karte **Tandoor** öffnen. Die Kochmütze vergrößert die Karte im Dashboard, der Titel klappt sie ein und der Vollbildbutton nutzt den ganzen Bildschirm. Eine Home-Assistant-**Panelansicht** gibt der Karte die volle Seitenbreite.
 
 Suche nach Rezeptnamen und beziehe bei Bedarf Zutaten oder Zubereitungstexte ein. Im Rezept kannst du die Portionenzahl ändern, Zutaten und Schritte abhaken oder ausgewählte Zutaten an eine lokale Einkaufsliste mit aktivierter Tandoor-Funktion senden. Zum Lesen und Kochen kannst du die Karte auch ohne Einkaufsliste verwenden.
 
-**Lesestand in diesem Browser merken** speichert Kochbuch, Suche, geöffnetes Rezept, Portionen, Häkchen und Scrollposition. Für unabhängige Positionen mehrerer Tandoor-Karten kannst du eigene **Karten-IDs** vergeben.
+**Lesestand in diesem Browser merken** speichert Kochbuch, Suche, geöffnetes Rezept, Portionen, Häkchen und die Scrollposition in der Übersicht und im geöffneten Rezept. Für unabhängige Positionen mehrerer Tandoor-Karten kannst du eigene **Karten-IDs** vergeben.
 
 **Weiter:** [Einkaufslisten](Shopping-Lists-DE) · [Backend-Einstellungen](Backend-Settings-DE) · [Kategorien](Categories-DE).

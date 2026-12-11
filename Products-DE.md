@@ -45,9 +45,9 @@ Suche vor dem Anlegen eines weiteren Produkts nach Name, Marke oder EAN. Gleichn
 
 ### Direkt in die Produktdatenbank scannen
 
-Seit **1.1.0 Beta 2** kannst du unter **HA List Manager → Produkte** die Kamera öffnen oder die Produktdatenbank als Ziel eines aktiven Scanners wählen. Ein Scan öffnet den Produkteditor. Prüfe Name und Angaben und speichere. Offene Scans lassen sich nach dem Schließen des Editors wieder öffnen. Pro wartendem Scan kann jeweils ein Editor die Daten bearbeiten.
+Seit **1.1.0** kannst du unter **HA List Manager → Produkte** die Kamera öffnen oder die Produktdatenbank als Ziel eines aktiven Scanners wählen. Ein Scan öffnet den Produkteditor. Prüfe Name und Angaben und speichere. Offene Scans lassen sich nach dem Schließen des Editors wieder öffnen. Pro wartendem Scan kann jeweils ein Editor die Daten bearbeiten.
 
-Für lokal unbekannte Barcodes greift die Integration auf die [konfigurierte Produktdatenquelle](Backend-Settings-DE#produktdatenquelle) zu. Seit **1.1.0 Beta 6** können Admins dafür einen kompatiblen eigenen Server wählen.
+Für lokal unbekannte Barcodes greift die Integration auf die [konfigurierte Produktdatenquelle](Backend-Settings-DE#produktdatenquelle) zu. Seit **1.1.0** können Admins dafür einen kompatiblen eigenen Server wählen.
 
 ## Eine alte EAN-Datenbank übernehmen
 

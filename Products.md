@@ -45,9 +45,9 @@ Search by name, brand or EAN before creating another product. Products with the 
 
 ### Scan into the product database
 
-Since **1.1.0 Beta 2**, open **HA List Manager → Products** and use the camera button or select the product database as the target for an enabled scanner. A scan opens the product editor. Confirm the name and other details, then save. Pending scans can be reopened if you close the editor. HA List Manager reserves each pending scan for one editor at a time.
+Since **1.1.0**, open **HA List Manager → Products** and use the camera button or select the product database as the target for an enabled scanner. A scan opens the product editor. Confirm the name and other details, then save. Pending scans can be reopened if you close the editor. HA List Manager reserves each pending scan for one editor at a time.
 
-You can use the [configured product data source](Backend-Settings#product-data-source) for lookups when a barcode is unknown locally. An administrator can select a compatible private server in **1.1.0 Beta 6**.
+You can use the [configured product data source](Backend-Settings#product-data-source) for lookups when a barcode is unknown locally. An administrator can select a compatible private server in **1.1.0**.
 
 ## Import an old EAN database
 
