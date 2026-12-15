@@ -17,6 +17,8 @@ Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwen
 | Ein Produkt über die Einkaufslisten- oder Inventarkarte speichern bzw. bearbeiten | Ja; das ändert den gemeinsamen Produkteintrag | Ja |
 | Verfügbare Kategorien und Labels auswählen oder eine dynamische Kategorie in einer Liste eingeben | Ja | Ja |
 | Eingerichtete Chips, Aufgabenvorlagen, Gerichte und Rezepte verwenden; Schnelleingabe/Vorlage für die aktuelle Liste speichern | Ja | Ja |
+| Browserchip in der Einkaufskarte umbenennen (1.2.0b1) | Ja, im aktuellen Browser | Ja, im aktuellen Browser |
+| Gespeicherten oder automatischen Einkaufschip per Langklick bearbeiten, übernehmen oder ausblenden und in der Verwaltung wieder einblenden (1.2.0b1) | Nein | Ja |
 | Gespeicherten Einkaufs-/Inventarartikel per Artikelaktionen zu einer anderen lokalen Einkaufsliste hinzufügen | Ja; Quelleintrag und Bestand bleiben unverändert | Ja |
 | Genaue Kategorie-Namensregel per Artikelaktionen erstellen | Nein | Ja; nur gespeicherte Kategorien, Regel gehört zur aktuellen Liste |
 | Eine Vorlage für alle To-do-Listen speichern oder gemeinsame Schnelleingabe-Definitionen verwalten | Nein | Ja |

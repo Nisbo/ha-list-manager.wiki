@@ -108,6 +108,8 @@ Damit werden passende Einträge unter Getränke eingeordnet. Auch bei passenden 
 
 Ein Quelleintrag kann außerdem einen Kategorienamen besitzen, der weder in der YAML noch in einem ausgewählten EAN-Katalog steht. Dieser bleibt als **dynamische Kategorie** erhalten. Er wird dadurch weder zu einer gespeicherten Definition noch zu einer Produktvorgabe. Für Kategorien aus dem EAN-Katalog gilt die oben beschriebene listenspezifische Übernahme. Siehe [Kategorien](Categories-DE#dynamische-kategorien).
 
+Ab **1.2.0b1** können importierte exakte Regelnamen wie `Milch` und `Wasser` als Tippvorschläge und optional als Kategoriechips in der Einkaufskarte erscheinen. Frühere Importe enthalten diese Regeln bereits. [Kategorieregeln als Schnelleingaben](Chips-Dishes-and-Recipes-DE#kategorieregeln-als-schnelleingaben)
+
 Neue importierte Listen verwenden zunächst ihre eigenen übernommenen Definitionen. Globale und listentypbezogene Kategorien, Labels und Chips sind dort anfangs deaktiviert, damit fremde Definitionen das Ergebnis nicht verändern. Aktiviere die gewünschten Geltungsbereiche später in den Backend-Einstellungen der Liste.
 
 ## 5. Die Vorschau prüfen

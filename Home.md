@@ -6,7 +6,7 @@ Shopping lists, household inventory and to-do lists inside Home Assistant.
 
 HA List Manager combines a shared product database, an administration panel and dashboard cards. Keep track of what you need to buy, what you have in stock and what needs doing, with a separate workflow for each.
 
-This wiki covers **HA List Manager 1.1.0**. Features introduced in 1.1.0 are marked where the version matters. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
+This wiki covers **HA List Manager 1.1.0** and marks the shopping chip features that require **1.2.0b1**. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
 
 ## One manager, three workflows
 

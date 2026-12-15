@@ -121,6 +121,8 @@ Click a category's **name or icon** to open its detail page. The pencil opens th
 
 Matching ignores case and normalizes whitespace. `*` is a wildcard, not a regular expression. Rules are optional; a category with only a name is valid.
 
+Starting with **1.2.0b1**, the Shopping card can suggest exact rule names while typing and optionally show them as chips. Admins can edit the rule from its chip's long-press menu. [Category rules as quick entries](Chips-Dishes-and-Recipes#category-rules-as-quick-entries)
+
 For a new entry with no explicit category, an applicable product default takes precedence over automatic name matching. Without either, it remains uncategorized. Matching rules use the available scopes, preferring This list over List type over Global. Within that priority, exact/more specific patterns win. Directly conflicting rules assigned to different categories in the **same scope**, such as `Sauce` and `Sauce*`, are rejected. Independent contains rules such as `*Sauce*` and `*Strawberries*` can coexist. If an actual name matches several accepted rules, the priority and specificity above determine its category.
 
 For example, `Milk*` can route a new free-text shopping entry to Drinks. A linked product explicitly defaulting to Chilled products keeps that product default instead. Saving a rule does not itself reorder all historical entries into that category.

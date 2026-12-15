@@ -33,6 +33,33 @@ Seit **1.1.0** gilt die **Chip-Schriftgröße** auch im Auswahlpopup. Bereits ge
 
 Seit **1.1.0** klappst du Schnellbereiche getrennt über ihre Überschrift ein und aus. Der Browser merkt sich den Zustand. Die Suche öffnet Bereiche mit Treffern vorübergehend und findet gespeicherte Schnellfilter auch nach Namen.
 
+### Kategorieregeln als Schnelleingaben
+
+Ab **1.2.0b1** bietet die Einkaufskarte beim Tippen exakte Namen aus den Kategorieregeln der Liste an, wenn **Tippvorschläge anzeigen** aktiv ist. Wähle einen Vorschlag aus einer Regel, um den Namen mit der passenden Kategorie hinzuzufügen. Das funktioniert auch mit Regeln, die aus der ursprünglichen Karte übernommen wurden.
+
+Wähle im Karteneditor unter **Darstellung der Kategoriechips** eine gruppierte Darstellung und aktiviere **Namen aus Kategorieregeln als Chips anzeigen**. Die Chip-Option ist standardmäßig aus. Eine exakte Regel wie `Pizza` kann an beiden Stellen erscheinen. Platzhalterregeln wie `Pizza*` werden beim Abgleich von Artikelnamen angewendet. Über **Als wichtig markieren** kannst du den Regelchip für diese Liste in die Gruppe **Wichtig** aufnehmen. [Automatische Namensregeln](Categories-DE#automatische-namensregeln)
+
+### Einkaufschips per Langklick verwalten
+
+Ab **1.2.0b1** zeigt ein Langklick auf einen Chip in der Einkaufskarte oder im Auswahlfenster seine Herkunft und die verfügbaren Aktionen. Das Menü funktioniert auch für verknüpfte Bring!-Listen.
+
+| Herkunft | Bearbeitung |
+| --- | --- |
+| Gespeicherter Chip | Admins öffnen den vorhandenen Chip-Editor für Name, Farbe, Produktverknüpfung und Geltungsbereich. |
+| Produkt-Kategoriezuordnung | Admins können die Produktkategorie für diese Liste ändern oder die Schnelleingabe als Produktchip mit eigenem Namen speichern. Der Kategoriedialog zeigt die Herkunft der aktuellen Zuordnung und eine Vorschau, sobald du **Standardzuordnung verwenden** auswählst. |
+| Kategorieregel | Admins können den Regeltext bearbeiten oder den Regelnamen als eigenen Chip speichern. Ein Sternchen im Regeltext löst einen Hinweis aus, dass der automatische Chip beim Speichern der Regel verschwindet. |
+| Browserchip | Angemeldete Benutzer können den Chip im aktuellen Browser umbenennen. |
+
+Beim Übernehmen eines automatischen Chips ist die aktuelle Liste im vorhandenen Editor vorausgewählt. Ein gespeicherter Chip mit derselben Produktverknüpfung hat Vorrang vor dem automatischen Produktchip. Bei gleichem Namen übernimmt ein gespeicherter Regelchip den Platz des automatischen Chips. Die Regel ordnet passende Namen weiterhin der Kategorie zu.
+
+Automatische Produktchips zeigen den Produktnamen in der ersten Zeile. Marke und Packungsmenge stehen im Chip und in seinen Dialogen kleiner darunter, wenn die jeweiligen Kartenoptionen aktiv sind.
+
+### Einkaufschips für eine Liste aus- und wiedereinblenden
+
+Ab **1.2.0b1** können Admins für gespeicherte Chips und automatische Produkt- oder Regelchips im Langklick-Menü **Chip ausblenden** wählen. Prüfe in der Bestätigung den Chipnamen und die Liste. Der Chip verschwindet für diese Liste geräteübergreifend aus den Schnelleingaben und dem Auswahlfenster. Seine ID ist mit der Liste gespeichert, sodass die Ausblendung auch nach einer Umbenennung gilt.
+
+Öffne zum Wiedereinblenden **Schnelleingaben und To-do-Vorlagen → Spezifisch**, wähle die Liste und gehe zu **Ausgeblendete Chips**. Wähle **Wiedereinblenden** und bestätige. Browserchips haben im Langklick-Menü ihre eigene Aktion **Chip löschen**.
+
 ### Einen Chip aus einem Artikel erstellen
 
 Öffne in der Einkaufslisten- oder Inventarkarte einen vorhandenen Artikel und wähle im Drei-Punkte-Menü **Artikelaktionen → Chip für diese Liste erstellen**. Bestätige Name und Liste. Der Chip gehört zu **dieser Liste**, ist für deren Benutzer gemeinsam verfügbar und behält einen vorhandenen Produktbezug. Gibt es in dieser Liste bereits einen gleichnamigen Chip, bleibt dieser erhalten; es entsteht keine Dublette.

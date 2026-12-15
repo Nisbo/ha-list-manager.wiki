@@ -125,6 +125,8 @@ Bei einem neuen Eintrag ohne explizite Kategorie hat eine passende Produktvorgab
 
 Zum Beispiel kann `Milch*` einen neuen freien Einkaufsartikel unter Getränke einordnen. Ein verknüpftes Produkt mit der ausdrücklichen Vorgabe Kühlprodukte behält stattdessen diese Produktvorgabe. Das Speichern einer Regel verschiebt nicht von sich aus alle historischen Einträge in diese Kategorie.
 
+Ab **1.2.0b1** kann die Einkaufskarte exakte Regelnamen beim Tippen vorschlagen und optional als Chips anzeigen. Admins können die Regel über das Langklick-Menü ihres Chips bearbeiten. [Kategorieregeln als Schnelleingaben](Chips-Dishes-and-Recipes-DE#kategorieregeln-als-schnelleingaben)
+
 ### Eine Regel aus einem Artikel erstellen
 
 Ein Administrator kann einen vorhandenen Einkaufs- oder Inventarartikel öffnen und im Drei-Punkte-Menü **Artikelaktionen → Kategoriezuordnung erstellen** wählen. Wähle zuerst eine dauerhaft gespeicherte Kategorie. Für Allgemein oder einen dynamischen Namen ist die Aktion nicht verfügbar. Bestätigt wird eine **genaue Namensregel für diese Liste**, etwa „Milch“ → „Getränke“. Dabei wird weder ein Produkt angelegt noch werden vorhandene Einträge neu zugeordnet.

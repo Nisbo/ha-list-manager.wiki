@@ -273,6 +273,8 @@ Der eigene Tab **Test** zeigt Erkennung und mögliche lokale Aktion als Vorschau
 
 Pflege gemeinsame Schnellaktionen unter **Chips & Vorlagen** und aktiviere die gewünschten Bereiche für die Einkaufsliste. Chiplimit, Filter und Popupoptionen der Karte bestimmen die Darstellung. Der Feldbutton kann zusätzliche Einträge öffnen.
 
+Ab **1.2.0b1** bietet das Artikelfeld neben Produkten auch exakte Namen aus Kategorieregeln an. Aktiviere **Namen aus Kategorieregeln als Chips anzeigen**, um die Namen zusätzlich in den gruppierten Schnelleingaben zu sehen. [Kategorieregeln als Schnelleingaben](Chips-Dishes-and-Recipes-DE#kategorieregeln-als-schnelleingaben)
+
 Bei einer **lokalen Einkaufsliste** bietet **Gerichte** zentral gepflegte Zutatenlisten an. **Tandoor** öffnet die Rezeptsuche mit den zentralen Zugangseinstellungen. Ergebnislimit und anfängliche Zutatenauswahl sind Backend-Optionen; die tatsächliche Rezeptauswahl wird in der Karte geprüft.
 
 Ein Gericht oder Rezept kann mehrere Einträge hinzufügen. Prüfe die Zutatenmengen, damit du nicht eine Rezeptmenge mit der Anzahl zu kaufender Packungen verwechselst. Diese Aktionen verändern die Einkaufsliste, nicht den Vorratsbestand.
@@ -286,6 +288,8 @@ Richte zuerst die [offizielle Bring!-Integration von Home Assistant](https://www
 Die Backend-Detailseite zeigt verbundene Entität, Synchronisationsinformationen und gegebenenfalls den letzten Fehler. **Jetzt synchronisieren** fordert eine Aktualisierung der Quelle an. Änderungen in Bring! hängen von dessen HA-Integration und Cloudverbindung ab und müssen nicht sofort in allen Oberflächen sichtbar sein.
 
 Namen, Mengen-/Detailangaben und Erledigungszustand werden über diese Verbindung synchronisiert. Produktverknüpfungen, Kategorien, Labels und Angebotsmarkierung bleiben lokale HA-List-Manager-Metadaten. Bring!s Kategorien werden nicht auf die Kategorien von HA List Manager abgebildet. Das Entfernen der Verknüpfung löscht weder die externe Bring!-Liste noch ihre Artikel.
+
+Auch bei verknüpften **Bring!**-Listen lassen sich automatische Produkt- und Regelchips über den vorhandenen Editor speichern. Admins können zudem eine vom Listentyp oder global übernommene Kategorie als Produktzuordnung für diese Bring!-Liste auswählen. HA List Manager speichert die Zuordnung und die Chip-Einstellungen. [Einkaufschips per Langklick verwalten](Chips-Dishes-and-Recipes-DE#einkaufschips-per-langklick-verwalten)
 
 ### Anzahl und Details teilen sich ein Bring!-Textfeld
 

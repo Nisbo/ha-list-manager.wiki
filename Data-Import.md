@@ -108,6 +108,8 @@ This places matching entries under Drinks and lets the new list assign that cate
 
 A source entry can also have a category name absent from both the YAML and any selected EAN catalog. That name remains a **dynamic category**, rather than becoming a saved definition or a product default. EAN-catalog categories have the separate list-specific behavior described above. See [Categories](Categories#dynamic-categories).
 
+Starting with **1.2.0b1**, imported exact-name rules such as `Milk` and `Water` can appear as item suggestions and optionally as category chips in the Shopping card. Existing imports already contain these rules. [Category rules as quick entries](Chips-Dishes-and-Recipes#category-rules-as-quick-entries)
+
 New imported lists initially use their own imported definitions. Global and list-type categories, labels and chips are initially disabled for those lists so unrelated definitions do not change the result. Enable the desired scopes later in the list's backend settings.
 
 ## 5. Review the preview

@@ -33,6 +33,33 @@ Since **1.1.0**, **Chip text size** also applies to the picker. Cards can show, 
 
 Since **1.1.0**, click a quick section's heading to collapse or expand it. The browser remembers the sections separately. Searching temporarily opens sections with matches and can find saved quick filters by name.
 
+### Category rules as quick entries
+
+Starting with **1.2.0b1**, the Shopping card offers exact names from the list's category rules as you type when **Show suggestions** is enabled. Choose a rule suggestion to add the name with its applicable category. This also works for rules imported from the original card.
+
+To see these names as chips, select a grouped **Category chip appearance** and enable **Show category rule names as chips** in the card editor. The chip option starts off. An exact rule such as `Pizza` can appear in both places. Wildcard rules such as `Pizza*` apply when matching item names. Mark a rule chip as important from its menu to add it to the **Important** group for that list. [Automatic name rules](Categories#automatic-name-rules)
+
+### Manage shopping chips with a long press
+
+In **1.2.0b1**, long-press a chip in the Shopping card or its picker to see its origin and available actions. The menu also works for linked Bring! lists.
+
+| Chip origin | Available editing action |
+| --- | --- |
+| Saved chip | Admins can open the shared chip editor to change its name, color, linked product or scope. |
+| Product category assignment | Admins can change the product category for this list or save the shortcut as a named product chip. The category dialog shows the source of the current assignment and previews what happens when you select **Use the default assignment**. |
+| Category rule | Admins can edit the rule text or save the rule name as a separate chip. Adding an asterisk to the rule shows a warning that its automatic chip disappears when the rule is saved. |
+| Browser chip | Signed-in users can rename it in the current browser. |
+
+When you save an automatic chip through the menu, the shared editor preselects the current list. A saved chip linked to the same product takes precedence over that product's automatic shortcut. A saved rule chip takes its place when both have the same name. The rule continues to categorize matching names.
+
+Automatic product chips show the product name on the first line. Brand and package quantity appear in smaller text underneath in the chip and its menus when their card options are enabled.
+
+### Hide or show a shopping chip for one list
+
+In **1.2.0b1**, admins can choose **Hide chip** for saved chips and automatic product or rule chips in the long-press menu. Review the chip name and list in the confirmation. The chip disappears from quick entries and the picker for that list across devices. Its ID is stored with the list, so renaming it preserves the setting.
+
+To show it again, open **Quick entries and to-do templates → Specific**, select the list and find **Hidden chips**. Choose **Show again** and confirm. Browser chips have their own **Delete chip** action in the long-press menu.
+
 ### Create a chip from an item
 
 In the Shopping or Inventory card, open an existing item and choose **Item actions → Create chip for this list** from the three-dot menu. Confirm the name and list. The chip is stored for **this list**, shared by its users, and retains the product link when the source has one. A chip with the same name already in that list is kept instead of creating a duplicate.

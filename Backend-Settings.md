@@ -17,6 +17,8 @@ Normal signed-in Home Assistant users can use the three list cards. **Every sect
 | Save or edit a product through a shopping/inventory card | Yes; this changes the shared product record | Yes |
 | Select available categories and labels, or enter a dynamic category in a list | Yes | Yes |
 | Use configured chips, task templates, dishes and recipes; save a shortcut/template for the current list | Yes | Yes |
+| Rename a browser chip in the Shopping card (1.2.0b1) | Yes, in the current browser | Yes, in the current browser |
+| Use the Shopping card's long-press menu to edit, adopt or hide a shared or automatic chip, or show it again in the panel (1.2.0b1) | No | Yes |
 | Add a saved shopping/inventory item to another local shopping list through Item actions | Yes; the source entry and stock stay unchanged | Yes |
 | Create an exact-name category rule through Item actions | No | Yes; saved categories only, rule belongs to the current list |
 | Save a template for all To-do lists, or manage shared shortcut definitions | No | Yes |

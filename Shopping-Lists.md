@@ -273,6 +273,8 @@ The dedicated **Test** tab previews recognition and the possible local action wi
 
 Maintain shared shortcuts under **Chips & templates** and enable the relevant scopes for the shopping list. The card's visible chip limit/filter and popup options determine how they are displayed; the input-field button can open more choices.
 
+Starting with **1.2.0b1**, the item field can suggest exact names from category rules as well as products. Enable **Show category rule names as chips** to also see those names in the grouped quick entries. [Category rules as quick entries](Chips-Dishes-and-Recipes#category-rules-as-quick-entries)
+
 For a **local shopping list**, enabling **Dishes** offers centrally maintained ingredient sets. Enabling **Tandoor** provides recipe search using the central connection settings. The list's recipe result limit and initial ingredient-selection settings are backend options, while the actual recipe selection is reviewed in the card.
 
 A dish or recipe can add several entries. Checking ingredient quantities first avoids mistaking a recipe measurement for the number of packages to buy. These actions affect the shopping list, not pantry stock.
@@ -286,6 +288,8 @@ Configure Home Assistant's [official Bring! integration](https://www.home-assist
 The backend detail shows the connected entity, synchronization information and any latest error. **Sync now** requests a source refresh. Changes in Bring! rely on its Home Assistant integration and cloud connection; they need not appear instantly in every client.
 
 Names, quantities/details and completion states are synchronized through that connection. HA List Manager keeps its product links, categories, labels and offer marker as local metadata. Bring!'s own category set is not mapped onto HA List Manager's categories. Removing the HA List Manager link does not delete the external Bring! list or its items.
+
+On a linked **Bring!** list, the Shopping card's chip menu can save automatic product and rule chips through the shared editor. The category picker also lets admins use categories inherited from the list type or global scope as a product assignment for this Bring! list. The resulting category and chip settings are stored in HA List Manager. [Manage shopping chips with a long press](Chips-Dishes-and-Recipes#manage-shopping-chips-with-a-long-press)
 
 ### Count and detail share one Bring! text field
 
