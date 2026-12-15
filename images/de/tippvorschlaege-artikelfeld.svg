@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title description">
+<title id="title">Tippvorschläge im Artikelfeld</title>
+<desc id="description">Die Einkaufskarte zeigt beim Tippen passende Produkte und konkrete Artikelnamen aus den Kategorieregeln der Liste. Produkte werden verknüpft hinzugefügt, Regelnamen als Freitext.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#a1a1aa" stroke-width="1.5"/></marker></defs>
+<rect width="100%" height="100%" rx="22" fill="#17181c"/>
+<text x="40" y="54" text-anchor="start" font-family="Helvetica, sans-serif" font-size="32" font-weight="700" fill="#f3f4f6">Tippvorschläge im Artikelfeld</text>
+<rect x="42" y="77" width="15" height="15" rx="4" fill="none" stroke="#62aafd" stroke-width="2"/>
+<text x="66" y="90" text-anchor="start" font-family="Helvetica, sans-serif" font-size="15" font-weight="400" fill="#d4d7df">Backend-Verwaltung</text>
+<rect x="248" y="77" width="15" height="15" rx="4" fill="none" stroke="#d09a72" stroke-width="2"/>
+<text x="272" y="90" text-anchor="start" font-family="Helvetica, sans-serif" font-size="15" font-weight="400" fill="#d4d7df">Karteneditor → Allgemein</text>
+<path d="M720 218 V277" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M720 379 V458" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M280 379 V408 Q280 420 292 420 H499 Q511 420 511 432 V458" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1160 379 V408 Q1160 420 1148 420 H941 Q929 420 929 432 V458" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M595 559 V590 Q595 602 583 602 H428 Q416 602 416 614 V640" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M845 559 V590 Q845 602 857 602 H1012 Q1024 602 1024 614 V640" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="480" y="122" width="480" height="96" rx="14" fill="#212329" stroke="#d09a72" stroke-width="2.5"/>
+<text x="720.0" y="154" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Tippvorschläge anzeigen</text>
+<text x="720.0" y="181" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Karteneditor → Allgemein</text>
+<text x="720.0" y="204" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Standardmäßig an</text>
+<rect x="60" y="277" width="440" height="102" rx="14" fill="#212329" stroke="#62aafd" stroke-width="2.5"/>
+<text x="280.0" y="309" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Produktdatenbank</text>
+<text x="280.0" y="336" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Passende Produkte</text>
+<text x="280.0" y="359" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">z. B. Pizza Salami</text>
+<rect x="545" y="277" width="350" height="102" rx="14" fill="#212329" stroke="#646975" stroke-width="2.5"/>
+<text x="720.0" y="309" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Artikel oder EAN …</text>
+<text x="720.0" y="336" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Du tippst «Pizz»</text>
+<rect x="940" y="277" width="440" height="102" rx="14" fill="#212329" stroke="#62aafd" stroke-width="2.5"/>
+<text x="1160.0" y="309" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Kategorieregeln der Einkaufsliste</text>
+<text x="1160.0" y="336" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Konkrete Artikelnamen aus exakten Regeln</text>
+<text x="1160.0" y="359" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">z. B. Pizza Margherita</text>
+<rect x="430" y="458" width="580" height="101" rx="14" fill="#212329" stroke="#646975" stroke-width="2.5"/>
+<text x="720.0" y="490" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Tippvorschläge unter dem Artikelfeld</text>
+<text x="720.0" y="517" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Pizza Salami · Produktdatenbank</text>
+<text x="720.0" y="540" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Pizza Margherita · zugeordnete Kategorie</text>
+<rect x="171" y="640" width="490" height="112" rx="14" fill="#212329" stroke="#79d69a" stroke-width="2.5"/>
+<text x="416.0" y="672" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#79d69a">PRODUKT</text>
+<text x="416.0" y="699" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Pizza Salami auswählen</text>
+<text x="416.0" y="722" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Der Eintrag ist mit dem Produktdatensatz verknüpft.</text>
+<rect x="779" y="640" width="490" height="112" rx="14" fill="#212329" stroke="#c6a6ff" stroke-width="2.5"/>
+<text x="1024.0" y="672" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#c6a6ff">FREITEXT</text>
+<text x="1024.0" y="699" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Pizza Margherita auswählen</text>
+<text x="1024.0" y="722" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Der Eintrag landet in der passenden Kategorie.</text>
+<text x="720" y="803" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="16" font-weight="400" fill="#d4d7df">Pizza* ist eine Platzhalterregel. Sie dient nur der automatischen Kategoriezuordnung.</text>
+</svg>

@@ -33,11 +33,19 @@ Seit **1.1.0** gilt die **Chip-Schriftgröße** auch im Auswahlpopup. Bereits ge
 
 Seit **1.1.0** klappst du Schnellbereiche getrennt über ihre Überschrift ein und aus. Der Browser merkt sich den Zustand. Die Suche öffnet Bereiche mit Treffern vorübergehend und findet gespeicherte Schnellfilter auch nach Namen.
 
+![Diagramm zu Chip-Quellen und Kartenoptionen für einfache und kategorisierte Schnelleingaben](images/de/schnelleingaben-chips.png)
+
+[Bearbeitbare SVG-Vorlage](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/images/de/schnelleingaben-chips.svg)
+
 ### Kategorieregeln als Schnelleingaben
 
 Ab **1.2.0b1** bietet die Einkaufskarte beim Tippen exakte Namen aus den Kategorieregeln der Liste an, wenn **Tippvorschläge anzeigen** aktiv ist. Wähle einen Vorschlag aus einer Regel, um den Namen mit der passenden Kategorie hinzuzufügen. Das funktioniert auch mit Regeln, die aus der ursprünglichen Karte übernommen wurden.
 
 Wähle im Karteneditor unter **Darstellung der Kategoriechips** eine gruppierte Darstellung und aktiviere **Namen aus Kategorieregeln als Chips anzeigen**. Die Chip-Option ist standardmäßig aus. Eine exakte Regel wie `Pizza` kann an beiden Stellen erscheinen. Platzhalterregeln wie `Pizza*` werden beim Abgleich von Artikelnamen angewendet. Über **Als wichtig markieren** kannst du den Regelchip für diese Liste in die Gruppe **Wichtig** aufnehmen. [Automatische Namensregeln](Categories-DE#automatische-namensregeln)
+
+![Diagramm zu Produktvorschlägen und konkreten Regelnamen im Artikelfeld](images/de/tippvorschlaege-artikelfeld.png)
+
+[Bearbeitbare SVG-Vorlage](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/images/de/tippvorschlaege-artikelfeld.svg)
 
 ### Einkaufschips per Langklick verwalten
 

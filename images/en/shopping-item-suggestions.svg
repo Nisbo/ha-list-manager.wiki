@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title description">
+<title id="title">Suggestions in the item field</title>
+<desc id="description">While you type, the Shopping card suggests matching products and exact item names from the list’s category rules. Product suggestions create linked items. Names from rules are added as plain text with their category.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#a1a1aa" stroke-width="1.5"/></marker></defs>
+<rect width="100%" height="100%" rx="22" fill="#17181c"/>
+<text x="40" y="54" text-anchor="start" font-family="Helvetica, sans-serif" font-size="32" font-weight="700" fill="#f3f4f6">Suggestions in the item field</text>
+<rect x="42" y="77" width="15" height="15" rx="4" fill="none" stroke="#62aafd" stroke-width="2"/>
+<text x="66" y="90" text-anchor="start" font-family="Helvetica, sans-serif" font-size="15" font-weight="400" fill="#d4d7df">Backend administration</text>
+<rect x="248" y="77" width="15" height="15" rx="4" fill="none" stroke="#d09a72" stroke-width="2"/>
+<text x="272" y="90" text-anchor="start" font-family="Helvetica, sans-serif" font-size="15" font-weight="400" fill="#d4d7df">Card editor → General</text>
+<path d="M720 218 V277" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M720 379 V458" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M280 379 V408 Q280 420 292 420 H499 Q511 420 511 432 V458" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1160 379 V408 Q1160 420 1148 420 H941 Q929 420 929 432 V458" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M595 559 V590 Q595 602 583 602 H428 Q416 602 416 614 V640" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M845 559 V590 Q845 602 857 602 H1012 Q1024 602 1024 614 V640" fill="none" stroke="#888c98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="480" y="122" width="480" height="96" rx="14" fill="#212329" stroke="#d09a72" stroke-width="2.5"/>
+<text x="720.0" y="154" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Show suggestions</text>
+<text x="720.0" y="181" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Card editor → General</text>
+<text x="720.0" y="204" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">On by default</text>
+<rect x="60" y="277" width="440" height="102" rx="14" fill="#212329" stroke="#62aafd" stroke-width="2.5"/>
+<text x="280.0" y="309" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Product database</text>
+<text x="280.0" y="336" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Matching products</text>
+<text x="280.0" y="359" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">e.g. Pizza Salami</text>
+<rect x="545" y="277" width="350" height="102" rx="14" fill="#212329" stroke="#646975" stroke-width="2.5"/>
+<text x="720.0" y="309" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Item or EAN …</text>
+<text x="720.0" y="336" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">You type “Pizz”</text>
+<rect x="940" y="277" width="440" height="102" rx="14" fill="#212329" stroke="#62aafd" stroke-width="2.5"/>
+<text x="1160.0" y="309" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Shopping list category rules</text>
+<text x="1160.0" y="336" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Exact item names from rules</text>
+<text x="1160.0" y="359" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">e.g. Pizza Margherita</text>
+<rect x="430" y="458" width="580" height="101" rx="14" fill="#212329" stroke="#646975" stroke-width="2.5"/>
+<text x="720.0" y="490" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3f4f6">Suggestions below the item field</text>
+<text x="720.0" y="517" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Pizza Salami · Product database</text>
+<text x="720.0" y="540" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Pizza Margherita · Assigned category</text>
+<rect x="171" y="640" width="490" height="112" rx="14" fill="#212329" stroke="#79d69a" stroke-width="2.5"/>
+<text x="416.0" y="672" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#79d69a">PRODUCT</text>
+<text x="416.0" y="699" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Select Pizza Salami</text>
+<text x="416.0" y="722" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">The new item links to the product record.</text>
+<rect x="779" y="640" width="490" height="112" rx="14" fill="#212329" stroke="#c6a6ff" stroke-width="2.5"/>
+<text x="1024.0" y="672" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="19" font-weight="700" fill="#c6a6ff">PLAIN TEXT</text>
+<text x="1024.0" y="699" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">Select Pizza Margherita</text>
+<text x="1024.0" y="722" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="17" font-weight="400" fill="#d4d7df">The new item is added to the matching category.</text>
+<text x="720" y="803" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="16" font-weight="400" fill="#d4d7df">Pizza* is a wildcard rule used for automatic category assignment only.</text>
+</svg>

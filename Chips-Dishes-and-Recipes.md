@@ -33,11 +33,19 @@ Since **1.1.0**, **Chip text size** also applies to the picker. Cards can show, 
 
 Since **1.1.0**, click a quick section's heading to collapse or expand it. The browser remembers the sections separately. Searching temporarily opens sections with matches and can find saved quick filters by name.
 
+![Diagram showing chip sources and card settings for plain and grouped quick entries](images/en/shopping-quick-entry-chips.png)
+
+[Editable SVG](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/images/en/shopping-quick-entry-chips.svg)
+
 ### Category rules as quick entries
 
 Starting with **1.2.0b1**, the Shopping card offers exact names from the list's category rules as you type when **Show suggestions** is enabled. Choose a rule suggestion to add the name with its applicable category. This also works for rules imported from the original card.
 
 To see these names as chips, select a grouped **Category chip appearance** and enable **Show category rule names as chips** in the card editor. The chip option starts off. An exact rule such as `Pizza` can appear in both places. Wildcard rules such as `Pizza*` apply when matching item names. Mark a rule chip as important from its menu to add it to the **Important** group for that list. [Automatic name rules](Categories#automatic-name-rules)
+
+![Diagram showing how linked products and exact names from category rules appear as suggestions](images/en/shopping-item-suggestions.png)
+
+[Editable SVG](https://raw.githubusercontent.com/wiki/Nisbo/ha-list-manager/images/en/shopping-item-suggestions.svg)
 
 ### Manage shopping chips with a long press
 
