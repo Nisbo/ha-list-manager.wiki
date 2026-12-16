@@ -324,6 +324,29 @@ Ohne aktiviertes, für manuelles Senden zugeordnetes Ziel erscheint kein Teilen-
 
 Status- und Fehlermeldungen haben rechts ein **X**. Das Schließen einer Versandbestätigung sendet weder erneut noch macht es den Versand rückgängig. Siehe [Eine Meldung schließen](Concepts-DE#eine-meldung-schließen).
 
+## Artikel per Home-Assistant-Automation hinzufügen
+
+Ab **1.2.0b2** gibt es im Home-Assistant-Automationseditor die Aktion **Artikel zur Einkaufsliste hinzufügen**. Wähle eine aktive Einkaufsliste von HA List Manager und gib den **Artikelnamen** ein. Die **Menge** ist optional und steht standardmäßig auf **1**. Die Aktion unterstützt auch verknüpfte Bring!-Einkaufslisten.
+
+Für YAML findest du die ID unter **HA List Manager → Listen → deine Liste** direkt unter dem Listennamen. Mit **Listen-ID kopieren** übernimmst du sie in `list_id`. Beim Umbenennen der Liste bleibt die ID gleich.
+
+Dieses Beispiel fügt einen Wasserfilter hinzu, sobald ein Binärsensor auf „Ein“ wechselt. Ersetze die Sensor-Entität und die Listen-ID durch deine eigenen Werte.
+
+```yaml
+alias: Ersatz-Wasserfilter auf die Einkaufsliste setzen
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.wasserfilterwechsel_faellig
+    to: "on"
+actions:
+  - action: ha_list_manager.add_item
+    data:
+      list_id: "DEINE_LISTEN_ID"
+      item: "Wasserfilter"
+```
+
+**Jeder Aufruf fügt die angegebene Menge hinzu.** Ist der passende Artikel schon auf der Liste, erhöht sich seine Menge. Bei genau einem passenden Produktnamen verknüpft die Aktion den Eintrag mit dem Produkt. Gibt es keinen oder mehrere exakte Treffer, verwendet sie Freitext und berücksichtigt beim Anlegen die Kategorieregeln der Liste. Verknüpfte Produkte und gleichnamige Freitext-Einträge werden separat geführt.
+
 ## Beispiel: vom gelegentlichen Einkauf zum wiederverwendbaren Produkt
 
 1. Füge **Bananen** mit Anzahl **2** und **250 g** je Einheit hinzu. Die Karte kann insgesamt 500 g anzeigen.

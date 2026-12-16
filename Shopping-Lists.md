@@ -324,6 +324,29 @@ No Share button appears if there is no enabled destination assigned for manual s
 
 Status and error banners have a right-hand **X**. Closing a send confirmation does not send again or undo the send. See [Dismiss a message](Concepts#dismiss-a-message).
 
+## Add items from a Home Assistant automation
+
+Starting with **1.2.0b2**, choose **Add item to shopping list** in the Home Assistant automation editor. Select an enabled HA List Manager shopping list and enter an **Item name**. **Quantity** is optional and defaults to **1**. The action also supports linked Bring! shopping lists.
+
+For YAML, open **HA List Manager → Lists → your list**. The list ID appears below the list name. Use **Copy list ID** to paste it into `list_id`. The ID stays the same when you rename the list.
+
+This example adds a water filter when a binary sensor switches on. Replace the sensor entity and the list ID with your own values.
+
+```yaml
+alias: Add a replacement water filter to the shopping list
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.water_filter_replacement_due
+    to: "on"
+actions:
+  - action: ha_list_manager.add_item
+    data:
+      list_id: "YOUR_LIST_ID"
+      item: "Water filter"
+```
+
+**Every run adds the requested quantity.** If the matching item is already on the list, its quantity increases. A single exact product-name match links the entry to that product. With zero or multiple exact matches, the action uses free text and applies the list’s category rules when creating the entry. A linked product and a free-text entry with the same name are tracked separately.
+
 ## Example: from an occasional purchase to a reusable product
 
 1. Add **Bananas**, count **2**, with **250 g** as the amount per unit. The card can show a 500 g total.
