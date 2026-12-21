@@ -6,7 +6,7 @@
 
 This guide starts after installation of **HA List Manager**. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation) and restart Home Assistant after installation. Then add **HA List Manager** under **Settings → Devices & services → Add integration**.
 
-The administration steps below require an **administrator**. Once the lists and cards are set up, normal signed-in HA users can use all three list cards. Editing the dashboard itself follows Home Assistant's dashboard permissions. See [Permissions](Backend-Settings#permissions).
+The administration steps below require an **administrator**. Once the lists and cards are set up, normal signed-in HA users can use the list cards. Editing the dashboard itself follows Home Assistant's dashboard permissions. See [Permissions](Backend-Settings#permissions).
 
 The screenshots use the **English interface** and neutral example data: **Groceries**, **Pantry** and **Household tasks**.
 
@@ -77,6 +77,10 @@ Buying Milk and putting it away are separate actions. Complete the purchase in G
 - [Alexa](Alexa) connects an existing Alexa Devices list to one local shopping list. Start with **Alexa input – recommended**. The two sync modes optionally synchronize linked items or also send future new local items. Aliases can select a product or replace a full name. Its Test tab is read-only and needs no Amazon connection; [flow diagrams](Alexa-Flow) show the outcomes.
 - [Script Connection](Script-Connection) and [Notifications](Notifications) cover optional spoken feedback and list delivery. Administrators configure these separately.
 - [Backend Settings](Backend-Settings) maps the management pages. Read [Backup and Restore](Backup-and-Restore) before experimenting with restoration or major data changes.
+
+## Optional link lists
+
+For website shortcuts and HA destinations, see [Link Lists](Link-Lists). Since **1.2.0b3**, open **Lists → Link lists** to create a list, then add a dashboard card or enable the separate sidebar entry.
 
 ## Optional: long-term entity history
 

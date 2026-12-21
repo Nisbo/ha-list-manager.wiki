@@ -12,6 +12,10 @@ Der getrennte Tab **Alte Karte importieren** [kopiert Einkauf, To-do oder Invent
 
 Die Screenshots zeigen die deutsche Oberfläche mit neutralen Dokumentationsbeispielen. Wiederherstellungs- und Löschdialoge sind vor der Bestätigung abgebildet; sie lediglich zu öffnen ersetzt oder löscht keine Daten.
 
+> **Vor dem Update auf 1.2.0b3**
+>
+> Wenn du später zur vorherigen Version zurückwechseln möchtest, erstelle vor der Installation der Beta eine Sicherung in HA List Manager. Die Beta aktualisiert die Datenbank auf Schemaversion 25. Bewahre die Sicherung von vor dem Update für die Rückkehr auf.
+
 ## 1. Die Übersicht verstehen
 
 ![Vollständige deutsche Datensicherungsseite mit Aktionen, gespeicherten Dateien, Sicherheitskopie und aufgeklappten Speicherorten](images/de/backup-overview.png)
@@ -58,6 +62,8 @@ Bewahre zusätzlich normale HA-Sicherungen auf: Die `.db`-Datei dieser Integrati
 
 Das [TV-Programm](TV-Guide-DE#datensicherung) speichert Quellen, Programmdaten und Favoriten im Konfigurationsspeicher von Home Assistant. Wähle eine Home-Assistant-Sicherung mit Konfiguration, wenn du diese Daten sichern möchtest.
 
+Linklisteneinträge und deren Prüfeinstellungen sind in der Datenbank enthalten. Die Einstellungen der Linklisten-Seitenleiste, die Sichtbarkeit einzelner Listen dort und die Zertifikatsausnahmen speichert Home Assistant separat. Sie sind in einer Home-Assistant-Konfigurationssicherung enthalten. Siehe [Linklisten](Link-Lists-DE).
+
 ## 3. Sicherung erstellen und herunterladen
 
 1. Öffne Datensicherung und klicke auf **Sicherung erstellen**.
@@ -82,7 +88,7 @@ Der Downloadstatus und **Download erneut speichern** erscheinen bei der Datei, d
 
 Akzeptiert werden **`.db`, `.sqlite` und `.sqlite3`** bis **512 MiB**. Eine passende Endung reicht nicht: Es muss eine gültige, unterstützte HA-List-Manager-Datenbank sein. Eine HA-`.tar`-Sicherung oder eine fremde SQLite-Datenbank wird hier nicht importiert.
 
-Geprüft werden Datenbankintegrität, Struktur und Beziehungen. **HA List Manager 1.0.0 verwendet Datenbankschema 4.** Gültige Schema-1-, Schema-2- und Schema-3-Sicherungen früherer Versionen werden akzeptiert und beim Wiederherstellen aktualisiert; vorhandene Daten und Kennungen bleiben erhalten. Auch ein Update einer früheren unterstützten Version aktualisiert die Datenbank unter Erhalt ihrer Daten. Die Prüfung einer hochgeladenen Datei verändert das archivierte Original nicht. Andere nicht unterstützte Schemaversionen werden abgelehnt. Schemaversion, Release-Nummer und Dateiendung sind unterschiedliche Angaben; eine umbenannte Datei macht eine unpassende Datenbank nicht kompatibel.
+Geprüft werden Datenbankintegrität, Struktur und Beziehungen. **1.2.0b3 verwendet Datenbankschema 25** und aktualisiert unterstützte ältere Sicherungen beim Wiederherstellen. Vorhandene Daten und Kennungen bleiben erhalten. Die Prüfung verändert die archivierte Datei nicht. Schemaversion, Release-Nummer und Dateiendung sind unterschiedliche Angaben.
 
 Abgelehnte Uploads kommen nicht ins Archiv und ersetzen keine aktiven Daten. Ein erfolgreich aufgelisteter Upload bleibt nach Aktualisierung oder Neustart verfügbar. Du musst ihn nicht innerhalb einer bestimmten Zeit wiederherstellen.
 

@@ -17,6 +17,10 @@ Use **Daily refresh time** to schedule downloads for all visible feeds. The defa
 
 The administration panel confirms your station selection as soon as it is saved. Home Assistant loads listings for newly selected stations in the background and keeps the existing listings for stations that stay selected. Deselecting stations takes effect without a new download. You can leave the page while loading continues. If you stay on the page, the message changes once the update finishes.
 
+### Choose a channel name format
+
+Since **1.2.0b3**, open a source under **TV Guide → Sources** and choose **Display name** above the channel grid. The formats follow the order of the XMLTV source’s display names. For example, a feed can list `DE • ZDF`, `ZDF` and `DE - ZDF` in that order. The grid previews the selected format with the channel logos. If a channel has no name in that position, it uses **Format 1**. The chosen name appears in the TV Guide and TV Remote. Channel selection and existing assignments are kept.
+
 ## Detect stations while switching channels
 
 Expand the feed under **TV Guide → Sources**, select **Detect stations**, and choose the media player you are watching.

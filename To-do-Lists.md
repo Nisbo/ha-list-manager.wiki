@@ -59,6 +59,10 @@ Choose the **HA List Manager To-do card** in the dashboard card picker and selec
 
 For example, **120 minutes means two hours** of advance warning. These settings control the card's visual indication; they do not by themselves schedule a phone notification. Hiding a description or label in one card does not remove it from the task.
 
+### Add a link to a task
+
+Since **1.2.0b3**, enter an HTTP or HTTPS address in **URL (optional)** when creating or editing a task. Turn on **Show link icon next to task name** in the card editor to open the address in a new tab directly from the task row. The option is off by default.
+
 ### Optional label view
 
 Open **General → Switchable label grouping** in the card editor. Choose **Disabled** (the default), **Enabled – initially categories** or **Enabled – initially labels**. An enabled setting adds a button to the options bar. Its last selection is saved for this card in the current browser and takes precedence over the initial view.

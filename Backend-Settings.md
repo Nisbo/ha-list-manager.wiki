@@ -8,7 +8,7 @@ The administration panel manages shared data. Dashboard card editors manage pres
 
 ## Permissions
 
-Normal signed-in Home Assistant users can use the three list cards. **Every section of the HA List Manager administration panel requires an administrator**, including read-only management pages. The backend also enforces the restrictions on management requests; hiding a menu item is not the only protection.
+Normal signed-in Home Assistant users can use the list cards. **Every section of the HA List Manager administration panel requires an administrator**, including read-only management pages. The backend also enforces the restrictions on management requests; hiding a menu item is not the only protection.
 
 | Action | Normal signed-in user | Administrator |
 | --- | --- | --- |
@@ -24,6 +24,8 @@ Normal signed-in Home Assistant users can use the three list cards. **Every sect
 | Save a template for all To-do lists, or manage shared shortcut definitions | No | Yes |
 | Send a list manually to its assigned, enabled destinations | Yes; destination names are offered without exposing target addresses or configuration | Yes |
 | Activate an inventory card as scanner target, switch its mode, resolve offered scans or discard pending scans after confirmation | Yes | Yes |
+| Use link lists and open accessible destinations (1.2.0b3) | Yes; Home Assistant permissions apply to internal destinations | Yes |
+| Configure the link sidebar, run linked automations/scripts or manually check link availability (1.2.0b3) | No | Yes |
 | Open the administration panel; create, configure or delete lists; manage saved category/label definitions | No | Yes |
 | Configure scanners, replenishment list defaults, scripts, notification destinations/assignments or central settings | No | Yes |
 | Configure Alexa input, review existing Alexa entries, browse recognition rules or use the offline test | No | Yes |
@@ -31,14 +33,14 @@ Normal signed-in Home Assistant users can use the three list cards. **Every sect
 
 An administrator prepares the shared setup; other users can then work in the cards without opening the administration panel. Changes appear in other open cards through live updates. Editing the dashboard itself or its card configuration remains subject to Home Assistant's dashboard permissions.
 
-This overview concerns the **three list cards**. The separate entity-history feature follows its [own access rules](Entity-History).
+This overview concerns the **list cards**. The separate entity-history feature follows its [own access rules](Entity-History).
 
 ## Find each backend section
 
 | Section | Purpose and guide |
 | --- | --- |
 | Overview | Saved navigation favorites for your HA user. |
-| Lists | Create/edit list configuration, available content, entries and per-list scripts. [Shopping](Shopping-Lists), [To-do](To-do-Lists), [Inventory](Inventory). |
+| Lists | Create or configure lists, manage entries and assign scripts. Since 1.2.0b3, tabs separate shopping, To-do, inventory, link and Bring! lists. The Link lists tab contains sidebar and certificate settings. [Shopping](Shopping-Lists), [To-do](To-do-Lists), [Inventory](Inventory), [Link Lists](Link-Lists). |
 | Products | Shared product identity, EAN, name, package size, categories and labels. [Products](Products). |
 | Categories | Definitions, dynamic names, automatic name rules, fixed product assignments and ordering. [Categories](Categories). |
 | Labels | Saved additional properties with scope, color and icon. [Labels](Labels). |

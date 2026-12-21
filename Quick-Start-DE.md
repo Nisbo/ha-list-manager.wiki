@@ -6,7 +6,7 @@
 
 Diese Anleitung beginnt nach der Installation von **HA List Manager**. Folge der [Marketplace-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation) und starte Home Assistant nach der Installation neu. Füge danach **HA List Manager** unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** hinzu.
 
-Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach der Einrichtung können normale angemeldete HA-Benutzer alle drei Listenkarten bedienen. Für das Bearbeiten des Dashboards gelten weiterhin die Dashboard-Berechtigungen von Home Assistant. Siehe [Berechtigungen](Backend-Settings-DE).
+Für die folgenden Verwaltungsschritte brauchst du einen **Administrator**. Nach der Einrichtung können normale angemeldete HA-Benutzer die Listenkarten bedienen. Für das Bearbeiten des Dashboards gelten weiterhin die Dashboard-Berechtigungen von Home Assistant. Siehe [Berechtigungen](Backend-Settings-DE).
 
 Die Screenshots zeigen die **deutsche Oberfläche** mit neutralen Beispieldaten: **Einkauf**, **Vorrat** und **Aufgaben**.
 
@@ -79,6 +79,10 @@ Die folgenden vertiefenden Anleitungen sind ebenfalls auf Deutsch und Englisch v
 - [Skript-Anbindung](Script-Connection-DE) und [Benachrichtigungen](Notifications-DE) behandeln optionale Sprachausgaben und den Listenversand. Admins konfigurieren diese getrennt.
 - [Alexa](Alexa-DE) verbindet eine vorhandene Alexa-Devices-Liste mit einer lokalen Einkaufsliste. Starte mit **Alexa als Eingang – empfohlen**. Die zwei Abgleichmodi synchronisieren optional verknüpfte Artikel oder senden zusätzlich künftige neue lokale Artikel. Aliasse wählen ein Produkt oder ersetzen einen vollständigen Namen. Der Testtab liest nur und benötigt keine Amazon-Verbindung; die [Flowdiagramme](Alexa-Flow-DE) zeigen die Ergebnisse.
 - [Backend-Einstellungen](Backend-Settings-DE) bietet eine Übersicht der Verwaltung. Lies [Datensicherung](Backup-and-Restore-DE), bevor du Wiederherstellung oder größere Datenänderungen ausprobierst.
+
+## Optionale Linklisten
+
+Für Webseiten und HA-Ziele findest du seit **1.2.0b3** unter **Listen → Linklisten** einen eigenen Listentyp. Richte eine Dashboard-Karte oder den Eintrag in der Seitenleiste ein. Siehe [Linklisten](Link-Lists-DE).
 
 ## Optional: Langzeitverlauf für Entitäten
 

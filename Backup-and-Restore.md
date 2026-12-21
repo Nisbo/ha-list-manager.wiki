@@ -12,6 +12,10 @@ The separate **Import old card** tab [copies shopping, To-do or inventory data i
 
 Screenshots show the English interface with neutral documentation examples. Restore and delete confirmations are shown before confirmation; merely opening these dialogs does not replace or delete data.
 
+> **Before updating to 1.2.0b3**
+>
+> If you might want to switch back to an earlier version, create a HA List Manager database backup before installing the beta. The beta upgrades the database to schema 25. Keep the pre-update backup to return to the earlier version.
+
 ## 1. Understand the overview
 
 ![Complete Data backup page showing controls, all saved files, the safety copy and expanded storage locations](images/en/backup-overview.png)
@@ -58,6 +62,8 @@ Keep normal Home Assistant backups too: the integration's `.db` snapshot is not 
 
 The [TV Guide](TV-Guide#backups) stores its feed settings, cached listings and favorites in Home Assistant's configuration storage. To include them, choose a Home Assistant backup that includes the configuration.
 
+Link list entries and their check settings are part of the database snapshot. The link sidebar configuration, per-list sidebar visibility, and certificate exceptions are stored by Home Assistant and are included in a Home Assistant configuration backup. See [Link Lists](Link-Lists).
+
 ## 3. Create and download a snapshot
 
 1. Open Data backup and choose **Create backup**.
@@ -82,7 +88,7 @@ The download status and **Save download again** link appear near the file whose 
 
 Accepted extensions are **`.db`, `.sqlite` and `.sqlite3`**, with a maximum size of **512 MiB**. A matching extension alone is insufficient: the file must be a valid, supported HA List Manager database. A Home Assistant `.tar` backup or an unrelated SQLite database is not imported here.
 
-Validation checks database integrity, structure and relationships. **HA List Manager 1.0.0 uses database schema 4.** Valid schema-1, schema-2 and schema-3 snapshots from earlier versions are accepted and upgraded when restored, preserving existing data and identifiers. Updating an earlier supported version likewise upgrades the database in place. Inspecting an upload does not modify the archived file. Other unsupported schemas are rejected. The schema version differs from the release number and file extension; renaming a file does not make an incompatible database compatible.
+Validation checks database integrity, structure and relationships. **1.2.0b3 uses database schema 25** and upgrades supported older backups when restoring them, preserving existing data and IDs. Inspecting an upload leaves the archived file intact. The schema version is separate from the release number and file extension.
 
 Rejected uploads do not enter the archive and do not replace active data. Once a successful upload is listed, it stays available after refresh or restart; you do not have to restore it within a time limit.
 

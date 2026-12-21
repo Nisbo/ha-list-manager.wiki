@@ -2,13 +2,13 @@
 
 **English** · [Deutsch](Home-DE)
 
-Shopping lists, household inventory and to-do lists inside Home Assistant.
+Shopping lists, household inventory, to-do lists and link lists inside Home Assistant.
 
 HA List Manager combines a shared product database, an administration panel and dashboard cards. Keep track of what you need to buy, what you have in stock and what needs doing, with a separate workflow for each.
 
-This wiki covers **HA List Manager 1.1.0** and marks the shopping chip features that require **1.2.0b1**. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
+This wiki covers **HA List Manager 1.1.0** and marks features that require a **1.2.0 beta**. Follow the [Marketplace installation guide](https://github.com/Nisbo/ha-list-manager#installation), then continue with [Quick Start](Quick-Start).
 
-## One manager, three workflows
+## List workflows
 
 ![Complete Inventory, Shopping and To-do cards with neutral English example data](images/en/home-cards.png)
 
@@ -17,6 +17,8 @@ This wiki covers **HA List Manager 1.1.0** and marks the shopping chip features 
 - **Shopping:** Add products or free-text items, select categories and labels, change quantities and mark purchases complete. Save frequently used items to the product database when needed.
 - **Inventory:** Track stock and minimum quantities, book items in or out, undo mistakes, group interchangeable products and optionally transfer replenishment requests to a shopping list.
 - **To-do:** Manage tasks, categories, labels, due dates and repeat intervals. Tasks do not require product records or barcodes.
+
+- **Link lists (1.2.0b3):** Keep website and Home Assistant shortcuts in a dashboard card or the HA sidebar. See [Link Lists](Link-Lists).
 
 The administration panel also provides scanner configuration, list-specific script connections, notifications and database backups. Bring! can be connected as an external shopping-list provider.
 
@@ -28,11 +30,11 @@ The administration panel also provides scanner configuration, list-specific scri
 
 **Category/label pickers and messages:** Open a drop-down or a searchable chip popup directly from the field. Select one category or several labels, then save the form. Card feedback can be closed with its X. See [Categories](Categories#select-a-category-on-an-entry), [Labels](Labels#assign-labels) and [Messages](Concepts#dismiss-a-message).
 
-**Entity history:** Long-term entity history with its own dashboard card, separate from the three list workflows. See the [backend archive guide](Entity-History) and [History Card guide](Entity-History-Card) for its controls and limitations.
+**Entity history:** Long-term entity history with its own dashboard card, separate from the list workflows. See the [backend archive guide](Entity-History) and [History Card guide](Entity-History-Card) for its controls and limitations.
 
 ## Who can use it?
 
-**Normal signed-in Home Assistant users can operate all three list cards**, including everyday actions and live updates.
+**Normal signed-in Home Assistant users can operate the list cards**, including everyday actions and live updates.
 
 **The entire administration panel is for administrators only.** Admins create and configure lists, maintain shared definitions, configure scanners and notification destinations, assign scripts and manage backups. See [Permissions](Backend-Settings#permissions).
 
@@ -49,6 +51,7 @@ Cards and administration use the same backend data. Adding a second card for Gro
 | [Alexa Shopping Input](Alexa) | Three modes, aliases, counts/units, optional products, status/review and read-only testing; [flow diagrams](Alexa-Flow). |
 | [Inventory](Inventory) | Book stock, undo mistakes, group variants and configure automatic or manual replenishment. |
 | [To-do Lists](To-do-Lists) | Manage tasks, due dates, repeat actions, filters and reusable templates, including backend options. |
+| [Link Lists](Link-Lists) | Save websites and HA shortcuts, create search links and configure the sidebar and manual checks. |
 | [Script Connection](Script-Connection) | Select events, pass list data to a Home Assistant script and try notification or speech examples. |
 | [Scanners](Scanners) | Configure device routes, switch QR modes, review pending scans and understand simulation. |
 | [Notifications](Notifications) | Configure destinations, manual sharing, automatic event batches, delays and delivery formats. |

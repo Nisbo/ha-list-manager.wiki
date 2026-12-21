@@ -17,6 +17,10 @@ Unter **Uhrzeit für die tägliche Aktualisierung** stellst du den Abruf für al
 
 Die Verwaltung bestätigt die Senderauswahl, sobald sie gespeichert ist. Home Assistant lädt die Programmdaten neu ausgewählter Sender im Hintergrund und behält die vorhandenen Daten der weiterhin ausgewählten Sender. Beim Abwählen ist kein neuer Abruf nötig. Du kannst die Seite während des Ladens verlassen. Wenn du auf der Seite bleibst, wechselt die Meldung, sobald die Aktualisierung abgeschlossen ist.
 
+### Anzeigenamen pro Quelle wählen
+
+Seit **1.2.0b3** kannst du unter **TV-Programm → Quellen** über der Senderauswahl den **Anzeigenamen** wählen. Die Formate folgen der Reihenfolge, die die XMLTV-Quelle liefert. Eine Quelle kann zum Beispiel `DE • ZDF`, `ZDF` und `DE - ZDF` in dieser Reihenfolge liefern. Die Senderauswahl zeigt das gewählte Format direkt neben den Logos. Fehlt bei einem Sender ein Name an dieser Position, wird **Format 1** verwendet. Der gewählte Name erscheint im TV-Programm und in der TV-Fernbedienung. Senderauswahl und gespeicherte Zuordnungen bleiben erhalten.
+
 ## Sender beim Umschalten erkennen
 
 Öffne unter **TV-Programm → Quellen** die gewünschte Quelle, wähle **Sender erkennen** und stelle den Media Player ein, auf dem du gerade fernsiehst.

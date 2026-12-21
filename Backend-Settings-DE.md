@@ -8,7 +8,7 @@ Die Verwaltung pflegt gemeinsame Daten. Die Dashboard-Karteneditoren steuern Dar
 
 ## Berechtigungen
 
-Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwenden. **Jeder Bereich der HA-List-Manager-Verwaltung benötigt Administratorrechte**, auch reine Verwaltungsübersichten. Das Backend prüft Verwaltungsaufrufe ebenfalls; der Schutz besteht nicht nur aus ausgeblendeten Menüpunkten.
+Normale angemeldete Home-Assistant-Benutzer können die Listenkarten verwenden. **Jeder Bereich der HA-List-Manager-Verwaltung benötigt Administratorrechte**, auch reine Verwaltungsübersichten. Das Backend prüft Verwaltungsaufrufe ebenfalls; der Schutz besteht nicht nur aus ausgeblendeten Menüpunkten.
 
 | Aktion | Normaler angemeldeter Benutzer | Administrator |
 | --- | --- | --- |
@@ -24,6 +24,8 @@ Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwen
 | Eine Vorlage für alle To-do-Listen speichern oder gemeinsame Schnelleingabe-Definitionen verwalten | Nein | Ja |
 | Eine Liste manuell an ihre zugeordneten, aktivierten Versandziele senden | Ja; die Auswahl zeigt Namen, aber keine Zieladressen oder Konfiguration | Ja |
 | Eine Inventarkarte als Scannerziel aktivieren, ihren Modus wechseln und dort angebotene Scans bearbeiten oder wartende Scans nach Bestätigung verwerfen | Ja | Ja |
+| Linklisten verwenden und verfügbare Ziele öffnen (1.2.0b3) | Ja, für interne Ziele gelten die HA-Berechtigungen | Ja |
+| Linklisten-Seitenleiste konfigurieren, verlinkte Automationen/Skripte ausführen oder Links manuell prüfen (1.2.0b3) | Nein | Ja |
 | Verwaltung öffnen; Listen anlegen, konfigurieren oder löschen; gespeicherte Kategorie-/Labeldefinitionen verwalten | Nein | Ja |
 | Scanner, Listenstandard für Nachbestellungen, Skripte, Versandziele/-zuordnungen und zentrale Einstellungen konfigurieren | Nein | Ja |
 | Alexa-Eingang konfigurieren, vorhandene Alexa-Einträge prüfen, Regeln nachschlagen oder Offline-Test verwenden | Nein | Ja |
@@ -31,14 +33,14 @@ Normale angemeldete Home-Assistant-Benutzer können die drei Listenkarten verwen
 
 Ein Administrator richtet die gemeinsame Umgebung ein. Andere Benutzer können danach in den Karten arbeiten, ohne die Verwaltung zu öffnen. Änderungen erscheinen per Live-Aktualisierung in weiteren geöffneten Karten. Für das Bearbeiten des Dashboards oder seiner Kartenkonfiguration gelten weiterhin die Dashboard-Berechtigungen von Home Assistant.
 
-Diese Übersicht bezieht sich auf die **drei Listenkarten**. Der separate Entity-Verlauf folgt seinen [eigenen Zugriffsregeln](Entity-History-DE).
+Diese Übersicht bezieht sich auf die **Listenkarten**. Der separate Entity-Verlauf folgt seinen [eigenen Zugriffsregeln](Entity-History-DE).
 
 ## Verwaltungsbereiche finden
 
 | Bereich | Zweck und Anleitung |
 | --- | --- |
 | Übersicht | Gespeicherte Navigationsfavoriten deines HA-Benutzers. |
-| Listen | Listen konfigurieren, verfügbare Inhalte und Einträge verwalten, Skripte zuordnen. [Einkauf](Shopping-Lists-DE), [To-do](To-do-Lists-DE), [Inventar](Inventory-DE). |
+| Listen | Listen konfigurieren, Einträge verwalten und Skripte zuordnen. Seit 1.2.0b3 trennen Tabs Einkauf, To-do, Inventar, Linklisten und Bring!. Im Tab Linklisten stehen die Seitenleisten- und Zertifikatseinstellungen. [Einkauf](Shopping-Lists-DE), [To-do](To-do-Lists-DE), [Inventar](Inventory-DE), [Linklisten](Link-Lists-DE). |
 | Produkte | Gemeinsame Produktidentität, EAN, Name, Packungsmenge, Kategorien und Labels. [Produkte](Products-DE). |
 | Kategorien | Definitionen, dynamische Namen, automatische Namensregeln, feste Produktzuordnungen und Reihenfolge. [Kategorien](Categories-DE). |
 | Labels | Zusätzliche gespeicherte Eigenschaften mit Geltungsbereich, Farbe und Symbol. [Labels](Labels-DE). |

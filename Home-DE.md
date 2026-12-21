@@ -2,13 +2,13 @@
 
 [English](Home) · **Deutsch**
 
-Einkaufslisten, Haushaltsinventar und Aufgabenlisten direkt in Home Assistant.
+Einkaufslisten, Haushaltsinventar, Aufgabenlisten und Linklisten direkt in Home Assistant.
 
 HA List Manager verbindet eine gemeinsame Produktdatenbank, eine Verwaltung und Dashboard-Karten. Halte fest, was du einkaufen möchtest, was noch vorrätig ist und welche Aufgaben anstehen. Für jeden Bereich gibt es einen eigenen Ablauf.
 
-Dieses Wiki beschreibt **HA List Manager 1.1.0** und kennzeichnet die Einkaufschip-Funktionen, die **1.2.0b1** voraussetzen. Folge der [Marketplace-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation) und danach dem [Schnellstart](Quick-Start-DE).
+Dieses Wiki beschreibt **HA List Manager 1.1.0** und kennzeichnet Funktionen, die eine **1.2.0-Beta** voraussetzen. Folge der [Marketplace-Installationsanleitung](https://github.com/Nisbo/ha-list-manager/blob/main/README_DE.md#installation) und danach dem [Schnellstart](Quick-Start-DE).
 
-## Eine Verwaltung, drei Abläufe
+## Listen im Überblick
 
 ![Vollständige Inventar-, Einkaufslisten- und To-do-Karte mit neutralen deutschen Beispieldaten](images/de/home-cards.png)
 
@@ -17,6 +17,8 @@ Dieses Wiki beschreibt **HA List Manager 1.1.0** und kennzeichnet die Einkaufsch
 - **Einkaufsliste:** Produkte oder freie Artikel hinzufügen, Kategorien und Labels auswählen, Mengen ändern und Einkäufe als erledigt markieren. Häufig benötigte Artikel kannst du in die Produktdatenbank übernehmen.
 - **Inventar:** Bestand und Mindestbestand verwalten, einlagern und entnehmen, Fehlbuchungen rückgängig machen, austauschbare Produkte gruppieren und bei Bedarf Nachbestellungen an eine Einkaufsliste übertragen.
 - **To-do:** Aufgaben, Kategorien, Labels, Termine und Wiederholungsintervalle verwalten. Aufgaben benötigen weder einen Produkteintrag noch einen Barcode.
+
+- **Linklisten (1.2.0b3):** Webseiten und Home-Assistant-Ziele in einer Dashboard-Karte oder in der HA-Seitenleiste sammeln. Siehe [Linklisten](Link-Lists-DE).
 
 Die Verwaltung enthält außerdem Scannerkonfiguration, listenbezogene Skript-Anbindungen, Benachrichtigungen und Datensicherungen. Bring! lässt sich als externe Einkaufsliste anbinden.
 
@@ -28,11 +30,11 @@ Die Verwaltung enthält außerdem Scannerkonfiguration, listenbezogene Skript-An
 
 **Kategorie-/Labelauswahl und Meldungen:** Öffne direkt im Feld die Ausklappliste oder ein durchsuchbares Chip-Popup. Wähle eine Kategorie oder mehrere Labels und speichere anschließend das Formular. Kartenmeldungen lassen sich über ihr X schließen. Siehe [Kategorien](Categories-DE#eine-kategorie-beim-eintrag-auswählen), [Labels](Labels-DE#labels-zuweisen) und [Meldungen](Concepts-DE#eine-meldung-schließen).
 
-**Entity-Verlauf:** Ein Langzeitarchiv für HA-Entitäten mit eigener Verlaufskarte, unabhängig von den drei Listenbereichen. Die Anleitungen zu [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE) beschreiben die Funktionen und ihre Grenzen.
+**Entity-Verlauf:** Ein Langzeitarchiv für HA-Entitäten mit eigener Verlaufskarte, unabhängig von den Listenbereichen. Die Anleitungen zu [Entity-Verlauf](Entity-History-DE) und [Verlaufskarte](Entity-History-Card-DE) beschreiben die Funktionen und ihre Grenzen.
 
 ## Wer darf was bedienen?
 
-**Normale angemeldete Home-Assistant-Benutzer können alle drei Listenkarten bedienen**, einschließlich der alltäglichen Aktionen und Live-Aktualisierungen.
+**Normale angemeldete Home-Assistant-Benutzer können die Listenkarten bedienen**, einschließlich der alltäglichen Aktionen und Live-Aktualisierungen.
 
 **Die gesamte Backend-Verwaltung ist ausschließlich für Administratoren zugänglich.** Admins legen Listen an, konfigurieren gemeinsame Definitionen, Scanner und Versandziele, ordnen Skripte zu und verwalten Datensicherungen. Die [Berechtigungsübersicht](Backend-Settings-DE) enthält die Einzelheiten.
 
@@ -49,6 +51,7 @@ Karten und Verwaltung verwenden dieselben Backend-Daten. Eine zweite Karte für 
 | [Alexa-Einkaufseingang](Alexa-DE) | Drei Modi, Aliasse, Anzahl/Einheiten, optionale Produkte, Status/Prüfung und lesender Test; [Flowdiagramme](Alexa-Flow-DE). |
 | [Inventar](Inventory-DE) | Bestände buchen, Fehler rückgängig machen, Varianten gruppieren und Nachbestellungen konfigurieren. |
 | [To-do-Listen](To-do-Lists-DE) | Aufgaben, Termine, Wiederholungen, Filter, Vorlagen und Backend-Optionen. |
+| [Linklisten](Link-Lists-DE) | Webseiten und HA-Ziele speichern, Suchlinks anlegen sowie Seitenleiste und manuelle Prüfungen einstellen. |
 | [Skript-Anbindung](Script-Connection-DE) | Ereignisse auswählen und Listendaten für Benachrichtigungen oder Sprachausgaben nutzen. |
 | [Scanner](Scanners-DE) | Gerätezuordnung, QR-Moduswechsel, wartende Scans und Simulation. |
 | [Benachrichtigungen](Notifications-DE) | Versandziele, manuelles Teilen, gesammelte Änderungen und Ausgabeformate. |

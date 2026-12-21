@@ -59,6 +59,10 @@ Wähle in der Kartenauswahl die **HA-List-Manager-To-do-Karte** und die gewünsc
 
 **120 Minuten entsprechen zwei Stunden** Vorwarnzeit. Diese Optionen steuern die Anzeige in der Karte; sie planen nicht von selbst eine Handynachricht. Das Ausblenden einer Beschreibung oder eines Labels in einer Karte entfernt diese Daten nicht aus der Aufgabe.
 
+### Eine URL zur Aufgabe hinzufügen
+
+Seit **1.2.0b3** kannst du beim Anlegen oder Bearbeiten einer Aufgabe unter **URL (optional)** eine HTTP- oder HTTPS-Adresse speichern. Aktiviere im Karteneditor **Link-Symbol neben dem Aufgabennamen anzeigen**, um die Adresse direkt aus der Aufgabenzeile in einem neuen Tab zu öffnen. Die Option ist standardmäßig aus.
+
 ### Optionale Labelansicht
 
 Im Karteneditor findest du **Allgemein → Umschaltbare Label-Gruppierung**. Wähle **Deaktiviert** (Standard), **Aktiviert – zunächst Kategorien** oder **Aktiviert – zunächst Labels**. Bei aktivierter Funktion erscheint ein Button in der Optionsleiste. Seine letzte Auswahl wird für diese Karte im aktuellen Browser gespeichert und hat Vorrang vor der Startansicht.
